@@ -1,5 +1,70 @@
 [
   {
+    "id": "doshi-hawk-dove-wrong-axis",
+    "date": "2026-11-29",
+    "title": "Rush Doshi 回应“鸽派”批评：对华经济问题上，鹰鸽之分是错的坐标轴",
+    "dek": "Van Jackson 和 Kaiser Kuo 批评他替军工和企业利益说话。他反问 WTO 入世、对华卖 AI 芯片、技术转移和关税，主张避免战争与重新平衡经济关系可以兼得，并把产业空心化归为美国自己的政策失误。",
+    "url": "/a/doshi-hawk-dove-wrong-axis",
+    "source_url": "https://x.com/RushDoshi/status/2126880974495481871",
+    "tags": [
+      "中美关系",
+      "对华政策",
+      "产业政策",
+      "关税",
+      "中国冲击"
+    ],
+    "sector": "中国产业/对华战略"
+  },
+  {
+    "id": "gavinbaker-salp-frontier-market-structure",
+    "date": "2026-11-28",
+    "title": "Gavin Baker 读 SALP 来信：前沿模型的市场结构，是未来两三年科技投资最重要的变量",
+    "dek": "SALP 信里最关键的假设是递归自我改进让前沿模型形成有定价权的寡头。他认为 Neon 和 Google DeepMind 的节奏削弱了这一假设；模型层越竞争，利润越会流向算力、客户和有分发渠道的老牌公司。",
+    "url": "/a/gavinbaker-salp-frontier-market-structure",
+    "source_url": "https://x.com/GavinSBaker/status/2126671201086869527",
+    "tags": [
+      "前沿模型",
+      "市场结构",
+      "OpenAI",
+      "Anthropic",
+      "Google DeepMind",
+      "科技投资"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
+    "id": "pettis-china-auto-receivables",
+    "date": "2026-11-27",
+    "title": "Michael Pettis：中国车企拖欠供应商近 3 万亿元，流动性管理压倒了造车本身",
+    "dek": "汽车制造业应收账款 9 月底接近 3 万亿元，约合 GDP 的 2%，且不直接计入官方债务。他认为这套体系扭曲激励、越扩产越有现金，撑不住时只能大幅减产或靠银行注资，多出来的车还会越来越多地卖到海外。",
+    "url": "/a/pettis-china-auto-receivables",
+    "source_url": "https://x.com/michaelxpettis/status/2126176584260350096",
+    "tags": [
+      "中国汽车",
+      "供应链账款",
+      "产能过剩",
+      "中国宏观",
+      "出口"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
+    "id": "thevalueist-vix-spike-academic-evidence",
+    "date": "2026-11-27",
+    "title": "TheValueist 梳理 VIX 飙升后该不该买：文献支持的是风险溢价，不是抄底信号",
+    "dek": "他把支持与反驳的学术研究摆在一起，再对照 2006 年以来的事件记录：极端波动后 6 到 12 个月的预期回报确实更高，但第一次极端收盘常常来早了几周，适合分批、按极端程度入场。",
+    "url": "/a/thevalueist-vix-spike-academic-evidence",
+    "source_url": "https://x.com/TheValueist/status/2126130140253978630",
+    "tags": [
+      "VIX",
+      "风险溢价",
+      "市场择时",
+      "学术研究",
+      "QQQ"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
     "id": "karpathy-usa-civ-map",
     "date": "2026-11-26",
     "title": "Karpathy 让 Claude 把美国真实数据做成《文明》式地图：31 个数据源、7 小时、4.5 万行代码",
