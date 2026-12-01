@@ -1,5 +1,69 @@
 [
   {
+    "id": "dotey-claude-lattice-quantum-attack",
+    "date": "2026-11-30",
+    "title": "宝玉整理：Claude 找到攻击 ML-KEM 的量子算法，理论上削弱根基，现实中跑不动",
+    "dek": "Anthropic 公开四篇格密码论文，21 名外部密码学家估算攻击 ML-KEM-512 要远超 2 的 1000 次方步量子运算。结论是现有加密安全，后量子迁移照常推进。",
+    "url": "/a/dotey-claude-lattice-quantum-attack",
+    "source_url": "https://x.com/dotey/status/2127549067517370653",
+    "tags": [
+      "后量子密码",
+      "ML-KEM",
+      "Anthropic",
+      "Claude",
+      "格密码"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "dotey-google-account-ban-antigravity",
+    "date": "2026-11-30",
+    "title": "宝玉复盘 Google 封号风波：休眠小号兑换试用触发风控，Google 承诺 AI 违规不株连主账号",
+    "dek": "一张 410 万浏览的封号截图，引发“用 Antigravity 会封 Gmail”的恐慌。真相是反欺诈误判，Google 随后承诺服务隔离、不删数据，并扩大短信自助解封。",
+    "url": "/a/dotey-google-account-ban-antigravity",
+    "source_url": "https://x.com/dotey/status/2127234876529119588",
+    "tags": [
+      "Google",
+      "Antigravity",
+      "账号安全",
+      "Gemini",
+      "风控"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "thevalueist-vxsmh-levels-framework",
+    "date": "2026-11-30",
+    "title": "TheValueist 给半导体波动率指数 VXSMH 定档：50 观察，55 要配合 15% 回撤，65 是极值",
+    "dek": "VIX 还在 24 附近，VXSMH 已经到 64。他用 1231 个交易日的数据定出三个档位，也承认关键档位背后只有两三次完整事件。",
+    "url": "/a/thevalueist-vxsmh-levels-framework",
+    "source_url": "https://x.com/TheValueist/status/2127398898654138561",
+    "tags": [
+      "VXSMH",
+      "VIX",
+      "半导体",
+      "SMH",
+      "波动率"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
+    "id": "ttunguz-scoring-2026-predictions",
+    "date": "2026-11-30",
+    "title": "Tomasz Tunguz 给 2026 年预测打分：12 条拿 9.3 分，稳定币跨境支付只到 0.31%",
+    "dek": "企业 AI 支出、模型自主时长、Google 的领先都命中了；智能体可观测性被并购潮提前整合，稳定币占跨境支付的预测离 30% 差了两个数量级。",
+    "url": "/a/ttunguz-scoring-2026-predictions",
+    "source_url": "https://x.com/ttunguz/status/2127431981181091878",
+    "tags": [
+      "年度预测",
+      "企业 AI",
+      "智能体",
+      "稳定币",
+      "Cloudflare"
+    ],
+    "sector": "SaaS/云"
+  },
+  {
     "id": "doshi-hawk-dove-wrong-axis",
     "date": "2026-11-29",
     "title": "Rush Doshi 回应“鸽派”批评：对华经济问题上，鹰鸽之分是错的坐标轴",

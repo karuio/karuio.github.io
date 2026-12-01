@@ -1,0 +1,46 @@
+{
+  "id": "ttunguz-scoring-2026-predictions",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T15:58:04+00:00",
+  "ingested_at": "2026-12-01T08:40:00+08:00",
+  "sector": "SaaS/云",
+  "source": {
+    "type": "x_article",
+    "url": "https://x.com/ttunguz/status/2127431981181091878",
+    "author": "Tomasz Tunguz",
+    "handle": "ttunguz",
+    "title_en": "Scoring 2026's Predictions",
+    "related_url": "https://tomtunguz.com/scoring-2026-predictions/"
+  },
+  "title": "Tomasz Tunguz 给 2026 年预测打分：12 条拿 9.3 分，稳定币跨境支付只到 0.31%",
+  "dek": "企业 AI 支出、模型自主时长、Google 的领先都命中了；智能体可观测性被并购潮提前整合，稳定币占跨境支付的预测离 30% 差了两个数量级。",
+  "tags": [
+    "年度预测",
+    "企业 AI",
+    "智能体",
+    "稳定币",
+    "Cloudflare"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "Scoring 2026's Predictions",
+    "text_md": "Every year I score my previous predictions. This set scored 9.3 out of 12, roughly identical to my accuracy on 2025. For 2027, I need to be a bit more ambitious.\n1. Businesses pay more for AI agents than people for the first time.\nScore : 1.\nNvidia told Axios that compute costs for teams now exceed their salaries, & Uber's CTO had burned his entire 2026 AI budget by April. Enterprise AI deployment spend reached $177b by September, up from $33b a year earlier.\n2. 2026 becomes a record year for liquidity.\nScore : 1.\nUS IPOs raised more than $230b across Anthropic, SpaceX & others. I thought OpenAI, Stripe & Databricks would go public, but they did not. CrowdStrike agreed to buy Zscaler for $44b.\n3. Vector databases resurge as essential infrastructure in the AI stack.\nScore : 0.5.\nLanceDB passed 120m open-source downloads as the multimodal data lakehouse. Turbopuffer reached $100m in annualized revenue by March, up 2,400% in a year, on customers such as Cursor, Notion & Anthropic. But parts of the category commoditized, & the market grew 40% to $3.57b rather than re-rating.\n4. AI models execute tasks autonomously for longer than a workday.\nScore : 1.\nMETR's November update put the frontier time horizon at 27 hours on verifiable tasks, & some measures stretch it toward 30. Opus 5.5 solved 77% of medium to large programs in a benchmark that takes human experts weeks to months.\n5. AI budgets receive scrutiny for the first time.\nScore : 1.\nTokenmaxxing reached its apotheosis in the second quarter. Bain found 77% of finance leaders met unexpected agentic AI costs. Accenture now centrally funds $29 a month of Claude per employee, billing anything above that to a project. Apple cut some engineers' daily allowance from $300 to $200 & may take other teams to $25.\n6. Google distances itself from competitors via breadth in AI.\nScore : 1.\nGoogle Cloud grew 103% in the third quarter, more than twice the growth of AWS & Azure. Google's TPUs deliver 1.85x the tokens per dollar of Nvidia's Blackwell systems on agentic inference. Google shipped four Gemini 4 models in five weeks, & the last of them beats Claude Opus 5.5 on both independent indices at a third of the cost per test. DeepMind reached the first stages of recursive self-improvement faster than its competitors.\n7. Agent observability becomes the most competitive layer of the inference stack.\nScore : 0.3.\nThis category consolidated much faster than I expected, with five vendors acquired in 2026 : Langfuse by ClickHouse, Promptfoo by OpenAI, Traceloop by ServiceNow, Galileo by Cisco & Arize by Dynatrace.\n8. 30% of international payments are issued via stablecoin by December.\nScore : 0.\nStablecoins settled $135b of the $44.3t non-wholesale cross-border market, or 0.31%, against a prediction of 30%. Volume grew 42% to 63% in 2026, a good year, but not two orders of magnitude of growth.\n9. Agent data access patterns stress & break existing databases.\nScore : 1.\nOn MotherDuck, agents issued 29x more queries than humans did, & their median query scanned 7,000 rows against 200,000 for a person. On Neon, agents created 20x more database branches & ran 50x more rollbacks than people.\n10. The data center buildout reaches 3.5% of US GDP in 2026.\nScore : 0.6.\nSpending on computers, telecom gear & data center shells reached 2.5% of GDP in the third quarter, roughly double the 2009 to 2024 average of 1.3%, & still a full point short.\n11. The web flips to agent-first design.\nScore : 0.9.\nAgents now account for the majority of web traffic : Cloudflare measured 57.4% of requests coming from bots in June. 28% of 137,210 domains publish an llms.txt file, & documentation platforms serve clean markdown to agents by content negotiation.\n12. Cloudflare becomes the gatekeeper for agentic payments.\nScore : 1.\nCloudflare gave every customer finer controls over AI traffic in July & shipped the Monetization Gateway in beta on Sept 30, letting owners charge agents per request over HTTP 402, with four customers live. Wallets gave agents a stablecoin balance & a cloudflare.pay handle, & x402 moved under the Linux Foundation with 40 members. The openness fight started on schedule : developers found handles squatted without domain validation.\nFor 2027, AI forces all of us to be more ambitious. Look for tomorrow's post with my 2027 predictions.\nOriginally published on tomtunguz.com.",
+    "media": [
+      {
+        "id": "img_tunguz_scoring2026_cover",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HYYezTAaEAEaRtf.jpg",
+        "alt": "X Article 封面图"
+      }
+    ]
+  },
+  "body_md": "Tomasz Tunguz 每年都会回头给上一年的预测打分。2026 年的 12 条预测，他给自己打了 9.3 分（满分 12），和 2025 年的准确率差不多。他的结论是，2027 年的预测得更大胆一点。\n\n下面按他的顺序列出每一条的得分和依据。数据都是他文中引用的，本站没有逐项核对原始出处。\n\n## 拿满分的七条\n\n**1. 企业花在 AI 智能体上的钱，第一次超过花在人身上的钱。得 1 分。** 英伟达对 Axios 说，一些团队的算力成本已经超过工资；Uber 的 CTO 到 4 月就花光了整个 2026 年的 AI 预算。截至 9 月，企业 AI 部署支出达到 1770 亿美元，一年前是 330 亿美元。\n\n**2. 2026 年成为流动性创纪录的一年。得 1 分。** 美国 IPO 融资超过 2300 亿美元，Anthropic、SpaceX 等公司上市。他原本以为 OpenAI、Stripe 和 Databricks 也会上市，结果没有。并购方面，CrowdStrike 同意以 440 亿美元收购 Zscaler。\n\n**4. AI 模型能自主执行超过一个工作日的任务。得 1 分。** METR 11 月的更新把前沿模型在可验证任务上的时间跨度定在 27 小时，部分口径接近 30 小时。在一个人类专家需要数周到数月才能完成的基准里，Opus 5.5 解决了 77% 的中大型程序。\n\n**5. AI 预算第一次受到审视。得 1 分。** 他说“tokenmaxxing”（拼命多用 token）在第二季度到了顶点。贝恩发现，77% 的财务负责人遇到过意料之外的智能体 AI 成本。埃森哲现在给每位员工集中报销每月 29 美元的 Claude，超出部分记到项目上。苹果把部分工程师的每日额度从 300 美元降到 200 美元，其他团队可能降到 25 美元。\n\n**6. Google 凭 AI 的广度和对手拉开距离。得 1 分。** Google Cloud 第三季度增长 103%，是 AWS 和 Azure 增速的两倍多。在智能体推理上，Google TPU 每美元产出的 token 是英伟达 Blackwell 系统的 1.85 倍。Google 五周内发布了四个 Gemini 4 模型，最后一个在两项独立指数上都超过 Claude Opus 5.5，每次测试成本只有三分之一。他还说 DeepMind 比竞争对手更早进入递归自我改进的初期阶段。\n\n**9. 智能体的数据访问方式把现有数据库压垮。得 1 分。** 在 MotherDuck 上，智能体发出的查询是人类的 29 倍，查询扫描行数的中位数是 7000 行，人类是 20 万行。在 Neon 上，智能体创建的数据库分支是人类的 20 倍，回滚次数是 50 倍。\n\n**12. Cloudflare 成为智能体支付的守门人。得 1 分。** Cloudflare 7 月给所有客户更细的 AI 流量控制，9 月 30 日上线 Monetization Gateway 测试版，网站主可以通过 HTTP 402 按请求向智能体收费，已有四家客户在用。Wallets 给智能体一个稳定币余额和一个 cloudflare.pay 账号名。x402 协议转入 Linux 基金会，有 40 家成员。他预测的开放性之争也按时开始了：开发者发现，因为不做域名验证，有人抢注了账号名。\n\n## 接近命中的两条\n\n**11. 网络转向“智能体优先”设计。得 0.9 分。** 智能体已经占了网络流量的大头：Cloudflare 测得 6 月 57.4% 的请求来自机器人。在 137,210 个域名中，28% 发布了 llms.txt 文件，文档平台会通过内容协商给智能体返回干净的 Markdown。\n\n**10. 数据中心建设在 2026 年达到美国 GDP 的 3.5%。得 0.6 分。** 第三季度，计算机、电信设备和数据中心建筑上的支出达到 GDP 的 2.5%，大约是 2009 到 2024 年平均水平 1.3% 的两倍，但离预测还差整整一个百分点。\n\n## 只对一半或更少的三条\n\n**3. 向量数据库作为 AI 基础设施重新崛起。得 0.5 分。** LanceDB 作为多模态数据湖仓，开源下载量突破 1.2 亿。Turbopuffer 到 3 月年化收入达到 1 亿美元，一年增长 2400%，客户包括 Cursor、Notion 和 Anthropic。但这个类别有一部分被商品化了，市场规模增长 40% 到 35.7 亿美元，没有出现估值重估。\n\n**7. 智能体可观测性成为推理栈里竞争最激烈的一层。得 0.3 分。** 这个类别整合得比他预想的快得多，2026 年就有五家被收购：ClickHouse 收购 Langfuse，OpenAI 收购 Promptfoo，ServiceNow 收购 Traceloop，思科收购 Galileo，Dynatrace 收购 Arize。\n\n**8. 到 12 月，30% 的国际支付通过稳定币完成。得 0 分。** 在 44.3 万亿美元的非批发跨境支付市场里，稳定币结算了 1350 亿美元，占 0.31%，预测是 30%。2026 年稳定币交易量增长 42% 到 63%，算是不错的一年，但远没有达到两个数量级的增长。\n\n## 怎么读这份成绩单\n\n他的打分有两个做法：每条预测都配一个可以量化的结果，没完全命中的给部分分，不只算对错。命中的几条集中在 AI 支出、模型能力和智能体流量；落空最明显的是稳定币跨境支付，差距在两个数量级。\n\n他说 2027 年的预测会在第二天的文章里发布。如果你也在做年度判断，可以照这个格式，给每条预测提前写好到年底用什么数字来检验。",
+  "rewrite_media": [
+    {
+      "media_id": "img_tunguz_scoring2026_cover",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}
