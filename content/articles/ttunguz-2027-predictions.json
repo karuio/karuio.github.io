@@ -1,0 +1,46 @@
+{
+  "id": "ttunguz-2027-predictions",
+  "date": "2026-12-01",
+  "published_at": "2026-12-01T18:24:52+00:00",
+  "ingested_at": "2026-12-02T08:40:00+08:00",
+  "sector": "SaaS/云",
+  "source": {
+    "type": "x_article",
+    "url": "https://x.com/ttunguz/status/2127831311427801301",
+    "author": "Tomasz Tunguz",
+    "handle": "ttunguz",
+    "title_en": "2027 Predictions",
+    "related_url": "https://tomtunguz.com/2027-predictions/"
+  },
+  "title": "Tunguz 的 2027 年 12 条预测：安全 token 超过编程智能体，英伟达份额跌到五成，美国数据中心新许可归零",
+  "dek": "前一天刚给 2026 年预测打了 9.3 分，Tunguz 接着押下 2027 年的 12 个可检验判断：GPU 租金再翻倍、Google 成为领先实验室、智能体电商拿下三成交易额。",
+  "tags": [
+    "年度预测",
+    "企业 AI",
+    "英伟达",
+    "数据中心",
+    "智能体电商"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "2027 Predictions",
+    "text_md": "Yesterday I published my scoring of last year's 12 predictions, 9.3 out of 12. Today, my 12 predictions for 2027 :\n1. Enterprise spending on security tokens overtakes coding-agent tokens by Q4.\nSecurity becomes the largest line item in the AI budget, as every major company is hacked.\n2. Corporate AI sovereignty becomes the hottest enterprise trend of 2027.\nBroad, realized fears of IP leakage push enterprises to own their weights, prompts, & context inside their own perimeter. The distrust now extends to zero-data-retention promises from closed-model vendors, so local & encrypted inference become the default for the most sensitive work.\n3. AI advertising captures 10% of search ad revenue.\nAlphabet's search business runs at a $253b annual rate, so 10% is $25b by Q4 as Google & the other labs crack monetization for answer engines.\n4. Nvidia's share of new AI GPU revenue falls to 50%.\nNvidia's data center revenue ran $107.6b in the quarter ended October, up 110% & its fastest product ramp ever, & analyst estimates put its share of AI accelerator revenue near 70% today. Custom silicon from Google, Amazon, Meta, Microsoft, Broadcom, & OpenAI starts to take meaningful share, even as the market continues to explode.\n5. US open-source models begin to exceed Chinese open-source models.\nChinese labs lead the open-weight field on the Artificial Analysis Intelligence Index today. US releases close that gap by summer & pass them by December.\n6. GPU prices double from their 2026 average.\nRents for a B200 class GPU ran from $4.40 an hour in September 2025 to $8.08 in September 2026, & demand for frontier training & continuous inference keeps lifting the clearing price. Average hourly rents double again in 2027.\n7. Phones run a Claude Fable 5.2 class model locally by December.\nLocal accuracy per watt rose 2.3x a year to 5.3x by 2025, & the extrapolation runs 2.6x a year to 37x by 2027.\n8. Venture-backed tech M&A finishes 2027 above $400b.\nPitchBook counted $465.3b of US venture-backed acquisitions in the first three quarters of 2026, a decade high & more than triple the $140.7b of all 2025. The bid for AI teams does not stop when the calendar turns, so 2027 finishes within about 15% of 2026 even as valuations cool. Venture-backed acquisitions only, IPOs excluded from the count.\n9. New US data-center permits fall to zero in 2027.\nVoters rejected 40 of 41 local data-center ballot measures in November 2026, & Texas's incoming governor pledged a statewide moratorium. Local moratoriums & threatened tariffs squeeze AI labs to find the right places to build new data centers.\n10. Google ends 2027 as the leading AI lab.\nEach Google model sits on the Pareto frontier of capability against price. Google TPUs proved the most efficient accelerators on a cost per token basis. Google pushes further into open-source tuning, & open token routers show Google models carrying the largest share of tokens by December.\n11. Agentic commerce reaches 30% of ecommerce volume by value.\nAgentic orders reached 1.3% of Black Friday 2026 orders, with agentic baskets at $230 against $104. Software agents become the default shopping channel, so value share runs ahead of order share.\n12. American sentiment toward AI turns as the first breakout AI consumer applications succeed.\nGallup found 39% of Americans saying AI does more harm than good in May 2026, up from 31% the year before, against 9% saying it does more good. The first breakout AI consumer apps deliver everyday utility that skepticism cannot survive.\nWhat are your predictions for 2027?\nOriginally published on tomtunguz.com.",
+    "media": [
+      {
+        "id": "img_tunguz_2027pred_cover",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HYeTCFLaYAAzzs2.jpg",
+        "alt": "X Article 封面图"
+      }
+    ]
+  },
+  "body_md": "英伟达截至 10 月的那个季度，数据中心收入 1076 亿美元，同比增长 110%，是它有史以来增长最快的产品爬坡。Tomasz Tunguz 却预测，到 2027 年，英伟达在新增 AI GPU 收入里的份额会从现在分析师估计的约 70% 掉到 50%。\n\n这是他 2027 年 12 条预测里的一条。前一天他刚给 2026 年的 12 条预测打完分，得了 9.3 分（满分 12）。下面按主题把 12 条重新归一下类，每条都保留他给的依据。\n\n## 企业花钱的重心：安全和自主可控\n\n**第 1 条：到第四季度，企业花在安全上的 token 会超过花在编程智能体上的 token。**他的理由是每家大公司都会被黑，安全成为 AI 预算里最大的一项。\n\n**第 2 条：企业 AI 主权会是 2027 年最热的企业趋势。**他认为，对知识产权泄露的担心已经普遍变成现实，企业要把模型权重、提示词和上下文都放在自己的边界之内。这种不信任还会延伸到闭源模型厂商“零数据保留”的承诺上，所以最敏感的工作会默认用本地推理和加密推理。\n\n## 芯片和算力：英伟达让出份额，GPU 更贵\n\n**第 4 条：英伟达在新增 AI GPU 收入中的份额跌到 50%。**依据就是开头的数字：上季度数据中心收入 1076 亿美元、同比增长 110%，分析师估计它目前在 AI 加速器收入里的份额接近 70%。他判断，Google、亚马逊、Meta、微软、博通和 OpenAI 的定制芯片会开始拿走可观的份额，同时整个市场还在爆发式增长。也就是说，份额下降和英伟达收入继续增长，在他的设想里可以同时发生。\n\n**第 6 条：GPU 价格比 2026 年均价翻一倍。**B200 级别 GPU 的租金，从 2025 年 9 月的每小时 4.40 美元涨到 2026 年 9 月的 8.08 美元。他认为前沿模型训练和持续推理的需求会继续推高成交价，2027 年平均小时租金再翻一倍。\n\n**第 7 条：到 12 月，手机能在本地跑 Claude Fable 5.2 级别的模型。**他给的依据是，本地模型每瓦准确率每年提升 2.3 倍，到 2025 年累计达到 5.3 倍；按每年 2.6 倍外推，到 2027 年是 37 倍。\n\n## 模型格局：Google 领先，美国开源反超\n\n**第 5 条：美国开源模型开始超过中国开源模型。**目前在 Artificial Analysis 智能指数上，开放权重领域领先的是中国实验室。他预测美国的模型到夏天追平差距，到 12 月反超。\n\n**第 10 条：Google 在 2027 年底成为领先的 AI 实验室。**他的理由有三点：Google 的每个模型都处在能力和价格的帕累托前沿上；按每 token 成本算，Google TPU 被证明是最高效的加速器；Google 会更多地做开源微调。他预计到 12 月，开放的 token 路由平台上，Google 模型承载的 token 份额最大。\n\n## 钱怎么流：广告、并购和购物\n\n**第 3 条：AI 广告拿下搜索广告收入的 10%。**Alphabet 的搜索业务年化收入 2530 亿美元，10% 就是到第四季度约 250 亿美元。前提是 Google 和其他实验室找到答案引擎的变现办法。\n\n**第 8 条：有风投背景的科技公司并购，2027 年全年超过 4000 亿美元。**PitchBook 统计，2026 年前三季度美国风投支持企业的并购额达到 4653 亿美元，是十年来最高，超过 2025 年全年 1407 亿美元的三倍。他认为抢 AI 团队的势头不会因为跨年就停下，所以即便估值降温，2027 年全年也会落在 2026 年的 15% 左右范围之内。这条只统计风投支持企业的收购，不算 IPO。\n\n**第 11 条：智能体电商占到电商交易额的 30%（按金额算）。**2026 年黑五，智能体下的单占全部订单的 1.3%，智能体订单的客单价是 230 美元，普通订单是 104 美元。他认为软件智能体会成为默认的购物渠道，而且因为客单价更高，金额占比会跑在订单数占比前面。按他的说法，从现在 1.3% 的订单占比到 30% 的金额占比，要靠智能体成为默认渠道来完成。\n\n## 社会反应：数据中心被挡，公众情绪转向\n\n**第 9 条：2027 年美国新的数据中心许可降到零。**2026 年 11 月，地方选民在 41 项数据中心相关投票里否决了 40 项，得州候任州长承诺在全州暂停新建。他认为地方暂停令和关税威胁，会逼得 AI 实验室重新找能建数据中心的地方。\n\n**第 12 条：第一批爆款 AI 消费应用成功之后，美国人对 AI 的情绪会转向。**盖洛普 2026 年 5 月的调查里，39% 的美国人认为 AI 弊大于利，一年前是 31%，认为利大于弊的只有 9%。他的判断是，第一批爆款 AI 消费应用会带来实实在在的日常用处，怀疑情绪扛不住。\n\n## 怎么用这份清单\n\n这些数字都是 Tunguz 引用的统计和估计，本站没有逐项复核。他去年用“每条配一个可量化结果”的方式打分，这 12 条也大多带着可检验的阈值：安全 token 是否超过编程 token、英伟达份额是否到 50%、B200 级 GPU 平均小时租金是否比 2026 年均价翻倍、风投支持并购是否过 4000 亿美元、智能体电商金额占比是否到 30%。\n\n如果你在做明年的预算或投资判断，可以把这几个阈值抄下来，每个季度对一次。文章原载于 tomtunguz.com，结尾他也在征集读者自己的 2027 年预测。\n",
+  "rewrite_media": [
+    {
+      "media_id": "img_tunguz_2027pred_cover",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}
