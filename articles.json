@@ -1,5 +1,69 @@
 [
   {
+    "id": "dotey-amazon-ergo-open-weights",
+    "date": "2026-12-01",
+    "title": "宝玉拆解亚马逊开放权重模型 Ergo：输出单价是 Opus 5.5 的 15%，自测领先美国开源，当代闭源仍远在前面",
+    "dek": "Ergo 每百万 token 输入 1 美元、输出 3 美元，权重免费可商用。宝玉对照模型卡、许可证和第三方评测，理清它的价格、真实能力档位、三种用法和许可证里的 2000 万美元门槛。",
+    "url": "/a/dotey-amazon-ergo-open-weights",
+    "source_url": "https://x.com/dotey/status/2127885185647579533",
+    "tags": [
+      "亚马逊",
+      "Ergo",
+      "开放权重",
+      "编程智能体",
+      "Bedrock"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "dotey-openai-fundraise-ipo-delay",
+    "date": "2026-12-01",
+    "title": "宝玉整理 FT 报道：OpenAI 降价后的 200 亿美元融资仍未凑齐，上市推迟到明年上半年",
+    "dek": "估值从 1.4 万亿降到 1.25 万亿仍没人接满。FT 消息人士称 OpenAI 上季度经营亏损约 135 亿美元，Anthropic 招股书里同期只有 5.67 亿，投资人觉得两家估值不该只差一成。",
+    "url": "/a/dotey-openai-fundraise-ipo-delay",
+    "source_url": "https://x.com/dotey/status/2127653287243432038",
+    "tags": [
+      "OpenAI",
+      "Anthropic",
+      "融资",
+      "IPO",
+      "估值"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "thevalueist-micron-ubs-buyback",
+    "date": "2026-12-01",
+    "title": "TheValueist 记美光瑞银会：350 亿美元回购 12 月 9 日可启动，单季自由现金流 330 亿，回购节奏不承诺",
+    "dek": "美光 CFO 称第四财季自由现金流 330 亿美元，回购授权只相当于一个季度产出，但不给回购节奏。撑起现金的是长期客户协议，押金后期要退回，价格下限的利润率高于过去峰值。",
+    "url": "/a/thevalueist-micron-ubs-buyback",
+    "source_url": "https://x.com/TheValueist/status/2127792001366081579",
+    "tags": [
+      "美光",
+      "存储",
+      "股票回购",
+      "HBM",
+      "自由现金流"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
+    "id": "ttunguz-2027-predictions",
+    "date": "2026-12-01",
+    "title": "Tunguz 的 2027 年 12 条预测：安全 token 超过编程智能体，英伟达份额跌到五成，美国数据中心新许可归零",
+    "dek": "前一天刚给 2026 年预测打了 9.3 分，Tunguz 接着押下 2027 年的 12 个可检验判断：GPU 租金再翻倍、Google 成为领先实验室、智能体电商拿下三成交易额。",
+    "url": "/a/ttunguz-2027-predictions",
+    "source_url": "https://x.com/ttunguz/status/2127831311427801301",
+    "tags": [
+      "年度预测",
+      "企业 AI",
+      "英伟达",
+      "数据中心",
+      "智能体电商"
+    ],
+    "sector": "SaaS/云"
+  },
+  {
     "id": "dotey-claude-lattice-quantum-attack",
     "date": "2026-11-30",
     "title": "宝玉整理：Claude 找到攻击 ML-KEM 的量子算法，理论上削弱根基，现实中跑不动",
