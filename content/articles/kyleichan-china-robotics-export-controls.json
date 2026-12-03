@@ -1,0 +1,46 @@
+{
+  "id": "kyleichan-china-robotics-export-controls",
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T08:10:47+00:00",
+  "ingested_at": "2026-12-03T08:20:00+08:00",
+  "sector": "中国产业/对华战略",
+  "source": {
+    "type": "x_post",
+    "url": "https://x.com/kyleichan/status/2128039161684996495",
+    "author": "Kyle Chan",
+    "handle": "kyleichan",
+    "title_en": "Three main takeaways from China’s new robotics export controls",
+    "related_url": "https://x.com/kyleichan/status/2127468278641729929"
+  },
+  "title": "Kyle Chan 读中国机器人出口管制：重点在零部件和软件，许可证怎么发才是关键",
+  "dek": "中国 11 月 30 日公布机器人出口管制。Kyle Chan 的三点判断：零部件与软件管制给了北京影响他国机器人产业的杠杆；高性能整机受限，普通人形和四足机器人仍可卖；出口管制不等于禁运。",
+  "tags": [
+    "机器人",
+    "出口管制",
+    "中国",
+    "供应链",
+    "人形机器人"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "Three main takeaways from China’s new robotics export controls",
+    "text_md": "Three main takeaways from China’s new robotics export controls:\n\n1. The big story is the controls on key components and software. This gives Beijing leverage over the development of other countries’ robotics industries, including the US, given China’s centrality in robotics supply chains.\n\n2. The export controls appear to be scoped to allow the sale of regular humanoid and quadruped robots while restricting high-performance models. This is China’s version of “small yard, high fence”—targeting high-end robots while trying to avoid hitting normal robot sales.\n\n3. Export controls are not automatic export bans. The key question will be how Beijing will choose to award licenses: which countries or end users can acquire which models or components? For example, at one extreme, Beijing could choose to block the export of everything on this control list. Another possibility is Beijing allows limited quantities to go to “friendly” countries but prevents any country from scaling up their own robotics production to compete with China.\n\n> Quoted post (@kyleichan, 2026-11-30, https://x.com/kyleichan/status/2127468278641729929):\n>\n> China’s new export controls on robotics target:\n> - Legged and wheeled-legged robots above performance thresholds for speed, payload, range, thermal tolerance, etc. \n> - Integrated joints above a certain level of torque\n> - Software: operating systems, data collection and training systems for all legged robots\n> -Components: robotic arms, dexterous hands, multimodal sensors, sensor fusion, motion control tech, navigation, swarm tech",
+    "media": [
+      {
+        "id": "img_kyleichan_robotics_ec_01",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HYZJHjebwAAjN8A.jpg",
+        "alt": "被引用帖子配图"
+      }
+    ]
+  },
+  "body_md": "中国 11 月 30 日公布了针对机器人的新出口管制。Kyle Chan 在前一条帖子里列出了管制对象：\n\n- 速度、载荷、续航、耐温等性能超过阈值的足式和轮足式机器人；\n- 扭矩超过一定水平的一体化关节；\n- 软件：所有足式机器人的操作系统、数据采集和训练系统；\n- 零部件：机械臂、灵巧手、多模态传感器、传感器融合、运动控制技术、导航、集群技术。\n\n随后他给出了三点主要判断。\n\n## 零部件和软件才是重点\n\n他认为最大的看点是对关键零部件和软件的管制。中国处在机器人供应链的中心位置，**这让北京对其他国家机器人产业的发展有了杠杆，美国也在其中。**\n\n## 中国版“小院高墙”\n\n从划定的范围看，这套管制似乎允许普通人形机器人和四足机器人照常出售，受限的是高性能型号。他称之为中国版的“小院高墙”：瞄准高端机器人，同时尽量不波及普通机器人的销售。\n\n## 管制不等于禁运\n\n出口管制不会自动变成出口禁令。他认为关键在于北京如何发放许可：哪些国家或最终用户，可以买到哪些型号或零部件？\n\n他举了两种可能。一种极端是，北京选择禁止出口这份管制清单上的全部物项。另一种是，北京允许少量出口到“友好”国家，但不让任何国家扩大自己的机器人生产、和中国竞争。",
+  "rewrite_media": [
+    {
+      "media_id": "img_kyleichan_robotics_ec_01",
+      "placement": "after_body",
+      "placement_note": "被引用帖子附带的图片；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "seufert-link-agentic-checkout-bfcm",
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T18:58:33+00:00",
+  "ingested_at": "2026-12-03T08:20:00+08:00",
+  "sector": "消费互联网/能源数据中心",
+  "source": {
+    "type": "x_post",
+    "url": "https://x.com/eric_seufert/status/2128202174416961740",
+    "author": "Eric Seufert",
+    "handle": "eric_seufert",
+    "title_en": "By my estimate, $11.19MM in agentic commerce retail GMV flowed through Link from Black Friday to Cyber Monday.",
+    "related_url": "https://x.com/ernietedeschi/status/2127898876992462854"
+  },
+  "title": "Seufert 估算黑五到网一的 Link 智能体结账：零售 GMV 约 1119 万美元，增速高、绝对额小",
+  "dek": "Eric Seufert 以年化 12 亿美元为锚，用 Stripe 公布的指数反推：四天总支付量约 2050 万美元，零售 1119 万美元；零售类黑五增长约 261%，接近 Adobe 数据算出的 245%。",
+  "tags": [
+    "智能体电商",
+    "Stripe",
+    "黑色星期五",
+    "支付",
+    "电商"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "By my estimate, $11.19MM in agentic commerce retail GMV flowed through Link from Black Friday to Cyber Monday.",
+    "text_md": "By my estimate, $11.19MM in agentic commerce retail GMV flowed through Link from Black Friday to Cyber Monday. My estimate for total payment volume in the period -- which includes travel, events & performances, life admin, other, etc. -- is $20.5MM. \n\nOn a daily basis:\n\n- 11/27 (Black Friday): $4.04MM retail ($6.41MM total)\n- 11/28: $2.14MM retail ($4.29MM total)\n- 11/29: $2.19MM retail ($4.39MM total)\n- 11/30 (Cyber Monday): $2.82MM retail ($5.41MM total)\n\nThis would put the estimated total cumuative Link agentic commerce payment volume from September 1st through Cyber Monday at ~$155MM.\n\nThe thread below states that Stripe has reached a $1BN \"run rate\" in agentic commerce GMV; in a different thread, a Stripe employee said the \"run rate\" was above $1BN before Black Friday. \n\nI assumed annualized Link agentic payment volume of $1.2BN to anchor the value for the Friday before Black Friday, which is the comparison date for Stripe’s reported 95% Black Friday increase. I then used Stripe's own indexed values to broadcast in both directions.\n\nOne noteworthy point in Stripe's data release is how large a share travel represented in agentic commerce payment volume before Black Friday: 45% in October and 44% from November 1st through Thanksgiving.\n\nThat means two things. First, the Black Friday growth rate for the *retail category* specifically is higher than the total 95% growth rate Stripe previously released, since the proportion of travel during BFCM dropped significantly (as one might suspect). \n\nUsing the 34% pre-Thanksgiving retail share as a proxy for the prior Friday, I estimate that Link's *retail* agentic commerce GMV grew 261.3% (versus 95% for total), which is quite close to the 244.7% increase calculated from Adobe’s published US online retail spending figures for Black Friday versus the previous Friday.\n\nSecond, it also means the retail component is quite small in absolute dollar terms: $4.04MM on Black Friday and $2.82MM on Cyber Monday.\n\nNote that I'm using the term \"agentic commerce\" here to mean \"agentic checkout.\" I know that \"agentic commerce\" can be interpreted to mean \"all commerce that is influenced by agents, including from research,\" but that's not how I'm using the term here (and that new definition doesn't comport with the way \"online commerce\" or \"eCommerce\" is used).",
+    "media": [
+      {
+        "id": "img_seufert_link_bfcm_01",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HYjfHuaXoAAZZrW.jpg",
+        "alt": "原帖配图"
+      }
+    ]
+  },
+  "body_md": "按 Eric Seufert 的估算，从黑色星期五到网络星期一，经由 Stripe 旗下 Link 完成的智能体电商零售 GMV 约为 1119 万美元。同期的总支付量他估计约 2050 万美元，除了零售，还包括旅行、活动与演出、生活事务和其他类别。\n\n逐日估算如下：\n\n- 11/27（黑色星期五）：零售 404 万美元（总计 641 万美元）\n- 11/28：零售 214 万美元（总计 429 万美元）\n- 11/29：零售 219 万美元（总计 439 万美元）\n- 11/30（网络星期一）：零售 282 万美元（总计 541 万美元）\n\n照此推算，从 9 月 1 日到网络星期一，Link 智能体电商的累计支付量约为 1.55 亿美元。\n\n## 估算的锚点\n\nSeufert 引用的帖子称，Stripe 的智能体电商 GMV 已经达到 10 亿美元的“年化规模”；在另一条帖子里，一位 Stripe 员工说，黑五之前年化规模就已经超过 10 亿美元。\n\n他假设 Link 的智能体支付量年化为 12 亿美元，用来锚定黑五前一个周五的数值，这一天正是 Stripe 公布的“黑五增长 95%”所对比的日期。然后他用 Stripe 自己公布的指数值，向前、向后两个方向推算出各天的金额。**以上金额都是他的估算，并非 Stripe 公布的数字。**\n\n## 旅行占比高，零售增速被总数拉低\n\nSeufert 特别提到 Stripe 数据里的一点：黑五之前，旅行在智能体电商支付量里占比很大，10 月为 45%，11 月 1 日到感恩节为 44%。\n\n由此有两个推论。\n\n第一，零售类别本身在黑五的增速，高于 Stripe 此前公布的整体 95%，因为黑五到网一期间旅行的占比明显下降（这在意料之中）。他用感恩节前 34% 的零售占比代表前一个周五，估算 Link 零售类智能体电商 GMV 增长了 261.3%（整体为 95%）。这和用 Adobe 公布的美国线上零售支出算出的黑五相对前一个周五增长 244.7% 相当接近。\n\n第二，零售部分的绝对金额很小：黑五当天 404 万美元，网络星期一 282 万美元。\n\n## “智能体电商”的口径\n\nSeufert 说明，他在这里用“智能体电商”指的是“智能体结账”。他知道这个词也可以理解为“所有受智能体影响的商业，包括调研环节”，但他没有采用这种用法，并认为这个新定义和“在线商业”“电商”这些词的一贯用法不一致。",
+  "rewrite_media": [
+    {
+      "media_id": "img_seufert_link_bfcm_01",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}
