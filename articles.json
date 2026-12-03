@@ -1,5 +1,69 @@
 [
   {
+    "id": "kyleichan-china-robotics-export-controls",
+    "date": "2026-12-02",
+    "title": "Kyle Chan 读中国机器人出口管制：重点在零部件和软件，许可证怎么发才是关键",
+    "dek": "中国 11 月 30 日公布机器人出口管制。Kyle Chan 的三点判断：零部件与软件管制给了北京影响他国机器人产业的杠杆；高性能整机受限，普通人形和四足机器人仍可卖；出口管制不等于禁运。",
+    "url": "/a/kyleichan-china-robotics-export-controls",
+    "source_url": "https://x.com/kyleichan/status/2128039161684996495",
+    "tags": [
+      "机器人",
+      "出口管制",
+      "中国",
+      "供应链",
+      "人形机器人"
+    ],
+    "sector": "中国产业/对华战略"
+  },
+  {
+    "id": "seufert-link-agentic-checkout-bfcm",
+    "date": "2026-12-02",
+    "title": "Seufert 估算黑五到网一的 Link 智能体结账：零售 GMV 约 1119 万美元，增速高、绝对额小",
+    "dek": "Eric Seufert 以年化 12 亿美元为锚，用 Stripe 公布的指数反推：四天总支付量约 2050 万美元，零售 1119 万美元；零售类黑五增长约 261%，接近 Adobe 数据算出的 245%。",
+    "url": "/a/seufert-link-agentic-checkout-bfcm",
+    "source_url": "https://x.com/eric_seufert/status/2128202174416961740",
+    "tags": [
+      "智能体电商",
+      "Stripe",
+      "黑色星期五",
+      "支付",
+      "电商"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
+    "id": "thevalueist-sandisk-ubs-cash-return",
+    "date": "2026-12-02",
+    "title": "TheValueist 记闪迪瑞银会：管理层当场否定囤现金防周期，剩余回购授权约够 1.8 个季度现金流",
+    "dek": "闪迪 CFO 给出资本回报顺序：债务已清零，现金余额已到位，下一步是还给股东。三家美国云厂商的长期协议锁定量价，单季调整后自由现金流 56.96 亿美元，回购授权只剩 105 亿美元，会上没给回购节奏。",
+    "url": "/a/thevalueist-sandisk-ubs-cash-return",
+    "source_url": "https://x.com/TheValueist/status/2128218011077062888",
+    "tags": [
+      "闪迪",
+      "存储",
+      "股票回购",
+      "自由现金流",
+      "长期协议"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
+    "id": "zvi-dario-pacing-frontier-part2",
+    "date": "2026-12-02",
+    "title": "Zvi 逐条评 Dario《必须为前沿定速》第二篇：五条立法原则大体支持，难在让审计有牙齿",
+    "dek": "Dario Amodei 提出联邦 AI 立法的五条底线原则，并列出 Anthropic 的自愿措施，包括把下一轮预训练推迟至少六周。Zvi 支持大部分主张，但追问风险报告和审计如何防止被钻空子；同日 OpenAI 也表态宁可不造超级智能。",
+    "url": "/a/zvi-dario-pacing-frontier-part2",
+    "source_url": "https://x.com/TheZvi/status/2128222506335019283",
+    "tags": [
+      "AI 安全",
+      "Anthropic",
+      "AI 立法",
+      "OpenAI",
+      "超级智能"
+    ],
+    "sector": "AI"
+  },
+  {
     "id": "dotey-amazon-ergo-open-weights",
     "date": "2026-12-01",
     "title": "宝玉拆解亚马逊开放权重模型 Ergo：输出单价是 Opus 5.5 的 15%，自测领先美国开源，当代闭源仍远在前面",
