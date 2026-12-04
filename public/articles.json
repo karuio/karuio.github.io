@@ -1,5 +1,85 @@
 [
   {
+    "id": "dotey-pq-migration-nsa-ai-findings",
+    "date": "2026-12-03",
+    "title": "宝玉整理：NSA 等三部门和八家科技公司同日催促后量子迁移，起因是 AI 公司报告了影响现有加密的新发现",
+    "dek": "所有文件都没说发现了什么、涉及哪种算法、是哪几家公司。官方评估不构成立即、广泛的威胁，NSA 却称“重大威胁”；密码学工程师 Valsorda 推测 256 位椭圆曲线可能出了问题，RSA 没有被破的证据。",
+    "url": "/a/dotey-pq-migration-nsa-ai-findings",
+    "source_url": "https://x.com/dotey/status/2128360975019475091",
+    "tags": [
+      "后量子密码",
+      "NSA",
+      "密码学",
+      "Cloudflare",
+      "AI 安全"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "dotey-semianalysis-subscription-api-value",
+    "date": "2026-12-03",
+    "title": "宝玉整理 SemiAnalysis 测算：200 美元的 Claude Ultra 和 Google AI Ultra，用满额度按 API 价可折合 1 万多美元",
+    "dek": "按每周额度用满、API 标价和智能体编程的典型 Token 组合计算，Claude Ultra 用 Opus 5.5 折合月费的 58.6 倍，换成旗舰模型三家都落到 12 到 18 倍；SemiAnalysis 强调这是上限，不是服务成本。",
+    "url": "/a/dotey-semianalysis-subscription-api-value",
+    "source_url": "https://x.com/dotey/status/2128325059513131057",
+    "tags": [
+      "AI 订阅",
+      "API 定价",
+      "SemiAnalysis",
+      "Claude",
+      "智能体编程"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "sytaylor-agentic-black-friday-wasnt",
+    "date": "2026-12-03",
+    "title": "Simon Taylor：智能体电商的黑五成绩平平，但支付还没到发力的时候，钱可能在广告和钱包里",
+    "dek": "黑五到网络星期一，经 Stripe Link 由智能体下的单只有约 2000 万美元。Simon Taylor 认为成绩平淡不是结论：电商和移动支付起步时都这样，智能体眼下的价值在付款之前，商业模式更可能是广告，支付形态更可能像 Apple Pay 式的钱包。",
+    "url": "/a/sytaylor-agentic-black-friday-wasnt",
+    "source_url": "https://x.com/sytaylor/status/2128420876261695923",
+    "tags": [
+      "智能体电商",
+      "支付",
+      "黑色星期五",
+      "ChatGPT Wallet",
+      "Stripe"
+    ],
+    "sector": "金融科技"
+  },
+  {
+    "id": "thevalueist-tesla-ai45-memory",
+    "date": "2026-12-03",
+    "title": "TheValueist：特斯拉因为内存砍掉 AI4.5 车载芯片，这是买方一侧最清楚的缺货证据",
+    "dek": "据 The Information 报道，特斯拉取消了 AI4.5，原因是 LPDDR5X 带宽喂不饱芯片、内存又太贵。TheValueist 把它和美光、SK 海力士的缺货表态放在一起读，并逐家讨论对美光、SK 海力士、三星、闪迪、特斯拉和 SpaceX 的含义。",
+    "url": "/a/thevalueist-tesla-ai45-memory",
+    "source_url": "https://x.com/TheValueist/status/2128497129228238925",
+    "tags": [
+      "特斯拉",
+      "存储芯片",
+      "美光",
+      "Terafab",
+      "车载芯片"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
+    "id": "ttunguz-software-factory",
+    "date": "2026-12-03",
+    "title": "Tunguz 记 Artemis 的软件工厂：不到 25 名工程师 13 周合并 7.2 万个 PR，稀缺的变成决定不做什么",
+    "dek": "Artemis Security 联合创始人兼 CTO Dan Shiebler 在 Tunguz 的 Office Hours 上讲他们怎么用智能体以机器速度写软件：测试环境、遥测和单一 monorepo 撑起流水线，PRD 的作用变成拒绝需求。",
+    "url": "/a/ttunguz-software-factory",
+    "source_url": "https://x.com/ttunguz/status/2128596302032470244",
+    "tags": [
+      "编程智能体",
+      "软件工程",
+      "PRD",
+      "Artemis Security",
+      "开发流程"
+    ],
+    "sector": "SaaS/云"
+  },
+  {
     "id": "kyleichan-china-robotics-export-controls",
     "date": "2026-12-02",
     "title": "Kyle Chan 读中国机器人出口管制：重点在零部件和软件，许可证怎么发才是关键",
