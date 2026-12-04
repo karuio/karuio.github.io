@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>Tunguz 记 Artemis 的软件工厂：不到 25 名工程师 13 周合并 7.2 万个 PR，稀缺的变成决定不做什么 · 他山</title><meta name="robots" content="noindex"></head><body><article class="article-reader" data-article-id="ttunguz-software-factory">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">SaaS/云 / X Article · @ttunguz</p><h1>Tunguz 记 Artemis 的软件工厂：不到 25 名工程师 13 周合并 7.2 万个 PR，稀缺的变成决定不做什么</h1><p class="article-dek">Artemis Security 联合创始人兼 CTO Dan Shiebler 在 Tunguz 的 Office Hours 上讲他们怎么用智能体以机器速度写软件：测试环境、遥测和单一 monorepo 撑起流水线，PRD 的作用变成拒绝需求。</p><div class="article-meta"><time datetime="2026-12-04">本站收录 2026年12月4日 · 周五</time><span>原文发布 2026年12月3日 · 周四</span><span>原作者：Tomasz Tunguz</span><span>中文改写：<a href="/about">他山</a></span><span>编程智能体 · 软件工程 · PRD · Artemis Security · 开发流程</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">中文改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://x.com/ttunguz/status/2128596302032470244" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="中文改写"><h2 class="section-heading">中文改写</h2><div class="prose"><p>Artemis Security 13 周里合并了 72,000 个 pull request，工程师不到 25 人。平均每人每周超过 220 个，最高产的几位每周 250 到 300 个。客户在产品里的聊天框提一个需求，经常第二天就发布给所有客户。</p>
+<p>这组数字来自 Artemis 联合创始人兼 CTO Dan Shiebler。他上了 Tomasz Tunguz 的 Office Hours，讲团队怎么以“机器速度”做软件，Tunguz 把要点整理成了这篇文章。以下数字均为 Shiebler 的自述，文章没有给出独立核实。</p>
+<h2>写代码几乎不花钱以后，难的是决定不做什么</h2>
+<p>Tunguz 的概括是：构建成本接近零时，稀缺的动作变成决定不做什么。Shiebler 说，他们面对的很多问题出在产品规格和产品精确度上，工程吞吐量本身并不是瓶颈。</p>
+<h2>工厂由三部分组成</h2>
+<p>Shiebler 描述的软件工厂有三块：</p>
+<ol>
+<li>模拟生产环境的测试环境。</li>
+<li>用来抓住测试漏掉的问题的遥测。</li>
+<li>一个单一的 monorepo，一条流水线，每天大约部署六次。</li>
+</ol>
+<p>在这套系统里，一个 500 错误可以触发智能体去定位根因、写补丁、测试、部署，整个过程可能在有人读到日志之前就完成了。</p>
+<p>代价落在流水线上。Artemis 按测试类型把 pull request 打包，以压住 CI 成本。Tunguz 的评价是，一个月发出几万个 PR 的团队，就得解决这类问题。</p>
+<h2>每个工程师都要当架构师</h2>
+<p>Shiebler 以前在 Abnormal Security 做架构师，他认为现在每个人都担着这个角色：“所有工程师都会变成架构师。”</p>
+<p>Tunguz 接着写道，架构是判断的活，打字免费之后剩下的就是判断。工程师相对智能体的优势在于上下文，以及会去质疑智能体没打招呼就引入的依赖。</p>
+<h2>PRD 是用来说“不”的</h2>
+<p>Shiebler 认为 PRD 在很多方面是最重要的文档：“因为你什么都能做出来，PRD 会说，这个我们不做，这个我们做。”</p>
+<p>文章举了个例子：客户想在首页加一个大红按钮，智能体午饭前就能做好，这时 PRD 的作用就是拒绝。Artemis 每天要处理 10 到 25 个这样的需求，每个需求先由来自不同模型厂商的五个智能体评估一遍，然后才到产品经理手里。</p>
+<h2>同一个东西做三遍</h2>
+<p>技术设计文档（TDD）过去的作用是协调各团队，避免重复劳动。Shiebler 现在的说法是：“一个东西做三遍，而不是绞尽脑汁确保第一次就做对。”</p>
+<p>他把原因叫作“隐藏信息”：你不知道的东西，要么靠梳理、要么靠动手做出来才会知道，而现在动手是更快的那条路。前提是，做出来的东西你仍然得看懂。</p>
+<p>Tunguz 的结论是：未来两年胜出的团队，会把稀缺的时间花在规格和验证上。</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文附带媒体；未核验其与具体段落的对应关系。</p><div class="original-media">
+<figure class="media-figure" data-media-id="img_tunguz_softfactory_cover"><div class="media-frame"><img src="https://pbs.twimg.com/media/HYpGn_vbsAAN4Hk.jpg" data-original-src="https://pbs.twimg.com/media/HYpGn_vbsAAN4Hk.jpg" alt="X Article 封面图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/ttunguz/status/2128596302032470244" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section></div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">How to Build a Software Factory</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="img_tunguz_softfactory_cover"><div class="media-frame"><img src="https://pbs.twimg.com/media/HYpGn_vbsAAN4Hk.jpg" data-original-src="https://pbs.twimg.com/media/HYpGn_vbsAAN4Hk.jpg" alt="X Article 封面图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/ttunguz/status/2128596302032470244" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="en"><p>How to Build a Software Factory</p>
+<p>Artemis merged 72,000 pull requests in thirteen weeks with fewer than 25 engineers. That is more than 220 per engineer per week, &amp; the most productive of them run at 250 to 300. A customer request arrives through a chat box inside the product &amp; often ships to every customer the next day.
+Dan Shiebler, Co-Founder &amp; CTO at Artemis Security, joined Office Hours to explain how his team builds software at machine speed. Here's how he does it.
+https://www.youtube.com/watch?v=HIijC4kIzLY
+When building costs next to nothing, the scarce act is deciding what not to build.
+"A lot of the problems that we face are not engineering throughput problems, but product specification and product precision problems."
+The factory has three parts:
+Test environments that mimic production.
+Telemetry that catches what the tests miss.
+A single monorepo with one pipeline at about six deploys a day.
+A 500 error can trigger an agent to root cause it, write the patch, test it, &amp; deploy it before a person reads the log. The bill arrives at the pipeline. The Artemis team bundles pull requests by test type to hold down CI costs, which is the sort of problem a team shipping tens of thousands of pull requests a month has to solve.
+Then the job changes. Dan ran the architect role at Abnormal Security, &amp; he thinks everyone now holds it.
+"All engineers are going to become architects."
+Architecture is a judgment job, &amp; judgment is what is left when typing is free. The engineer's edge over the agent is context &amp; the habit of questioning a dependency the agent introduced without asking.
+The PRD is the instrument of refusal.
+"In many ways, I would say it's the most important document, because you can build anything, and the PRD will say, We're not going to build this, we are going to build this."
+A customer asks for a big red button on the home screen. What does a PRD do when an agent can build it by lunch? It says no. Artemis fields 10 to 25 such requests a day &amp; evaluates each with five agents across different model providers before a product manager sees it.
+The technical design document, the TDD, coordinated teams so they would not duplicate work.
+"Build something three times, as opposed to trying to really, really think hard and make sure you build it right the first time."
+Dan calls the reason hidden information. You learn what you did not know by mapping it or by building it, &amp; building is now the faster route. You still have to understand what comes back. The teams that win the next two years will spend their scarce hours on specification &amp; verification.
+I'm grateful to Dan for sharing his insights at Office Hours!
+Originally published on tomtunguz.com.</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为忠实改写，非逐字翻译。作者主张与已核实事实分开书写。</span><div><a href="https://x.com/ttunguz/status/2128596302032470244" target="_blank" rel="noopener noreferrer">打开原文 ↗</a><a href="https://tomtunguz.com/dan-shiebler-office-hours-debrief/" target="_blank" rel="noopener noreferrer">相关链接 ↗</a></div></footer>
+</article></body></html>
