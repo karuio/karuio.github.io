@@ -1,0 +1,46 @@
+{
+  "id": "jaminball-us-open-weights-arrived",
+  "date": "2026-12-04",
+  "published_at": "2026-12-04T16:19:21+00:00",
+  "ingested_at": "2026-12-07T08:30:00+08:00",
+  "sector": "SaaS/云",
+  "source": {
+    "type": "x_article",
+    "url": "https://x.com/jaminball/status/2128886886299271644",
+    "author": "Jamin Ball",
+    "handle": "jaminball",
+    "title_en": "Have US Open Weights Arrived?"
+  },
+  "title": "Jamin Ball：卖算力的公司做开放权重模型才算得过账，亚马逊 Ergo 可能让美国开放模型回到牌桌",
+  "dek": "OpenRouter 上美国实验室的 token 份额从 1 月近三分之二跌到 11 月不到 20%。Ball 认为原因是卖 API 的实验室没有动力开源，而亚马逊、英伟达靠卖算力赚钱，模型只是互补品。",
+  "tags": [
+    "开放权重模型",
+    "亚马逊",
+    "Ergo",
+    "英伟达",
+    "OpenRouter",
+    "商业模式"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "Have US Open Weights Arrived?",
+    "text_md": "From Clouded Judgement: Have US Open Weights Arrived?\nWhen it comes to open weight models, pretty much the only relevant companies are Chinese labs. Moonshot, Deepseek, Z.ai, MiniMax, etc all dominate the open weight model market. Looking at some OpenRouter data, nearly 2/3 of tokens ran through US Labs in January. Compare that to last month in November - it was under 20%, and Chinese labs had gone from 23% to 66%. One could argue that this happened because US labs couldn’t build open models, but I think the real reason is they had no reason to (or had a much harder path towards monetizing them). If you sell a model API, then the weights almost become the product. If you give those weights away, you also give away a good amount of revenue. What happened was UO open weight releases ended up being more of a side project (like the GPT OSS release). Was cool when it came out, felt like a little bit of lead gen, but never turned into a focus for OpenAI.\nThis week - we got a new announcement! At AWS annual conference re:Invent, Amazon released Ergo - a 1.1 trillion parameter open weight model (and I believe the first real model it’s built in house?). Nvidia also announced Nemotron 4 (set to come out next year). When I look at Amazon and Nvidia they have something in common - they sell compute. And this is important because it gives them a very tangible way to make money from the open weight models in a way that’s more “natural” for their core business (compute). For both companies (and their respective business models) the model layer is more of a compliment. And the business model for a “compliment” product is usually pretty vanilla - make the compliment as cheap as possible, drive up usage as much as possible, and monetize on your core offering (compute). Amazon already sells tons of compute. By Claude’s estimation, they have >1,200 different type of compute instances they sell. What better way to drive up more compute usage than to offer an open weight model on Bedrock, and then monetize the compute used to serve it. OR - you get other customers buying compute from you to serve the open weight model back to themselves. Either way, Amazon wins! For quite some time it was harder to see the “incentive” for the closed labs or new neolabs to offer open weight models. The business model was less clear. But this negative goes away when it’s someone like Amazon developing the open weight model. Now, the ROI on the cost to develop a model is much clearer. This is a good thing - we need more US open weight models!\nYou can see the Amazon strategy play out in how they have priced and positioned Ergo. On Bedrock it’s listed at $1 / million input tokens, and $3 / million output tokens. And most of the pitch seems to be about the speed. On Tranium3 it puts out 400+ tokens per second, and on the newer Tranium 3SR system it jumps up to 2.200. Amazon own reported numbers say that it finishes tasks 50% faster and 10% cheaper than Kimi K3.1 (internal benchmarks so have to take with a grain of salt). The model was also designed alongside the chip, which could be another benefit for Amazon. “If you want the most efficient serving of Ergo, serve it on our chips!” If accurate, it could also drive up demand for their chips (I believe Tranium3 won’t be sold outside Amazon until next year).\nI really really hope Amazon will be successful with their open weight models. We need it!",
+    "media": [
+      {
+        "id": "img_jaminball_ow_cover",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HYqATdJaMAAo9fz.jpg",
+        "alt": "X Article 封面图"
+      }
+    ]
+  },
+  "body_md": "Jamin Ball 翻了一下 OpenRouter 的数据：今年 1 月，平台上将近三分之二的 token 跑在美国实验室的模型上；到了 11 月，这个比例不到 20%，中国实验室的份额从 23% 涨到了 66%。\n\n开放权重这个市场，现在说得上话的基本都是中国公司：Moonshot、DeepSeek、Z.ai、MiniMax 等。\n\n## 美国实验室为什么不做开放模型\n\n有人会说，美国实验室是做不出开放模型。Ball 的看法是，**它们缺的是理由，或者说开源之后很难赚到钱。**\n\n卖模型 API 的公司，权重几乎就是产品本身。把权重白送出去，等于把一大块收入也送了出去。结果美国的开放权重发布更像副业，比如 OpenAI 的 GPT OSS：发布时挺酷，有点获客的作用，但从来没有成为 OpenAI 的重点。\n\n## 亚马逊和英伟达的账算得过来\n\n这周情况有了变化。亚马逊在 AWS 年度大会 re:Invent 上发布了 Ergo，一个 1.1 万亿参数的开放权重模型。Ball 说他相信这是亚马逊第一个真正自研的模型，用的是“我相信”的口吻。英伟达也宣布了 Nemotron 4，明年推出。\n\n亚马逊和英伟达有个共同点：**它们卖算力。**这让它们有一条很实在、也更贴合主业的路，从开放权重模型上赚钱。\n\n对这两家公司来说，模型层是互补品。互补品的打法通常很朴素：让它尽量便宜，让使用量尽量涨，然后在核心业务上收钱，这里的核心业务就是算力。\n\n亚马逊本来就卖大量算力。按 Claude 的估算，亚马逊在售的计算实例类型超过 1200 种。在 Bedrock 上放一个开放权重模型，再对推理它所用的算力收费，就能多卖算力。或者别的客户从亚马逊买算力，自己部署这个开放模型给自己用。两种情况，亚马逊都赚。\n\n很长一段时间里，闭源实验室和新兴的 neolab 很难看出开源的动力在哪，商业模式不清楚。换成亚马逊这样的公司来做，这个问题就不存在了，开发模型的投入回报清楚得多。Ball 觉得这是好事：美国需要更多开放权重模型。\n\n## 定价和卖点都在服务算力\n\nErgo 的定价和定位能看出亚马逊的打法。Bedrock 上的标价是每百万输入 token 1 美元、每百万输出 token 3 美元。宣传重点主要是速度：在 Trainium3 上每秒输出 400 多个 token，在更新的 Trainium 3SR 系统上能到 2200 个。\n\n亚马逊自己公布的数据说，Ergo 完成任务比 Kimi K3.1 快 50%、便宜 10%。Ball 提醒这是内部基准测试，要打个折看。\n\nErgo 是和芯片一起设计的，这对亚马逊可能是另一个好处：想把 Ergo 跑得最高效，就用亚马逊的芯片。如果这些说法属实，它也可能拉动亚马逊芯片的需求。Ball 补充说，他相信 Trainium3 要到明年才会在亚马逊之外销售。\n\n## 怎么看这件事\n\nBall 的判断是：**开放模型要有人长期投入，得先有一个靠它间接赚钱的商业模式。**卖算力的云厂商和芯片公司正好有。他很希望亚马逊的开放权重模型能做成。\n\n如果在跟踪开放模型的竞争格局，可以重点看两件事：OpenRouter 上美国模型的 token 份额会不会回升，以及 Ergo 在 Bedrock 和 Trainium 上的实际使用量。",
+  "rewrite_media": [
+    {
+      "media_id": "img_jaminball_ow_cover",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}

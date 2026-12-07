@@ -1,5 +1,73 @@
 [
   {
+    "id": "dotey-anthropic-openai-crypto-joint-statement",
+    "date": "2026-12-06",
+    "title": "宝玉整理：Anthropic 和 OpenAI 联合认领加密弱点发现，自家后量子迁移提前到 2027 年上半年",
+    "dek": "两家测试未发布模型时，在保护日常互联网的部分加密算法里找到底层数学弱点，但不公布算法、方法和发现时间。声明澄清此事与 11 月 30 日的量子算法论文无关；专家推测问题在 256 位椭圆曲线，官方未证实。",
+    "url": "/a/dotey-anthropic-openai-crypto-joint-statement",
+    "source_url": "https://x.com/dotey/status/2129365734069329958",
+    "tags": [
+      "后量子密码",
+      "Anthropic",
+      "OpenAI",
+      "NSA",
+      "椭圆曲线",
+      "AI 安全"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "jaminball-us-open-weights-arrived",
+    "date": "2026-12-04",
+    "title": "Jamin Ball：卖算力的公司做开放权重模型才算得过账，亚马逊 Ergo 可能让美国开放模型回到牌桌",
+    "dek": "OpenRouter 上美国实验室的 token 份额从 1 月近三分之二跌到 11 月不到 20%。Ball 认为原因是卖 API 的实验室没有动力开源，而亚马逊、英伟达靠卖算力赚钱，模型只是互补品。",
+    "url": "/a/jaminball-us-open-weights-arrived",
+    "source_url": "https://x.com/jaminball/status/2128886886299271644",
+    "tags": [
+      "开放权重模型",
+      "亚马逊",
+      "Ergo",
+      "英伟达",
+      "OpenRouter",
+      "商业模式"
+    ],
+    "sector": "SaaS/云"
+  },
+  {
+    "id": "seufert-openai-ads-3bn-run-rate",
+    "date": "2026-12-04",
+    "title": "Seufert 读 OpenAI 广告年化 30 亿美元：放弃抽佣式结账，发现环节靠广告变现",
+    "dek": "据《华尔街日报》，OpenAI 广告业务年化收入已到 30 亿美元。Seufert 估算 2026 年全年广告收入 10 到 15 亿美元，低于投资者材料里的 25 亿；他借此反驳“智能体电商还早”和“广告会毁掉用户信任”两种说法。",
+    "url": "/a/seufert-openai-ads-3bn-run-rate",
+    "source_url": "https://x.com/eric_seufert/status/2128885965649568204",
+    "tags": [
+      "OpenAI",
+      "广告",
+      "智能体电商",
+      "ChatGPT",
+      "Instant Checkout",
+      "黑五"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
+    "id": "thevalueist-nvda-late-10q",
+    "date": "2026-12-04",
+    "title": "TheValueist 读英伟达 10-Q 延期通知：内控重大缺陷、董事会调查四件事，12 月 9 日 17:30 是硬期限",
+    "dek": "英伟达提交 12b-25 延期通知，承认财报内控存在重大缺陷、三项既往内控结论不再可依赖，但称没有导致既往财报错报。TheValueist 梳理了接下来的日期链、错过期限的后果，以及比期限更持久的风险。",
+    "url": "/a/thevalueist-nvda-late-10q",
+    "source_url": "https://x.com/TheValueist/status/2128986543813468330",
+    "tags": [
+      "英伟达",
+      "10-Q",
+      "内部控制",
+      "公司治理",
+      "出口管制",
+      "SEC"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
     "id": "dotey-pq-migration-nsa-ai-findings",
     "date": "2026-12-03",
     "title": "宝玉整理：NSA 等三部门和八家科技公司同日催促后量子迁移，起因是 AI 公司报告了影响现有加密的新发现",

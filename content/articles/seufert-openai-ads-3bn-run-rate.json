@@ -1,0 +1,47 @@
+{
+  "id": "seufert-openai-ads-3bn-run-rate",
+  "date": "2026-12-04",
+  "published_at": "2026-12-04T16:15:41+00:00",
+  "ingested_at": "2026-12-07T08:30:00+08:00",
+  "sector": "消费互联网/能源数据中心",
+  "source": {
+    "type": "x_post",
+    "url": "https://x.com/eric_seufert/status/2128885965649568204",
+    "author": "Eric Seufert",
+    "handle": "eric_seufert",
+    "title_en": "The WSJ reports that OpenAI's advertising business has now reached $3BN in annualized revenue.",
+    "related_url": "https://mdm.co/black-friday-and-the-agentic-commerce-attribution-problem/"
+  },
+  "title": "Seufert 读 OpenAI 广告年化 30 亿美元：放弃抽佣式结账，发现环节靠广告变现",
+  "dek": "据《华尔街日报》，OpenAI 广告业务年化收入已到 30 亿美元。Seufert 估算 2026 年全年广告收入 10 到 15 亿美元，低于投资者材料里的 25 亿；他借此反驳“智能体电商还早”和“广告会毁掉用户信任”两种说法。",
+  "tags": [
+    "OpenAI",
+    "广告",
+    "智能体电商",
+    "ChatGPT",
+    "Instant Checkout",
+    "黑五"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "The WSJ reports that OpenAI's advertising business has now reached $3BN in annualized revenue.",
+    "text_md": "The WSJ reports that OpenAI's advertising business has now reached $3BN in annualized revenue. That likely puts advertising revenue at $1-1.5BN for 2026, below the $2.5BN that the company asserted in an investor presentation. But even at the low end, it is still roughly 70% more than eMarketer projected for Instagram in 2015, its first year offering self-serve globally, and nearly three times TikTok's estimated total revenue in 2019, when it began testing ads.\n\nThere are two important aspects of this growth to consider:\n\n1) Note that OpenAI attempted to monetize transactions through affiliate-like fees in ChatGPT with Instant Checkout; it launched that program in September 2025 and shut it down in March 2026, roughly six months later and one month after it launched advertising.\n\nInstant Checkout was an early test of third-party checkout; Walmart said the products it sold through Instant Checkout converted at roughly a third of the rate of products that sent shoppers to its site, with smaller basket sizes. Walmart ultimately exited the program. When people claim that \"agentic commerce is early,\" they tend to ignore this case. \n\nThird-party agentic commerce introduces fundamental incentive alignment issues with retailers and structural frictions that I view as insurmountable, even as the technology improves. Large retailers already provide fulfillment and returns, and they can personalize shopping using purchase histories that outside agents generally need retailer cooperation to access. Walmart’s Agent Gateway illustrates this: approved third-party agents interact with Sparky, Walmart's own agent, which doesn't disclose customer histories and allows Walmart to retain control of payments, returns, and customer data.\n\nOn Black Friday, agentic spending through Stripe’s Link, which includes travel, rose 95% from the previous Friday. US eCommerce spending rose 245% over the same window, by my calculation using Adobe data.\n\nAnd this growth happened while Meta was offering $25 back on a first qualifying $100+ Muse purchase. If \"we're early,\" and this is the holiday lift among early adopters, what changes the economics enough for retailers to embrace it and for shoppers beyond this cohort to make it a habit? Because if “we’re early,” that means *growth rates vitiate over time.*\n\nPut another way, if \"we’re early,\" what’s the right timeline? What consumer behavior started this slowly and went on to become mainstream?\n\nBecause I don't think one can credibly claim that it's eCommerce. This is an excerpt from a Washington Post article published on December 31, 1998 titled \"CYBER-STORES HAVE REASON TO CELEBRATE\":\n\n\"As retailers tally the results of the holiday season, one thing is clear: The star of the show was cyber-shopping, which had its real debut this year after much advance billing.\n\nYet the Internet retail reviews, which have been flowing in this week, are decidedly mixed. While sales growth was astounding, for some retailers, it was too much of a good thing ...\n\nEstimates of revenue from online sales were higher than anticipated -- though Internet retailing is still less than 1 percent of all retail sales. Many industry observers predicted that revenue from online shopping would double from last year to $2.3 billion this shopping season, but the Boston Consulting Group and https://t.co/ht3x39VOaX, an online retailing organization, said its survey of 17 major Web retailers showed holiday sales soaring 230 percent.\"\n\n2) The notion that advertising sows distrust in chatbots among its users is undermined at this scale. ChatGPT has reached 1.2BN WAU while generating $3BN in annualized advertising revenue from the largest portion of its user base -- all while competition in the agent space has *intensified*. ChatGPT announced 4 months ago, in August, that it had reached $1BN in annualized advertising revenue. Could revenue grow so quickly if advertising acutely poisoned consumer trust?\n\nI've argued consistently in my Mirage series that third-party agentic commerce (checkout) presents obstacles to adoption by retail platforms and will be difficult if not impossible to scale meaningfully with transaction fees. The discourse has now shifted to define agentic commerce as the aggregate influence of agentic discovery on online commerce. I agree that's a better definition -- and discovery is best monetized with ads.\n\nRelated: Black Friday and the agentic commerce attribution problem https://t.co/8RzlWwxT7n",
+    "media": [
+      {
+        "id": "img_seufert_oaiads_1",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HYtDCGSb0AA8SCk.png",
+        "alt": "原帖配图"
+      }
+    ]
+  },
+  "body_md": "《华尔街日报》报道，OpenAI 的广告业务年化收入已经到了 30 亿美元。\n\nEric Seufert 据此估算，OpenAI 2026 年全年的广告收入大概在 10 到 15 亿美元，低于公司在一份投资者材料里给出的 25 亿美元。\n\n就算按低端算，这个数字也比 eMarketer 当年对 Instagram 2015 年的预测高出约 70%，那是 Instagram 在全球开放自助投放的第一年；也接近 TikTok 2019 年估计总收入的三倍，那一年 TikTok 开始测试广告。\n\nSeufert 认为这轮增长有两点值得细看。\n\n## 第一点：抽佣式结账试过了，没走通\n\nOpenAI 曾经想在 ChatGPT 里通过 Instant Checkout 收类似联盟营销的交易佣金。这个项目 2025 年 9 月上线，2026 年 3 月关掉，前后大约六个月，关停时离广告上线刚过一个月。\n\nInstant Checkout 是第三方结账的一次早期尝试。沃尔玛说，通过 Instant Checkout 卖出的商品，转化率只有把用户导回沃尔玛网站的商品的大约三分之一，客单价也更小。沃尔玛最后退出了这个项目。\n\nSeufert 说，那些说“智能体电商还早”的人，往往忽略了这个案例。\n\n在他看来，**第三方智能体电商和零售商之间有根本的激励错位，还有结构性的摩擦，技术再进步也很难跨过去。**大型零售商本来就负责履约和退货，还能用购买记录做个性化推荐，而外部智能体想拿到这些记录，一般得靠零售商配合。\n\n沃尔玛的 Agent Gateway 就是例子：获批的第三方智能体只能和沃尔玛自己的智能体 Sparky 打交道，Sparky 不透露客户历史，支付、退货和客户数据的控制权都留在沃尔玛手里。\n\n## 黑五数据和 1998 年的对照\n\n黑五当天，通过 Stripe 的 Link 产生的智能体消费（包含旅行）比前一个周五增长了 95%。Seufert 用 Adobe 的数据算了一下，同一时间段美国电商消费增长了 245%。\n\n而且这还是在 Meta 给 Muse 首单满 100 美元返 25 美元的情况下。\n\n他的问题是：如果“还早”，而这已经是早期用户在假日季的增长，那还要什么变化，才能让零售商的账算得过来、让这批人之外的消费者也养成习惯？如果“还早”，就意味着增速会随时间被稀释。那正确的时间表是多久？有哪种消费行为起步这么慢，后来却成了主流？\n\n他认为不能拿电商来类比。1998 年 12 月 31 日，《华盛顿邮报》发过一篇《网店有理由庆祝》，里面写道：\n\n> 零售商清点假日季成绩时，有一点很清楚：最亮眼的是网上购物，经过大量预热，它今年才算真正登场。\n>\n> 不过这周陆续出炉的网上零售评价褒贬不一。销售增长惊人，对一些零售商来说却多到吃不消……\n>\n> 网上销售收入的估计高于预期，尽管网上零售仍不到全部零售额的 1%。不少业内人士预测，本季网购收入会比去年翻一倍，达到 23 亿美元，但波士顿咨询公司和网上零售组织 shop.org 对 17 家大型网络零售商的调查显示，假日季销售额暴涨了 230%。\n\n## 第二点：广告没有吓跑用户\n\n“广告会让用户不信任聊天机器人”这个说法，在这样的规模下站不住。\n\nChatGPT 周活跃用户到了 12 亿，用户群里最大的一块产生了 30 亿美元的年化广告收入，而智能体领域的竞争还变得更激烈了。ChatGPT 4 个月前，也就是 8 月，才宣布广告年化收入达到 10 亿美元。Seufert 反问：如果广告真的严重伤害消费者信任，收入能涨这么快吗？\n\n## 讨论的定义已经变了\n\nSeufert 在他的 Mirage 系列里一直认为，第三方智能体电商（也就是结账）会遇到零售平台的阻力，靠交易佣金很难做大，甚至做不大。\n\n现在讨论的口径变了，智能体电商被重新定义为“智能体发现环节对网上购物的总体影响”。他同意这个定义更合理，**而发现环节最适合用广告来变现。**\n\n对关注 AI 商业化的人来说，他的结论可以直接拿来用：看 AI 助手的电商价值，别只盯结账和佣金，广告收入才是更可靠的指标。\n\n相关文章：《黑五与智能体电商的归因难题》（mdm.co）。",
+  "rewrite_media": [
+    {
+      "media_id": "img_seufert_oaiads_1",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}
