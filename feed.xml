@@ -5,8 +5,584 @@
     <link>https://karuio.github.io/</link>
     <description>他山之石，可以攻玉 · 研究员 X 长文中文改写</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:10:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:10:14 +0000</lastBuildDate>
     <atom:link href="https://karuio.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>宝玉整理：Anthropic 和 OpenAI 联合认领加密弱点发现，自家后量子迁移提前到 2027 年上半年</title>
+      <link>https://karuio.github.io/a/dotey-anthropic-openai-crypto-joint-statement</link>
+      <guid isPermaLink="true">https://karuio.github.io/a/dotey-anthropic-openai-crypto-joint-statement</guid>
+      <pubDate>Sun, 06 Dec 2026 00:02:07 +0000</pubDate>
+      <author>宝玉</author>
+      <description><![CDATA[<p><em>两家测试未发布模型时，在保护日常互联网的部分加密算法里找到底层数学弱点，但不公布算法、方法和发现时间。声明澄清此事与 11 月 30 日的量子算法论文无关；专家推测问题在 256 位椭圆曲线，官方未证实。</em></p>
+<h2>中文改写</h2>
+<p>美东时间 12 月 5 日，Anthropic 和 OpenAI 在各自官网发了同一份联合声明：两家在测试尚未发布的 AI 模型时，各自在保护日常互联网的部分加密算法里，找到了底层数学上的弱点。</p>
+<p>宝玉把声明和这几天的相关报道串了一遍，核心是三点：</p>
+<ul>
+<li>弱点在底层数学公式里，不是新造出来的漏洞。它不影响新一代后量子加密标准，声明称对公众没有现实威胁。</li>
+<li>哪种算法、什么方法、哪天发现，声明都没说。两家拒绝公布方法和发现时间，理由是防止被人拿去搞破坏。</li>
+<li>两家把自家系统换成后量子加密的期限，从“几年后”提前到 2027 年上半年，核心系统先完成。</li>
+</ul>
+<h2>防量子的锁为什么也能防这次的问题</h2>
+<p>AI 找到的是数学弱点，为什么解决办法是换“后量子加密”？</p>
+<p>宝玉的比方是：现行加密算法像一把用了几十年的老锁。AI 没有造出新病毒，它看穿的是锁芯图纸本身的设计缺陷。图纸有缺陷，所有用这种锁的地方都得换。</p>
+<p>美国 2024 年定下的后量子加密标准，本来是为防未来的量子计算机设计的。它的数学原理和老锁不同，能避开这次的缺陷，正好是现成的替代方案。</p>
+<h2>一周里发生了什么</h2>
+<ul>
+<li>12 月 2 日，NSA 发通知催各方换锁，说收到“前沿 AI 公司”的非公开通报，没有点名。</li>
+<li>12 月 3 日，市场担心底层密码被波及，比特币单日跌超 10%，跌到两年多来的低点。</li>
+<li>12 月 5 日，OpenAI 和 Anthropic 出面认领，说发现问题后向美国政府报告，并和官方商量了公开的范围和时机。几分钟后，白宫账号转发了国家情报总监 Jay Clayton 的表态，称双方做了“前所未有的协调”。</li>
+</ul>
+<h2>到底是哪把锁</h2>
+<p>声明把技术细节都隐去了：没说是哪种算法、哪个模型，没说人和 AI 各做了多少，也没说离实战攻击还差几步。</p>
+<p>两家表示，内部缩小了知情范围，升级了前沿模型的安保，并给商用和内部模型加了防护，阻止 AI 帮别人开发密码攻击。</p>
+<p>这和之前的媒体报道对得上。11 月 30 日 The Information 报道，OpenAI 首席研究官要求研究员停止用公司模型攻克密码学难题。12 月 3 日《纽约时报》援引知情人士说，NSA 几周前要求两家暂停密码学研究，后续工作交给一个与 NSA 配合的小团队。</p>
+<p>外界顺着线索做了推断。《金融时报》援引知情人士说，老牌算法 RSA-2048 没有被攻破。密码学工程师 Filippo Valsorda 对照 NSA 的排查清单，用排除法推断问题出在“256 位椭圆曲线”上。</p>
+<p>今天多数网站的加密、聊天软件 Signal、程序员登录服务器用的 SSH，都靠它运行。比特币钱包签名用的算法是它的近亲，这也是前几天币圈抛售的原因。</p>
+<p><strong>这只是专家的个人推断，官方没有证实。</strong></p>
+<h2>和前几天的量子论文是两回事</h2>
+<p>11 月 30 日，Anthropic 公开过四篇论文，提出一种攻击新一代后量子标准的量子算法。不少人以为 NSA 的警告是冲这几篇论文来的。</p>
+<p>联合声明澄清，两件事无关。外部密码学专家组、英国国家网络安全中心和美国 NIST 评估了那几篇论文，结论是算法跑不起来：它需要的量子算力是天文数字，现实里没有这种机器，新标准是安全的。</p>
+<p>所以眼下是两件独立的事：<strong>公开论文针对的是“新锁”，停留在纸面；保密的发现针对今天主流的“老锁”，这才是全行业急着换锁的原因。</strong></p>
+<h2>全行业抢在 2027 年换锁</h2>
+<p>几份时间表放在一起看：</p>
+<ul>
+<li>美国政府今年 6 月给联邦核心系统定的期限是 2030 到 2031 年底。</li>
+<li>12 月 3 日，Cloudflare 把整体迁移期限从 2029 年提前到 2027 年。</li>
+<li>OpenAI 和 Anthropic 定在 2027 年上半年，比政府要求早三年多。</li>
+</ul>
+<p>麻烦在于，数字证书和签名也得跟着赶工。</p>
+<p>密码学在网上干两件事。第一件是“说暗语”防偷听。黑客今天解不开的密文，可以先存下来，等几年后算力够了再破解。这部分升级，各大公司前几年就开始了。</p>
+<p>第二件是“盖公章”防冒充，证明你打开的是真银行网站，不是钓鱼网站。过去业内觉得换公章不着急，因为身份核验发生在当下，日后就算破解了旧公章，也改不了过去的交易记录。</p>
+<p>AI 加快了密码破解的进度。如果短期内有人能伪造公章，互联网的身份信任体系就会失效。全网换证书要好几年，留给行业的时间不多。</p>
+<h2>图灵奖得主怎么看</h2>
+<p>声明引用了图灵奖得主、MIT 密码学教授 Shafi Goldwasser 12 月 4 日在《财富》发表的文章。</p>
+<p>她认为现代密码学的数学根基是稳的，AI 找出弱点是好事。发现隐患后先做非公开通报，给防守方留出换锁时间，这种做法合理。</p>
+<p>但她反对把“谨慎披露”变成“放慢研究”。数学规律不分国界，停掉本国的正当研究，挡不住对手自己算出同样的结果。</p>
+<p>两家公司在声明里引用了这个观点，并补了一句：“美国的实验室不是唯一的研究实验室。”它们表示，今后发布新模型前，会继续测试模型的密码学能力。</p>
+<h2>普通人和企业分别要做什么</h2>
+<p>普通人不用恐慌，也不用做什么特别操作，保持手机系统、电脑和浏览器自动更新就行，新版软件会换上后量子加密，升级工作由科技公司在后台完成。Cloudflare 的数据显示，经过它网络的真人连接中，73% 已经用上后量子加密。</p>
+<p>企业和开发者要动起来。按 NSA 的六步指引，先盘点系统里哪些地方用了 RSA 和椭圆曲线：网站和接口升级到 TLS 1.3，打开新旧叠加的后量子密钥交换；进度慢的证书、代码签名，以及写死在硬件里的底层验证，要列进排期。</p>
+<h2>几点保留</h2>
+<p>两家没有公开具体方法，外界无法核实弱点有多严重。《纽约时报》和《金融时报》的消息来源是匿名知情人士，官方没有证实。Goldwasser 参与创办的公司销售同态加密产品，她在《财富》文章后半段介绍了这类技术，《财富》在文中做了说明。</p>
+<p>宝玉附的相关链接：</p>
+<ul>
+<li><a href="https://www.anthropic.com/news/joint-statement-cryptography" rel="noopener noreferrer">Anthropic 声明</a></li>
+<li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" rel="noopener noreferrer">OpenAI 声明</a></li>
+<li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" rel="noopener noreferrer">NSA 新闻稿</a></li>
+<li><a href="https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security" rel="noopener noreferrer">NIST 声明</a></li>
+<li><a href="https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/" rel="noopener noreferrer">Goldwasser《财富》文章</a></li>
+<li><a href="https://blog.cloudflare.com/project-quantum-leap/" rel="noopener noreferrer">Cloudflare 新时间表</a></li>
+</ul>
+
+<h2>原文</h2>
+<p><em>美东时间 12 月 5 日，Anthropic 和 OpenAI 两家公司罕见地在官网发了同一份联合声明。</em></p>
+<p>美东时间 12 月 5 日，Anthropic 和 OpenAI 两家公司罕见地在官网发了同一份联合声明。两家测试未发布的 AI 模型时，各自在保护日常互联网的部分加密算法里，找到了底层数学弱点。</p>
+<p>核心信息有三点：</p>
+<ol>
+<li>弱点藏在底层数学公式里，不是新造出来的漏洞。它不影响新一代后量子加密标准，对公众没有现实威胁。</li>
+<li>涉及哪种算法、用了什么方法、哪天发现的，声明没有提。两家拒绝公布方法和发现时间，防止有人拿去搞破坏。</li>
+<li>两家把自家系统换成后量子加密的期限，从“几年后”提前到 2027 年上半年，核心系统排在前面完成。</li>
+</ol>
+<p>【防量子的锁，为什么能防 AI？】</p>
+<p>有人疑惑：AI 找出的是数学弱点，为什么要换“后量子加密”？</p>
+<p>可以把现行加密算法看作一把用了几十年的老锁。AI 没有制造新病毒，它看穿的是锁芯图纸天生的设计缺陷。图纸有缺陷，所有用这种锁的地方得换锁。</p>
+<p>美国在 2024 年敲定的“后量子加密”，是为防范未来量子计算机设计的新标准。它采用的数学原理和老锁不同，能避开这次的缺陷，成了现成的替代方案。</p>
+<p>把这几天的事按时间排开：</p>
+<p>12 月 2 日，NSA 发通知催促各方换锁，称收到“前沿 AI 公司”的非公开通报，没有点名。</p>
+<p>12 月 3 日，市场陷入恐慌。受底层密码被波及的担忧影响，比特币单日跌幅超 10%，跌至两年多低点。</p>
+<p>12 月 5 日，OpenAI 和 Anthropic 出面认领，称发现问题后向美国政府做了报告，并与官方商讨公开范围与时机。几分钟后，白宫账号转发国家情报总监 Jay Clayton 的表态，称双方做了“前所未有的协调”。</p>
+<p>【哪把锁出了问题？】</p>
+<p>声明隐去了技术细节：没说是哪种算法、哪个模型，没说人类和 AI 分担了多少工作，没提距离实战攻击差多少步。</p>
+<p>两家表示，内部缩小了知情范围，升级了前沿模型的安保，给商用和内部模型加了防护，阻止 AI 协助他人开发密码攻击。</p>
+<p>这和先前的媒体报道吻合。11 月 30 日 The Information 报道，OpenAI 首席研究官要求研究员停止用公司模型攻克密码学难题。12 月 3 日《纽约时报》援引知情人称，NSA 前几周要求两家暂停密码学研究，后续工作交给一个与 NSA 配合的小团队。</p>
+<p>外界根据线索做了推断：</p>
+<p>《金融时报》援引知情人称，老牌算法 RSA-2048 没有被攻破。密码学工程师 Filippo Valsorda 对照 NSA 的排查清单，用排除法推断问题出在“256 位椭圆曲线”上。</p>
+<p>今天多数网站加密、聊天软件 Signal、程序员登录服务器的 SSH 靠它运行。比特币钱包签名用的算法属于它的近亲，这引发了前几天的币圈抛售。</p>
+<p>这是专家的个人推断，官方没有证实。</p>
+<p>【和前几天的“量子论文”无关】</p>
+<p>11 月 30 日，Anthropic 公开过四篇论文，提出一种攻击新一代“后量子标准”的量子算法。不少人以为 NSA 的警告冲着这篇论文来。</p>
+<p>联合声明做了澄清：两件事无关。</p>
+<p>外部密码学专家组、英国网安中心和美国 NIST 评估了那几篇公开论文，结论是算法跑不起来。运行它所需的量子算力是天文数字，现实中没有这种机器，新标准安全。</p>
+<p>眼下是两件独立的事：公开论文针对“新锁”，停留在纸面；保密发现针对今天主流的“老锁”，这是全行业着急换锁的原因。</p>
+<p>【全行业抢在 2027 年换锁】</p>
+<p>对比几份时间表：</p>
+<p>美国政府今年 6 月给联邦核心系统定的期限是 2030 到 2031 年底。12 月 3 日，Cloudflare 把整体迁移的期限从 2029 年提前到 2027 年。OpenAI 和 Anthropic 定在 2027 年上半年，比政府要求早三年多。</p>
+<p>棘手之处在于，“数字证书和签名”得跟着赶工。</p>
+<p>密码学在网上承担两项工作。第一项是“说暗语”防偷听。黑客今天解不开密文，可以把数据存下来，等几年后算力够了去破解。各大公司前几年启动了这部分的升级。</p>
+<p>第二项是“盖公章”防冒充，证明用户打开的是真银行网站，而不是钓鱼网站。过去业内认为换公章不用急，因为核验身份发生在当下，日后破解了旧公章，改不了过去的交易记录。</p>
+<p>AI 加快了密码破解的进度。如果短期内有人具备伪造公章的能力，互联网的身份信任体系会失效。全网更换证书需要好几年周期，留给行业的时间不多了。</p>
+<p>【图灵奖得主的看法】</p>
+<p>声明引用了图灵奖得主、MIT 密码学教授 Shafi Goldwasser 12 月 4 日在《财富》发表的文章。</p>
+<p>她认为现代密码学的数学根基稳固，AI 找出弱点是好事。发现隐患后做非公开通报、给防守方留出换锁时间，做法合理。</p>
+<p>但她反对把“谨慎披露”变成“放慢研究”。数学规律不分国界，停掉本国的正当研究，挡不住对手靠自己算出相同的结果。</p>
+<p>两家公司在声明里引用了这句话，补充说：“美国的实验室不是唯一的研究实验室。”他们表态，今后发布新模型前，会继续测试模型的密码学能力。</p>
+<p>【普通人和企业需要做什么】</p>
+<p>普通人不用恐慌，不用做特殊操作。保持手机系统、电脑和浏览器的自动更新，新版软件会换上后量子加密。科技公司在后台承担了升级工作。Cloudflare 公布的数据显示，经过它网络的真人连接中，73% 用上了后量子加密。</p>
+<p>企业和开发者需要行动起来。按照 NSA 的六步指引，盘点系统里使用 RSA 和椭圆曲线的位置：网站和接口升级到 TLS 1.3，开启新旧叠加的后量子密钥交换；进度慢的证书、代码签名和写死在硬件里的底层验证，需要列入排期。</p>
+<p>【补充说明】</p>
+<p>两家公司没有公开具体方法，外界无法核实弱点的严重程度。《纽约时报》和《金融时报》的消息源是匿名知情人，官方没有证实。Goldwasser 参与创办的公司销售同态加密产品，她在《财富》文章后半段介绍了这类技术，《财富》在文中做了说明。</p>
+<p>相关链接：
+• Anthropic 声明：https://t.co/4vpkNFrYzU
+• OpenAI 声明：https://t.co/ugi844WqzE
+• NSA 新闻稿：https://t.co/qh7sCN52Fm
+• NIST 声明：https://t.co/cLigK0WLL0
+• Goldwasser《财富》文章：https://t.co/AgAOqMzxWv
+• Cloudflare 新时间表：https://t.co/9PijjU7UX0</p>
+<p><strong>原文链接：</strong><a href="https://x.com/dotey/status/2129365734069329958">https://x.com/dotey/status/2129365734069329958</a></p>
+<p><strong>相关链接：</strong><a href="https://www.anthropic.com/news/joint-statement-cryptography">https://www.anthropic.com/news/joint-statement-cryptography</a></p>]]></description>
+      <content:encoded><![CDATA[<p><em>两家测试未发布模型时，在保护日常互联网的部分加密算法里找到底层数学弱点，但不公布算法、方法和发现时间。声明澄清此事与 11 月 30 日的量子算法论文无关；专家推测问题在 256 位椭圆曲线，官方未证实。</em></p>
+<h2>中文改写</h2>
+<p>美东时间 12 月 5 日，Anthropic 和 OpenAI 在各自官网发了同一份联合声明：两家在测试尚未发布的 AI 模型时，各自在保护日常互联网的部分加密算法里，找到了底层数学上的弱点。</p>
+<p>宝玉把声明和这几天的相关报道串了一遍，核心是三点：</p>
+<ul>
+<li>弱点在底层数学公式里，不是新造出来的漏洞。它不影响新一代后量子加密标准，声明称对公众没有现实威胁。</li>
+<li>哪种算法、什么方法、哪天发现，声明都没说。两家拒绝公布方法和发现时间，理由是防止被人拿去搞破坏。</li>
+<li>两家把自家系统换成后量子加密的期限，从“几年后”提前到 2027 年上半年，核心系统先完成。</li>
+</ul>
+<h2>防量子的锁为什么也能防这次的问题</h2>
+<p>AI 找到的是数学弱点，为什么解决办法是换“后量子加密”？</p>
+<p>宝玉的比方是：现行加密算法像一把用了几十年的老锁。AI 没有造出新病毒，它看穿的是锁芯图纸本身的设计缺陷。图纸有缺陷，所有用这种锁的地方都得换。</p>
+<p>美国 2024 年定下的后量子加密标准，本来是为防未来的量子计算机设计的。它的数学原理和老锁不同，能避开这次的缺陷，正好是现成的替代方案。</p>
+<h2>一周里发生了什么</h2>
+<ul>
+<li>12 月 2 日，NSA 发通知催各方换锁，说收到“前沿 AI 公司”的非公开通报，没有点名。</li>
+<li>12 月 3 日，市场担心底层密码被波及，比特币单日跌超 10%，跌到两年多来的低点。</li>
+<li>12 月 5 日，OpenAI 和 Anthropic 出面认领，说发现问题后向美国政府报告，并和官方商量了公开的范围和时机。几分钟后，白宫账号转发了国家情报总监 Jay Clayton 的表态，称双方做了“前所未有的协调”。</li>
+</ul>
+<h2>到底是哪把锁</h2>
+<p>声明把技术细节都隐去了：没说是哪种算法、哪个模型，没说人和 AI 各做了多少，也没说离实战攻击还差几步。</p>
+<p>两家表示，内部缩小了知情范围，升级了前沿模型的安保，并给商用和内部模型加了防护，阻止 AI 帮别人开发密码攻击。</p>
+<p>这和之前的媒体报道对得上。11 月 30 日 The Information 报道，OpenAI 首席研究官要求研究员停止用公司模型攻克密码学难题。12 月 3 日《纽约时报》援引知情人士说，NSA 几周前要求两家暂停密码学研究，后续工作交给一个与 NSA 配合的小团队。</p>
+<p>外界顺着线索做了推断。《金融时报》援引知情人士说，老牌算法 RSA-2048 没有被攻破。密码学工程师 Filippo Valsorda 对照 NSA 的排查清单，用排除法推断问题出在“256 位椭圆曲线”上。</p>
+<p>今天多数网站的加密、聊天软件 Signal、程序员登录服务器用的 SSH，都靠它运行。比特币钱包签名用的算法是它的近亲，这也是前几天币圈抛售的原因。</p>
+<p><strong>这只是专家的个人推断，官方没有证实。</strong></p>
+<h2>和前几天的量子论文是两回事</h2>
+<p>11 月 30 日，Anthropic 公开过四篇论文，提出一种攻击新一代后量子标准的量子算法。不少人以为 NSA 的警告是冲这几篇论文来的。</p>
+<p>联合声明澄清，两件事无关。外部密码学专家组、英国国家网络安全中心和美国 NIST 评估了那几篇论文，结论是算法跑不起来：它需要的量子算力是天文数字，现实里没有这种机器，新标准是安全的。</p>
+<p>所以眼下是两件独立的事：<strong>公开论文针对的是“新锁”，停留在纸面；保密的发现针对今天主流的“老锁”，这才是全行业急着换锁的原因。</strong></p>
+<h2>全行业抢在 2027 年换锁</h2>
+<p>几份时间表放在一起看：</p>
+<ul>
+<li>美国政府今年 6 月给联邦核心系统定的期限是 2030 到 2031 年底。</li>
+<li>12 月 3 日，Cloudflare 把整体迁移期限从 2029 年提前到 2027 年。</li>
+<li>OpenAI 和 Anthropic 定在 2027 年上半年，比政府要求早三年多。</li>
+</ul>
+<p>麻烦在于，数字证书和签名也得跟着赶工。</p>
+<p>密码学在网上干两件事。第一件是“说暗语”防偷听。黑客今天解不开的密文，可以先存下来，等几年后算力够了再破解。这部分升级，各大公司前几年就开始了。</p>
+<p>第二件是“盖公章”防冒充，证明你打开的是真银行网站，不是钓鱼网站。过去业内觉得换公章不着急，因为身份核验发生在当下，日后就算破解了旧公章，也改不了过去的交易记录。</p>
+<p>AI 加快了密码破解的进度。如果短期内有人能伪造公章，互联网的身份信任体系就会失效。全网换证书要好几年，留给行业的时间不多。</p>
+<h2>图灵奖得主怎么看</h2>
+<p>声明引用了图灵奖得主、MIT 密码学教授 Shafi Goldwasser 12 月 4 日在《财富》发表的文章。</p>
+<p>她认为现代密码学的数学根基是稳的，AI 找出弱点是好事。发现隐患后先做非公开通报，给防守方留出换锁时间，这种做法合理。</p>
+<p>但她反对把“谨慎披露”变成“放慢研究”。数学规律不分国界，停掉本国的正当研究，挡不住对手自己算出同样的结果。</p>
+<p>两家公司在声明里引用了这个观点，并补了一句：“美国的实验室不是唯一的研究实验室。”它们表示，今后发布新模型前，会继续测试模型的密码学能力。</p>
+<h2>普通人和企业分别要做什么</h2>
+<p>普通人不用恐慌，也不用做什么特别操作，保持手机系统、电脑和浏览器自动更新就行，新版软件会换上后量子加密，升级工作由科技公司在后台完成。Cloudflare 的数据显示，经过它网络的真人连接中，73% 已经用上后量子加密。</p>
+<p>企业和开发者要动起来。按 NSA 的六步指引，先盘点系统里哪些地方用了 RSA 和椭圆曲线：网站和接口升级到 TLS 1.3，打开新旧叠加的后量子密钥交换；进度慢的证书、代码签名，以及写死在硬件里的底层验证，要列进排期。</p>
+<h2>几点保留</h2>
+<p>两家没有公开具体方法，外界无法核实弱点有多严重。《纽约时报》和《金融时报》的消息来源是匿名知情人士，官方没有证实。Goldwasser 参与创办的公司销售同态加密产品，她在《财富》文章后半段介绍了这类技术，《财富》在文中做了说明。</p>
+<p>宝玉附的相关链接：</p>
+<ul>
+<li><a href="https://www.anthropic.com/news/joint-statement-cryptography" rel="noopener noreferrer">Anthropic 声明</a></li>
+<li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" rel="noopener noreferrer">OpenAI 声明</a></li>
+<li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" rel="noopener noreferrer">NSA 新闻稿</a></li>
+<li><a href="https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security" rel="noopener noreferrer">NIST 声明</a></li>
+<li><a href="https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/" rel="noopener noreferrer">Goldwasser《财富》文章</a></li>
+<li><a href="https://blog.cloudflare.com/project-quantum-leap/" rel="noopener noreferrer">Cloudflare 新时间表</a></li>
+</ul>
+
+<h2>原文</h2>
+<p><em>美东时间 12 月 5 日，Anthropic 和 OpenAI 两家公司罕见地在官网发了同一份联合声明。</em></p>
+<p>美东时间 12 月 5 日，Anthropic 和 OpenAI 两家公司罕见地在官网发了同一份联合声明。两家测试未发布的 AI 模型时，各自在保护日常互联网的部分加密算法里，找到了底层数学弱点。</p>
+<p>核心信息有三点：</p>
+<ol>
+<li>弱点藏在底层数学公式里，不是新造出来的漏洞。它不影响新一代后量子加密标准，对公众没有现实威胁。</li>
+<li>涉及哪种算法、用了什么方法、哪天发现的，声明没有提。两家拒绝公布方法和发现时间，防止有人拿去搞破坏。</li>
+<li>两家把自家系统换成后量子加密的期限，从“几年后”提前到 2027 年上半年，核心系统排在前面完成。</li>
+</ol>
+<p>【防量子的锁，为什么能防 AI？】</p>
+<p>有人疑惑：AI 找出的是数学弱点，为什么要换“后量子加密”？</p>
+<p>可以把现行加密算法看作一把用了几十年的老锁。AI 没有制造新病毒，它看穿的是锁芯图纸天生的设计缺陷。图纸有缺陷，所有用这种锁的地方得换锁。</p>
+<p>美国在 2024 年敲定的“后量子加密”，是为防范未来量子计算机设计的新标准。它采用的数学原理和老锁不同，能避开这次的缺陷，成了现成的替代方案。</p>
+<p>把这几天的事按时间排开：</p>
+<p>12 月 2 日，NSA 发通知催促各方换锁，称收到“前沿 AI 公司”的非公开通报，没有点名。</p>
+<p>12 月 3 日，市场陷入恐慌。受底层密码被波及的担忧影响，比特币单日跌幅超 10%，跌至两年多低点。</p>
+<p>12 月 5 日，OpenAI 和 Anthropic 出面认领，称发现问题后向美国政府做了报告，并与官方商讨公开范围与时机。几分钟后，白宫账号转发国家情报总监 Jay Clayton 的表态，称双方做了“前所未有的协调”。</p>
+<p>【哪把锁出了问题？】</p>
+<p>声明隐去了技术细节：没说是哪种算法、哪个模型，没说人类和 AI 分担了多少工作，没提距离实战攻击差多少步。</p>
+<p>两家表示，内部缩小了知情范围，升级了前沿模型的安保，给商用和内部模型加了防护，阻止 AI 协助他人开发密码攻击。</p>
+<p>这和先前的媒体报道吻合。11 月 30 日 The Information 报道，OpenAI 首席研究官要求研究员停止用公司模型攻克密码学难题。12 月 3 日《纽约时报》援引知情人称，NSA 前几周要求两家暂停密码学研究，后续工作交给一个与 NSA 配合的小团队。</p>
+<p>外界根据线索做了推断：</p>
+<p>《金融时报》援引知情人称，老牌算法 RSA-2048 没有被攻破。密码学工程师 Filippo Valsorda 对照 NSA 的排查清单，用排除法推断问题出在“256 位椭圆曲线”上。</p>
+<p>今天多数网站加密、聊天软件 Signal、程序员登录服务器的 SSH 靠它运行。比特币钱包签名用的算法属于它的近亲，这引发了前几天的币圈抛售。</p>
+<p>这是专家的个人推断，官方没有证实。</p>
+<p>【和前几天的“量子论文”无关】</p>
+<p>11 月 30 日，Anthropic 公开过四篇论文，提出一种攻击新一代“后量子标准”的量子算法。不少人以为 NSA 的警告冲着这篇论文来。</p>
+<p>联合声明做了澄清：两件事无关。</p>
+<p>外部密码学专家组、英国网安中心和美国 NIST 评估了那几篇公开论文，结论是算法跑不起来。运行它所需的量子算力是天文数字，现实中没有这种机器，新标准安全。</p>
+<p>眼下是两件独立的事：公开论文针对“新锁”，停留在纸面；保密发现针对今天主流的“老锁”，这是全行业着急换锁的原因。</p>
+<p>【全行业抢在 2027 年换锁】</p>
+<p>对比几份时间表：</p>
+<p>美国政府今年 6 月给联邦核心系统定的期限是 2030 到 2031 年底。12 月 3 日，Cloudflare 把整体迁移的期限从 2029 年提前到 2027 年。OpenAI 和 Anthropic 定在 2027 年上半年，比政府要求早三年多。</p>
+<p>棘手之处在于，“数字证书和签名”得跟着赶工。</p>
+<p>密码学在网上承担两项工作。第一项是“说暗语”防偷听。黑客今天解不开密文，可以把数据存下来，等几年后算力够了去破解。各大公司前几年启动了这部分的升级。</p>
+<p>第二项是“盖公章”防冒充，证明用户打开的是真银行网站，而不是钓鱼网站。过去业内认为换公章不用急，因为核验身份发生在当下，日后破解了旧公章，改不了过去的交易记录。</p>
+<p>AI 加快了密码破解的进度。如果短期内有人具备伪造公章的能力，互联网的身份信任体系会失效。全网更换证书需要好几年周期，留给行业的时间不多了。</p>
+<p>【图灵奖得主的看法】</p>
+<p>声明引用了图灵奖得主、MIT 密码学教授 Shafi Goldwasser 12 月 4 日在《财富》发表的文章。</p>
+<p>她认为现代密码学的数学根基稳固，AI 找出弱点是好事。发现隐患后做非公开通报、给防守方留出换锁时间，做法合理。</p>
+<p>但她反对把“谨慎披露”变成“放慢研究”。数学规律不分国界，停掉本国的正当研究，挡不住对手靠自己算出相同的结果。</p>
+<p>两家公司在声明里引用了这句话，补充说：“美国的实验室不是唯一的研究实验室。”他们表态，今后发布新模型前，会继续测试模型的密码学能力。</p>
+<p>【普通人和企业需要做什么】</p>
+<p>普通人不用恐慌，不用做特殊操作。保持手机系统、电脑和浏览器的自动更新，新版软件会换上后量子加密。科技公司在后台承担了升级工作。Cloudflare 公布的数据显示，经过它网络的真人连接中，73% 用上了后量子加密。</p>
+<p>企业和开发者需要行动起来。按照 NSA 的六步指引，盘点系统里使用 RSA 和椭圆曲线的位置：网站和接口升级到 TLS 1.3，开启新旧叠加的后量子密钥交换；进度慢的证书、代码签名和写死在硬件里的底层验证，需要列入排期。</p>
+<p>【补充说明】</p>
+<p>两家公司没有公开具体方法，外界无法核实弱点的严重程度。《纽约时报》和《金融时报》的消息源是匿名知情人，官方没有证实。Goldwasser 参与创办的公司销售同态加密产品，她在《财富》文章后半段介绍了这类技术，《财富》在文中做了说明。</p>
+<p>相关链接：
+• Anthropic 声明：https://t.co/4vpkNFrYzU
+• OpenAI 声明：https://t.co/ugi844WqzE
+• NSA 新闻稿：https://t.co/qh7sCN52Fm
+• NIST 声明：https://t.co/cLigK0WLL0
+• Goldwasser《财富》文章：https://t.co/AgAOqMzxWv
+• Cloudflare 新时间表：https://t.co/9PijjU7UX0</p>
+<p><strong>原文链接：</strong><a href="https://x.com/dotey/status/2129365734069329958">https://x.com/dotey/status/2129365734069329958</a></p>
+<p><strong>相关链接：</strong><a href="https://www.anthropic.com/news/joint-statement-cryptography">https://www.anthropic.com/news/joint-statement-cryptography</a></p>]]></content:encoded>
+      <qiaomu:versions><![CDATA[{"version": 1, "original": {"title": "美东时间 12 月 5 日，Anthropic 和 OpenAI 两家公司罕见地在官网发了同一份联合声明。", "url": "https://x.com/dotey/status/2129365734069329958", "lang": "zh", "html": "<h2>美东时间 12 月 5 日，Anthropic 和 OpenAI 两家公司罕见地在官网发了同一份联合声明。</h2>\n\n<p>美东时间 12 月 5 日，Anthropic 和 OpenAI 两家公司罕见地在官网发了同一份联合声明。两家测试未发布的 AI 模型时，各自在保护日常互联网的部分加密算法里，找到了底层数学弱点。</p>\n<p>核心信息有三点：</p>\n<ol>\n<li>弱点藏在底层数学公式里，不是新造出来的漏洞。它不影响新一代后量子加密标准，对公众没有现实威胁。</li>\n<li>涉及哪种算法、用了什么方法、哪天发现的，声明没有提。两家拒绝公布方法和发现时间，防止有人拿去搞破坏。</li>\n<li>两家把自家系统换成后量子加密的期限，从“几年后”提前到 2027 年上半年，核心系统排在前面完成。</li>\n</ol>\n<p>【防量子的锁，为什么能防 AI？】</p>\n<p>有人疑惑：AI 找出的是数学弱点，为什么要换“后量子加密”？</p>\n<p>可以把现行加密算法看作一把用了几十年的老锁。AI 没有制造新病毒，它看穿的是锁芯图纸天生的设计缺陷。图纸有缺陷，所有用这种锁的地方得换锁。</p>\n<p>美国在 2024 年敲定的“后量子加密”，是为防范未来量子计算机设计的新标准。它采用的数学原理和老锁不同，能避开这次的缺陷，成了现成的替代方案。</p>\n<p>把这几天的事按时间排开：</p>\n<p>12 月 2 日，NSA 发通知催促各方换锁，称收到“前沿 AI 公司”的非公开通报，没有点名。</p>\n<p>12 月 3 日，市场陷入恐慌。受底层密码被波及的担忧影响，比特币单日跌幅超 10%，跌至两年多低点。</p>\n<p>12 月 5 日，OpenAI 和 Anthropic 出面认领，称发现问题后向美国政府做了报告，并与官方商讨公开范围与时机。几分钟后，白宫账号转发国家情报总监 Jay Clayton 的表态，称双方做了“前所未有的协调”。</p>\n<p>【哪把锁出了问题？】</p>\n<p>声明隐去了技术细节：没说是哪种算法、哪个模型，没说人类和 AI 分担了多少工作，没提距离实战攻击差多少步。</p>\n<p>两家表示，内部缩小了知情范围，升级了前沿模型的安保，给商用和内部模型加了防护，阻止 AI 协助他人开发密码攻击。</p>\n<p>这和先前的媒体报道吻合。11 月 30 日 The Information 报道，OpenAI 首席研究官要求研究员停止用公司模型攻克密码学难题。12 月 3 日《纽约时报》援引知情人称，NSA 前几周要求两家暂停密码学研究，后续工作交给一个与 NSA 配合的小团队。</p>\n<p>外界根据线索做了推断：</p>\n<p>《金融时报》援引知情人称，老牌算法 RSA-2048 没有被攻破。密码学工程师 Filippo Valsorda 对照 NSA 的排查清单，用排除法推断问题出在“256 位椭圆曲线”上。</p>\n<p>今天多数网站加密、聊天软件 Signal、程序员登录服务器的 SSH 靠它运行。比特币钱包签名用的算法属于它的近亲，这引发了前几天的币圈抛售。</p>\n<p>这是专家的个人推断，官方没有证实。</p>\n<p>【和前几天的“量子论文”无关】</p>\n<p>11 月 30 日，Anthropic 公开过四篇论文，提出一种攻击新一代“后量子标准”的量子算法。不少人以为 NSA 的警告冲着这篇论文来。</p>\n<p>联合声明做了澄清：两件事无关。</p>\n<p>外部密码学专家组、英国网安中心和美国 NIST 评估了那几篇公开论文，结论是算法跑不起来。运行它所需的量子算力是天文数字，现实中没有这种机器，新标准安全。</p>\n<p>眼下是两件独立的事：公开论文针对“新锁”，停留在纸面；保密发现针对今天主流的“老锁”，这是全行业着急换锁的原因。</p>\n<p>【全行业抢在 2027 年换锁】</p>\n<p>对比几份时间表：</p>\n<p>美国政府今年 6 月给联邦核心系统定的期限是 2030 到 2031 年底。12 月 3 日，Cloudflare 把整体迁移的期限从 2029 年提前到 2027 年。OpenAI 和 Anthropic 定在 2027 年上半年，比政府要求早三年多。</p>\n<p>棘手之处在于，“数字证书和签名”得跟着赶工。</p>\n<p>密码学在网上承担两项工作。第一项是“说暗语”防偷听。黑客今天解不开密文，可以把数据存下来，等几年后算力够了去破解。各大公司前几年启动了这部分的升级。</p>\n<p>第二项是“盖公章”防冒充，证明用户打开的是真银行网站，而不是钓鱼网站。过去业内认为换公章不用急，因为核验身份发生在当下，日后破解了旧公章，改不了过去的交易记录。</p>\n<p>AI 加快了密码破解的进度。如果短期内有人具备伪造公章的能力，互联网的身份信任体系会失效。全网更换证书需要好几年周期，留给行业的时间不多了。</p>\n<p>【图灵奖得主的看法】</p>\n<p>声明引用了图灵奖得主、MIT 密码学教授 Shafi Goldwasser 12 月 4 日在《财富》发表的文章。</p>\n<p>她认为现代密码学的数学根基稳固，AI 找出弱点是好事。发现隐患后做非公开通报、给防守方留出换锁时间，做法合理。</p>\n<p>但她反对把“谨慎披露”变成“放慢研究”。数学规律不分国界，停掉本国的正当研究，挡不住对手靠自己算出相同的结果。</p>\n<p>两家公司在声明里引用了这句话，补充说：“美国的实验室不是唯一的研究实验室。”他们表态，今后发布新模型前，会继续测试模型的密码学能力。</p>\n<p>【普通人和企业需要做什么】</p>\n<p>普通人不用恐慌，不用做特殊操作。保持手机系统、电脑和浏览器的自动更新，新版软件会换上后量子加密。科技公司在后台承担了升级工作。Cloudflare 公布的数据显示，经过它网络的真人连接中，73% 用上了后量子加密。</p>\n<p>企业和开发者需要行动起来。按照 NSA 的六步指引，盘点系统里使用 RSA 和椭圆曲线的位置：网站和接口升级到 TLS 1.3，开启新旧叠加的后量子密钥交换；进度慢的证书、代码签名和写死在硬件里的底层验证，需要列入排期。</p>\n<p>【补充说明】</p>\n<p>两家公司没有公开具体方法，外界无法核实弱点的严重程度。《纽约时报》和《金融时报》的消息源是匿名知情人，官方没有证实。Goldwasser 参与创办的公司销售同态加密产品，她在《财富》文章后半段介绍了这类技术，《财富》在文中做了说明。</p>\n<p>相关链接：\n• Anthropic 声明：https://t.co/4vpkNFrYzU\n• OpenAI 声明：https://t.co/ugi844WqzE\n• NSA 新闻稿：https://t.co/qh7sCN52Fm\n• NIST 声明：https://t.co/cLigK0WLL0\n• Goldwasser《财富》文章：https://t.co/AgAOqMzxWv\n• Cloudflare 新时间表：https://t.co/9PijjU7UX0</p>\n<p>原文链接：<a href=\"https://x.com/dotey/status/2129365734069329958\">https://x.com/dotey/status/2129365734069329958</a></p>\n<p>相关链接：<a href=\"https://www.anthropic.com/news/joint-statement-cryptography\">https://www.anthropic.com/news/joint-statement-cryptography</a></p>"}, "rewrite": {"title": "宝玉整理：Anthropic 和 OpenAI 联合认领加密弱点发现，自家后量子迁移提前到 2027 年上半年", "markdown": "美东时间 12 月 5 日，Anthropic 和 OpenAI 在各自官网发了同一份联合声明：两家在测试尚未发布的 AI 模型时，各自在保护日常互联网的部分加密算法里，找到了底层数学上的弱点。\n\n宝玉把声明和这几天的相关报道串了一遍，核心是三点：\n\n- 弱点在底层数学公式里，不是新造出来的漏洞。它不影响新一代后量子加密标准，声明称对公众没有现实威胁。\n- 哪种算法、什么方法、哪天发现，声明都没说。两家拒绝公布方法和发现时间，理由是防止被人拿去搞破坏。\n- 两家把自家系统换成后量子加密的期限，从“几年后”提前到 2027 年上半年，核心系统先完成。\n\n## 防量子的锁为什么也能防这次的问题\n\nAI 找到的是数学弱点，为什么解决办法是换“后量子加密”？\n\n宝玉的比方是：现行加密算法像一把用了几十年的老锁。AI 没有造出新病毒，它看穿的是锁芯图纸本身的设计缺陷。图纸有缺陷，所有用这种锁的地方都得换。\n\n美国 2024 年定下的后量子加密标准，本来是为防未来的量子计算机设计的。它的数学原理和老锁不同，能避开这次的缺陷，正好是现成的替代方案。\n\n## 一周里发生了什么\n\n- 12 月 2 日，NSA 发通知催各方换锁，说收到“前沿 AI 公司”的非公开通报，没有点名。\n- 12 月 3 日，市场担心底层密码被波及，比特币单日跌超 10%，跌到两年多来的低点。\n- 12 月 5 日，OpenAI 和 Anthropic 出面认领，说发现问题后向美国政府报告，并和官方商量了公开的范围和时机。几分钟后，白宫账号转发了国家情报总监 Jay Clayton 的表态，称双方做了“前所未有的协调”。\n\n## 到底是哪把锁\n\n声明把技术细节都隐去了：没说是哪种算法、哪个模型，没说人和 AI 各做了多少，也没说离实战攻击还差几步。\n\n两家表示，内部缩小了知情范围，升级了前沿模型的安保，并给商用和内部模型加了防护，阻止 AI 帮别人开发密码攻击。\n\n这和之前的媒体报道对得上。11 月 30 日 The Information 报道，OpenAI 首席研究官要求研究员停止用公司模型攻克密码学难题。12 月 3 日《纽约时报》援引知情人士说，NSA 几周前要求两家暂停密码学研究，后续工作交给一个与 NSA 配合的小团队。\n\n外界顺着线索做了推断。《金融时报》援引知情人士说，老牌算法 RSA-2048 没有被攻破。密码学工程师 Filippo Valsorda 对照 NSA 的排查清单，用排除法推断问题出在“256 位椭圆曲线”上。\n\n今天多数网站的加密、聊天软件 Signal、程序员登录服务器用的 SSH，都靠它运行。比特币钱包签名用的算法是它的近亲，这也是前几天币圈抛售的原因。\n\n**这只是专家的个人推断，官方没有证实。**\n\n## 和前几天的量子论文是两回事\n\n11 月 30 日，Anthropic 公开过四篇论文，提出一种攻击新一代后量子标准的量子算法。不少人以为 NSA 的警告是冲这几篇论文来的。\n\n联合声明澄清，两件事无关。外部密码学专家组、英国国家网络安全中心和美国 NIST 评估了那几篇论文，结论是算法跑不起来：它需要的量子算力是天文数字，现实里没有这种机器，新标准是安全的。\n\n所以眼下是两件独立的事：**公开论文针对的是“新锁”，停留在纸面；保密的发现针对今天主流的“老锁”，这才是全行业急着换锁的原因。**\n\n## 全行业抢在 2027 年换锁\n\n几份时间表放在一起看：\n\n- 美国政府今年 6 月给联邦核心系统定的期限是 2030 到 2031 年底。\n- 12 月 3 日，Cloudflare 把整体迁移期限从 2029 年提前到 2027 年。\n- OpenAI 和 Anthropic 定在 2027 年上半年，比政府要求早三年多。\n\n麻烦在于，数字证书和签名也得跟着赶工。\n\n密码学在网上干两件事。第一件是“说暗语”防偷听。黑客今天解不开的密文，可以先存下来，等几年后算力够了再破解。这部分升级，各大公司前几年就开始了。\n\n第二件是“盖公章”防冒充，证明你打开的是真银行网站，不是钓鱼网站。过去业内觉得换公章不着急，因为身份核验发生在当下，日后就算破解了旧公章，也改不了过去的交易记录。\n\nAI 加快了密码破解的进度。如果短期内有人能伪造公章，互联网的身份信任体系就会失效。全网换证书要好几年，留给行业的时间不多。\n\n## 图灵奖得主怎么看\n\n声明引用了图灵奖得主、MIT 密码学教授 Shafi Goldwasser 12 月 4 日在《财富》发表的文章。\n\n她认为现代密码学的数学根基是稳的，AI 找出弱点是好事。发现隐患后先做非公开通报，给防守方留出换锁时间，这种做法合理。\n\n但她反对把“谨慎披露”变成“放慢研究”。数学规律不分国界，停掉本国的正当研究，挡不住对手自己算出同样的结果。\n\n两家公司在声明里引用了这个观点，并补了一句：“美国的实验室不是唯一的研究实验室。”它们表示，今后发布新模型前，会继续测试模型的密码学能力。\n\n## 普通人和企业分别要做什么\n\n普通人不用恐慌，也不用做什么特别操作，保持手机系统、电脑和浏览器自动更新就行，新版软件会换上后量子加密，升级工作由科技公司在后台完成。Cloudflare 的数据显示，经过它网络的真人连接中，73% 已经用上后量子加密。\n\n企业和开发者要动起来。按 NSA 的六步指引，先盘点系统里哪些地方用了 RSA 和椭圆曲线：网站和接口升级到 TLS 1.3，打开新旧叠加的后量子密钥交换；进度慢的证书、代码签名，以及写死在硬件里的底层验证，要列进排期。\n\n## 几点保留\n\n两家没有公开具体方法，外界无法核实弱点有多严重。《纽约时报》和《金融时报》的消息来源是匿名知情人士，官方没有证实。Goldwasser 参与创办的公司销售同态加密产品，她在《财富》文章后半段介绍了这类技术，《财富》在文中做了说明。\n\n宝玉附的相关链接：\n\n- [Anthropic 声明](https://www.anthropic.com/news/joint-statement-cryptography)\n- [OpenAI 声明](https://openai.com/index/joint-statement-recent-advances-cryptography/)\n- [NSA 新闻稿](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)\n- [NIST 声明](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)\n- [Goldwasser《财富》文章](https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/)\n- [Cloudflare 新时间表](https://blog.cloudflare.com/project-quantum-leap/)", "html": "<p>美东时间 12 月 5 日，Anthropic 和 OpenAI 在各自官网发了同一份联合声明：两家在测试尚未发布的 AI 模型时，各自在保护日常互联网的部分加密算法里，找到了底层数学上的弱点。</p>\n<p>宝玉把声明和这几天的相关报道串了一遍，核心是三点：</p>\n<ul>\n<li>弱点在底层数学公式里，不是新造出来的漏洞。它不影响新一代后量子加密标准，声明称对公众没有现实威胁。</li>\n<li>哪种算法、什么方法、哪天发现，声明都没说。两家拒绝公布方法和发现时间，理由是防止被人拿去搞破坏。</li>\n<li>两家把自家系统换成后量子加密的期限，从“几年后”提前到 2027 年上半年，核心系统先完成。</li>\n</ul>\n<h2>防量子的锁为什么也能防这次的问题</h2>\n<p>AI 找到的是数学弱点，为什么解决办法是换“后量子加密”？</p>\n<p>宝玉的比方是：现行加密算法像一把用了几十年的老锁。AI 没有造出新病毒，它看穿的是锁芯图纸本身的设计缺陷。图纸有缺陷，所有用这种锁的地方都得换。</p>\n<p>美国 2024 年定下的后量子加密标准，本来是为防未来的量子计算机设计的。它的数学原理和老锁不同，能避开这次的缺陷，正好是现成的替代方案。</p>\n<h2>一周里发生了什么</h2>\n<ul>\n<li>12 月 2 日，NSA 发通知催各方换锁，说收到“前沿 AI 公司”的非公开通报，没有点名。</li>\n<li>12 月 3 日，市场担心底层密码被波及，比特币单日跌超 10%，跌到两年多来的低点。</li>\n<li>12 月 5 日，OpenAI 和 Anthropic 出面认领，说发现问题后向美国政府报告，并和官方商量了公开的范围和时机。几分钟后，白宫账号转发了国家情报总监 Jay Clayton 的表态，称双方做了“前所未有的协调”。</li>\n</ul>\n<h2>到底是哪把锁</h2>\n<p>声明把技术细节都隐去了：没说是哪种算法、哪个模型，没说人和 AI 各做了多少，也没说离实战攻击还差几步。</p>\n<p>两家表示，内部缩小了知情范围，升级了前沿模型的安保，并给商用和内部模型加了防护，阻止 AI 帮别人开发密码攻击。</p>\n<p>这和之前的媒体报道对得上。11 月 30 日 The Information 报道，OpenAI 首席研究官要求研究员停止用公司模型攻克密码学难题。12 月 3 日《纽约时报》援引知情人士说，NSA 几周前要求两家暂停密码学研究，后续工作交给一个与 NSA 配合的小团队。</p>\n<p>外界顺着线索做了推断。《金融时报》援引知情人士说，老牌算法 RSA-2048 没有被攻破。密码学工程师 Filippo Valsorda 对照 NSA 的排查清单，用排除法推断问题出在“256 位椭圆曲线”上。</p>\n<p>今天多数网站的加密、聊天软件 Signal、程序员登录服务器用的 SSH，都靠它运行。比特币钱包签名用的算法是它的近亲，这也是前几天币圈抛售的原因。</p>\n<p><strong>这只是专家的个人推断，官方没有证实。</strong></p>\n<h2>和前几天的量子论文是两回事</h2>\n<p>11 月 30 日，Anthropic 公开过四篇论文，提出一种攻击新一代后量子标准的量子算法。不少人以为 NSA 的警告是冲这几篇论文来的。</p>\n<p>联合声明澄清，两件事无关。外部密码学专家组、英国国家网络安全中心和美国 NIST 评估了那几篇论文，结论是算法跑不起来：它需要的量子算力是天文数字，现实里没有这种机器，新标准是安全的。</p>\n<p>所以眼下是两件独立的事：<strong>公开论文针对的是“新锁”，停留在纸面；保密的发现针对今天主流的“老锁”，这才是全行业急着换锁的原因。</strong></p>\n<h2>全行业抢在 2027 年换锁</h2>\n<p>几份时间表放在一起看：</p>\n<ul>\n<li>美国政府今年 6 月给联邦核心系统定的期限是 2030 到 2031 年底。</li>\n<li>12 月 3 日，Cloudflare 把整体迁移期限从 2029 年提前到 2027 年。</li>\n<li>OpenAI 和 Anthropic 定在 2027 年上半年，比政府要求早三年多。</li>\n</ul>\n<p>麻烦在于，数字证书和签名也得跟着赶工。</p>\n<p>密码学在网上干两件事。第一件是“说暗语”防偷听。黑客今天解不开的密文，可以先存下来，等几年后算力够了再破解。这部分升级，各大公司前几年就开始了。</p>\n<p>第二件是“盖公章”防冒充，证明你打开的是真银行网站，不是钓鱼网站。过去业内觉得换公章不着急，因为身份核验发生在当下，日后就算破解了旧公章，也改不了过去的交易记录。</p>\n<p>AI 加快了密码破解的进度。如果短期内有人能伪造公章，互联网的身份信任体系就会失效。全网换证书要好几年，留给行业的时间不多。</p>\n<h2>图灵奖得主怎么看</h2>\n<p>声明引用了图灵奖得主、MIT 密码学教授 Shafi Goldwasser 12 月 4 日在《财富》发表的文章。</p>\n<p>她认为现代密码学的数学根基是稳的，AI 找出弱点是好事。发现隐患后先做非公开通报，给防守方留出换锁时间，这种做法合理。</p>\n<p>但她反对把“谨慎披露”变成“放慢研究”。数学规律不分国界，停掉本国的正当研究，挡不住对手自己算出同样的结果。</p>\n<p>两家公司在声明里引用了这个观点，并补了一句：“美国的实验室不是唯一的研究实验室。”它们表示，今后发布新模型前，会继续测试模型的密码学能力。</p>\n<h2>普通人和企业分别要做什么</h2>\n<p>普通人不用恐慌，也不用做什么特别操作，保持手机系统、电脑和浏览器自动更新就行，新版软件会换上后量子加密，升级工作由科技公司在后台完成。Cloudflare 的数据显示，经过它网络的真人连接中，73% 已经用上后量子加密。</p>\n<p>企业和开发者要动起来。按 NSA 的六步指引，先盘点系统里哪些地方用了 RSA 和椭圆曲线：网站和接口升级到 TLS 1.3，打开新旧叠加的后量子密钥交换；进度慢的证书、代码签名，以及写死在硬件里的底层验证，要列进排期。</p>\n<h2>几点保留</h2>\n<p>两家没有公开具体方法，外界无法核实弱点有多严重。《纽约时报》和《金融时报》的消息来源是匿名知情人士，官方没有证实。Goldwasser 参与创办的公司销售同态加密产品，她在《财富》文章后半段介绍了这类技术，《财富》在文中做了说明。</p>\n<p>宝玉附的相关链接：</p>\n<ul>\n<li><a href=\"https://www.anthropic.com/news/joint-statement-cryptography\" rel=\"noopener noreferrer\">Anthropic 声明</a></li>\n<li><a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\" rel=\"noopener noreferrer\">OpenAI 声明</a></li>\n<li><a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\" rel=\"noopener noreferrer\">NSA 新闻稿</a></li>\n<li><a href=\"https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security\" rel=\"noopener noreferrer\">NIST 声明</a></li>\n<li><a href=\"https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/\" rel=\"noopener noreferrer\">Goldwasser《财富》文章</a></li>\n<li><a href=\"https://blog.cloudflare.com/project-quantum-leap/\" rel=\"noopener noreferrer\">Cloudflare 新时间表</a></li>\n</ul>\n"}}]]></qiaomu:versions>
+    </item>
+    <item>
+      <title>Jamin Ball：卖算力的公司做开放权重模型才算得过账，亚马逊 Ergo 可能让美国开放模型回到牌桌</title>
+      <link>https://karuio.github.io/a/jaminball-us-open-weights-arrived</link>
+      <guid isPermaLink="true">https://karuio.github.io/a/jaminball-us-open-weights-arrived</guid>
+      <pubDate>Fri, 04 Dec 2026 16:19:21 +0000</pubDate>
+      <author>Jamin Ball</author>
+      <description><![CDATA[<p><em>OpenRouter 上美国实验室的 token 份额从 1 月近三分之二跌到 11 月不到 20%。Ball 认为原因是卖 API 的实验室没有动力开源，而亚马逊、英伟达靠卖算力赚钱，模型只是互补品。</em></p>
+<h2>中文改写</h2>
+<p>Jamin Ball 翻了一下 OpenRouter 的数据：今年 1 月，平台上将近三分之二的 token 跑在美国实验室的模型上；到了 11 月，这个比例不到 20%，中国实验室的份额从 23% 涨到了 66%。</p>
+<p>开放权重这个市场，现在说得上话的基本都是中国公司：Moonshot、DeepSeek、Z.ai、MiniMax 等。</p>
+<h2>美国实验室为什么不做开放模型</h2>
+<p>有人会说，美国实验室是做不出开放模型。Ball 的看法是，<strong>它们缺的是理由，或者说开源之后很难赚到钱。</strong></p>
+<p>卖模型 API 的公司，权重几乎就是产品本身。把权重白送出去，等于把一大块收入也送了出去。结果美国的开放权重发布更像副业，比如 OpenAI 的 GPT OSS：发布时挺酷，有点获客的作用，但从来没有成为 OpenAI 的重点。</p>
+<h2>亚马逊和英伟达的账算得过来</h2>
+<p>这周情况有了变化。亚马逊在 AWS 年度大会 re:Invent 上发布了 Ergo，一个 1.1 万亿参数的开放权重模型。Ball 说他相信这是亚马逊第一个真正自研的模型，用的是“我相信”的口吻。英伟达也宣布了 Nemotron 4，明年推出。</p>
+<p>亚马逊和英伟达有个共同点：**它们卖算力。**这让它们有一条很实在、也更贴合主业的路，从开放权重模型上赚钱。</p>
+<p>对这两家公司来说，模型层是互补品。互补品的打法通常很朴素：让它尽量便宜，让使用量尽量涨，然后在核心业务上收钱，这里的核心业务就是算力。</p>
+<p>亚马逊本来就卖大量算力。按 Claude 的估算，亚马逊在售的计算实例类型超过 1200 种。在 Bedrock 上放一个开放权重模型，再对推理它所用的算力收费，就能多卖算力。或者别的客户从亚马逊买算力，自己部署这个开放模型给自己用。两种情况，亚马逊都赚。</p>
+<p>很长一段时间里，闭源实验室和新兴的 neolab 很难看出开源的动力在哪，商业模式不清楚。换成亚马逊这样的公司来做，这个问题就不存在了，开发模型的投入回报清楚得多。Ball 觉得这是好事：美国需要更多开放权重模型。</p>
+<h2>定价和卖点都在服务算力</h2>
+<p>Ergo 的定价和定位能看出亚马逊的打法。Bedrock 上的标价是每百万输入 token 1 美元、每百万输出 token 3 美元。宣传重点主要是速度：在 Trainium3 上每秒输出 400 多个 token，在更新的 Trainium 3SR 系统上能到 2200 个。</p>
+<p>亚马逊自己公布的数据说，Ergo 完成任务比 Kimi K3.1 快 50%、便宜 10%。Ball 提醒这是内部基准测试，要打个折看。</p>
+<p>Ergo 是和芯片一起设计的，这对亚马逊可能是另一个好处：想把 Ergo 跑得最高效，就用亚马逊的芯片。如果这些说法属实，它也可能拉动亚马逊芯片的需求。Ball 补充说，他相信 Trainium3 要到明年才会在亚马逊之外销售。</p>
+<h2>怎么看这件事</h2>
+<p>Ball 的判断是：**开放模型要有人长期投入，得先有一个靠它间接赚钱的商业模式。**卖算力的云厂商和芯片公司正好有。他很希望亚马逊的开放权重模型能做成。</p>
+<p>如果在跟踪开放模型的竞争格局，可以重点看两件事：OpenRouter 上美国模型的 token 份额会不会回升，以及 Ergo 在 Bedrock 和 Trainium 上的实际使用量。</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文附带媒体；未核验其与具体段落的对应关系。</p><figure data-media-id="img_jaminball_ow_cover"><img src="https://pbs.twimg.com/media/HYqATdJaMAAo9fz.jpg" alt="X Article 封面图"><figcaption><a href="https://pbs.twimg.com/media/HYqATdJaMAAo9fz.jpg">打开原始媒体 ↗</a></figcaption></figure></section>
+<h2>原文</h2>
+<p><em>Have US Open Weights Arrived?</em></p>
+<figure data-media-id="img_jaminball_ow_cover"><img src="https://pbs.twimg.com/media/HYqATdJaMAAo9fz.jpg" alt="X Article 封面图"><figcaption><a href="https://pbs.twimg.com/media/HYqATdJaMAAo9fz.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<p>From Clouded Judgement: Have US Open Weights Arrived?
+When it comes to open weight models, pretty much the only relevant companies are Chinese labs. Moonshot, Deepseek, Z.ai, MiniMax, etc all dominate the open weight model market. Looking at some OpenRouter data, nearly 2/3 of tokens ran through US Labs in January. Compare that to last month in November - it was under 20%, and Chinese labs had gone from 23% to 66%. One could argue that this happened because US labs couldn’t build open models, but I think the real reason is they had no reason to (or had a much harder path towards monetizing them). If you sell a model API, then the weights almost become the product. If you give those weights away, you also give away a good amount of revenue. What happened was UO open weight releases ended up being more of a side project (like the GPT OSS release). Was cool when it came out, felt like a little bit of lead gen, but never turned into a focus for OpenAI.
+This week - we got a new announcement! At AWS annual conference re:Invent, Amazon released Ergo - a 1.1 trillion parameter open weight model (and I believe the first real model it’s built in house?). Nvidia also announced Nemotron 4 (set to come out next year). When I look at Amazon and Nvidia they have something in common - they sell compute. And this is important because it gives them a very tangible way to make money from the open weight models in a way that’s more “natural” for their core business (compute). For both companies (and their respective business models) the model layer is more of a compliment. And the business model for a “compliment” product is usually pretty vanilla - make the compliment as cheap as possible, drive up usage as much as possible, and monetize on your core offering (compute). Amazon already sells tons of compute. By Claude’s estimation, they have &gt;1,200 different type of compute instances they sell. What better way to drive up more compute usage than to offer an open weight model on Bedrock, and then monetize the compute used to serve it. OR - you get other customers buying compute from you to serve the open weight model back to themselves. Either way, Amazon wins! For quite some time it was harder to see the “incentive” for the closed labs or new neolabs to offer open weight models. The business model was less clear. But this negative goes away when it’s someone like Amazon developing the open weight model. Now, the ROI on the cost to develop a model is much clearer. This is a good thing - we need more US open weight models!
+You can see the Amazon strategy play out in how they have priced and positioned Ergo. On Bedrock it’s listed at $1 / million input tokens, and $3 / million output tokens. And most of the pitch seems to be about the speed. On Tranium3 it puts out 400+ tokens per second, and on the newer Tranium 3SR system it jumps up to 2.200. Amazon own reported numbers say that it finishes tasks 50% faster and 10% cheaper than Kimi K3.1 (internal benchmarks so have to take with a grain of salt). The model was also designed alongside the chip, which could be another benefit for Amazon. “If you want the most efficient serving of Ergo, serve it on our chips!” If accurate, it could also drive up demand for their chips (I believe Tranium3 won’t be sold outside Amazon until next year).
+I really really hope Amazon will be successful with their open weight models. We need it!</p>
+<p><strong>原文链接：</strong><a href="https://x.com/jaminball/status/2128886886299271644">https://x.com/jaminball/status/2128886886299271644</a></p>]]></description>
+      <content:encoded><![CDATA[<p><em>OpenRouter 上美国实验室的 token 份额从 1 月近三分之二跌到 11 月不到 20%。Ball 认为原因是卖 API 的实验室没有动力开源，而亚马逊、英伟达靠卖算力赚钱，模型只是互补品。</em></p>
+<h2>中文改写</h2>
+<p>Jamin Ball 翻了一下 OpenRouter 的数据：今年 1 月，平台上将近三分之二的 token 跑在美国实验室的模型上；到了 11 月，这个比例不到 20%，中国实验室的份额从 23% 涨到了 66%。</p>
+<p>开放权重这个市场，现在说得上话的基本都是中国公司：Moonshot、DeepSeek、Z.ai、MiniMax 等。</p>
+<h2>美国实验室为什么不做开放模型</h2>
+<p>有人会说，美国实验室是做不出开放模型。Ball 的看法是，<strong>它们缺的是理由，或者说开源之后很难赚到钱。</strong></p>
+<p>卖模型 API 的公司，权重几乎就是产品本身。把权重白送出去，等于把一大块收入也送了出去。结果美国的开放权重发布更像副业，比如 OpenAI 的 GPT OSS：发布时挺酷，有点获客的作用，但从来没有成为 OpenAI 的重点。</p>
+<h2>亚马逊和英伟达的账算得过来</h2>
+<p>这周情况有了变化。亚马逊在 AWS 年度大会 re:Invent 上发布了 Ergo，一个 1.1 万亿参数的开放权重模型。Ball 说他相信这是亚马逊第一个真正自研的模型，用的是“我相信”的口吻。英伟达也宣布了 Nemotron 4，明年推出。</p>
+<p>亚马逊和英伟达有个共同点：**它们卖算力。**这让它们有一条很实在、也更贴合主业的路，从开放权重模型上赚钱。</p>
+<p>对这两家公司来说，模型层是互补品。互补品的打法通常很朴素：让它尽量便宜，让使用量尽量涨，然后在核心业务上收钱，这里的核心业务就是算力。</p>
+<p>亚马逊本来就卖大量算力。按 Claude 的估算，亚马逊在售的计算实例类型超过 1200 种。在 Bedrock 上放一个开放权重模型，再对推理它所用的算力收费，就能多卖算力。或者别的客户从亚马逊买算力，自己部署这个开放模型给自己用。两种情况，亚马逊都赚。</p>
+<p>很长一段时间里，闭源实验室和新兴的 neolab 很难看出开源的动力在哪，商业模式不清楚。换成亚马逊这样的公司来做，这个问题就不存在了，开发模型的投入回报清楚得多。Ball 觉得这是好事：美国需要更多开放权重模型。</p>
+<h2>定价和卖点都在服务算力</h2>
+<p>Ergo 的定价和定位能看出亚马逊的打法。Bedrock 上的标价是每百万输入 token 1 美元、每百万输出 token 3 美元。宣传重点主要是速度：在 Trainium3 上每秒输出 400 多个 token，在更新的 Trainium 3SR 系统上能到 2200 个。</p>
+<p>亚马逊自己公布的数据说，Ergo 完成任务比 Kimi K3.1 快 50%、便宜 10%。Ball 提醒这是内部基准测试，要打个折看。</p>
+<p>Ergo 是和芯片一起设计的，这对亚马逊可能是另一个好处：想把 Ergo 跑得最高效，就用亚马逊的芯片。如果这些说法属实，它也可能拉动亚马逊芯片的需求。Ball 补充说，他相信 Trainium3 要到明年才会在亚马逊之外销售。</p>
+<h2>怎么看这件事</h2>
+<p>Ball 的判断是：**开放模型要有人长期投入，得先有一个靠它间接赚钱的商业模式。**卖算力的云厂商和芯片公司正好有。他很希望亚马逊的开放权重模型能做成。</p>
+<p>如果在跟踪开放模型的竞争格局，可以重点看两件事：OpenRouter 上美国模型的 token 份额会不会回升，以及 Ergo 在 Bedrock 和 Trainium 上的实际使用量。</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文附带媒体；未核验其与具体段落的对应关系。</p><figure data-media-id="img_jaminball_ow_cover"><img src="https://pbs.twimg.com/media/HYqATdJaMAAo9fz.jpg" alt="X Article 封面图"><figcaption><a href="https://pbs.twimg.com/media/HYqATdJaMAAo9fz.jpg">打开原始媒体 ↗</a></figcaption></figure></section>
+<h2>原文</h2>
+<p><em>Have US Open Weights Arrived?</em></p>
+<figure data-media-id="img_jaminball_ow_cover"><img src="https://pbs.twimg.com/media/HYqATdJaMAAo9fz.jpg" alt="X Article 封面图"><figcaption><a href="https://pbs.twimg.com/media/HYqATdJaMAAo9fz.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<p>From Clouded Judgement: Have US Open Weights Arrived?
+When it comes to open weight models, pretty much the only relevant companies are Chinese labs. Moonshot, Deepseek, Z.ai, MiniMax, etc all dominate the open weight model market. Looking at some OpenRouter data, nearly 2/3 of tokens ran through US Labs in January. Compare that to last month in November - it was under 20%, and Chinese labs had gone from 23% to 66%. One could argue that this happened because US labs couldn’t build open models, but I think the real reason is they had no reason to (or had a much harder path towards monetizing them). If you sell a model API, then the weights almost become the product. If you give those weights away, you also give away a good amount of revenue. What happened was UO open weight releases ended up being more of a side project (like the GPT OSS release). Was cool when it came out, felt like a little bit of lead gen, but never turned into a focus for OpenAI.
+This week - we got a new announcement! At AWS annual conference re:Invent, Amazon released Ergo - a 1.1 trillion parameter open weight model (and I believe the first real model it’s built in house?). Nvidia also announced Nemotron 4 (set to come out next year). When I look at Amazon and Nvidia they have something in common - they sell compute. And this is important because it gives them a very tangible way to make money from the open weight models in a way that’s more “natural” for their core business (compute). For both companies (and their respective business models) the model layer is more of a compliment. And the business model for a “compliment” product is usually pretty vanilla - make the compliment as cheap as possible, drive up usage as much as possible, and monetize on your core offering (compute). Amazon already sells tons of compute. By Claude’s estimation, they have &gt;1,200 different type of compute instances they sell. What better way to drive up more compute usage than to offer an open weight model on Bedrock, and then monetize the compute used to serve it. OR - you get other customers buying compute from you to serve the open weight model back to themselves. Either way, Amazon wins! For quite some time it was harder to see the “incentive” for the closed labs or new neolabs to offer open weight models. The business model was less clear. But this negative goes away when it’s someone like Amazon developing the open weight model. Now, the ROI on the cost to develop a model is much clearer. This is a good thing - we need more US open weight models!
+You can see the Amazon strategy play out in how they have priced and positioned Ergo. On Bedrock it’s listed at $1 / million input tokens, and $3 / million output tokens. And most of the pitch seems to be about the speed. On Tranium3 it puts out 400+ tokens per second, and on the newer Tranium 3SR system it jumps up to 2.200. Amazon own reported numbers say that it finishes tasks 50% faster and 10% cheaper than Kimi K3.1 (internal benchmarks so have to take with a grain of salt). The model was also designed alongside the chip, which could be another benefit for Amazon. “If you want the most efficient serving of Ergo, serve it on our chips!” If accurate, it could also drive up demand for their chips (I believe Tranium3 won’t be sold outside Amazon until next year).
+I really really hope Amazon will be successful with their open weight models. We need it!</p>
+<p><strong>原文链接：</strong><a href="https://x.com/jaminball/status/2128886886299271644">https://x.com/jaminball/status/2128886886299271644</a></p>]]></content:encoded>
+      <qiaomu:versions><![CDATA[{"version": 1, "original": {"title": "Have US Open Weights Arrived?", "url": "https://x.com/jaminball/status/2128886886299271644", "lang": "en", "html": "<h2>Have US Open Weights Arrived?</h2>\n<figure data-media-id=\"img_jaminball_ow_cover\"><img src=\"https://pbs.twimg.com/media/HYqATdJaMAAo9fz.jpg\" alt=\"X Article 封面图\"><figcaption><a href=\"https://pbs.twimg.com/media/HYqATdJaMAAo9fz.jpg\">打开原始媒体 ↗</a></figcaption></figure>\n<p>From Clouded Judgement: Have US Open Weights Arrived?\nWhen it comes to open weight models, pretty much the only relevant companies are Chinese labs. Moonshot, Deepseek, Z.ai, MiniMax, etc all dominate the open weight model market. Looking at some OpenRouter data, nearly 2/3 of tokens ran through US Labs in January. Compare that to last month in November - it was under 20%, and Chinese labs had gone from 23% to 66%. One could argue that this happened because US labs couldn’t build open models, but I think the real reason is they had no reason to (or had a much harder path towards monetizing them). If you sell a model API, then the weights almost become the product. If you give those weights away, you also give away a good amount of revenue. What happened was UO open weight releases ended up being more of a side project (like the GPT OSS release). Was cool when it came out, felt like a little bit of lead gen, but never turned into a focus for OpenAI.\nThis week - we got a new announcement! At AWS annual conference re:Invent, Amazon released Ergo - a 1.1 trillion parameter open weight model (and I believe the first real model it’s built in house?). Nvidia also announced Nemotron 4 (set to come out next year). When I look at Amazon and Nvidia they have something in common - they sell compute. And this is important because it gives them a very tangible way to make money from the open weight models in a way that’s more “natural” for their core business (compute). For both companies (and their respective business models) the model layer is more of a compliment. And the business model for a “compliment” product is usually pretty vanilla - make the compliment as cheap as possible, drive up usage as much as possible, and monetize on your core offering (compute). Amazon already sells tons of compute. By Claude’s estimation, they have &gt;1,200 different type of compute instances they sell. What better way to drive up more compute usage than to offer an open weight model on Bedrock, and then monetize the compute used to serve it. OR - you get other customers buying compute from you to serve the open weight model back to themselves. Either way, Amazon wins! For quite some time it was harder to see the “incentive” for the closed labs or new neolabs to offer open weight models. The business model was less clear. But this negative goes away when it’s someone like Amazon developing the open weight model. Now, the ROI on the cost to develop a model is much clearer. This is a good thing - we need more US open weight models!\nYou can see the Amazon strategy play out in how they have priced and positioned Ergo. On Bedrock it’s listed at $1 / million input tokens, and $3 / million output tokens. And most of the pitch seems to be about the speed. On Tranium3 it puts out 400+ tokens per second, and on the newer Tranium 3SR system it jumps up to 2.200. Amazon own reported numbers say that it finishes tasks 50% faster and 10% cheaper than Kimi K3.1 (internal benchmarks so have to take with a grain of salt). The model was also designed alongside the chip, which could be another benefit for Amazon. “If you want the most efficient serving of Ergo, serve it on our chips!” If accurate, it could also drive up demand for their chips (I believe Tranium3 won’t be sold outside Amazon until next year).\nI really really hope Amazon will be successful with their open weight models. We need it!</p>\n<p>原文链接：<a href=\"https://x.com/jaminball/status/2128886886299271644\">https://x.com/jaminball/status/2128886886299271644</a></p>"}, "rewrite": {"title": "Jamin Ball：卖算力的公司做开放权重模型才算得过账，亚马逊 Ergo 可能让美国开放模型回到牌桌", "markdown": "Jamin Ball 翻了一下 OpenRouter 的数据：今年 1 月，平台上将近三分之二的 token 跑在美国实验室的模型上；到了 11 月，这个比例不到 20%，中国实验室的份额从 23% 涨到了 66%。\n\n开放权重这个市场，现在说得上话的基本都是中国公司：Moonshot、DeepSeek、Z.ai、MiniMax 等。\n\n## 美国实验室为什么不做开放模型\n\n有人会说，美国实验室是做不出开放模型。Ball 的看法是，**它们缺的是理由，或者说开源之后很难赚到钱。**\n\n卖模型 API 的公司，权重几乎就是产品本身。把权重白送出去，等于把一大块收入也送了出去。结果美国的开放权重发布更像副业，比如 OpenAI 的 GPT OSS：发布时挺酷，有点获客的作用，但从来没有成为 OpenAI 的重点。\n\n## 亚马逊和英伟达的账算得过来\n\n这周情况有了变化。亚马逊在 AWS 年度大会 re:Invent 上发布了 Ergo，一个 1.1 万亿参数的开放权重模型。Ball 说他相信这是亚马逊第一个真正自研的模型，用的是“我相信”的口吻。英伟达也宣布了 Nemotron 4，明年推出。\n\n亚马逊和英伟达有个共同点：**它们卖算力。**这让它们有一条很实在、也更贴合主业的路，从开放权重模型上赚钱。\n\n对这两家公司来说，模型层是互补品。互补品的打法通常很朴素：让它尽量便宜，让使用量尽量涨，然后在核心业务上收钱，这里的核心业务就是算力。\n\n亚马逊本来就卖大量算力。按 Claude 的估算，亚马逊在售的计算实例类型超过 1200 种。在 Bedrock 上放一个开放权重模型，再对推理它所用的算力收费，就能多卖算力。或者别的客户从亚马逊买算力，自己部署这个开放模型给自己用。两种情况，亚马逊都赚。\n\n很长一段时间里，闭源实验室和新兴的 neolab 很难看出开源的动力在哪，商业模式不清楚。换成亚马逊这样的公司来做，这个问题就不存在了，开发模型的投入回报清楚得多。Ball 觉得这是好事：美国需要更多开放权重模型。\n\n## 定价和卖点都在服务算力\n\nErgo 的定价和定位能看出亚马逊的打法。Bedrock 上的标价是每百万输入 token 1 美元、每百万输出 token 3 美元。宣传重点主要是速度：在 Trainium3 上每秒输出 400 多个 token，在更新的 Trainium 3SR 系统上能到 2200 个。\n\n亚马逊自己公布的数据说，Ergo 完成任务比 Kimi K3.1 快 50%、便宜 10%。Ball 提醒这是内部基准测试，要打个折看。\n\nErgo 是和芯片一起设计的，这对亚马逊可能是另一个好处：想把 Ergo 跑得最高效，就用亚马逊的芯片。如果这些说法属实，它也可能拉动亚马逊芯片的需求。Ball 补充说，他相信 Trainium3 要到明年才会在亚马逊之外销售。\n\n## 怎么看这件事\n\nBall 的判断是：**开放模型要有人长期投入，得先有一个靠它间接赚钱的商业模式。**卖算力的云厂商和芯片公司正好有。他很希望亚马逊的开放权重模型能做成。\n\n如果在跟踪开放模型的竞争格局，可以重点看两件事：OpenRouter 上美国模型的 token 份额会不会回升，以及 Ergo 在 Bedrock 和 Trainium 上的实际使用量。\n\n### 原文附带媒体\n\n原文附带媒体；未核验其与具体段落的对应关系。\n\n![X Article 封面图](<https://pbs.twimg.com/media/HYqATdJaMAAo9fz.jpg>)", "html": "<p>Jamin Ball 翻了一下 OpenRouter 的数据：今年 1 月，平台上将近三分之二的 token 跑在美国实验室的模型上；到了 11 月，这个比例不到 20%，中国实验室的份额从 23% 涨到了 66%。</p>\n<p>开放权重这个市场，现在说得上话的基本都是中国公司：Moonshot、DeepSeek、Z.ai、MiniMax 等。</p>\n<h2>美国实验室为什么不做开放模型</h2>\n<p>有人会说，美国实验室是做不出开放模型。Ball 的看法是，<strong>它们缺的是理由，或者说开源之后很难赚到钱。</strong></p>\n<p>卖模型 API 的公司，权重几乎就是产品本身。把权重白送出去，等于把一大块收入也送了出去。结果美国的开放权重发布更像副业，比如 OpenAI 的 GPT OSS：发布时挺酷，有点获客的作用，但从来没有成为 OpenAI 的重点。</p>\n<h2>亚马逊和英伟达的账算得过来</h2>\n<p>这周情况有了变化。亚马逊在 AWS 年度大会 re:Invent 上发布了 Ergo，一个 1.1 万亿参数的开放权重模型。Ball 说他相信这是亚马逊第一个真正自研的模型，用的是“我相信”的口吻。英伟达也宣布了 Nemotron 4，明年推出。</p>\n<p>亚马逊和英伟达有个共同点：**它们卖算力。**这让它们有一条很实在、也更贴合主业的路，从开放权重模型上赚钱。</p>\n<p>对这两家公司来说，模型层是互补品。互补品的打法通常很朴素：让它尽量便宜，让使用量尽量涨，然后在核心业务上收钱，这里的核心业务就是算力。</p>\n<p>亚马逊本来就卖大量算力。按 Claude 的估算，亚马逊在售的计算实例类型超过 1200 种。在 Bedrock 上放一个开放权重模型，再对推理它所用的算力收费，就能多卖算力。或者别的客户从亚马逊买算力，自己部署这个开放模型给自己用。两种情况，亚马逊都赚。</p>\n<p>很长一段时间里，闭源实验室和新兴的 neolab 很难看出开源的动力在哪，商业模式不清楚。换成亚马逊这样的公司来做，这个问题就不存在了，开发模型的投入回报清楚得多。Ball 觉得这是好事：美国需要更多开放权重模型。</p>\n<h2>定价和卖点都在服务算力</h2>\n<p>Ergo 的定价和定位能看出亚马逊的打法。Bedrock 上的标价是每百万输入 token 1 美元、每百万输出 token 3 美元。宣传重点主要是速度：在 Trainium3 上每秒输出 400 多个 token，在更新的 Trainium 3SR 系统上能到 2200 个。</p>\n<p>亚马逊自己公布的数据说，Ergo 完成任务比 Kimi K3.1 快 50%、便宜 10%。Ball 提醒这是内部基准测试，要打个折看。</p>\n<p>Ergo 是和芯片一起设计的，这对亚马逊可能是另一个好处：想把 Ergo 跑得最高效，就用亚马逊的芯片。如果这些说法属实，它也可能拉动亚马逊芯片的需求。Ball 补充说，他相信 Trainium3 要到明年才会在亚马逊之外销售。</p>\n<h2>怎么看这件事</h2>\n<p>Ball 的判断是：**开放模型要有人长期投入，得先有一个靠它间接赚钱的商业模式。**卖算力的云厂商和芯片公司正好有。他很希望亚马逊的开放权重模型能做成。</p>\n<p>如果在跟踪开放模型的竞争格局，可以重点看两件事：OpenRouter 上美国模型的 token 份额会不会回升，以及 Ergo 在 Bedrock 和 Trainium 上的实际使用量。</p>\n<section class=\"rewrite-source-media\" aria-label=\"原文附带媒体\"><h3 class=\"source-media-heading\">原文附带媒体</h3><p class=\"completeness-note\">原文附带媒体；未核验其与具体段落的对应关系。</p><figure data-media-id=\"img_jaminball_ow_cover\"><img src=\"https://pbs.twimg.com/media/HYqATdJaMAAo9fz.jpg\" alt=\"X Article 封面图\"><figcaption><a href=\"https://pbs.twimg.com/media/HYqATdJaMAAo9fz.jpg\">打开原始媒体 ↗</a></figcaption></figure></section>"}}]]></qiaomu:versions>
+    </item>
+    <item>
+      <title>Seufert 读 OpenAI 广告年化 30 亿美元：放弃抽佣式结账，发现环节靠广告变现</title>
+      <link>https://karuio.github.io/a/seufert-openai-ads-3bn-run-rate</link>
+      <guid isPermaLink="true">https://karuio.github.io/a/seufert-openai-ads-3bn-run-rate</guid>
+      <pubDate>Fri, 04 Dec 2026 16:15:41 +0000</pubDate>
+      <author>Eric Seufert</author>
+      <description><![CDATA[<p><em>据《华尔街日报》，OpenAI 广告业务年化收入已到 30 亿美元。Seufert 估算 2026 年全年广告收入 10 到 15 亿美元，低于投资者材料里的 25 亿；他借此反驳“智能体电商还早”和“广告会毁掉用户信任”两种说法。</em></p>
+<h2>中文改写</h2>
+<p>《华尔街日报》报道，OpenAI 的广告业务年化收入已经到了 30 亿美元。</p>
+<p>Eric Seufert 据此估算，OpenAI 2026 年全年的广告收入大概在 10 到 15 亿美元，低于公司在一份投资者材料里给出的 25 亿美元。</p>
+<p>就算按低端算，这个数字也比 eMarketer 当年对 Instagram 2015 年的预测高出约 70%，那是 Instagram 在全球开放自助投放的第一年；也接近 TikTok 2019 年估计总收入的三倍，那一年 TikTok 开始测试广告。</p>
+<p>Seufert 认为这轮增长有两点值得细看。</p>
+<h2>第一点：抽佣式结账试过了，没走通</h2>
+<p>OpenAI 曾经想在 ChatGPT 里通过 Instant Checkout 收类似联盟营销的交易佣金。这个项目 2025 年 9 月上线，2026 年 3 月关掉，前后大约六个月，关停时离广告上线刚过一个月。</p>
+<p>Instant Checkout 是第三方结账的一次早期尝试。沃尔玛说，通过 Instant Checkout 卖出的商品，转化率只有把用户导回沃尔玛网站的商品的大约三分之一，客单价也更小。沃尔玛最后退出了这个项目。</p>
+<p>Seufert 说，那些说“智能体电商还早”的人，往往忽略了这个案例。</p>
+<p>在他看来，**第三方智能体电商和零售商之间有根本的激励错位，还有结构性的摩擦，技术再进步也很难跨过去。**大型零售商本来就负责履约和退货，还能用购买记录做个性化推荐，而外部智能体想拿到这些记录，一般得靠零售商配合。</p>
+<p>沃尔玛的 Agent Gateway 就是例子：获批的第三方智能体只能和沃尔玛自己的智能体 Sparky 打交道，Sparky 不透露客户历史，支付、退货和客户数据的控制权都留在沃尔玛手里。</p>
+<h2>黑五数据和 1998 年的对照</h2>
+<p>黑五当天，通过 Stripe 的 Link 产生的智能体消费（包含旅行）比前一个周五增长了 95%。Seufert 用 Adobe 的数据算了一下，同一时间段美国电商消费增长了 245%。</p>
+<p>而且这还是在 Meta 给 Muse 首单满 100 美元返 25 美元的情况下。</p>
+<p>他的问题是：如果“还早”，而这已经是早期用户在假日季的增长，那还要什么变化，才能让零售商的账算得过来、让这批人之外的消费者也养成习惯？如果“还早”，就意味着增速会随时间被稀释。那正确的时间表是多久？有哪种消费行为起步这么慢，后来却成了主流？</p>
+<p>他认为不能拿电商来类比。1998 年 12 月 31 日，《华盛顿邮报》发过一篇《网店有理由庆祝》，里面写道：</p>
+<blockquote>
+<p>零售商清点假日季成绩时，有一点很清楚：最亮眼的是网上购物，经过大量预热，它今年才算真正登场。</p>
+<p>不过这周陆续出炉的网上零售评价褒贬不一。销售增长惊人，对一些零售商来说却多到吃不消……</p>
+<p>网上销售收入的估计高于预期，尽管网上零售仍不到全部零售额的 1%。不少业内人士预测，本季网购收入会比去年翻一倍，达到 23 亿美元，但波士顿咨询公司和网上零售组织 shop.org 对 17 家大型网络零售商的调查显示，假日季销售额暴涨了 230%。</p>
+</blockquote>
+<h2>第二点：广告没有吓跑用户</h2>
+<p>“广告会让用户不信任聊天机器人”这个说法，在这样的规模下站不住。</p>
+<p>ChatGPT 周活跃用户到了 12 亿，用户群里最大的一块产生了 30 亿美元的年化广告收入，而智能体领域的竞争还变得更激烈了。ChatGPT 4 个月前，也就是 8 月，才宣布广告年化收入达到 10 亿美元。Seufert 反问：如果广告真的严重伤害消费者信任，收入能涨这么快吗？</p>
+<h2>讨论的定义已经变了</h2>
+<p>Seufert 在他的 Mirage 系列里一直认为，第三方智能体电商（也就是结账）会遇到零售平台的阻力，靠交易佣金很难做大，甚至做不大。</p>
+<p>现在讨论的口径变了，智能体电商被重新定义为“智能体发现环节对网上购物的总体影响”。他同意这个定义更合理，<strong>而发现环节最适合用广告来变现。</strong></p>
+<p>对关注 AI 商业化的人来说，他的结论可以直接拿来用：看 AI 助手的电商价值，别只盯结账和佣金，广告收入才是更可靠的指标。</p>
+<p>相关文章：《黑五与智能体电商的归因难题》（mdm.co）。</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文附带媒体；未核验其与具体段落的对应关系。</p><figure data-media-id="img_seufert_oaiads_1"><img src="https://pbs.twimg.com/media/HYtDCGSb0AA8SCk.png" alt="原帖配图"><figcaption><a href="https://pbs.twimg.com/media/HYtDCGSb0AA8SCk.png">打开原始媒体 ↗</a></figcaption></figure></section>
+<h2>原文</h2>
+<p><em>The WSJ reports that OpenAI&#x27;s advertising business has now reached $3BN in annualized revenue.</em></p>
+<figure data-media-id="img_seufert_oaiads_1"><img src="https://pbs.twimg.com/media/HYtDCGSb0AA8SCk.png" alt="原帖配图"><figcaption><a href="https://pbs.twimg.com/media/HYtDCGSb0AA8SCk.png">打开原始媒体 ↗</a></figcaption></figure>
+<p>The WSJ reports that OpenAI's advertising business has now reached $3BN in annualized revenue. That likely puts advertising revenue at $1-1.5BN for 2026, below the $2.5BN that the company asserted in an investor presentation. But even at the low end, it is still roughly 70% more than eMarketer projected for Instagram in 2015, its first year offering self-serve globally, and nearly three times TikTok's estimated total revenue in 2019, when it began testing ads.</p>
+<p>There are two important aspects of this growth to consider:</p>
+<ol>
+<li>Note that OpenAI attempted to monetize transactions through affiliate-like fees in ChatGPT with Instant Checkout; it launched that program in September 2025 and shut it down in March 2026, roughly six months later and one month after it launched advertising.</li>
+</ol>
+<p>Instant Checkout was an early test of third-party checkout; Walmart said the products it sold through Instant Checkout converted at roughly a third of the rate of products that sent shoppers to its site, with smaller basket sizes. Walmart ultimately exited the program. When people claim that "agentic commerce is early," they tend to ignore this case.</p>
+<p>Third-party agentic commerce introduces fundamental incentive alignment issues with retailers and structural frictions that I view as insurmountable, even as the technology improves. Large retailers already provide fulfillment and returns, and they can personalize shopping using purchase histories that outside agents generally need retailer cooperation to access. Walmart’s Agent Gateway illustrates this: approved third-party agents interact with Sparky, Walmart's own agent, which doesn't disclose customer histories and allows Walmart to retain control of payments, returns, and customer data.</p>
+<p>On Black Friday, agentic spending through Stripe’s Link, which includes travel, rose 95% from the previous Friday. US eCommerce spending rose 245% over the same window, by my calculation using Adobe data.</p>
+<p>And this growth happened while Meta was offering $25 back on a first qualifying $100+ Muse purchase. If "we're early," and this is the holiday lift among early adopters, what changes the economics enough for retailers to embrace it and for shoppers beyond this cohort to make it a habit? Because if “we’re early,” that means <em>growth rates vitiate over time.</em></p>
+<p>Put another way, if "we’re early," what’s the right timeline? What consumer behavior started this slowly and went on to become mainstream?</p>
+<p>Because I don't think one can credibly claim that it's eCommerce. This is an excerpt from a Washington Post article published on December 31, 1998 titled "CYBER-STORES HAVE REASON TO CELEBRATE":</p>
+<p>"As retailers tally the results of the holiday season, one thing is clear: The star of the show was cyber-shopping, which had its real debut this year after much advance billing.</p>
+<p>Yet the Internet retail reviews, which have been flowing in this week, are decidedly mixed. While sales growth was astounding, for some retailers, it was too much of a good thing ...</p>
+<p>Estimates of revenue from online sales were higher than anticipated -- though Internet retailing is still less than 1 percent of all retail sales. Many industry observers predicted that revenue from online shopping would double from last year to $2.3 billion this shopping season, but the Boston Consulting Group and https://t.co/ht3x39VOaX, an online retailing organization, said its survey of 17 major Web retailers showed holiday sales soaring 230 percent."</p>
+<ol start="2">
+<li>The notion that advertising sows distrust in chatbots among its users is undermined at this scale. ChatGPT has reached 1.2BN WAU while generating $3BN in annualized advertising revenue from the largest portion of its user base -- all while competition in the agent space has <em>intensified</em>. ChatGPT announced 4 months ago, in August, that it had reached $1BN in annualized advertising revenue. Could revenue grow so quickly if advertising acutely poisoned consumer trust?</li>
+</ol>
+<p>I've argued consistently in my Mirage series that third-party agentic commerce (checkout) presents obstacles to adoption by retail platforms and will be difficult if not impossible to scale meaningfully with transaction fees. The discourse has now shifted to define agentic commerce as the aggregate influence of agentic discovery on online commerce. I agree that's a better definition -- and discovery is best monetized with ads.</p>
+<p>Related: Black Friday and the agentic commerce attribution problem https://t.co/8RzlWwxT7n</p>
+<p><strong>原文链接：</strong><a href="https://x.com/eric_seufert/status/2128885965649568204">https://x.com/eric_seufert/status/2128885965649568204</a></p>
+<p><strong>相关链接：</strong><a href="https://mdm.co/black-friday-and-the-agentic-commerce-attribution-problem/">https://mdm.co/black-friday-and-the-agentic-commerce-attribution-problem/</a></p>]]></description>
+      <content:encoded><![CDATA[<p><em>据《华尔街日报》，OpenAI 广告业务年化收入已到 30 亿美元。Seufert 估算 2026 年全年广告收入 10 到 15 亿美元，低于投资者材料里的 25 亿；他借此反驳“智能体电商还早”和“广告会毁掉用户信任”两种说法。</em></p>
+<h2>中文改写</h2>
+<p>《华尔街日报》报道，OpenAI 的广告业务年化收入已经到了 30 亿美元。</p>
+<p>Eric Seufert 据此估算，OpenAI 2026 年全年的广告收入大概在 10 到 15 亿美元，低于公司在一份投资者材料里给出的 25 亿美元。</p>
+<p>就算按低端算，这个数字也比 eMarketer 当年对 Instagram 2015 年的预测高出约 70%，那是 Instagram 在全球开放自助投放的第一年；也接近 TikTok 2019 年估计总收入的三倍，那一年 TikTok 开始测试广告。</p>
+<p>Seufert 认为这轮增长有两点值得细看。</p>
+<h2>第一点：抽佣式结账试过了，没走通</h2>
+<p>OpenAI 曾经想在 ChatGPT 里通过 Instant Checkout 收类似联盟营销的交易佣金。这个项目 2025 年 9 月上线，2026 年 3 月关掉，前后大约六个月，关停时离广告上线刚过一个月。</p>
+<p>Instant Checkout 是第三方结账的一次早期尝试。沃尔玛说，通过 Instant Checkout 卖出的商品，转化率只有把用户导回沃尔玛网站的商品的大约三分之一，客单价也更小。沃尔玛最后退出了这个项目。</p>
+<p>Seufert 说，那些说“智能体电商还早”的人，往往忽略了这个案例。</p>
+<p>在他看来，**第三方智能体电商和零售商之间有根本的激励错位，还有结构性的摩擦，技术再进步也很难跨过去。**大型零售商本来就负责履约和退货，还能用购买记录做个性化推荐，而外部智能体想拿到这些记录，一般得靠零售商配合。</p>
+<p>沃尔玛的 Agent Gateway 就是例子：获批的第三方智能体只能和沃尔玛自己的智能体 Sparky 打交道，Sparky 不透露客户历史，支付、退货和客户数据的控制权都留在沃尔玛手里。</p>
+<h2>黑五数据和 1998 年的对照</h2>
+<p>黑五当天，通过 Stripe 的 Link 产生的智能体消费（包含旅行）比前一个周五增长了 95%。Seufert 用 Adobe 的数据算了一下，同一时间段美国电商消费增长了 245%。</p>
+<p>而且这还是在 Meta 给 Muse 首单满 100 美元返 25 美元的情况下。</p>
+<p>他的问题是：如果“还早”，而这已经是早期用户在假日季的增长，那还要什么变化，才能让零售商的账算得过来、让这批人之外的消费者也养成习惯？如果“还早”，就意味着增速会随时间被稀释。那正确的时间表是多久？有哪种消费行为起步这么慢，后来却成了主流？</p>
+<p>他认为不能拿电商来类比。1998 年 12 月 31 日，《华盛顿邮报》发过一篇《网店有理由庆祝》，里面写道：</p>
+<blockquote>
+<p>零售商清点假日季成绩时，有一点很清楚：最亮眼的是网上购物，经过大量预热，它今年才算真正登场。</p>
+<p>不过这周陆续出炉的网上零售评价褒贬不一。销售增长惊人，对一些零售商来说却多到吃不消……</p>
+<p>网上销售收入的估计高于预期，尽管网上零售仍不到全部零售额的 1%。不少业内人士预测，本季网购收入会比去年翻一倍，达到 23 亿美元，但波士顿咨询公司和网上零售组织 shop.org 对 17 家大型网络零售商的调查显示，假日季销售额暴涨了 230%。</p>
+</blockquote>
+<h2>第二点：广告没有吓跑用户</h2>
+<p>“广告会让用户不信任聊天机器人”这个说法，在这样的规模下站不住。</p>
+<p>ChatGPT 周活跃用户到了 12 亿，用户群里最大的一块产生了 30 亿美元的年化广告收入，而智能体领域的竞争还变得更激烈了。ChatGPT 4 个月前，也就是 8 月，才宣布广告年化收入达到 10 亿美元。Seufert 反问：如果广告真的严重伤害消费者信任，收入能涨这么快吗？</p>
+<h2>讨论的定义已经变了</h2>
+<p>Seufert 在他的 Mirage 系列里一直认为，第三方智能体电商（也就是结账）会遇到零售平台的阻力，靠交易佣金很难做大，甚至做不大。</p>
+<p>现在讨论的口径变了，智能体电商被重新定义为“智能体发现环节对网上购物的总体影响”。他同意这个定义更合理，<strong>而发现环节最适合用广告来变现。</strong></p>
+<p>对关注 AI 商业化的人来说，他的结论可以直接拿来用：看 AI 助手的电商价值，别只盯结账和佣金，广告收入才是更可靠的指标。</p>
+<p>相关文章：《黑五与智能体电商的归因难题》（mdm.co）。</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文附带媒体；未核验其与具体段落的对应关系。</p><figure data-media-id="img_seufert_oaiads_1"><img src="https://pbs.twimg.com/media/HYtDCGSb0AA8SCk.png" alt="原帖配图"><figcaption><a href="https://pbs.twimg.com/media/HYtDCGSb0AA8SCk.png">打开原始媒体 ↗</a></figcaption></figure></section>
+<h2>原文</h2>
+<p><em>The WSJ reports that OpenAI&#x27;s advertising business has now reached $3BN in annualized revenue.</em></p>
+<figure data-media-id="img_seufert_oaiads_1"><img src="https://pbs.twimg.com/media/HYtDCGSb0AA8SCk.png" alt="原帖配图"><figcaption><a href="https://pbs.twimg.com/media/HYtDCGSb0AA8SCk.png">打开原始媒体 ↗</a></figcaption></figure>
+<p>The WSJ reports that OpenAI's advertising business has now reached $3BN in annualized revenue. That likely puts advertising revenue at $1-1.5BN for 2026, below the $2.5BN that the company asserted in an investor presentation. But even at the low end, it is still roughly 70% more than eMarketer projected for Instagram in 2015, its first year offering self-serve globally, and nearly three times TikTok's estimated total revenue in 2019, when it began testing ads.</p>
+<p>There are two important aspects of this growth to consider:</p>
+<ol>
+<li>Note that OpenAI attempted to monetize transactions through affiliate-like fees in ChatGPT with Instant Checkout; it launched that program in September 2025 and shut it down in March 2026, roughly six months later and one month after it launched advertising.</li>
+</ol>
+<p>Instant Checkout was an early test of third-party checkout; Walmart said the products it sold through Instant Checkout converted at roughly a third of the rate of products that sent shoppers to its site, with smaller basket sizes. Walmart ultimately exited the program. When people claim that "agentic commerce is early," they tend to ignore this case.</p>
+<p>Third-party agentic commerce introduces fundamental incentive alignment issues with retailers and structural frictions that I view as insurmountable, even as the technology improves. Large retailers already provide fulfillment and returns, and they can personalize shopping using purchase histories that outside agents generally need retailer cooperation to access. Walmart’s Agent Gateway illustrates this: approved third-party agents interact with Sparky, Walmart's own agent, which doesn't disclose customer histories and allows Walmart to retain control of payments, returns, and customer data.</p>
+<p>On Black Friday, agentic spending through Stripe’s Link, which includes travel, rose 95% from the previous Friday. US eCommerce spending rose 245% over the same window, by my calculation using Adobe data.</p>
+<p>And this growth happened while Meta was offering $25 back on a first qualifying $100+ Muse purchase. If "we're early," and this is the holiday lift among early adopters, what changes the economics enough for retailers to embrace it and for shoppers beyond this cohort to make it a habit? Because if “we’re early,” that means <em>growth rates vitiate over time.</em></p>
+<p>Put another way, if "we’re early," what’s the right timeline? What consumer behavior started this slowly and went on to become mainstream?</p>
+<p>Because I don't think one can credibly claim that it's eCommerce. This is an excerpt from a Washington Post article published on December 31, 1998 titled "CYBER-STORES HAVE REASON TO CELEBRATE":</p>
+<p>"As retailers tally the results of the holiday season, one thing is clear: The star of the show was cyber-shopping, which had its real debut this year after much advance billing.</p>
+<p>Yet the Internet retail reviews, which have been flowing in this week, are decidedly mixed. While sales growth was astounding, for some retailers, it was too much of a good thing ...</p>
+<p>Estimates of revenue from online sales were higher than anticipated -- though Internet retailing is still less than 1 percent of all retail sales. Many industry observers predicted that revenue from online shopping would double from last year to $2.3 billion this shopping season, but the Boston Consulting Group and https://t.co/ht3x39VOaX, an online retailing organization, said its survey of 17 major Web retailers showed holiday sales soaring 230 percent."</p>
+<ol start="2">
+<li>The notion that advertising sows distrust in chatbots among its users is undermined at this scale. ChatGPT has reached 1.2BN WAU while generating $3BN in annualized advertising revenue from the largest portion of its user base -- all while competition in the agent space has <em>intensified</em>. ChatGPT announced 4 months ago, in August, that it had reached $1BN in annualized advertising revenue. Could revenue grow so quickly if advertising acutely poisoned consumer trust?</li>
+</ol>
+<p>I've argued consistently in my Mirage series that third-party agentic commerce (checkout) presents obstacles to adoption by retail platforms and will be difficult if not impossible to scale meaningfully with transaction fees. The discourse has now shifted to define agentic commerce as the aggregate influence of agentic discovery on online commerce. I agree that's a better definition -- and discovery is best monetized with ads.</p>
+<p>Related: Black Friday and the agentic commerce attribution problem https://t.co/8RzlWwxT7n</p>
+<p><strong>原文链接：</strong><a href="https://x.com/eric_seufert/status/2128885965649568204">https://x.com/eric_seufert/status/2128885965649568204</a></p>
+<p><strong>相关链接：</strong><a href="https://mdm.co/black-friday-and-the-agentic-commerce-attribution-problem/">https://mdm.co/black-friday-and-the-agentic-commerce-attribution-problem/</a></p>]]></content:encoded>
+      <qiaomu:versions><![CDATA[{"version": 1, "original": {"title": "The WSJ reports that OpenAI's advertising business has now reached $3BN in annualized revenue.", "url": "https://x.com/eric_seufert/status/2128885965649568204", "lang": "en", "html": "<h2>The WSJ reports that OpenAI&#x27;s advertising business has now reached $3BN in annualized revenue.</h2>\n<figure data-media-id=\"img_seufert_oaiads_1\"><img src=\"https://pbs.twimg.com/media/HYtDCGSb0AA8SCk.png\" alt=\"原帖配图\"><figcaption><a href=\"https://pbs.twimg.com/media/HYtDCGSb0AA8SCk.png\">打开原始媒体 ↗</a></figcaption></figure>\n<p>The WSJ reports that OpenAI's advertising business has now reached $3BN in annualized revenue. That likely puts advertising revenue at $1-1.5BN for 2026, below the $2.5BN that the company asserted in an investor presentation. But even at the low end, it is still roughly 70% more than eMarketer projected for Instagram in 2015, its first year offering self-serve globally, and nearly three times TikTok's estimated total revenue in 2019, when it began testing ads.</p>\n<p>There are two important aspects of this growth to consider:</p>\n<ol>\n<li>Note that OpenAI attempted to monetize transactions through affiliate-like fees in ChatGPT with Instant Checkout; it launched that program in September 2025 and shut it down in March 2026, roughly six months later and one month after it launched advertising.</li>\n</ol>\n<p>Instant Checkout was an early test of third-party checkout; Walmart said the products it sold through Instant Checkout converted at roughly a third of the rate of products that sent shoppers to its site, with smaller basket sizes. Walmart ultimately exited the program. When people claim that \"agentic commerce is early,\" they tend to ignore this case.</p>\n<p>Third-party agentic commerce introduces fundamental incentive alignment issues with retailers and structural frictions that I view as insurmountable, even as the technology improves. Large retailers already provide fulfillment and returns, and they can personalize shopping using purchase histories that outside agents generally need retailer cooperation to access. Walmart’s Agent Gateway illustrates this: approved third-party agents interact with Sparky, Walmart's own agent, which doesn't disclose customer histories and allows Walmart to retain control of payments, returns, and customer data.</p>\n<p>On Black Friday, agentic spending through Stripe’s Link, which includes travel, rose 95% from the previous Friday. US eCommerce spending rose 245% over the same window, by my calculation using Adobe data.</p>\n<p>And this growth happened while Meta was offering $25 back on a first qualifying $100+ Muse purchase. If \"we're early,\" and this is the holiday lift among early adopters, what changes the economics enough for retailers to embrace it and for shoppers beyond this cohort to make it a habit? Because if “we’re early,” that means <em>growth rates vitiate over time.</em></p>\n<p>Put another way, if \"we’re early,\" what’s the right timeline? What consumer behavior started this slowly and went on to become mainstream?</p>\n<p>Because I don't think one can credibly claim that it's eCommerce. This is an excerpt from a Washington Post article published on December 31, 1998 titled \"CYBER-STORES HAVE REASON TO CELEBRATE\":</p>\n<p>\"As retailers tally the results of the holiday season, one thing is clear: The star of the show was cyber-shopping, which had its real debut this year after much advance billing.</p>\n<p>Yet the Internet retail reviews, which have been flowing in this week, are decidedly mixed. While sales growth was astounding, for some retailers, it was too much of a good thing ...</p>\n<p>Estimates of revenue from online sales were higher than anticipated -- though Internet retailing is still less than 1 percent of all retail sales. Many industry observers predicted that revenue from online shopping would double from last year to $2.3 billion this shopping season, but the Boston Consulting Group and https://t.co/ht3x39VOaX, an online retailing organization, said its survey of 17 major Web retailers showed holiday sales soaring 230 percent.\"</p>\n<ol start=\"2\">\n<li>The notion that advertising sows distrust in chatbots among its users is undermined at this scale. ChatGPT has reached 1.2BN WAU while generating $3BN in annualized advertising revenue from the largest portion of its user base -- all while competition in the agent space has <em>intensified</em>. ChatGPT announced 4 months ago, in August, that it had reached $1BN in annualized advertising revenue. Could revenue grow so quickly if advertising acutely poisoned consumer trust?</li>\n</ol>\n<p>I've argued consistently in my Mirage series that third-party agentic commerce (checkout) presents obstacles to adoption by retail platforms and will be difficult if not impossible to scale meaningfully with transaction fees. The discourse has now shifted to define agentic commerce as the aggregate influence of agentic discovery on online commerce. I agree that's a better definition -- and discovery is best monetized with ads.</p>\n<p>Related: Black Friday and the agentic commerce attribution problem https://t.co/8RzlWwxT7n</p>\n<p>原文链接：<a href=\"https://x.com/eric_seufert/status/2128885965649568204\">https://x.com/eric_seufert/status/2128885965649568204</a></p>\n<p>相关链接：<a href=\"https://mdm.co/black-friday-and-the-agentic-commerce-attribution-problem/\">https://mdm.co/black-friday-and-the-agentic-commerce-attribution-problem/</a></p>"}, "rewrite": {"title": "Seufert 读 OpenAI 广告年化 30 亿美元：放弃抽佣式结账，发现环节靠广告变现", "markdown": "《华尔街日报》报道，OpenAI 的广告业务年化收入已经到了 30 亿美元。\n\nEric Seufert 据此估算，OpenAI 2026 年全年的广告收入大概在 10 到 15 亿美元，低于公司在一份投资者材料里给出的 25 亿美元。\n\n就算按低端算，这个数字也比 eMarketer 当年对 Instagram 2015 年的预测高出约 70%，那是 Instagram 在全球开放自助投放的第一年；也接近 TikTok 2019 年估计总收入的三倍，那一年 TikTok 开始测试广告。\n\nSeufert 认为这轮增长有两点值得细看。\n\n## 第一点：抽佣式结账试过了，没走通\n\nOpenAI 曾经想在 ChatGPT 里通过 Instant Checkout 收类似联盟营销的交易佣金。这个项目 2025 年 9 月上线，2026 年 3 月关掉，前后大约六个月，关停时离广告上线刚过一个月。\n\nInstant Checkout 是第三方结账的一次早期尝试。沃尔玛说，通过 Instant Checkout 卖出的商品，转化率只有把用户导回沃尔玛网站的商品的大约三分之一，客单价也更小。沃尔玛最后退出了这个项目。\n\nSeufert 说，那些说“智能体电商还早”的人，往往忽略了这个案例。\n\n在他看来，**第三方智能体电商和零售商之间有根本的激励错位，还有结构性的摩擦，技术再进步也很难跨过去。**大型零售商本来就负责履约和退货，还能用购买记录做个性化推荐，而外部智能体想拿到这些记录，一般得靠零售商配合。\n\n沃尔玛的 Agent Gateway 就是例子：获批的第三方智能体只能和沃尔玛自己的智能体 Sparky 打交道，Sparky 不透露客户历史，支付、退货和客户数据的控制权都留在沃尔玛手里。\n\n## 黑五数据和 1998 年的对照\n\n黑五当天，通过 Stripe 的 Link 产生的智能体消费（包含旅行）比前一个周五增长了 95%。Seufert 用 Adobe 的数据算了一下，同一时间段美国电商消费增长了 245%。\n\n而且这还是在 Meta 给 Muse 首单满 100 美元返 25 美元的情况下。\n\n他的问题是：如果“还早”，而这已经是早期用户在假日季的增长，那还要什么变化，才能让零售商的账算得过来、让这批人之外的消费者也养成习惯？如果“还早”，就意味着增速会随时间被稀释。那正确的时间表是多久？有哪种消费行为起步这么慢，后来却成了主流？\n\n他认为不能拿电商来类比。1998 年 12 月 31 日，《华盛顿邮报》发过一篇《网店有理由庆祝》，里面写道：\n\n> 零售商清点假日季成绩时，有一点很清楚：最亮眼的是网上购物，经过大量预热，它今年才算真正登场。\n>\n> 不过这周陆续出炉的网上零售评价褒贬不一。销售增长惊人，对一些零售商来说却多到吃不消……\n>\n> 网上销售收入的估计高于预期，尽管网上零售仍不到全部零售额的 1%。不少业内人士预测，本季网购收入会比去年翻一倍，达到 23 亿美元，但波士顿咨询公司和网上零售组织 shop.org 对 17 家大型网络零售商的调查显示，假日季销售额暴涨了 230%。\n\n## 第二点：广告没有吓跑用户\n\n“广告会让用户不信任聊天机器人”这个说法，在这样的规模下站不住。\n\nChatGPT 周活跃用户到了 12 亿，用户群里最大的一块产生了 30 亿美元的年化广告收入，而智能体领域的竞争还变得更激烈了。ChatGPT 4 个月前，也就是 8 月，才宣布广告年化收入达到 10 亿美元。Seufert 反问：如果广告真的严重伤害消费者信任，收入能涨这么快吗？\n\n## 讨论的定义已经变了\n\nSeufert 在他的 Mirage 系列里一直认为，第三方智能体电商（也就是结账）会遇到零售平台的阻力，靠交易佣金很难做大，甚至做不大。\n\n现在讨论的口径变了，智能体电商被重新定义为“智能体发现环节对网上购物的总体影响”。他同意这个定义更合理，**而发现环节最适合用广告来变现。**\n\n对关注 AI 商业化的人来说，他的结论可以直接拿来用：看 AI 助手的电商价值，别只盯结账和佣金，广告收入才是更可靠的指标。\n\n相关文章：《黑五与智能体电商的归因难题》（mdm.co）。\n\n### 原文附带媒体\n\n原文附带媒体；未核验其与具体段落的对应关系。\n\n![原帖配图](<https://pbs.twimg.com/media/HYtDCGSb0AA8SCk.png>)", "html": "<p>《华尔街日报》报道，OpenAI 的广告业务年化收入已经到了 30 亿美元。</p>\n<p>Eric Seufert 据此估算，OpenAI 2026 年全年的广告收入大概在 10 到 15 亿美元，低于公司在一份投资者材料里给出的 25 亿美元。</p>\n<p>就算按低端算，这个数字也比 eMarketer 当年对 Instagram 2015 年的预测高出约 70%，那是 Instagram 在全球开放自助投放的第一年；也接近 TikTok 2019 年估计总收入的三倍，那一年 TikTok 开始测试广告。</p>\n<p>Seufert 认为这轮增长有两点值得细看。</p>\n<h2>第一点：抽佣式结账试过了，没走通</h2>\n<p>OpenAI 曾经想在 ChatGPT 里通过 Instant Checkout 收类似联盟营销的交易佣金。这个项目 2025 年 9 月上线，2026 年 3 月关掉，前后大约六个月，关停时离广告上线刚过一个月。</p>\n<p>Instant Checkout 是第三方结账的一次早期尝试。沃尔玛说，通过 Instant Checkout 卖出的商品，转化率只有把用户导回沃尔玛网站的商品的大约三分之一，客单价也更小。沃尔玛最后退出了这个项目。</p>\n<p>Seufert 说，那些说“智能体电商还早”的人，往往忽略了这个案例。</p>\n<p>在他看来，**第三方智能体电商和零售商之间有根本的激励错位，还有结构性的摩擦，技术再进步也很难跨过去。**大型零售商本来就负责履约和退货，还能用购买记录做个性化推荐，而外部智能体想拿到这些记录，一般得靠零售商配合。</p>\n<p>沃尔玛的 Agent Gateway 就是例子：获批的第三方智能体只能和沃尔玛自己的智能体 Sparky 打交道，Sparky 不透露客户历史，支付、退货和客户数据的控制权都留在沃尔玛手里。</p>\n<h2>黑五数据和 1998 年的对照</h2>\n<p>黑五当天，通过 Stripe 的 Link 产生的智能体消费（包含旅行）比前一个周五增长了 95%。Seufert 用 Adobe 的数据算了一下，同一时间段美国电商消费增长了 245%。</p>\n<p>而且这还是在 Meta 给 Muse 首单满 100 美元返 25 美元的情况下。</p>\n<p>他的问题是：如果“还早”，而这已经是早期用户在假日季的增长，那还要什么变化，才能让零售商的账算得过来、让这批人之外的消费者也养成习惯？如果“还早”，就意味着增速会随时间被稀释。那正确的时间表是多久？有哪种消费行为起步这么慢，后来却成了主流？</p>\n<p>他认为不能拿电商来类比。1998 年 12 月 31 日，《华盛顿邮报》发过一篇《网店有理由庆祝》，里面写道：</p>\n<blockquote>\n<p>零售商清点假日季成绩时，有一点很清楚：最亮眼的是网上购物，经过大量预热，它今年才算真正登场。</p>\n<p>不过这周陆续出炉的网上零售评价褒贬不一。销售增长惊人，对一些零售商来说却多到吃不消……</p>\n<p>网上销售收入的估计高于预期，尽管网上零售仍不到全部零售额的 1%。不少业内人士预测，本季网购收入会比去年翻一倍，达到 23 亿美元，但波士顿咨询公司和网上零售组织 shop.org 对 17 家大型网络零售商的调查显示，假日季销售额暴涨了 230%。</p>\n</blockquote>\n<h2>第二点：广告没有吓跑用户</h2>\n<p>“广告会让用户不信任聊天机器人”这个说法，在这样的规模下站不住。</p>\n<p>ChatGPT 周活跃用户到了 12 亿，用户群里最大的一块产生了 30 亿美元的年化广告收入，而智能体领域的竞争还变得更激烈了。ChatGPT 4 个月前，也就是 8 月，才宣布广告年化收入达到 10 亿美元。Seufert 反问：如果广告真的严重伤害消费者信任，收入能涨这么快吗？</p>\n<h2>讨论的定义已经变了</h2>\n<p>Seufert 在他的 Mirage 系列里一直认为，第三方智能体电商（也就是结账）会遇到零售平台的阻力，靠交易佣金很难做大，甚至做不大。</p>\n<p>现在讨论的口径变了，智能体电商被重新定义为“智能体发现环节对网上购物的总体影响”。他同意这个定义更合理，<strong>而发现环节最适合用广告来变现。</strong></p>\n<p>对关注 AI 商业化的人来说，他的结论可以直接拿来用：看 AI 助手的电商价值，别只盯结账和佣金，广告收入才是更可靠的指标。</p>\n<p>相关文章：《黑五与智能体电商的归因难题》（mdm.co）。</p>\n<section class=\"rewrite-source-media\" aria-label=\"原文附带媒体\"><h3 class=\"source-media-heading\">原文附带媒体</h3><p class=\"completeness-note\">原文附带媒体；未核验其与具体段落的对应关系。</p><figure data-media-id=\"img_seufert_oaiads_1\"><img src=\"https://pbs.twimg.com/media/HYtDCGSb0AA8SCk.png\" alt=\"原帖配图\"><figcaption><a href=\"https://pbs.twimg.com/media/HYtDCGSb0AA8SCk.png\">打开原始媒体 ↗</a></figcaption></figure></section>"}}]]></qiaomu:versions>
+    </item>
+    <item>
+      <title>TheValueist 读英伟达 10-Q 延期通知：内控重大缺陷、董事会调查四件事，12 月 9 日 17:30 是硬期限</title>
+      <link>https://karuio.github.io/a/thevalueist-nvda-late-10q</link>
+      <guid isPermaLink="true">https://karuio.github.io/a/thevalueist-nvda-late-10q</guid>
+      <pubDate>Fri, 04 Dec 2026 22:55:21 +0000</pubDate>
+      <author>TheValueist</author>
+      <description><![CDATA[<p><em>英伟达提交 12b-25 延期通知，承认财报内控存在重大缺陷、三项既往内控结论不再可依赖，但称没有导致既往财报错报。TheValueist 梳理了接下来的日期链、错过期限的后果，以及比期限更持久的风险。</em></p>
+<h2>中文改写</h2>
+<p>12 月 4 日，英伟达向 SEC 提交了 Form 12b-25，也就是迟交财报通知，对象是 2027 财年第三季度（截至 2026 年 10 月 25 日）的 10-Q。通知由 CFO Colette Kress 签署，援引 12b-25 规则下的 5 个日历日延期。</p>
+<p>TheValueist 认为，通知第三部分是英伟达在整件事里最重要的一次披露，而新闻标题没写出关键部分。</p>
+<h2>文件披露了什么</h2>
+<p>**一、董事会调查四件事。**调查 2026 年 11 月 8 日在媒体报道后启动，由独立董事通过外部律师进行，内容包括：CEO 黄仁勋与一名 Megaspeed 前高管的关系，是否违反美国法律或公司政策；黄仁勋与英伟达员工的关系是否违反政策；英伟达前全球现场运营执行副总裁 Ajay Puri 与一名 Super Micro 前销售负责人的关系；以及是否存在违反美国出口管制规则的情况。</p>
+<p>**二、公司认定财报内部控制存在重大缺陷。**按公司自己的说法：高管层没有树立恰当的“高层基调”；高管层没有按行为准则要求主动申报相关关系；关系信息没有及时传给财报人员和披露委员会，导致无法评估关联方披露；“Speak Up”举报热线的控制失效，没有把此前涉及这名前高管的举报往上报。</p>
+<p>**三、三项既往结论不再可依赖。**2026 年 12 月 3 日，公司和审计委员会认定以下内容不能再依赖：2026 财年 10-K 中管理层认为内控有效的结论；同一份 10-K 中普华永道（PwC）对内控的鉴证报告；以及这份 10-K 和今年已提交的两份 2027 财年 10-Q 中管理层对披露控制的结论。</p>
+<p>**四、没有财报重述。**文件明确说，这些缺陷没有导致此前发布的任何财务报表出现错报。同一段也写了重大缺陷定义的另一半：这些缺陷可能导致年报或季报出现重大错报，且无法被及时防止或发现。11 月 17 日公布的第三季度业绩维持不变。</p>
+<p>**五、还有两项复核没结束。**一是公司正在重新评估在台湾的部分受管制产品出货是否符合美国出口管制规则，相关会计影响明确留待确定。二是在国会听证之后重新评估自身披露。通知的警示性声明把出口违规可能带来的罚款列为现实风险，并提醒调查中可能出现更多问题，也可能发现更多控制缺陷或重大缺陷。</p>
+<h2>接下来的日期链</h2>
+<ul>
+<li>**12 月 9 日美东 17:30：硬期限。**12b-25 规则只给一次延期，10-Q 是 5 个日历日，没有第二次。按 Regulation S-T 第 13 条，美东 17:30 以后传到 EDGAR 的文件视为下一个工作日提交，所以 12 月 9 日 18:00 传的 10-Q 算 12 月 10 日提交，等于错过。常被提到的 22:00 截止只适用于少数文件：内部人 Form 3、4、5，Form 144，Schedule 14N，Schedule 13D 和 13G，以及按 462(b) 规则提交的注册声明，不适用于 10-Q。</li>
+<li>**12 月 10 日：**参议院银行委员会的书面问题中午到期，英伟达对全公司证据保全令的书面确认也在同一天到期。</li>
+<li>**12 月 14 日：**Wyden 和 Warren 来信的回复期限，信里有 13 个关于地区收入披露的问题。</li>
+<li>**12 月 17 日：**商务部长 Lutnick 出席参议院银行委员会。</li>
+<li>**2027 年 1 月 24 日：**财年结束。如果到那天重大缺陷还没整改完，2027 财年 10-K 就要报告内控无效，普华永道的鉴证可能出具否定意见。</li>
+</ul>
+<h2>错过 12 月 9 日会怎样</h2>
+<p>报告会变成逾期。纳斯达克会按上市规则发出缺陷通知，英伟达要在 4 个工作日内披露，60 天内提交合规计划，从原定截止日起最多有 180 天补救。退市并不迫近，但每一步都是公开的。</p>
+<p>Form S-3 储架注册资格要求过去 12 个月按时提交，错过后会失去，直到重新累积满 12 个月按时提交。不会发生的事：不会停牌，不影响债务，也不会自动重述财报。</p>
+<p>**更大的代价是信誉。**TheValueist 的区分是：第一次延期，又像这次这样做了解释，属于内控事件；第二次延期就会变成披露信誉事件，而且和参议院三个期限撞在同一周。它还会引出这份文件想提前堵住的问题：既然财报没有错报、5 天也够用，为什么还交不出来？</p>
+<h2>比期限更持久的风险</h2>
+<p><strong>整改。</strong>“高层基调”是最难整改的一类重大缺陷，因为它要求证明一段时间内有效运行，改一改政策不算数。TheValueist 预计这些缺陷还会被再次报告。</p>
+<p>**审计师。**普华永道正在做第三季度审阅，同时被告知它对 2026 财年内控的意见不能再依赖。英伟达说已和普华永道讨论过这些事项。TheValueist 认为，如果更换审计师（需用 8-K 披露），会比这份文件里的任何内容都严重得多。</p>
+<p>**出口管制。**台湾出货复核是这份文件里唯一明确写了会计影响待定的未决事项，也最可能带来一个数字、一笔罚款，或者再一次延期。</p>
+<p>**诉讼。**迟交财报、追溯认定不可依赖、股价比 10 月历史收盘高点跌了约 42%，在 TheValueist 看来已经凑齐了证券集体诉讼的全部事实要件；公司承认的举报热线上报失效，则是针对董事会监督失职的派生诉讼的事实核心。</p>
+<h2>这件事和业绩无关</h2>
+<p>文件没有涉及需求、定价、云厂商资本开支或已公布的季度业绩。TheValueist 把它定性为一个有明确时间节点的治理和内控事件。</p>
+<p>真正有答案的是下一份文件，也就是 10-Q 本身。他建议重点看三处：第 4 项（Item 4）的内控表述、有没有新的关联方披露，以及黄仁勋在 12 月 3 日听证会上承诺提供的新加坡收入会计处理。</p>
+
+<h2>原文</h2>
+<p><em>$NVDA NVIDIA&#x27;S LATE 10-Q: WHAT WAS ACTUALLY FILED TODAY, AND WHY DECEMBER 9 AT 5:30 PM ET IS THE ONLY DATE THAT MATTERS</em></p>
+<p>$NVDA NVIDIA'S LATE 10-Q: WHAT WAS ACTUALLY FILED TODAY, AND WHY DECEMBER 9 AT 5:30 PM ET IS THE ONLY DATE THAT MATTERS</p>
+<p>Today NVIDIA filed a Form 12b-25, the SEC's late filing notice, for its fiscal Q3 2027 Form 10-Q, the quarter ended October 25, 2026. The notice, signed by CFO Colette Kress, invokes the five calendar day extension under Rule 12b-25. Part III of that notice carries the most consequential disclosure NVIDIA has made in this entire episode, and the headlines are not carrying the important parts.</p>
+<p>WHAT THE FILING DISCLOSES</p>
+<ol>
+<li>
+<p>A board investigation, commenced November 8, 2026 following media reports and run by the independent members of the Board through outside counsel, is examining four subjects: CEO Jensen Huang's relationship with a former Megaspeed executive and whether it violated U.S. law or company policy; policy violations by Huang related to relationships with NVIDIA employees; the relationship of Ajay Puri, NVIDIA's former Executive Vice President for Worldwide Field Operations, with a former Super Micro sales leader; and whether there have been violations of U.S. export control rules.</p>
+</li>
+<li>
+<p>The company has identified material weaknesses in its internal control over financial reporting. In its own words, senior management failed to set an appropriate tone at the top, senior management failed to self-report relationships as its Code of Conduct requires, relationship information was not communicated to financial reporting personnel or the Disclosure Committee in time to evaluate related party disclosures, and its Speak Up Hotline controls failed to escalate prior reports involving the former executive officer.</p>
+</li>
+<li>
+<p>On December 3, 2026, the company and its Audit Committee determined that three prior conclusions can no longer be relied upon: management's conclusion that internal controls were effective in the fiscal 2026 Form 10-K, PwC's report on those controls in the same 10-K, and management's disclosure controls conclusions in that 10-K and in both fiscal 2027 10-Qs filed this year.</p>
+</li>
+<li>
+<p>The same filing states, expressly, that these weaknesses did not result in a misstatement of any previously issued financial statements. The same passage carries the other half of the definition: these weaknesses could result in a material misstatement of the annual or interim financial statements that would not be prevented or detected on a timely basis. There is no restatement. The Q3 results reported on November 17, 2026 stand.</p>
+</li>
+<li>
+<p>Two reviews remain open. The company is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. export control rules, with the associated accounting implications expressly left open. And it is re-evaluating its disclosures following the congressional hearings. The notice's cautionary statement names potential fines or penalties for export noncompliance among the live risks, and it warns that additional matters may come to light in the investigation and that additional control deficiencies or material weaknesses may be identified.</p>
+</li>
+</ol>
+<p>THE TIMELINE FROM HERE</p>
+<p>December 9, 2026, 5:30 PM ET: the hard deadline. Rule 12b-25 allows one extension only, five calendar days for a 10-Q, and no second extension exists. Under Regulation S-T Rule 13, an EDGAR filing transmitted after 5:30 PM ET is deemed filed the next business day, so a 10-Q transmitted at 6 PM on December 9 counts as a December 10 filing and misses. The 10 PM cutoff sometimes cited applies only to a narrow set of filings: insider Forms 3, 4 and 5, Form 144, Schedule 14N, Schedules 13D and 13G, and registration statements filed under Rule 462(b). It does not apply to a 10-Q.</p>
+<p>December 10: Senate Banking Committee questions for the record are due at noon, and NVIDIA's written confirmation of its company-wide preservation order is due the same day.</p>
+<p>December 14: the response deadline for the Wyden and Warren letter and its 13 questions on geographic revenue reporting.</p>
+<p>December 17: Commerce Secretary Lutnick's Senate Banking appearance.</p>
+<p>January 24, 2027: fiscal year end. If the material weaknesses are unremediated on that date, the fiscal 2027 10-K reports internal controls as ineffective, and PwC's attestation is exposed to an adverse opinion.</p>
+<p>WHAT HAPPENS IF THEY MISS DECEMBER 9</p>
+<p>The report becomes delinquent. Nasdaq issues a deficiency notice under its listing rules. NVIDIA must disclose the notice within four business days, submit a compliance plan within 60 days, and can receive up to 180 days from the original due date to cure. Delisting is not imminent, but every step of that process is public. Form S-3 shelf eligibility, which requires twelve months of timely filings, is lost until twelve months of timely filings have accumulated again. What does not happen: no trading halt, no debt consequence, no automatic restatement.</p>
+<p>The larger cost is credibility. A first delay, explained the way today's filing explains it, is a controls event. A second delay converts it into a disclosure credibility event, landing in the same week as three Senate deadlines, and it invites the question today's filing was written to foreclose: if the financials are not misstated and five days was enough, why is it still not filed.</p>
+<p>THE RISKS THAT OUTLAST THE DEADLINE</p>
+<p>Remediation. Tone at the top is the slowest class of material weakness to cure, because it requires a demonstrated period of effective operation, not a policy revision. Expect these weaknesses to be reported again.</p>
+<p>The auditor. PwC has been told its fiscal 2026 control opinion can no longer be relied upon while it is in the middle of its Q3 review; NVIDIA states it has discussed these matters with the firm. An auditor change, disclosed on Form 8-K, would be a materially worse development than anything in today's filing.</p>
+<p>Export controls. The Taiwan shipment review is the one open item in today's filing with expressly open accounting implications. It is the most plausible source of a number, a penalty, or a further delay.</p>
+<p>Litigation. A late filing, a retroactive non-reliance, and a stock down roughly 42% from its October record close is a complete securities class action fact pattern, and the admitted hotline escalation failure is the factual core of a derivative oversight claim against the board.</p>
+<p>WHAT THIS IS NOT</p>
+<p>It is not an earnings event. Nothing in the filing touches demand, pricing, hyperscaler capex, or the reported quarter. It is a governance and controls event with a dated catalyst chain, and the next document, the 10-Q itself, carries the answers that matter: the Item 4 controls language, any new related party disclosures, and the Singapore revenue accounting that Huang committed to provide at the December 3 hearing.</p>
+<p><strong>原文链接：</strong><a href="https://x.com/TheValueist/status/2128986543813468330">https://x.com/TheValueist/status/2128986543813468330</a></p>]]></description>
+      <content:encoded><![CDATA[<p><em>英伟达提交 12b-25 延期通知，承认财报内控存在重大缺陷、三项既往内控结论不再可依赖，但称没有导致既往财报错报。TheValueist 梳理了接下来的日期链、错过期限的后果，以及比期限更持久的风险。</em></p>
+<h2>中文改写</h2>
+<p>12 月 4 日，英伟达向 SEC 提交了 Form 12b-25，也就是迟交财报通知，对象是 2027 财年第三季度（截至 2026 年 10 月 25 日）的 10-Q。通知由 CFO Colette Kress 签署，援引 12b-25 规则下的 5 个日历日延期。</p>
+<p>TheValueist 认为，通知第三部分是英伟达在整件事里最重要的一次披露，而新闻标题没写出关键部分。</p>
+<h2>文件披露了什么</h2>
+<p>**一、董事会调查四件事。**调查 2026 年 11 月 8 日在媒体报道后启动，由独立董事通过外部律师进行，内容包括：CEO 黄仁勋与一名 Megaspeed 前高管的关系，是否违反美国法律或公司政策；黄仁勋与英伟达员工的关系是否违反政策；英伟达前全球现场运营执行副总裁 Ajay Puri 与一名 Super Micro 前销售负责人的关系；以及是否存在违反美国出口管制规则的情况。</p>
+<p>**二、公司认定财报内部控制存在重大缺陷。**按公司自己的说法：高管层没有树立恰当的“高层基调”；高管层没有按行为准则要求主动申报相关关系；关系信息没有及时传给财报人员和披露委员会，导致无法评估关联方披露；“Speak Up”举报热线的控制失效，没有把此前涉及这名前高管的举报往上报。</p>
+<p>**三、三项既往结论不再可依赖。**2026 年 12 月 3 日，公司和审计委员会认定以下内容不能再依赖：2026 财年 10-K 中管理层认为内控有效的结论；同一份 10-K 中普华永道（PwC）对内控的鉴证报告；以及这份 10-K 和今年已提交的两份 2027 财年 10-Q 中管理层对披露控制的结论。</p>
+<p>**四、没有财报重述。**文件明确说，这些缺陷没有导致此前发布的任何财务报表出现错报。同一段也写了重大缺陷定义的另一半：这些缺陷可能导致年报或季报出现重大错报，且无法被及时防止或发现。11 月 17 日公布的第三季度业绩维持不变。</p>
+<p>**五、还有两项复核没结束。**一是公司正在重新评估在台湾的部分受管制产品出货是否符合美国出口管制规则，相关会计影响明确留待确定。二是在国会听证之后重新评估自身披露。通知的警示性声明把出口违规可能带来的罚款列为现实风险，并提醒调查中可能出现更多问题，也可能发现更多控制缺陷或重大缺陷。</p>
+<h2>接下来的日期链</h2>
+<ul>
+<li>**12 月 9 日美东 17:30：硬期限。**12b-25 规则只给一次延期，10-Q 是 5 个日历日，没有第二次。按 Regulation S-T 第 13 条，美东 17:30 以后传到 EDGAR 的文件视为下一个工作日提交，所以 12 月 9 日 18:00 传的 10-Q 算 12 月 10 日提交，等于错过。常被提到的 22:00 截止只适用于少数文件：内部人 Form 3、4、5，Form 144，Schedule 14N，Schedule 13D 和 13G，以及按 462(b) 规则提交的注册声明，不适用于 10-Q。</li>
+<li>**12 月 10 日：**参议院银行委员会的书面问题中午到期，英伟达对全公司证据保全令的书面确认也在同一天到期。</li>
+<li>**12 月 14 日：**Wyden 和 Warren 来信的回复期限，信里有 13 个关于地区收入披露的问题。</li>
+<li>**12 月 17 日：**商务部长 Lutnick 出席参议院银行委员会。</li>
+<li>**2027 年 1 月 24 日：**财年结束。如果到那天重大缺陷还没整改完，2027 财年 10-K 就要报告内控无效，普华永道的鉴证可能出具否定意见。</li>
+</ul>
+<h2>错过 12 月 9 日会怎样</h2>
+<p>报告会变成逾期。纳斯达克会按上市规则发出缺陷通知，英伟达要在 4 个工作日内披露，60 天内提交合规计划，从原定截止日起最多有 180 天补救。退市并不迫近，但每一步都是公开的。</p>
+<p>Form S-3 储架注册资格要求过去 12 个月按时提交，错过后会失去，直到重新累积满 12 个月按时提交。不会发生的事：不会停牌，不影响债务，也不会自动重述财报。</p>
+<p>**更大的代价是信誉。**TheValueist 的区分是：第一次延期，又像这次这样做了解释，属于内控事件；第二次延期就会变成披露信誉事件，而且和参议院三个期限撞在同一周。它还会引出这份文件想提前堵住的问题：既然财报没有错报、5 天也够用，为什么还交不出来？</p>
+<h2>比期限更持久的风险</h2>
+<p><strong>整改。</strong>“高层基调”是最难整改的一类重大缺陷，因为它要求证明一段时间内有效运行，改一改政策不算数。TheValueist 预计这些缺陷还会被再次报告。</p>
+<p>**审计师。**普华永道正在做第三季度审阅，同时被告知它对 2026 财年内控的意见不能再依赖。英伟达说已和普华永道讨论过这些事项。TheValueist 认为，如果更换审计师（需用 8-K 披露），会比这份文件里的任何内容都严重得多。</p>
+<p>**出口管制。**台湾出货复核是这份文件里唯一明确写了会计影响待定的未决事项，也最可能带来一个数字、一笔罚款，或者再一次延期。</p>
+<p>**诉讼。**迟交财报、追溯认定不可依赖、股价比 10 月历史收盘高点跌了约 42%，在 TheValueist 看来已经凑齐了证券集体诉讼的全部事实要件；公司承认的举报热线上报失效，则是针对董事会监督失职的派生诉讼的事实核心。</p>
+<h2>这件事和业绩无关</h2>
+<p>文件没有涉及需求、定价、云厂商资本开支或已公布的季度业绩。TheValueist 把它定性为一个有明确时间节点的治理和内控事件。</p>
+<p>真正有答案的是下一份文件，也就是 10-Q 本身。他建议重点看三处：第 4 项（Item 4）的内控表述、有没有新的关联方披露，以及黄仁勋在 12 月 3 日听证会上承诺提供的新加坡收入会计处理。</p>
+
+<h2>原文</h2>
+<p><em>$NVDA NVIDIA&#x27;S LATE 10-Q: WHAT WAS ACTUALLY FILED TODAY, AND WHY DECEMBER 9 AT 5:30 PM ET IS THE ONLY DATE THAT MATTERS</em></p>
+<p>$NVDA NVIDIA'S LATE 10-Q: WHAT WAS ACTUALLY FILED TODAY, AND WHY DECEMBER 9 AT 5:30 PM ET IS THE ONLY DATE THAT MATTERS</p>
+<p>Today NVIDIA filed a Form 12b-25, the SEC's late filing notice, for its fiscal Q3 2027 Form 10-Q, the quarter ended October 25, 2026. The notice, signed by CFO Colette Kress, invokes the five calendar day extension under Rule 12b-25. Part III of that notice carries the most consequential disclosure NVIDIA has made in this entire episode, and the headlines are not carrying the important parts.</p>
+<p>WHAT THE FILING DISCLOSES</p>
+<ol>
+<li>
+<p>A board investigation, commenced November 8, 2026 following media reports and run by the independent members of the Board through outside counsel, is examining four subjects: CEO Jensen Huang's relationship with a former Megaspeed executive and whether it violated U.S. law or company policy; policy violations by Huang related to relationships with NVIDIA employees; the relationship of Ajay Puri, NVIDIA's former Executive Vice President for Worldwide Field Operations, with a former Super Micro sales leader; and whether there have been violations of U.S. export control rules.</p>
+</li>
+<li>
+<p>The company has identified material weaknesses in its internal control over financial reporting. In its own words, senior management failed to set an appropriate tone at the top, senior management failed to self-report relationships as its Code of Conduct requires, relationship information was not communicated to financial reporting personnel or the Disclosure Committee in time to evaluate related party disclosures, and its Speak Up Hotline controls failed to escalate prior reports involving the former executive officer.</p>
+</li>
+<li>
+<p>On December 3, 2026, the company and its Audit Committee determined that three prior conclusions can no longer be relied upon: management's conclusion that internal controls were effective in the fiscal 2026 Form 10-K, PwC's report on those controls in the same 10-K, and management's disclosure controls conclusions in that 10-K and in both fiscal 2027 10-Qs filed this year.</p>
+</li>
+<li>
+<p>The same filing states, expressly, that these weaknesses did not result in a misstatement of any previously issued financial statements. The same passage carries the other half of the definition: these weaknesses could result in a material misstatement of the annual or interim financial statements that would not be prevented or detected on a timely basis. There is no restatement. The Q3 results reported on November 17, 2026 stand.</p>
+</li>
+<li>
+<p>Two reviews remain open. The company is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. export control rules, with the associated accounting implications expressly left open. And it is re-evaluating its disclosures following the congressional hearings. The notice's cautionary statement names potential fines or penalties for export noncompliance among the live risks, and it warns that additional matters may come to light in the investigation and that additional control deficiencies or material weaknesses may be identified.</p>
+</li>
+</ol>
+<p>THE TIMELINE FROM HERE</p>
+<p>December 9, 2026, 5:30 PM ET: the hard deadline. Rule 12b-25 allows one extension only, five calendar days for a 10-Q, and no second extension exists. Under Regulation S-T Rule 13, an EDGAR filing transmitted after 5:30 PM ET is deemed filed the next business day, so a 10-Q transmitted at 6 PM on December 9 counts as a December 10 filing and misses. The 10 PM cutoff sometimes cited applies only to a narrow set of filings: insider Forms 3, 4 and 5, Form 144, Schedule 14N, Schedules 13D and 13G, and registration statements filed under Rule 462(b). It does not apply to a 10-Q.</p>
+<p>December 10: Senate Banking Committee questions for the record are due at noon, and NVIDIA's written confirmation of its company-wide preservation order is due the same day.</p>
+<p>December 14: the response deadline for the Wyden and Warren letter and its 13 questions on geographic revenue reporting.</p>
+<p>December 17: Commerce Secretary Lutnick's Senate Banking appearance.</p>
+<p>January 24, 2027: fiscal year end. If the material weaknesses are unremediated on that date, the fiscal 2027 10-K reports internal controls as ineffective, and PwC's attestation is exposed to an adverse opinion.</p>
+<p>WHAT HAPPENS IF THEY MISS DECEMBER 9</p>
+<p>The report becomes delinquent. Nasdaq issues a deficiency notice under its listing rules. NVIDIA must disclose the notice within four business days, submit a compliance plan within 60 days, and can receive up to 180 days from the original due date to cure. Delisting is not imminent, but every step of that process is public. Form S-3 shelf eligibility, which requires twelve months of timely filings, is lost until twelve months of timely filings have accumulated again. What does not happen: no trading halt, no debt consequence, no automatic restatement.</p>
+<p>The larger cost is credibility. A first delay, explained the way today's filing explains it, is a controls event. A second delay converts it into a disclosure credibility event, landing in the same week as three Senate deadlines, and it invites the question today's filing was written to foreclose: if the financials are not misstated and five days was enough, why is it still not filed.</p>
+<p>THE RISKS THAT OUTLAST THE DEADLINE</p>
+<p>Remediation. Tone at the top is the slowest class of material weakness to cure, because it requires a demonstrated period of effective operation, not a policy revision. Expect these weaknesses to be reported again.</p>
+<p>The auditor. PwC has been told its fiscal 2026 control opinion can no longer be relied upon while it is in the middle of its Q3 review; NVIDIA states it has discussed these matters with the firm. An auditor change, disclosed on Form 8-K, would be a materially worse development than anything in today's filing.</p>
+<p>Export controls. The Taiwan shipment review is the one open item in today's filing with expressly open accounting implications. It is the most plausible source of a number, a penalty, or a further delay.</p>
+<p>Litigation. A late filing, a retroactive non-reliance, and a stock down roughly 42% from its October record close is a complete securities class action fact pattern, and the admitted hotline escalation failure is the factual core of a derivative oversight claim against the board.</p>
+<p>WHAT THIS IS NOT</p>
+<p>It is not an earnings event. Nothing in the filing touches demand, pricing, hyperscaler capex, or the reported quarter. It is a governance and controls event with a dated catalyst chain, and the next document, the 10-Q itself, carries the answers that matter: the Item 4 controls language, any new related party disclosures, and the Singapore revenue accounting that Huang committed to provide at the December 3 hearing.</p>
+<p><strong>原文链接：</strong><a href="https://x.com/TheValueist/status/2128986543813468330">https://x.com/TheValueist/status/2128986543813468330</a></p>]]></content:encoded>
+      <qiaomu:versions><![CDATA[{"version": 1, "original": {"title": "$NVDA NVIDIA'S LATE 10-Q: WHAT WAS ACTUALLY FILED TODAY, AND WHY DECEMBER 9 AT 5:30 PM ET IS THE ONLY DATE THAT MATTERS", "url": "https://x.com/TheValueist/status/2128986543813468330", "lang": "en", "html": "<h2>$NVDA NVIDIA&#x27;S LATE 10-Q: WHAT WAS ACTUALLY FILED TODAY, AND WHY DECEMBER 9 AT 5:30 PM ET IS THE ONLY DATE THAT MATTERS</h2>\n\n<p>$NVDA NVIDIA'S LATE 10-Q: WHAT WAS ACTUALLY FILED TODAY, AND WHY DECEMBER 9 AT 5:30 PM ET IS THE ONLY DATE THAT MATTERS</p>\n<p>Today NVIDIA filed a Form 12b-25, the SEC's late filing notice, for its fiscal Q3 2027 Form 10-Q, the quarter ended October 25, 2026. The notice, signed by CFO Colette Kress, invokes the five calendar day extension under Rule 12b-25. Part III of that notice carries the most consequential disclosure NVIDIA has made in this entire episode, and the headlines are not carrying the important parts.</p>\n<p>WHAT THE FILING DISCLOSES</p>\n<ol>\n<li>\n<p>A board investigation, commenced November 8, 2026 following media reports and run by the independent members of the Board through outside counsel, is examining four subjects: CEO Jensen Huang's relationship with a former Megaspeed executive and whether it violated U.S. law or company policy; policy violations by Huang related to relationships with NVIDIA employees; the relationship of Ajay Puri, NVIDIA's former Executive Vice President for Worldwide Field Operations, with a former Super Micro sales leader; and whether there have been violations of U.S. export control rules.</p>\n</li>\n<li>\n<p>The company has identified material weaknesses in its internal control over financial reporting. In its own words, senior management failed to set an appropriate tone at the top, senior management failed to self-report relationships as its Code of Conduct requires, relationship information was not communicated to financial reporting personnel or the Disclosure Committee in time to evaluate related party disclosures, and its Speak Up Hotline controls failed to escalate prior reports involving the former executive officer.</p>\n</li>\n<li>\n<p>On December 3, 2026, the company and its Audit Committee determined that three prior conclusions can no longer be relied upon: management's conclusion that internal controls were effective in the fiscal 2026 Form 10-K, PwC's report on those controls in the same 10-K, and management's disclosure controls conclusions in that 10-K and in both fiscal 2027 10-Qs filed this year.</p>\n</li>\n<li>\n<p>The same filing states, expressly, that these weaknesses did not result in a misstatement of any previously issued financial statements. The same passage carries the other half of the definition: these weaknesses could result in a material misstatement of the annual or interim financial statements that would not be prevented or detected on a timely basis. There is no restatement. The Q3 results reported on November 17, 2026 stand.</p>\n</li>\n<li>\n<p>Two reviews remain open. The company is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. export control rules, with the associated accounting implications expressly left open. And it is re-evaluating its disclosures following the congressional hearings. The notice's cautionary statement names potential fines or penalties for export noncompliance among the live risks, and it warns that additional matters may come to light in the investigation and that additional control deficiencies or material weaknesses may be identified.</p>\n</li>\n</ol>\n<p>THE TIMELINE FROM HERE</p>\n<p>December 9, 2026, 5:30 PM ET: the hard deadline. Rule 12b-25 allows one extension only, five calendar days for a 10-Q, and no second extension exists. Under Regulation S-T Rule 13, an EDGAR filing transmitted after 5:30 PM ET is deemed filed the next business day, so a 10-Q transmitted at 6 PM on December 9 counts as a December 10 filing and misses. The 10 PM cutoff sometimes cited applies only to a narrow set of filings: insider Forms 3, 4 and 5, Form 144, Schedule 14N, Schedules 13D and 13G, and registration statements filed under Rule 462(b). It does not apply to a 10-Q.</p>\n<p>December 10: Senate Banking Committee questions for the record are due at noon, and NVIDIA's written confirmation of its company-wide preservation order is due the same day.</p>\n<p>December 14: the response deadline for the Wyden and Warren letter and its 13 questions on geographic revenue reporting.</p>\n<p>December 17: Commerce Secretary Lutnick's Senate Banking appearance.</p>\n<p>January 24, 2027: fiscal year end. If the material weaknesses are unremediated on that date, the fiscal 2027 10-K reports internal controls as ineffective, and PwC's attestation is exposed to an adverse opinion.</p>\n<p>WHAT HAPPENS IF THEY MISS DECEMBER 9</p>\n<p>The report becomes delinquent. Nasdaq issues a deficiency notice under its listing rules. NVIDIA must disclose the notice within four business days, submit a compliance plan within 60 days, and can receive up to 180 days from the original due date to cure. Delisting is not imminent, but every step of that process is public. Form S-3 shelf eligibility, which requires twelve months of timely filings, is lost until twelve months of timely filings have accumulated again. What does not happen: no trading halt, no debt consequence, no automatic restatement.</p>\n<p>The larger cost is credibility. A first delay, explained the way today's filing explains it, is a controls event. A second delay converts it into a disclosure credibility event, landing in the same week as three Senate deadlines, and it invites the question today's filing was written to foreclose: if the financials are not misstated and five days was enough, why is it still not filed.</p>\n<p>THE RISKS THAT OUTLAST THE DEADLINE</p>\n<p>Remediation. Tone at the top is the slowest class of material weakness to cure, because it requires a demonstrated period of effective operation, not a policy revision. Expect these weaknesses to be reported again.</p>\n<p>The auditor. PwC has been told its fiscal 2026 control opinion can no longer be relied upon while it is in the middle of its Q3 review; NVIDIA states it has discussed these matters with the firm. An auditor change, disclosed on Form 8-K, would be a materially worse development than anything in today's filing.</p>\n<p>Export controls. The Taiwan shipment review is the one open item in today's filing with expressly open accounting implications. It is the most plausible source of a number, a penalty, or a further delay.</p>\n<p>Litigation. A late filing, a retroactive non-reliance, and a stock down roughly 42% from its October record close is a complete securities class action fact pattern, and the admitted hotline escalation failure is the factual core of a derivative oversight claim against the board.</p>\n<p>WHAT THIS IS NOT</p>\n<p>It is not an earnings event. Nothing in the filing touches demand, pricing, hyperscaler capex, or the reported quarter. It is a governance and controls event with a dated catalyst chain, and the next document, the 10-Q itself, carries the answers that matter: the Item 4 controls language, any new related party disclosures, and the Singapore revenue accounting that Huang committed to provide at the December 3 hearing.</p>\n<p>原文链接：<a href=\"https://x.com/TheValueist/status/2128986543813468330\">https://x.com/TheValueist/status/2128986543813468330</a></p>"}, "rewrite": {"title": "TheValueist 读英伟达 10-Q 延期通知：内控重大缺陷、董事会调查四件事，12 月 9 日 17:30 是硬期限", "markdown": "12 月 4 日，英伟达向 SEC 提交了 Form 12b-25，也就是迟交财报通知，对象是 2027 财年第三季度（截至 2026 年 10 月 25 日）的 10-Q。通知由 CFO Colette Kress 签署，援引 12b-25 规则下的 5 个日历日延期。\n\nTheValueist 认为，通知第三部分是英伟达在整件事里最重要的一次披露，而新闻标题没写出关键部分。\n\n## 文件披露了什么\n\n**一、董事会调查四件事。**调查 2026 年 11 月 8 日在媒体报道后启动，由独立董事通过外部律师进行，内容包括：CEO 黄仁勋与一名 Megaspeed 前高管的关系，是否违反美国法律或公司政策；黄仁勋与英伟达员工的关系是否违反政策；英伟达前全球现场运营执行副总裁 Ajay Puri 与一名 Super Micro 前销售负责人的关系；以及是否存在违反美国出口管制规则的情况。\n\n**二、公司认定财报内部控制存在重大缺陷。**按公司自己的说法：高管层没有树立恰当的“高层基调”；高管层没有按行为准则要求主动申报相关关系；关系信息没有及时传给财报人员和披露委员会，导致无法评估关联方披露；“Speak Up”举报热线的控制失效，没有把此前涉及这名前高管的举报往上报。\n\n**三、三项既往结论不再可依赖。**2026 年 12 月 3 日，公司和审计委员会认定以下内容不能再依赖：2026 财年 10-K 中管理层认为内控有效的结论；同一份 10-K 中普华永道（PwC）对内控的鉴证报告；以及这份 10-K 和今年已提交的两份 2027 财年 10-Q 中管理层对披露控制的结论。\n\n**四、没有财报重述。**文件明确说，这些缺陷没有导致此前发布的任何财务报表出现错报。同一段也写了重大缺陷定义的另一半：这些缺陷可能导致年报或季报出现重大错报，且无法被及时防止或发现。11 月 17 日公布的第三季度业绩维持不变。\n\n**五、还有两项复核没结束。**一是公司正在重新评估在台湾的部分受管制产品出货是否符合美国出口管制规则，相关会计影响明确留待确定。二是在国会听证之后重新评估自身披露。通知的警示性声明把出口违规可能带来的罚款列为现实风险，并提醒调查中可能出现更多问题，也可能发现更多控制缺陷或重大缺陷。\n\n## 接下来的日期链\n\n- **12 月 9 日美东 17:30：硬期限。**12b-25 规则只给一次延期，10-Q 是 5 个日历日，没有第二次。按 Regulation S-T 第 13 条，美东 17:30 以后传到 EDGAR 的文件视为下一个工作日提交，所以 12 月 9 日 18:00 传的 10-Q 算 12 月 10 日提交，等于错过。常被提到的 22:00 截止只适用于少数文件：内部人 Form 3、4、5，Form 144，Schedule 14N，Schedule 13D 和 13G，以及按 462(b) 规则提交的注册声明，不适用于 10-Q。\n- **12 月 10 日：**参议院银行委员会的书面问题中午到期，英伟达对全公司证据保全令的书面确认也在同一天到期。\n- **12 月 14 日：**Wyden 和 Warren 来信的回复期限，信里有 13 个关于地区收入披露的问题。\n- **12 月 17 日：**商务部长 Lutnick 出席参议院银行委员会。\n- **2027 年 1 月 24 日：**财年结束。如果到那天重大缺陷还没整改完，2027 财年 10-K 就要报告内控无效，普华永道的鉴证可能出具否定意见。\n\n## 错过 12 月 9 日会怎样\n\n报告会变成逾期。纳斯达克会按上市规则发出缺陷通知，英伟达要在 4 个工作日内披露，60 天内提交合规计划，从原定截止日起最多有 180 天补救。退市并不迫近，但每一步都是公开的。\n\nForm S-3 储架注册资格要求过去 12 个月按时提交，错过后会失去，直到重新累积满 12 个月按时提交。不会发生的事：不会停牌，不影响债务，也不会自动重述财报。\n\n**更大的代价是信誉。**TheValueist 的区分是：第一次延期，又像这次这样做了解释，属于内控事件；第二次延期就会变成披露信誉事件，而且和参议院三个期限撞在同一周。它还会引出这份文件想提前堵住的问题：既然财报没有错报、5 天也够用，为什么还交不出来？\n\n## 比期限更持久的风险\n\n**整改。**“高层基调”是最难整改的一类重大缺陷，因为它要求证明一段时间内有效运行，改一改政策不算数。TheValueist 预计这些缺陷还会被再次报告。\n\n**审计师。**普华永道正在做第三季度审阅，同时被告知它对 2026 财年内控的意见不能再依赖。英伟达说已和普华永道讨论过这些事项。TheValueist 认为，如果更换审计师（需用 8-K 披露），会比这份文件里的任何内容都严重得多。\n\n**出口管制。**台湾出货复核是这份文件里唯一明确写了会计影响待定的未决事项，也最可能带来一个数字、一笔罚款，或者再一次延期。\n\n**诉讼。**迟交财报、追溯认定不可依赖、股价比 10 月历史收盘高点跌了约 42%，在 TheValueist 看来已经凑齐了证券集体诉讼的全部事实要件；公司承认的举报热线上报失效，则是针对董事会监督失职的派生诉讼的事实核心。\n\n## 这件事和业绩无关\n\n文件没有涉及需求、定价、云厂商资本开支或已公布的季度业绩。TheValueist 把它定性为一个有明确时间节点的治理和内控事件。\n\n真正有答案的是下一份文件，也就是 10-Q 本身。他建议重点看三处：第 4 项（Item 4）的内控表述、有没有新的关联方披露，以及黄仁勋在 12 月 3 日听证会上承诺提供的新加坡收入会计处理。", "html": "<p>12 月 4 日，英伟达向 SEC 提交了 Form 12b-25，也就是迟交财报通知，对象是 2027 财年第三季度（截至 2026 年 10 月 25 日）的 10-Q。通知由 CFO Colette Kress 签署，援引 12b-25 规则下的 5 个日历日延期。</p>\n<p>TheValueist 认为，通知第三部分是英伟达在整件事里最重要的一次披露，而新闻标题没写出关键部分。</p>\n<h2>文件披露了什么</h2>\n<p>**一、董事会调查四件事。**调查 2026 年 11 月 8 日在媒体报道后启动，由独立董事通过外部律师进行，内容包括：CEO 黄仁勋与一名 Megaspeed 前高管的关系，是否违反美国法律或公司政策；黄仁勋与英伟达员工的关系是否违反政策；英伟达前全球现场运营执行副总裁 Ajay Puri 与一名 Super Micro 前销售负责人的关系；以及是否存在违反美国出口管制规则的情况。</p>\n<p>**二、公司认定财报内部控制存在重大缺陷。**按公司自己的说法：高管层没有树立恰当的“高层基调”；高管层没有按行为准则要求主动申报相关关系；关系信息没有及时传给财报人员和披露委员会，导致无法评估关联方披露；“Speak Up”举报热线的控制失效，没有把此前涉及这名前高管的举报往上报。</p>\n<p>**三、三项既往结论不再可依赖。**2026 年 12 月 3 日，公司和审计委员会认定以下内容不能再依赖：2026 财年 10-K 中管理层认为内控有效的结论；同一份 10-K 中普华永道（PwC）对内控的鉴证报告；以及这份 10-K 和今年已提交的两份 2027 财年 10-Q 中管理层对披露控制的结论。</p>\n<p>**四、没有财报重述。**文件明确说，这些缺陷没有导致此前发布的任何财务报表出现错报。同一段也写了重大缺陷定义的另一半：这些缺陷可能导致年报或季报出现重大错报，且无法被及时防止或发现。11 月 17 日公布的第三季度业绩维持不变。</p>\n<p>**五、还有两项复核没结束。**一是公司正在重新评估在台湾的部分受管制产品出货是否符合美国出口管制规则，相关会计影响明确留待确定。二是在国会听证之后重新评估自身披露。通知的警示性声明把出口违规可能带来的罚款列为现实风险，并提醒调查中可能出现更多问题，也可能发现更多控制缺陷或重大缺陷。</p>\n<h2>接下来的日期链</h2>\n<ul>\n<li>**12 月 9 日美东 17:30：硬期限。**12b-25 规则只给一次延期，10-Q 是 5 个日历日，没有第二次。按 Regulation S-T 第 13 条，美东 17:30 以后传到 EDGAR 的文件视为下一个工作日提交，所以 12 月 9 日 18:00 传的 10-Q 算 12 月 10 日提交，等于错过。常被提到的 22:00 截止只适用于少数文件：内部人 Form 3、4、5，Form 144，Schedule 14N，Schedule 13D 和 13G，以及按 462(b) 规则提交的注册声明，不适用于 10-Q。</li>\n<li>**12 月 10 日：**参议院银行委员会的书面问题中午到期，英伟达对全公司证据保全令的书面确认也在同一天到期。</li>\n<li>**12 月 14 日：**Wyden 和 Warren 来信的回复期限，信里有 13 个关于地区收入披露的问题。</li>\n<li>**12 月 17 日：**商务部长 Lutnick 出席参议院银行委员会。</li>\n<li>**2027 年 1 月 24 日：**财年结束。如果到那天重大缺陷还没整改完，2027 财年 10-K 就要报告内控无效，普华永道的鉴证可能出具否定意见。</li>\n</ul>\n<h2>错过 12 月 9 日会怎样</h2>\n<p>报告会变成逾期。纳斯达克会按上市规则发出缺陷通知，英伟达要在 4 个工作日内披露，60 天内提交合规计划，从原定截止日起最多有 180 天补救。退市并不迫近，但每一步都是公开的。</p>\n<p>Form S-3 储架注册资格要求过去 12 个月按时提交，错过后会失去，直到重新累积满 12 个月按时提交。不会发生的事：不会停牌，不影响债务，也不会自动重述财报。</p>\n<p>**更大的代价是信誉。**TheValueist 的区分是：第一次延期，又像这次这样做了解释，属于内控事件；第二次延期就会变成披露信誉事件，而且和参议院三个期限撞在同一周。它还会引出这份文件想提前堵住的问题：既然财报没有错报、5 天也够用，为什么还交不出来？</p>\n<h2>比期限更持久的风险</h2>\n<p><strong>整改。</strong>“高层基调”是最难整改的一类重大缺陷，因为它要求证明一段时间内有效运行，改一改政策不算数。TheValueist 预计这些缺陷还会被再次报告。</p>\n<p>**审计师。**普华永道正在做第三季度审阅，同时被告知它对 2026 财年内控的意见不能再依赖。英伟达说已和普华永道讨论过这些事项。TheValueist 认为，如果更换审计师（需用 8-K 披露），会比这份文件里的任何内容都严重得多。</p>\n<p>**出口管制。**台湾出货复核是这份文件里唯一明确写了会计影响待定的未决事项，也最可能带来一个数字、一笔罚款，或者再一次延期。</p>\n<p>**诉讼。**迟交财报、追溯认定不可依赖、股价比 10 月历史收盘高点跌了约 42%，在 TheValueist 看来已经凑齐了证券集体诉讼的全部事实要件；公司承认的举报热线上报失效，则是针对董事会监督失职的派生诉讼的事实核心。</p>\n<h2>这件事和业绩无关</h2>\n<p>文件没有涉及需求、定价、云厂商资本开支或已公布的季度业绩。TheValueist 把它定性为一个有明确时间节点的治理和内控事件。</p>\n<p>真正有答案的是下一份文件，也就是 10-Q 本身。他建议重点看三处：第 4 项（Item 4）的内控表述、有没有新的关联方披露，以及黄仁勋在 12 月 3 日听证会上承诺提供的新加坡收入会计处理。</p>\n"}}]]></qiaomu:versions>
+    </item>
     <item>
       <title>宝玉整理：NSA 等三部门和八家科技公司同日催促后量子迁移，起因是 AI 公司报告了影响现有加密的新发现</title>
       <link>https://karuio.github.io/a/dotey-pq-migration-nsa-ai-findings</link>
