@@ -1,0 +1,71 @@
+{
+  "id": "ttunguz-prices-user-sophistication",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T16:43:55+00:00",
+  "ingested_at": "2026-12-08T08:40:00+08:00",
+  "sector": "SaaS/云",
+  "source": {
+    "type": "x_article",
+    "url": "https://x.com/ttunguz/status/2129980233046761477",
+    "author": "Tom Tunguz",
+    "handle": "ttunguz",
+    "title_en": "How Prices Change with User Sophistication in AI",
+    "related_url": "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/"
+  },
+  "title": "Tom Tunguz：推理价格一年降 5 到 10 倍，智能体却要多用 1000 倍 token，AI 软件定价有四条路",
+  "dek": "买家从问答走向自主智能体后，毛利的账就算不过来了。Tunguz 列出硬扛亏损、向买家收费、给用户设上限、用工程框架压成本四种做法，用 Claude Code、Replit、Sierra、Harvey 举例，并说明各自适用的条件。",
+  "tags": [
+    "AI 定价",
+    "智能体",
+    "毛利率",
+    "SaaS",
+    "Claude Code",
+    "Harvey"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "How Prices Change with User Sophistication in AI",
+    "text_md": "How Prices Change with User Sophistication in AI\n\nInference prices fall 5x to 10x a year, yet agentic software demands 1,000x more tokens.\n\nSoftware buyers use AI in two ways : quick questions & autonomous agents. Q&A is simple, straightforward, & cheap.\n\nAgentic use breaks the gross margin math. An agent plans, calls other agents, & manages tens to hundreds of conversations with other AIs at the same time. Token prices fall fast, yet agent loops outpace the discount.\n\nEvery software team whose buyer has evolved to using agents must contemplate a key strategic decision with four options.\n\nEat the loss. Keep prices flat & burn cash for market share. Coding agents like Claude Code subsidize maxed-out individual plans 20-25x, betting power users convert their teams to enterprise contracts. Anthropic's enterprise & API mix, plus lighter individual usage, keeps blended gross margins above 80% today. This model can work.\n\nBill the buyer. Charge for usage or finished work, as Replit does with effort pricing & Sierra does per ticket in customer support. After autonomous agents swung Replit's gross margin from 36% to negative 14%, it shifted to effort-based billing. Per-ticket pricing works while total cost stays below human support, though Sierra still loses money if a complex ticket burns more tokens than the resolution fee.\n\nCap the user. Limit the user to a certain amount of AI. This maintains margins & limits runaway token spend, yet it also haircuts revenue expansion in accounts & decreases the perceived value of the product.\n\nUse a harness to cut cost. Wrap smaller or fine-tuned models in code, routing, & caches so tokens stay inside a flat seat price. After a 20x token surge swung Harvey's gross margin from 50% to negative 50%, routing, caching, fewer steps, a custom open model, & lab price cuts turned it positive again by September. It keeps flat pricing intact, though it takes real engineering & domain tests to keep cheaper models sharp.\n\nOften, businesses mix & match these strategies. They aren't mutually exclusive. Anthropic subsidizes a free tier, optimizes that cost using Claude Code as a harness, & bills the enterprise at a high margin.\n\nIn other spaces, AI is bundled into the core product. Square includes Square AI at no extra fee because its payments take-rate absorbs light Q&A queries without breaking unit economics.\n\nEach path fits a different business. Eating the loss works only if investors keep writing bigger checks, or enterprise conversions subsidize the tail. Billing the buyer works where markets already buy on meter or outcome, like infrastructure & support.\n\nQuotas work when cramped users step up to rich enterprise contracts, as with Claude Code. A harness is necessary when workflows repeat often enough to warrant building software around the model.\n\nInference gets cheaper every quarter, yet agents always outspend the discount. Companies that align pricing & harnesses with the buyer lifecycle capture the margin without punishing the user.\n\nOriginally published on tomtunguz.com.",
+    "media": [
+      {
+        "id": "img_ttunguz_soph_cover",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg",
+        "alt": "X Article 封面图"
+      },
+      {
+        "id": "img_ttunguz_soph_1",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg",
+        "alt": "原文配图"
+      },
+      {
+        "id": "img_ttunguz_soph_2",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg",
+        "alt": "原文配图"
+      }
+    ]
+  },
+  "body_md": "推理价格每年降 5 到 10 倍，智能体软件消耗的 token 却要多 1000 倍。Tom Tunguz 认为，单价降得再快，也追不上智能体循环的用量。\n\n## 两种用法，两种成本\n\n软件买家用 AI 大致有两种方式：随手问问题，和让自主智能体去干活。\n\n问答简单直接，也便宜。\n\n智能体会做计划、调用别的智能体，同时管理几十到几百个与其他 AI 的对话。**这种用法会把毛利的账算崩。**token 单价降得快，智能体的循环涨得更快。\n\n所以，凡是买家已经开始用智能体的软件团队，都得做一个关键的战略选择。Tunguz 给了四个选项。\n\n## 一、硬扛亏损\n\n价格不动，烧钱换市场份额。\n\nClaude Code 这类编程智能体，对用满额度的个人套餐补贴 20 到 25 倍，赌的是重度用户会把整个团队转成企业合同。Tunguz 写道，Anthropic 靠企业和 API 的收入结构，加上个人用户整体用量较轻，目前综合毛利率保持在 80% 以上。他认为这个模式能跑通。\n\n## 二、向买家收费\n\n按用量收费，或者按完成的工作收费。Replit 用的是按工作量（effort）计价，客服领域的 Sierra 按工单收费。\n\n自主智能体曾让 Replit 的毛利率从 36% 掉到负 14%，之后它改成了按工作量计费。按工单收费的前提是总成本低于人工客服；可如果一张复杂工单烧掉的 token 超过了解决费，Sierra 在这张单上还是亏钱。\n\n## 三、给用户设上限\n\n限定每个用户能用多少 AI。这样能守住毛利，也能防止 token 开支失控。代价是客户账户里的收入扩张会被削掉一块，用户对产品价值的感知也会下降。\n\n## 四、用工程框架压成本\n\n用代码、路由和缓存把更小的模型或微调模型包起来，让 token 开支装得进固定的席位价。\n\nHarvey 的 token 用量曾暴涨 20 倍，毛利率从 50% 变成负 50%。靠路由、缓存、减少步骤、自研的开放模型，再加上大模型实验室降价，到 9 月它的毛利率重新转正。这个办法能保住固定价格，但需要真正的工程投入和领域测试，才能让更便宜的模型保持够用的水准。\n\n## 四条路可以混着用\n\n这些策略并不互斥，很多公司组合着用。Anthropic 补贴免费档，用 Claude Code 作为框架优化这部分成本，再以高毛利向企业收费。\n\n也有公司把 AI 直接打包进核心产品。Square 的 Square AI 不额外收费，因为支付抽成足以吸收轻量的问答请求，不破坏单位经济模型。\n\n## 每条路各有前提\n\nTunguz 的判断是：\n\n- 硬扛亏损，只有在投资人愿意继续开更大的支票，或者企业转化能补贴长尾用户时才行得通。\n- 向买家收费，适合本来就按计量或按结果采购的市场，比如基础设施和客服。\n- 设配额，适合被限得难受的用户会升级到高价企业合同的场景，Claude Code 就是这样。\n- 工作流重复得足够频繁、值得围绕模型专门写软件时，就必须做框架。\n\n推理每个季度都在变便宜，智能体的花费却总能超过降价幅度。他的结论是，**能让定价和框架跟上买家使用阶段变化的公司，既能拿住毛利，又不用惩罚用户。**做 AI 软件的团队，可以先判断自己的买家还停在问答阶段，还是已经进入智能体阶段，再决定用哪种组合。",
+  "rewrite_media": [
+    {
+      "media_id": "img_ttunguz_soph_cover",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "img_ttunguz_soph_1",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "img_ttunguz_soph_2",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}

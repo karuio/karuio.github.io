@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>Tom Tunguz：推理价格一年降 5 到 10 倍，智能体却要多用 1000 倍 token，AI 软件定价有四条路 · 他山</title><meta name="robots" content="noindex"></head><body><article class="article-reader" data-article-id="ttunguz-prices-user-sophistication">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">SaaS/云 / X Article · @ttunguz</p><h1>Tom Tunguz：推理价格一年降 5 到 10 倍，智能体却要多用 1000 倍 token，AI 软件定价有四条路</h1><p class="article-dek">买家从问答走向自主智能体后，毛利的账就算不过来了。Tunguz 列出硬扛亏损、向买家收费、给用户设上限、用工程框架压成本四种做法，用 Claude Code、Replit、Sierra、Harvey 举例，并说明各自适用的条件。</p><div class="article-meta"><time datetime="2026-12-08">本站收录 2026年12月8日 · 周二</time><span>原文发布 2026年12月7日 · 周一</span><span>原作者：Tom Tunguz</span><span>中文改写：<a href="/about">他山</a></span><span>AI 定价 · 智能体 · 毛利率 · SaaS · Claude Code · Harvey</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">中文改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://x.com/ttunguz/status/2129980233046761477" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="中文改写"><h2 class="section-heading">中文改写</h2><div class="prose"><p>推理价格每年降 5 到 10 倍，智能体软件消耗的 token 却要多 1000 倍。Tom Tunguz 认为，单价降得再快，也追不上智能体循环的用量。</p>
+<h2>两种用法，两种成本</h2>
+<p>软件买家用 AI 大致有两种方式：随手问问题，和让自主智能体去干活。</p>
+<p>问答简单直接，也便宜。</p>
+<p>智能体会做计划、调用别的智能体，同时管理几十到几百个与其他 AI 的对话。**这种用法会把毛利的账算崩。**token 单价降得快，智能体的循环涨得更快。</p>
+<p>所以，凡是买家已经开始用智能体的软件团队，都得做一个关键的战略选择。Tunguz 给了四个选项。</p>
+<h2>一、硬扛亏损</h2>
+<p>价格不动，烧钱换市场份额。</p>
+<p>Claude Code 这类编程智能体，对用满额度的个人套餐补贴 20 到 25 倍，赌的是重度用户会把整个团队转成企业合同。Tunguz 写道，Anthropic 靠企业和 API 的收入结构，加上个人用户整体用量较轻，目前综合毛利率保持在 80% 以上。他认为这个模式能跑通。</p>
+<h2>二、向买家收费</h2>
+<p>按用量收费，或者按完成的工作收费。Replit 用的是按工作量（effort）计价，客服领域的 Sierra 按工单收费。</p>
+<p>自主智能体曾让 Replit 的毛利率从 36% 掉到负 14%，之后它改成了按工作量计费。按工单收费的前提是总成本低于人工客服；可如果一张复杂工单烧掉的 token 超过了解决费，Sierra 在这张单上还是亏钱。</p>
+<h2>三、给用户设上限</h2>
+<p>限定每个用户能用多少 AI。这样能守住毛利，也能防止 token 开支失控。代价是客户账户里的收入扩张会被削掉一块，用户对产品价值的感知也会下降。</p>
+<h2>四、用工程框架压成本</h2>
+<p>用代码、路由和缓存把更小的模型或微调模型包起来，让 token 开支装得进固定的席位价。</p>
+<p>Harvey 的 token 用量曾暴涨 20 倍，毛利率从 50% 变成负 50%。靠路由、缓存、减少步骤、自研的开放模型，再加上大模型实验室降价，到 9 月它的毛利率重新转正。这个办法能保住固定价格，但需要真正的工程投入和领域测试，才能让更便宜的模型保持够用的水准。</p>
+<h2>四条路可以混着用</h2>
+<p>这些策略并不互斥，很多公司组合着用。Anthropic 补贴免费档，用 Claude Code 作为框架优化这部分成本，再以高毛利向企业收费。</p>
+<p>也有公司把 AI 直接打包进核心产品。Square 的 Square AI 不额外收费，因为支付抽成足以吸收轻量的问答请求，不破坏单位经济模型。</p>
+<h2>每条路各有前提</h2>
+<p>Tunguz 的判断是：</p>
+<ul>
+<li>硬扛亏损，只有在投资人愿意继续开更大的支票，或者企业转化能补贴长尾用户时才行得通。</li>
+<li>向买家收费，适合本来就按计量或按结果采购的市场，比如基础设施和客服。</li>
+<li>设配额，适合被限得难受的用户会升级到高价企业合同的场景，Claude Code 就是这样。</li>
+<li>工作流重复得足够频繁、值得围绕模型专门写软件时，就必须做框架。</li>
+</ul>
+<p>推理每个季度都在变便宜，智能体的花费却总能超过降价幅度。他的结论是，**能让定价和框架跟上买家使用阶段变化的公司，既能拿住毛利，又不用惩罚用户。**做 AI 软件的团队，可以先判断自己的买家还停在问答阶段，还是已经进入智能体阶段，再决定用哪种组合。</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文附带媒体；未核验其与具体段落的对应关系。</p><div class="original-media">
+<figure class="media-figure" data-media-id="img_ttunguz_soph_cover"><div class="media-frame"><img src="https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg" data-original-src="https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg" alt="X Article 封面图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/ttunguz/status/2129980233046761477" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="img_ttunguz_soph_1"><div class="media-frame"><img src="https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg" data-original-src="https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg" alt="原文配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/ttunguz/status/2129980233046761477" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="img_ttunguz_soph_2"><div class="media-frame"><img src="https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg" data-original-src="https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg" alt="原文配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/ttunguz/status/2129980233046761477" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section></div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">How Prices Change with User Sophistication in AI</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="img_ttunguz_soph_cover"><div class="media-frame"><img src="https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg" data-original-src="https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg" alt="X Article 封面图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/ttunguz/status/2129980233046761477" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="img_ttunguz_soph_1"><div class="media-frame"><img src="https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg" data-original-src="https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg" alt="原文配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/ttunguz/status/2129980233046761477" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="img_ttunguz_soph_2"><div class="media-frame"><img src="https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg" data-original-src="https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg" alt="原文配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/ttunguz/status/2129980233046761477" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="en"><p>How Prices Change with User Sophistication in AI</p>
+<p>Inference prices fall 5x to 10x a year, yet agentic software demands 1,000x more tokens.</p>
+<p>Software buyers use AI in two ways : quick questions &amp; autonomous agents. Q&amp;A is simple, straightforward, &amp; cheap.</p>
+<p>Agentic use breaks the gross margin math. An agent plans, calls other agents, &amp; manages tens to hundreds of conversations with other AIs at the same time. Token prices fall fast, yet agent loops outpace the discount.</p>
+<p>Every software team whose buyer has evolved to using agents must contemplate a key strategic decision with four options.</p>
+<p>Eat the loss. Keep prices flat &amp; burn cash for market share. Coding agents like Claude Code subsidize maxed-out individual plans 20-25x, betting power users convert their teams to enterprise contracts. Anthropic's enterprise &amp; API mix, plus lighter individual usage, keeps blended gross margins above 80% today. This model can work.</p>
+<p>Bill the buyer. Charge for usage or finished work, as Replit does with effort pricing &amp; Sierra does per ticket in customer support. After autonomous agents swung Replit's gross margin from 36% to negative 14%, it shifted to effort-based billing. Per-ticket pricing works while total cost stays below human support, though Sierra still loses money if a complex ticket burns more tokens than the resolution fee.</p>
+<p>Cap the user. Limit the user to a certain amount of AI. This maintains margins &amp; limits runaway token spend, yet it also haircuts revenue expansion in accounts &amp; decreases the perceived value of the product.</p>
+<p>Use a harness to cut cost. Wrap smaller or fine-tuned models in code, routing, &amp; caches so tokens stay inside a flat seat price. After a 20x token surge swung Harvey's gross margin from 50% to negative 50%, routing, caching, fewer steps, a custom open model, &amp; lab price cuts turned it positive again by September. It keeps flat pricing intact, though it takes real engineering &amp; domain tests to keep cheaper models sharp.</p>
+<p>Often, businesses mix &amp; match these strategies. They aren't mutually exclusive. Anthropic subsidizes a free tier, optimizes that cost using Claude Code as a harness, &amp; bills the enterprise at a high margin.</p>
+<p>In other spaces, AI is bundled into the core product. Square includes Square AI at no extra fee because its payments take-rate absorbs light Q&amp;A queries without breaking unit economics.</p>
+<p>Each path fits a different business. Eating the loss works only if investors keep writing bigger checks, or enterprise conversions subsidize the tail. Billing the buyer works where markets already buy on meter or outcome, like infrastructure &amp; support.</p>
+<p>Quotas work when cramped users step up to rich enterprise contracts, as with Claude Code. A harness is necessary when workflows repeat often enough to warrant building software around the model.</p>
+<p>Inference gets cheaper every quarter, yet agents always outspend the discount. Companies that align pricing &amp; harnesses with the buyer lifecycle capture the margin without punishing the user.</p>
+<p>Originally published on tomtunguz.com.</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为忠实改写，非逐字翻译。作者主张与已核实事实分开书写。</span><div><a href="https://x.com/ttunguz/status/2129980233046761477" target="_blank" rel="noopener noreferrer">打开原文 ↗</a><a href="https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/" target="_blank" rel="noopener noreferrer">相关链接 ↗</a></div></footer>
+</article></body></html>

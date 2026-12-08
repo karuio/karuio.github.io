@@ -1,5 +1,72 @@
 [
   {
+    "id": "dotey-design-patterns-ai-era",
+    "date": "2026-12-07",
+    "title": "宝玉：AI 时代大部分设计模式不重要，甚至有害，精力该放在模块边界和测试闭环上",
+    "dek": "模式套得太早，一个功能散进十几个文件，智能体要层层跳转才能读懂、改的时候也容易漏。宝玉认为设计模式原有的沟通和预留扩展两个用处，AI 都已替掉，真正要守住的是系统架构和验证循环。",
+    "url": "/a/dotey-design-patterns-ai-era",
+    "source_url": "https://x.com/dotey/status/2130010175675179317",
+    "tags": [
+      "AI 编程",
+      "设计模式",
+      "软件工程",
+      "系统架构",
+      "重构"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "thevalueist-jensen-case-24-hours",
+    "date": "2026-12-07",
+    "title": "TheValueist 记黄仁勋案 24 小时：司法部长称目前无犯罪证据，FBI 调查获参议员确认，矛头转向卢特尼克",
+    "dek": "12 月 6 日，美国司法部长 Blanche 在三档周日节目上说，目前没有证据显示黄仁勋或英伟达犯罪，英伟达也不是 Megaspeed 调查的目标，但强调答案随时可能改变。同一天，参议员华纳确认涉及 Alice Huang 的 FBI 调查仍在进行，共和党参议员向商务部长卢特尼克施压，沃伦没有排除刑事移送。",
+    "url": "/a/thevalueist-jensen-case-24-hours",
+    "source_url": "https://x.com/TheValueist/status/2129744065809834436",
+    "tags": [
+      "英伟达",
+      "黄仁勋",
+      "出口管制",
+      "Megaspeed",
+      "司法部",
+      "卢特尼克"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
+    "id": "ttunguz-prices-user-sophistication",
+    "date": "2026-12-07",
+    "title": "Tom Tunguz：推理价格一年降 5 到 10 倍，智能体却要多用 1000 倍 token，AI 软件定价有四条路",
+    "dek": "买家从问答走向自主智能体后，毛利的账就算不过来了。Tunguz 列出硬扛亏损、向买家收费、给用户设上限、用工程框架压成本四种做法，用 Claude Code、Replit、Sierra、Harvey 举例，并说明各自适用的条件。",
+    "url": "/a/ttunguz-prices-user-sophistication",
+    "source_url": "https://x.com/ttunguz/status/2129980233046761477",
+    "tags": [
+      "AI 定价",
+      "智能体",
+      "毛利率",
+      "SaaS",
+      "Claude Code",
+      "Harvey"
+    ],
+    "sector": "SaaS/云"
+  },
+  {
+    "id": "zvi-ai-crypto-research-paused",
+    "date": "2026-12-07",
+    "title": "Zvi：三大实验室暂停 AI 密码学研究，能争取几个月到一两年，代价是不知道什么会先被攻破",
+    "dek": "美国政府要求 Anthropic、OpenAI 和 Google 暂停用 AI 破解加密的研究。Zvi 认为暂停换来的时间有限，还会让人更难判断风险；他梳理了 NSA 对未发布模型的秘密审查、两家实验室的联合声明和各方解读，并主张迁移要比官方要求更快。",
+    "url": "/a/zvi-ai-crypto-research-paused",
+    "source_url": "https://x.com/TheZvi/status/2130061430556893635",
+    "tags": [
+      "AI 安全",
+      "密码学",
+      "后量子密码",
+      "NSA",
+      "AI 监管",
+      "加密货币"
+    ],
+    "sector": "AI"
+  },
+  {
     "id": "dotey-anthropic-openai-crypto-joint-statement",
     "date": "2026-12-06",
     "title": "宝玉整理：Anthropic 和 OpenAI 联合认领加密弱点发现，自家后量子迁移提前到 2027 年上半年",
