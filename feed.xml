@@ -5,8 +5,874 @@
     <link>https://karuio.github.io/</link>
     <description>他山之石，可以攻玉 · 研究员 X 长文中文改写</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:10:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:17:11 +0000</lastBuildDate>
     <atom:link href="https://karuio.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>宝玉：AI 时代大部分设计模式不重要，甚至有害，精力该放在模块边界和测试闭环上</title>
+      <link>https://karuio.github.io/a/dotey-design-patterns-ai-era</link>
+      <guid isPermaLink="true">https://karuio.github.io/a/dotey-design-patterns-ai-era</guid>
+      <pubDate>Mon, 07 Dec 2026 18:42:54 +0000</pubDate>
+      <author>宝玉</author>
+      <description><![CDATA[<p><em>模式套得太早，一个功能散进十几个文件，智能体要层层跳转才能读懂、改的时候也容易漏。宝玉认为设计模式原有的沟通和预留扩展两个用处，AI 都已替掉，真正要守住的是系统架构和验证循环。</em></p>
+<h2>中文改写</h2>
+<p>宝玉的看法很直接：在 AI 时代，大部分设计模式不仅不重要，甚至可能有害。</p>
+<p>他并不否定设计模式本身。它是好东西，只是在 AI 出现之前价值就有限。<strong>把大系统拆成职责独立的模块，能帮 AI 减负；在模块内部套太多设计模式、层层跳转，反而给 AI 添乱。</strong></p>
+<p>设计模式是前人总结的代码组织套路：遇到某类常见问题，就按固定结构来写，比如单例、工厂、观察者、策略。最有名的是 1994 年《设计模式》一书收录的 23 个，很多程序员把它当必修课。宝玉认为，学好设计模式和学好编程、学好软件工程是两回事。</p>
+<h2>先有问题，才有模式</h2>
+<p>《设计模式》里的 23 个模式，是四位作者从已有系统里归纳出来的。顺序是先有问题，再有解决方案，最后才有名字。</p>
+<p>现实中很多人反过来，拿着模式找地方套。三行能写完的逻辑，加上工厂、策略、观察者，变成十几个类。</p>
+<p>宝玉把这叫<strong>过早抽象</strong>，和过早优化是同一类问题：需求还没稳定，就为想象中的变化付了成本。</p>
+<p>他也说不用笑话谁。学了设计模式然后滥用，是大部分“古法编程”程序员的必经之路，他自己经历过，很多人都经历过。《重构与模式》的作者 Joshua Kerievsky 也写过自己有一段滥用模式的时期，后来他改成在重构时按需引入模式，不在一开始就设计进去。</p>
+<h2>很多模式在弥补语言的不足</h2>
+<p>Peter Norvig 在 1996 年分析过：23 个模式里有 16 个，在 Lisp、Dylan 这类动态语言里要么不需要，要么简单得多。</p>
+<p>今天更明显。策略模式就是传一个函数，迭代器是语言自带的，观察者模式被各种框架内置了。</p>
+<h2>设计模式原来的两个用处，AI 都接手了</h2>
+<p>过去设计模式有两个实际用处。一是沟通，说一句“这里用适配器”，同事就懂。二是预留灵活性：以后改代码很贵，所以先把扩展点留好。</p>
+<p>现在所有模式 AI 都学过，把场景讲清楚，它会选合适的写法，不用人去背。改代码的成本也大幅下降，等变化真的来了再重构也来得及，提前留的扩展点大多用不上。</p>
+<h2>模式套早了，会拖慢智能体的反馈</h2>
+<p>智能体改代码要先读代码。一个功能被拆进接口、工厂、适配器、装饰器，逻辑散在十几个文件里，它得一层层跳转才能拼出完整流程，改的时候也更容易漏掉某一处。</p>
+<p>抽象层越多，一个小改动要碰的文件就越多。<strong>简单直接、一眼能看完的代码，人好读，AI 也好改。</strong></p>
+<h2>真正要花精力的是架构和验证</h2>
+<p>设计模式管的是局部代码怎么组织；系统架构和软件工程管的是全局：数据结构怎么定，模块边界划在哪，改完代码怎么靠自动化测试验证。在宝玉看来，这正是 AI 能低成本重构代码的前提。</p>
+<p>只要模块边界干净、有测试闭环兜底，单个模块内部写得粗糙一点，问题也被限制在局部，随时让智能体推倒重写的成本都很低。反过来，系统边界一团乱麻，又没有测试和反馈循环，局部套再多设计模式也救不回来。</p>
+<p>这条帖子引用了他稍早的一条回复，那条从“过早优化”谈起。他以《软件工程之美》作者的身份写道：要避免的是“过早”优化，并非不优化；过早优化的问题在于花了大量精力，收益有限。先 Make it work，是为了尽早建立循环，让智能体和自己都能拿到反馈；Make it fast 放在最后，是要等模糊的需求变清晰、功能稳定、找出瓶颈再优化。真正有效的性能优化也是一个循环：先度量，找瓶颈，再优化，后复测。有了 AI，重构屎山的成本大幅下降，前提是懂软件工程和系统架构。</p>
+<p>他的建议是：**人的精力放在定边界、理数据、搭验证闭环上。**模块内部先用简单直接的代码跑起来，等业务演进到真有瓶颈的时候，再让 AI 按需重构。</p>
+
+<h2>原文</h2>
+<p><em>在 AI 时代，大部分设计模式不仅不重要，甚至可能是有害的。</em></p>
+<p>在 AI 时代，大部分设计模式不仅不重要，甚至可能是有害的。</p>
+<p>设计模式这个词曾一度很火，本身是好东西，但在 AI 出现之前，它的价值就有限。把大系统拆成职责独立的模块，能帮 AI 减负。在模块内部套太多设计模式、搞层层跳转，就会给 AI 添乱。</p>
+<p>设计模式是前人总结的一套代码组织套路，遇到某类常见问题，就按某种固定结构来写，比如单例、工厂、观察者、策略。最有名的是 1994 年《设计模式》一书收录的 23 个，很多程序员把它当成必修课。</p>
+<p>很多人以为学好设计模式就等于学好了编程和软件工程，这是两回事。</p>
+<ol>
+<li>先有场景，才有模式</li>
+</ol>
+<p>《设计模式》一书里有 23 个模式，是四位作者从已有系统里归纳出来的。</p>
+<p>注意顺序很重要，是先有问题，再有解决方案，最后才有名字。</p>
+<p>但现实中很多人顺序是反的，拿着模式找地方套，三行能写完的逻辑，加上工厂、策略、观察者，变成十几个类。</p>
+<p>这和过早优化是同一类问题，可以叫过早抽象：需求还没稳定，就为想象中的变化付了成本。</p>
+<p>但也不用笑话谁，学习设计模式然后滥用模式这是大部分古法编程程序员的必经之路，我自己经历过，很多人都经历过。</p>
+<p>《重构与模式》的作者 Joshua Kerievsky 也写过，他自己也有过一段滥用模式的时期。他后来的做法是在重构时按需引入模式，不在一开始就设计进去。</p>
+<ol start="2">
+<li>很多模式是在弥补语言的不足</li>
+</ol>
+<p>Peter Norvig 在 1996 年做过分析：23 个模式里有 16 个，在 Lisp、Dylan 这类动态语言里要么不需要，要么简单得多。</p>
+<p>今天更明显。策略模式就是传一个函数，迭代器模式是语言自带的，观察者模式被各种框架内置了。</p>
+<ol start="3">
+<li>设计模式的优势在 AI 时代已经没什么了</li>
+</ol>
+<p>设计模式过去有两个实际用处。一是沟通，说一句“这里用适配器”，同事就懂。二是预留灵活性，以后改代码很贵，所以先把扩展点留好。</p>
+<p>现在所有模式 AI 都学过，你把场景讲清楚，它会选合适的写法，不需要你背。改代码的成本也大幅下降，等变化真的来了再重构也来得及，提前留的扩展点大多用不上。</p>
+<ol start="4">
+<li>提早套模式会拖慢 AI 的反馈效率。</li>
+</ol>
+<p>智能体改代码要先读代码。一个功能被拆进接口、工厂、适配器、装饰器，逻辑散在十几个文件里，它得一层层跳转才能拼出完整流程，改的时候也更容易漏掉某一处。</p>
+<p>抽象层越多，一个小改动要碰的文件就越多。简单直接、一眼能看完的代码，人好读，AI 也好改。</p>
+<ol start="5">
+<li>真正重要的是软件工程和系统架构</li>
+</ol>
+<p>设计模式管的是局部代码怎么组织，系统架构和软件工程管的是全局：数据结构怎么定，模块边界划在哪，改完代码怎么靠自动化测试去验证。这正是 AI 能低成本重构代码的前提。</p>
+<p>只要模块边界干净、有测试闭环兜底，就算单个模块内部写得粗糙一点，问题也限制在局部，随时让智能体推倒重写的成本都很低。</p>
+<p>反过来，如果系统边界一团乱麻，又没有测试和反馈循环，局部套再多设计模式也救不回来。</p>
+<p>在 AI 时代，人的精力该放在定边界、理数据和搭验证闭环上。模块内部先用简单直接的代码跑起来，等业务演进到真有瓶颈的时候，再让 AI 按需重构就够了。</p>
+<blockquote>
+<p>引用宝玉稍早的帖子（https://x.com/dotey/status/2129965825423806904）：</p>
+<p>作为《软件工程之美》作者，我是懂软件工程的。</p>
+<ol>
+<li>
+<p>是不要“过早” 优化，不是不要优化</p>
+</li>
+<li>
+<p>过早优化不是说没价值，而是你花了大量精力收益是有限的</p>
+</li>
+<li>
+<p>要先 Make it work 跑起来是因为你要尽早建立 Loop 循环，让 Agent 和你自己能得到反馈。</p>
+</li>
+<li>
+<p>Make it fast 放在最后，是因为要等模糊的需求变得清晰，让功能稳定，要识别出瓶颈再优化</p>
+</li>
+<li>
+<p>真正有效的性能性能优化是：先度量 -&gt; 找瓶颈 -&gt; 再优化 -&gt; 后复测，也是一个 Loop</p>
+</li>
+<li>
+<p>有了 AI 让屎山重构的成本大幅下降，前提是你懂软件工程和系统架构，设计模式不重要：）</p>
+</li>
+</ol>
+<p>https://t.co/B4wm1piDo9</p>
+</blockquote>
+<p><strong>原文链接：</strong><a href="https://x.com/dotey/status/2130010175675179317">https://x.com/dotey/status/2130010175675179317</a></p>
+<p><strong>相关链接：</strong><a href="https://x.com/dotey/status/2129965825423806904">https://x.com/dotey/status/2129965825423806904</a></p>]]></description>
+      <content:encoded><![CDATA[<p><em>模式套得太早，一个功能散进十几个文件，智能体要层层跳转才能读懂、改的时候也容易漏。宝玉认为设计模式原有的沟通和预留扩展两个用处，AI 都已替掉，真正要守住的是系统架构和验证循环。</em></p>
+<h2>中文改写</h2>
+<p>宝玉的看法很直接：在 AI 时代，大部分设计模式不仅不重要，甚至可能有害。</p>
+<p>他并不否定设计模式本身。它是好东西，只是在 AI 出现之前价值就有限。<strong>把大系统拆成职责独立的模块，能帮 AI 减负；在模块内部套太多设计模式、层层跳转，反而给 AI 添乱。</strong></p>
+<p>设计模式是前人总结的代码组织套路：遇到某类常见问题，就按固定结构来写，比如单例、工厂、观察者、策略。最有名的是 1994 年《设计模式》一书收录的 23 个，很多程序员把它当必修课。宝玉认为，学好设计模式和学好编程、学好软件工程是两回事。</p>
+<h2>先有问题，才有模式</h2>
+<p>《设计模式》里的 23 个模式，是四位作者从已有系统里归纳出来的。顺序是先有问题，再有解决方案，最后才有名字。</p>
+<p>现实中很多人反过来，拿着模式找地方套。三行能写完的逻辑，加上工厂、策略、观察者，变成十几个类。</p>
+<p>宝玉把这叫<strong>过早抽象</strong>，和过早优化是同一类问题：需求还没稳定，就为想象中的变化付了成本。</p>
+<p>他也说不用笑话谁。学了设计模式然后滥用，是大部分“古法编程”程序员的必经之路，他自己经历过，很多人都经历过。《重构与模式》的作者 Joshua Kerievsky 也写过自己有一段滥用模式的时期，后来他改成在重构时按需引入模式，不在一开始就设计进去。</p>
+<h2>很多模式在弥补语言的不足</h2>
+<p>Peter Norvig 在 1996 年分析过：23 个模式里有 16 个，在 Lisp、Dylan 这类动态语言里要么不需要，要么简单得多。</p>
+<p>今天更明显。策略模式就是传一个函数，迭代器是语言自带的，观察者模式被各种框架内置了。</p>
+<h2>设计模式原来的两个用处，AI 都接手了</h2>
+<p>过去设计模式有两个实际用处。一是沟通，说一句“这里用适配器”，同事就懂。二是预留灵活性：以后改代码很贵，所以先把扩展点留好。</p>
+<p>现在所有模式 AI 都学过，把场景讲清楚，它会选合适的写法，不用人去背。改代码的成本也大幅下降，等变化真的来了再重构也来得及，提前留的扩展点大多用不上。</p>
+<h2>模式套早了，会拖慢智能体的反馈</h2>
+<p>智能体改代码要先读代码。一个功能被拆进接口、工厂、适配器、装饰器，逻辑散在十几个文件里，它得一层层跳转才能拼出完整流程，改的时候也更容易漏掉某一处。</p>
+<p>抽象层越多，一个小改动要碰的文件就越多。<strong>简单直接、一眼能看完的代码，人好读，AI 也好改。</strong></p>
+<h2>真正要花精力的是架构和验证</h2>
+<p>设计模式管的是局部代码怎么组织；系统架构和软件工程管的是全局：数据结构怎么定，模块边界划在哪，改完代码怎么靠自动化测试验证。在宝玉看来，这正是 AI 能低成本重构代码的前提。</p>
+<p>只要模块边界干净、有测试闭环兜底，单个模块内部写得粗糙一点，问题也被限制在局部，随时让智能体推倒重写的成本都很低。反过来，系统边界一团乱麻，又没有测试和反馈循环，局部套再多设计模式也救不回来。</p>
+<p>这条帖子引用了他稍早的一条回复，那条从“过早优化”谈起。他以《软件工程之美》作者的身份写道：要避免的是“过早”优化，并非不优化；过早优化的问题在于花了大量精力，收益有限。先 Make it work，是为了尽早建立循环，让智能体和自己都能拿到反馈；Make it fast 放在最后，是要等模糊的需求变清晰、功能稳定、找出瓶颈再优化。真正有效的性能优化也是一个循环：先度量，找瓶颈，再优化，后复测。有了 AI，重构屎山的成本大幅下降，前提是懂软件工程和系统架构。</p>
+<p>他的建议是：**人的精力放在定边界、理数据、搭验证闭环上。**模块内部先用简单直接的代码跑起来，等业务演进到真有瓶颈的时候，再让 AI 按需重构。</p>
+
+<h2>原文</h2>
+<p><em>在 AI 时代，大部分设计模式不仅不重要，甚至可能是有害的。</em></p>
+<p>在 AI 时代，大部分设计模式不仅不重要，甚至可能是有害的。</p>
+<p>设计模式这个词曾一度很火，本身是好东西，但在 AI 出现之前，它的价值就有限。把大系统拆成职责独立的模块，能帮 AI 减负。在模块内部套太多设计模式、搞层层跳转，就会给 AI 添乱。</p>
+<p>设计模式是前人总结的一套代码组织套路，遇到某类常见问题，就按某种固定结构来写，比如单例、工厂、观察者、策略。最有名的是 1994 年《设计模式》一书收录的 23 个，很多程序员把它当成必修课。</p>
+<p>很多人以为学好设计模式就等于学好了编程和软件工程，这是两回事。</p>
+<ol>
+<li>先有场景，才有模式</li>
+</ol>
+<p>《设计模式》一书里有 23 个模式，是四位作者从已有系统里归纳出来的。</p>
+<p>注意顺序很重要，是先有问题，再有解决方案，最后才有名字。</p>
+<p>但现实中很多人顺序是反的，拿着模式找地方套，三行能写完的逻辑，加上工厂、策略、观察者，变成十几个类。</p>
+<p>这和过早优化是同一类问题，可以叫过早抽象：需求还没稳定，就为想象中的变化付了成本。</p>
+<p>但也不用笑话谁，学习设计模式然后滥用模式这是大部分古法编程程序员的必经之路，我自己经历过，很多人都经历过。</p>
+<p>《重构与模式》的作者 Joshua Kerievsky 也写过，他自己也有过一段滥用模式的时期。他后来的做法是在重构时按需引入模式，不在一开始就设计进去。</p>
+<ol start="2">
+<li>很多模式是在弥补语言的不足</li>
+</ol>
+<p>Peter Norvig 在 1996 年做过分析：23 个模式里有 16 个，在 Lisp、Dylan 这类动态语言里要么不需要，要么简单得多。</p>
+<p>今天更明显。策略模式就是传一个函数，迭代器模式是语言自带的，观察者模式被各种框架内置了。</p>
+<ol start="3">
+<li>设计模式的优势在 AI 时代已经没什么了</li>
+</ol>
+<p>设计模式过去有两个实际用处。一是沟通，说一句“这里用适配器”，同事就懂。二是预留灵活性，以后改代码很贵，所以先把扩展点留好。</p>
+<p>现在所有模式 AI 都学过，你把场景讲清楚，它会选合适的写法，不需要你背。改代码的成本也大幅下降，等变化真的来了再重构也来得及，提前留的扩展点大多用不上。</p>
+<ol start="4">
+<li>提早套模式会拖慢 AI 的反馈效率。</li>
+</ol>
+<p>智能体改代码要先读代码。一个功能被拆进接口、工厂、适配器、装饰器，逻辑散在十几个文件里，它得一层层跳转才能拼出完整流程，改的时候也更容易漏掉某一处。</p>
+<p>抽象层越多，一个小改动要碰的文件就越多。简单直接、一眼能看完的代码，人好读，AI 也好改。</p>
+<ol start="5">
+<li>真正重要的是软件工程和系统架构</li>
+</ol>
+<p>设计模式管的是局部代码怎么组织，系统架构和软件工程管的是全局：数据结构怎么定，模块边界划在哪，改完代码怎么靠自动化测试去验证。这正是 AI 能低成本重构代码的前提。</p>
+<p>只要模块边界干净、有测试闭环兜底，就算单个模块内部写得粗糙一点，问题也限制在局部，随时让智能体推倒重写的成本都很低。</p>
+<p>反过来，如果系统边界一团乱麻，又没有测试和反馈循环，局部套再多设计模式也救不回来。</p>
+<p>在 AI 时代，人的精力该放在定边界、理数据和搭验证闭环上。模块内部先用简单直接的代码跑起来，等业务演进到真有瓶颈的时候，再让 AI 按需重构就够了。</p>
+<blockquote>
+<p>引用宝玉稍早的帖子（https://x.com/dotey/status/2129965825423806904）：</p>
+<p>作为《软件工程之美》作者，我是懂软件工程的。</p>
+<ol>
+<li>
+<p>是不要“过早” 优化，不是不要优化</p>
+</li>
+<li>
+<p>过早优化不是说没价值，而是你花了大量精力收益是有限的</p>
+</li>
+<li>
+<p>要先 Make it work 跑起来是因为你要尽早建立 Loop 循环，让 Agent 和你自己能得到反馈。</p>
+</li>
+<li>
+<p>Make it fast 放在最后，是因为要等模糊的需求变得清晰，让功能稳定，要识别出瓶颈再优化</p>
+</li>
+<li>
+<p>真正有效的性能性能优化是：先度量 -&gt; 找瓶颈 -&gt; 再优化 -&gt; 后复测，也是一个 Loop</p>
+</li>
+<li>
+<p>有了 AI 让屎山重构的成本大幅下降，前提是你懂软件工程和系统架构，设计模式不重要：）</p>
+</li>
+</ol>
+<p>https://t.co/B4wm1piDo9</p>
+</blockquote>
+<p><strong>原文链接：</strong><a href="https://x.com/dotey/status/2130010175675179317">https://x.com/dotey/status/2130010175675179317</a></p>
+<p><strong>相关链接：</strong><a href="https://x.com/dotey/status/2129965825423806904">https://x.com/dotey/status/2129965825423806904</a></p>]]></content:encoded>
+      <qiaomu:versions><![CDATA[{"version": 1, "original": {"title": "在 AI 时代，大部分设计模式不仅不重要，甚至可能是有害的。", "url": "https://x.com/dotey/status/2130010175675179317", "lang": "zh", "html": "<h2>在 AI 时代，大部分设计模式不仅不重要，甚至可能是有害的。</h2>\n\n<p>在 AI 时代，大部分设计模式不仅不重要，甚至可能是有害的。</p>\n<p>设计模式这个词曾一度很火，本身是好东西，但在 AI 出现之前，它的价值就有限。把大系统拆成职责独立的模块，能帮 AI 减负。在模块内部套太多设计模式、搞层层跳转，就会给 AI 添乱。</p>\n<p>设计模式是前人总结的一套代码组织套路，遇到某类常见问题，就按某种固定结构来写，比如单例、工厂、观察者、策略。最有名的是 1994 年《设计模式》一书收录的 23 个，很多程序员把它当成必修课。</p>\n<p>很多人以为学好设计模式就等于学好了编程和软件工程，这是两回事。</p>\n<ol>\n<li>先有场景，才有模式</li>\n</ol>\n<p>《设计模式》一书里有 23 个模式，是四位作者从已有系统里归纳出来的。</p>\n<p>注意顺序很重要，是先有问题，再有解决方案，最后才有名字。</p>\n<p>但现实中很多人顺序是反的，拿着模式找地方套，三行能写完的逻辑，加上工厂、策略、观察者，变成十几个类。</p>\n<p>这和过早优化是同一类问题，可以叫过早抽象：需求还没稳定，就为想象中的变化付了成本。</p>\n<p>但也不用笑话谁，学习设计模式然后滥用模式这是大部分古法编程程序员的必经之路，我自己经历过，很多人都经历过。</p>\n<p>《重构与模式》的作者 Joshua Kerievsky 也写过，他自己也有过一段滥用模式的时期。他后来的做法是在重构时按需引入模式，不在一开始就设计进去。</p>\n<ol start=\"2\">\n<li>很多模式是在弥补语言的不足</li>\n</ol>\n<p>Peter Norvig 在 1996 年做过分析：23 个模式里有 16 个，在 Lisp、Dylan 这类动态语言里要么不需要，要么简单得多。</p>\n<p>今天更明显。策略模式就是传一个函数，迭代器模式是语言自带的，观察者模式被各种框架内置了。</p>\n<ol start=\"3\">\n<li>设计模式的优势在 AI 时代已经没什么了</li>\n</ol>\n<p>设计模式过去有两个实际用处。一是沟通，说一句“这里用适配器”，同事就懂。二是预留灵活性，以后改代码很贵，所以先把扩展点留好。</p>\n<p>现在所有模式 AI 都学过，你把场景讲清楚，它会选合适的写法，不需要你背。改代码的成本也大幅下降，等变化真的来了再重构也来得及，提前留的扩展点大多用不上。</p>\n<ol start=\"4\">\n<li>提早套模式会拖慢 AI 的反馈效率。</li>\n</ol>\n<p>智能体改代码要先读代码。一个功能被拆进接口、工厂、适配器、装饰器，逻辑散在十几个文件里，它得一层层跳转才能拼出完整流程，改的时候也更容易漏掉某一处。</p>\n<p>抽象层越多，一个小改动要碰的文件就越多。简单直接、一眼能看完的代码，人好读，AI 也好改。</p>\n<ol start=\"5\">\n<li>真正重要的是软件工程和系统架构</li>\n</ol>\n<p>设计模式管的是局部代码怎么组织，系统架构和软件工程管的是全局：数据结构怎么定，模块边界划在哪，改完代码怎么靠自动化测试去验证。这正是 AI 能低成本重构代码的前提。</p>\n<p>只要模块边界干净、有测试闭环兜底，就算单个模块内部写得粗糙一点，问题也限制在局部，随时让智能体推倒重写的成本都很低。</p>\n<p>反过来，如果系统边界一团乱麻，又没有测试和反馈循环，局部套再多设计模式也救不回来。</p>\n<p>在 AI 时代，人的精力该放在定边界、理数据和搭验证闭环上。模块内部先用简单直接的代码跑起来，等业务演进到真有瓶颈的时候，再让 AI 按需重构就够了。</p>\n<blockquote>\n<p>引用宝玉稍早的帖子（https://x.com/dotey/status/2129965825423806904）：</p>\n<p>作为《软件工程之美》作者，我是懂软件工程的。</p>\n<ol>\n<li>\n<p>是不要“过早” 优化，不是不要优化</p>\n</li>\n<li>\n<p>过早优化不是说没价值，而是你花了大量精力收益是有限的</p>\n</li>\n<li>\n<p>要先 Make it work 跑起来是因为你要尽早建立 Loop 循环，让 Agent 和你自己能得到反馈。</p>\n</li>\n<li>\n<p>Make it fast 放在最后，是因为要等模糊的需求变得清晰，让功能稳定，要识别出瓶颈再优化</p>\n</li>\n<li>\n<p>真正有效的性能性能优化是：先度量 -&gt; 找瓶颈 -&gt; 再优化 -&gt; 后复测，也是一个 Loop</p>\n</li>\n<li>\n<p>有了 AI 让屎山重构的成本大幅下降，前提是你懂软件工程和系统架构，设计模式不重要：）</p>\n</li>\n</ol>\n<p>https://t.co/B4wm1piDo9</p>\n</blockquote>\n<p>原文链接：<a href=\"https://x.com/dotey/status/2130010175675179317\">https://x.com/dotey/status/2130010175675179317</a></p>\n<p>相关链接：<a href=\"https://x.com/dotey/status/2129965825423806904\">https://x.com/dotey/status/2129965825423806904</a></p>"}, "rewrite": {"title": "宝玉：AI 时代大部分设计模式不重要，甚至有害，精力该放在模块边界和测试闭环上", "markdown": "宝玉的看法很直接：在 AI 时代，大部分设计模式不仅不重要，甚至可能有害。\n\n他并不否定设计模式本身。它是好东西，只是在 AI 出现之前价值就有限。**把大系统拆成职责独立的模块，能帮 AI 减负；在模块内部套太多设计模式、层层跳转，反而给 AI 添乱。**\n\n设计模式是前人总结的代码组织套路：遇到某类常见问题，就按固定结构来写，比如单例、工厂、观察者、策略。最有名的是 1994 年《设计模式》一书收录的 23 个，很多程序员把它当必修课。宝玉认为，学好设计模式和学好编程、学好软件工程是两回事。\n\n## 先有问题，才有模式\n\n《设计模式》里的 23 个模式，是四位作者从已有系统里归纳出来的。顺序是先有问题，再有解决方案，最后才有名字。\n\n现实中很多人反过来，拿着模式找地方套。三行能写完的逻辑，加上工厂、策略、观察者，变成十几个类。\n\n宝玉把这叫**过早抽象**，和过早优化是同一类问题：需求还没稳定，就为想象中的变化付了成本。\n\n他也说不用笑话谁。学了设计模式然后滥用，是大部分“古法编程”程序员的必经之路，他自己经历过，很多人都经历过。《重构与模式》的作者 Joshua Kerievsky 也写过自己有一段滥用模式的时期，后来他改成在重构时按需引入模式，不在一开始就设计进去。\n\n## 很多模式在弥补语言的不足\n\nPeter Norvig 在 1996 年分析过：23 个模式里有 16 个，在 Lisp、Dylan 这类动态语言里要么不需要，要么简单得多。\n\n今天更明显。策略模式就是传一个函数，迭代器是语言自带的，观察者模式被各种框架内置了。\n\n## 设计模式原来的两个用处，AI 都接手了\n\n过去设计模式有两个实际用处。一是沟通，说一句“这里用适配器”，同事就懂。二是预留灵活性：以后改代码很贵，所以先把扩展点留好。\n\n现在所有模式 AI 都学过，把场景讲清楚，它会选合适的写法，不用人去背。改代码的成本也大幅下降，等变化真的来了再重构也来得及，提前留的扩展点大多用不上。\n\n## 模式套早了，会拖慢智能体的反馈\n\n智能体改代码要先读代码。一个功能被拆进接口、工厂、适配器、装饰器，逻辑散在十几个文件里，它得一层层跳转才能拼出完整流程，改的时候也更容易漏掉某一处。\n\n抽象层越多，一个小改动要碰的文件就越多。**简单直接、一眼能看完的代码，人好读，AI 也好改。**\n\n## 真正要花精力的是架构和验证\n\n设计模式管的是局部代码怎么组织；系统架构和软件工程管的是全局：数据结构怎么定，模块边界划在哪，改完代码怎么靠自动化测试验证。在宝玉看来，这正是 AI 能低成本重构代码的前提。\n\n只要模块边界干净、有测试闭环兜底，单个模块内部写得粗糙一点，问题也被限制在局部，随时让智能体推倒重写的成本都很低。反过来，系统边界一团乱麻，又没有测试和反馈循环，局部套再多设计模式也救不回来。\n\n这条帖子引用了他稍早的一条回复，那条从“过早优化”谈起。他以《软件工程之美》作者的身份写道：要避免的是“过早”优化，并非不优化；过早优化的问题在于花了大量精力，收益有限。先 Make it work，是为了尽早建立循环，让智能体和自己都能拿到反馈；Make it fast 放在最后，是要等模糊的需求变清晰、功能稳定、找出瓶颈再优化。真正有效的性能优化也是一个循环：先度量，找瓶颈，再优化，后复测。有了 AI，重构屎山的成本大幅下降，前提是懂软件工程和系统架构。\n\n他的建议是：**人的精力放在定边界、理数据、搭验证闭环上。**模块内部先用简单直接的代码跑起来，等业务演进到真有瓶颈的时候，再让 AI 按需重构。", "html": "<p>宝玉的看法很直接：在 AI 时代，大部分设计模式不仅不重要，甚至可能有害。</p>\n<p>他并不否定设计模式本身。它是好东西，只是在 AI 出现之前价值就有限。<strong>把大系统拆成职责独立的模块，能帮 AI 减负；在模块内部套太多设计模式、层层跳转，反而给 AI 添乱。</strong></p>\n<p>设计模式是前人总结的代码组织套路：遇到某类常见问题，就按固定结构来写，比如单例、工厂、观察者、策略。最有名的是 1994 年《设计模式》一书收录的 23 个，很多程序员把它当必修课。宝玉认为，学好设计模式和学好编程、学好软件工程是两回事。</p>\n<h2>先有问题，才有模式</h2>\n<p>《设计模式》里的 23 个模式，是四位作者从已有系统里归纳出来的。顺序是先有问题，再有解决方案，最后才有名字。</p>\n<p>现实中很多人反过来，拿着模式找地方套。三行能写完的逻辑，加上工厂、策略、观察者，变成十几个类。</p>\n<p>宝玉把这叫<strong>过早抽象</strong>，和过早优化是同一类问题：需求还没稳定，就为想象中的变化付了成本。</p>\n<p>他也说不用笑话谁。学了设计模式然后滥用，是大部分“古法编程”程序员的必经之路，他自己经历过，很多人都经历过。《重构与模式》的作者 Joshua Kerievsky 也写过自己有一段滥用模式的时期，后来他改成在重构时按需引入模式，不在一开始就设计进去。</p>\n<h2>很多模式在弥补语言的不足</h2>\n<p>Peter Norvig 在 1996 年分析过：23 个模式里有 16 个，在 Lisp、Dylan 这类动态语言里要么不需要，要么简单得多。</p>\n<p>今天更明显。策略模式就是传一个函数，迭代器是语言自带的，观察者模式被各种框架内置了。</p>\n<h2>设计模式原来的两个用处，AI 都接手了</h2>\n<p>过去设计模式有两个实际用处。一是沟通，说一句“这里用适配器”，同事就懂。二是预留灵活性：以后改代码很贵，所以先把扩展点留好。</p>\n<p>现在所有模式 AI 都学过，把场景讲清楚，它会选合适的写法，不用人去背。改代码的成本也大幅下降，等变化真的来了再重构也来得及，提前留的扩展点大多用不上。</p>\n<h2>模式套早了，会拖慢智能体的反馈</h2>\n<p>智能体改代码要先读代码。一个功能被拆进接口、工厂、适配器、装饰器，逻辑散在十几个文件里，它得一层层跳转才能拼出完整流程，改的时候也更容易漏掉某一处。</p>\n<p>抽象层越多，一个小改动要碰的文件就越多。<strong>简单直接、一眼能看完的代码，人好读，AI 也好改。</strong></p>\n<h2>真正要花精力的是架构和验证</h2>\n<p>设计模式管的是局部代码怎么组织；系统架构和软件工程管的是全局：数据结构怎么定，模块边界划在哪，改完代码怎么靠自动化测试验证。在宝玉看来，这正是 AI 能低成本重构代码的前提。</p>\n<p>只要模块边界干净、有测试闭环兜底，单个模块内部写得粗糙一点，问题也被限制在局部，随时让智能体推倒重写的成本都很低。反过来，系统边界一团乱麻，又没有测试和反馈循环，局部套再多设计模式也救不回来。</p>\n<p>这条帖子引用了他稍早的一条回复，那条从“过早优化”谈起。他以《软件工程之美》作者的身份写道：要避免的是“过早”优化，并非不优化；过早优化的问题在于花了大量精力，收益有限。先 Make it work，是为了尽早建立循环，让智能体和自己都能拿到反馈；Make it fast 放在最后，是要等模糊的需求变清晰、功能稳定、找出瓶颈再优化。真正有效的性能优化也是一个循环：先度量，找瓶颈，再优化，后复测。有了 AI，重构屎山的成本大幅下降，前提是懂软件工程和系统架构。</p>\n<p>他的建议是：**人的精力放在定边界、理数据、搭验证闭环上。**模块内部先用简单直接的代码跑起来，等业务演进到真有瓶颈的时候，再让 AI 按需重构。</p>\n"}}]]></qiaomu:versions>
+    </item>
+    <item>
+      <title>TheValueist 记黄仁勋案 24 小时：司法部长称目前无犯罪证据，FBI 调查获参议员确认，矛头转向卢特尼克</title>
+      <link>https://karuio.github.io/a/thevalueist-jensen-case-24-hours</link>
+      <guid isPermaLink="true">https://karuio.github.io/a/thevalueist-jensen-case-24-hours</guid>
+      <pubDate>Mon, 07 Dec 2026 01:05:28 +0000</pubDate>
+      <author>TheValueist</author>
+      <description><![CDATA[<p><em>12 月 6 日，美国司法部长 Blanche 在三档周日节目上说，目前没有证据显示黄仁勋或英伟达犯罪，英伟达也不是 Megaspeed 调查的目标，但强调答案随时可能改变。同一天，参议员华纳确认涉及 Alice Huang 的 FBI 调查仍在进行，共和党参议员向商务部长卢特尼克施压，沃伦没有排除刑事移送。</em></p>
+<h2>中文改写</h2>
+<p>2026 年 12 月 6 日周日，美国司法部长 Todd Blanche 连上三档周日政论节目，给出了司法部在黄仁勋案中迄今最清楚的公开回答：**目前没有证据显示黄仁勋或英伟达违反刑法，英伟达也不是 Megaspeed 相关调查的目标。**他也明确说，这个回答是暂时的。</p>
+<p>TheValueist 把这一天（原文标注为 12 月 6 日晚 8 点到晚 8 点）的进展整理成一篇。同一天，参议院情报委员会副主席公开确认涉及 Alice Huang 的 FBI 调查仍在进行；共和党参议员从多数党内部向商务部长发难；参议员沃伦（Elizabeth Warren）没有排除刑事移送的可能。</p>
+<h2>司法部长：今天没有证据</h2>
+<p>据 CNN 报道，Blanche 在 NBC《与媒体见面》、CBS《面对国家》和 ABC《本周》上说：“我们没有证据表明英伟达在违反我们的刑法，我们确实把他们看作一个好的企业公民。”被问到黄仁勋是否违法，他说：“我是说，没有。看了听证会，没有。”</p>
+<p>谈到总统为黄仁勋开脱的说法，Blanche 说，总统回答的问题是司法部有没有证据证明他犯了罪，“我反复说过，现在可以再说一遍：我们没有”；“如果明天情况变了，和任何案子一样，我们会有不同看法，并据此行动。”</p>
+<p>在 ABC 上他说：“这些针对 Megaspeed 的调查，不是关于英伟达，是关于 Megaspeed。英伟达当然是案子的一部分，产品是他们造的。但他们不是目标。”他还说，英伟达“到目前为止一直是个好的企业公民”。</p>
+<p>在 CBS 上，被问到黄仁勋或任何英伟达高管是否得到过赦免或免于起诉的承诺，他说：“我不知道有任何这类事情……我没有证据。顺便说一句，他并没有被指控犯罪。”又说：“英伟达到今天为止是个好的企业公民……如果我们发现英伟达有任何人犯了罪，不管是 CEO 还是更低级别的人，都会被起诉……情况可能会变，但今天的答案就是这样。”</p>
+<p>在 ABC 上，Blanche 拒绝透露调查包括哪些内容，说司法部在这类案子里不会到处去约谈 CEO。被追问黄仁勋是否故意没有按其安全许可的要求申报与 Alice Huang 的接触时，他说：“我不能坐在这里说存在故意违规”，以及“如果有犯罪行为的证据……我们会走另一条路”。TheValueist 指出，这番话既没有确认、也没有否认黄仁勋接受过约谈。</p>
+<h2>FBI 调查得到确认</h2>
+<p>参议院情报委员会副主席马克·华纳（Mark Warner）在 CBS 上说：“目前有涉及 Huang 女士的 FBI 调查在进行”，指的是 Alice Huang。他说议员们拿到这些信息，靠的是“第 702 条”（Section 702）：“我们之所以拿到这些信息，是因为我们在这个节目上谈过的一样东西，叫第 702 条，它允许我们监听海外的外国人。我们审阅了一些基本情报。”</p>
+<p>华纳在同一节目里说：“他没意识到自己的芯片泄漏或被导向中国，我认为这不可信，这是第一点。总统和黄仁勋相处了那么多时间，他却不知道总统、总统家人和卢特尼克部长的家人是他公司（原话 his firm）的投资人，我认为完全不可信。”他还对黄仁勋被撤下的那 11 或 12 天里得到过什么保证存有疑问，“比如保护伞，或者做过什么承诺、保证”。<strong>TheValueist 特别标注：家族投资一事是华纳的说法，只有他本人的说法作依据。</strong></p>
+<p>被问到 Alice Huang 时，Blanche 在 CBS 上说：“我甚至不知道她是不是间谍。”他说不能谈司法部基于中情局的信息或移送做了什么，如果做了的话。</p>
+<h2>下游案件</h2>
+<p>Blanche 在 ABC 上描述了被调查的下游公司：“过去一年半我们起诉了 17 名被告，他们违反了我们的法律，他们撒谎，伪造记录，伪造照片，声称自己没有把这些服务器送到中国，而实际上他们送了。”他说，这些第三方违规的受害者是美国人民，而不是英伟达。</p>
+<h2>矛头转向卢特尼克</h2>
+<p>CNN 报道，Blanche 为商务部长霍华德·卢特尼克（Howard Lutnick）推迟把 Megaspeed 列入实体清单的决定辩护，说这不是他会去调查的事；他把卢特尼克和贝森特（Bessent）在列名问题上的分歧形容为“好政府就是这样运作的”，不值得调查：“所以不会，绝对、肯定不会。”</p>
+<p>CNN 还报道，参议员约翰·肯尼迪（John Kennedy）12 月 6 日在 CNN《国情咨文》节目上说：“如果他解释不清楚，国会可能不得不拿走卢特尼克先生对出口管制的权限，交给贝森特部长或鲁比奥部长。”参议员汤姆·蒂利斯（Thom Tillis）对 CNN 说：“卢特尼克做的事是无法辩护的。他得走人。”据 CNN 报道，蒂利斯牵头推动授权一张可能的传票，以防卢特尼克拒绝在 12 月下旬自愿出席。</p>
+<h2>沃伦没有关上移送的门</h2>
+<p>CNN 报道，沃伦 12 月 6 日拒绝进一步说明是否会以作伪证或撒谎为由对黄仁勋提出刑事移送，说议员们“才处在一项两党调查的第一天”，听证程序刚刚开始。她还说，黄仁勋表面上的前后矛盾也说明“他在对投资人撒谎，这违反证券法”。</p>
+<h2>接下来的时间点</h2>
+<ul>
+<li>12 月 8 日：首席少数党成员（ranking members）信函的截止日。</li>
+<li>12 月 9 日：英伟达按 NT 10-Q 延期后的 10-Q 截止日。</li>
+<li>12 月 10 日：英伟达书面确认保存记录的截止日。</li>
+<li>12 月 10 日：众议院情报委员会涉密听证。</li>
+<li>12 月 14 日：沃伦与怀登（Wyden）信函的回复截止日。</li>
+<li>12 月 17 日：卢特尼克出席，以及附条件传票的触发日。</li>
+<li>2027 年 1 月 8 日：Kistenmacher 案首席原告申请截止日。</li>
+</ul>
+<p>关注英伟达的人，最近的两个节点是 12 月 9 日的 10-Q 和 12 月 10 日的涉密听证。司法部长的“没有证据”是今天的答案，他自己说过可能会变。</p>
+
+<h2>原文</h2>
+<p><em>TWENTY-FOUR HOURS IN THE JENSEN HUANG CASE FROM 8PM TO 8PM on 12/6/26</em></p>
+<p>https://www.atlaspeakresearch.com/jensengate/</p>
+<p>TWENTY-FOUR HOURS IN THE JENSEN HUANG CASE FROM 8PM TO 8PM on 12/6/26</p>
+<p>The Attorney General went on three Sunday shows and gave the Justice Department's clearest public answer in the case to date: no evidence today that Jensen Huang or Nvidia broke criminal laws, and Nvidia is not a target of the Megaspeed investigations. The answer is explicitly provisional. On the same day, the Senate Intelligence Committee's vice chairman confirmed on the record that FBI investigations involving Alice Huang are ongoing, Republican senators escalated against the Commerce Secretary from inside the majority, and Senator Warren kept the criminal referral question open.</p>
+<p>THE ATTORNEY GENERAL SAYS NO EVIDENCE TODAY</p>
+<p>• Attorney General Todd Blanche said on the December 6, 2026 Sunday shows, NBC Meet the Press, CBS Face the Nation and ABC This Week, as reported by CNN: "We don't have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen," and, asked whether Jensen Huang had broken any laws: "I mean, no. Not based on watching the hearing." On the President's exoneration comment, Blanche said: "The question that the president was answering is whether the Department of Justice has evidence that he's committed a crime, and I've said it repeatedly, and I can say it once again: we don't," and: "If that changes tomorrow, like in any case, then we will have a different view, and we'll act accordingly."
+• Blanche said on ABC This Week on December 6, 2026: "These investigations into these Megaspeed, for example, they're not about Nvidia, they're about Megaspeed. And certainly Nvidia is part of that case. They're the ones that are manufacturing the product. But they're not the targets," and: "Nvidia has been a good, corporate citizen up to this point."
+• Blanche said on Face the Nation, asked whether Huang or any Nvidia official had been offered a pardon or shield from prosecution: "I'm not aware of any, anything of the sort... I have no evidence. By the way, he hasn't been charged with a crime," and: "Nvidia, up to this point today, is a good corporate citizen... If we learn that anybody at Nvidia has committed a crime, whether it's their CEO or someone lower, they will be charged... Now, it might change, but that's the answer today."
+• Blanche on This Week declined to discuss what the investigation consisted of, said the Justice Department does not go around interviewing CEOs in cases like this, and, pressed on whether Huang willfully failed to report his contacts with Alice Huang as his clearance required, said: "I'm not, I can't sit here and say there's willful violations," and: "If there was evidence of criminal conduct... we would be going in a different path." The statement neither confirms nor denies that Huang was interviewed.</p>
+<p>THE FBI INVESTIGATIONS ARE CONFIRMED</p>
+<p>• Senator Mark Warner, vice chairman of the Senate Intelligence Committee, said on CBS Face the Nation on December 6, 2026: "There are ongoing FBI investigations involving Ms. Huang," referring to Alice Huang, and said the information reached lawmakers through Section 702 collection: "We only got this information because of something we've talked about on this show before, something called Section 702 that allows us to listen into foreign individuals abroad. We've reviewed some of the basic intelligence."
+• Warner said in the same appearance: "I found not credible that he didn't realize that this, the leakage or direction of his chips into China was going on, and he wasn't aware of it, number one. I found it completely not credible, with all the time the president and Jensen Huang have spent together, that he was not aware that the president, his family, and Secretary Lutnick's family were investors at his firm," and said he has questions about assurances made to Huang during the 11 or 12 days he was removed, "in terms of a shield or what kind of promises, assurances were made." The family investment assertion is Warner's assertion, reported on his word alone.
+• Blanche said on Face the Nation, asked about Alice Huang: "I don't even know that she is a spy," and said he cannot discuss what the Justice Department has done, if anything, based on information learned from the CIA or referrals from the CIA.</p>
+<p>THE DOWNSTREAM CASE</p>
+<p>• Blanche said on This Week: "We charged 17 defendants in the last year and a half for violating our laws, they lied, they falsified records, they falsified photographs, claiming that they're not, for example, sending these servers to China when, in fact, they are," describing the downstream companies under investigation, and said the victims of the third-party violations are the people of the United States, not Nvidia.</p>
+<p>THE FIGHT MOVES TO LUTNICK</p>
+<p>• CNN reported that Blanche defended Commerce Secretary Howard Lutnick's decision to delay adding Megaspeed to the Entity List, saying it is not something he would ever investigate, and described the Lutnick-Bessent dispute over the listing as "how good government works" that does not warrant investigation: "So no, the answer is absolutely, positively not."
+• CNN reported that on State of the Union on December 6, 2026, Senator John Kennedy said of Lutnick: "If he doesn't explain it adequately, Congress may have to take away Mr. Lutnick's authority over export controls and give it to Secretary Bessent or Secretary Rubio," and Senator Thom Tillis told CNN: "What (Lutnick) has done is undefendable. He needs to go." CNN reported Tillis led the effort to authorize a possible subpoena if Lutnick declines to appear voluntarily later in December.</p>
+<p>WARREN KEEPS THE REFERRAL OPEN</p>
+<p>• CNN reported that Senator Elizabeth Warren on December 6, 2026 declined to elaborate on a possible criminal referral for Huang for perjury or lying, saying lawmakers "were on the first day of a bipartisan investigation" and just at the beginning of the hearing process, and said Huang's apparent contradictions also suggest "he is lying to his investors, which is a violation of securities laws."</p>
+<p>THE CHECKPOINTS</p>
+<p>• December 8, 2026: ranking members' letter deadline.
+• December 9, 2026: extended 10-Q deadline under the NT 10-Q.
+• December 10, 2026: Nvidia records-preservation written confirmation deadline.
+• December 10, 2026: classified House Intelligence Committee hearing.
+• December 14, 2026: Warren and Wyden letter response deadline.
+• December 17, 2026: Lutnick appearance and conditional subpoena trigger.
+• January 8, 2027: Kistenmacher lead plaintiff deadline.</p>
+<p><strong>原文链接：</strong><a href="https://x.com/TheValueist/status/2129744065809834436">https://x.com/TheValueist/status/2129744065809834436</a></p>
+<p><strong>相关链接：</strong><a href="https://www.atlaspeakresearch.com/jensengate/">https://www.atlaspeakresearch.com/jensengate/</a></p>]]></description>
+      <content:encoded><![CDATA[<p><em>12 月 6 日，美国司法部长 Blanche 在三档周日节目上说，目前没有证据显示黄仁勋或英伟达犯罪，英伟达也不是 Megaspeed 调查的目标，但强调答案随时可能改变。同一天，参议员华纳确认涉及 Alice Huang 的 FBI 调查仍在进行，共和党参议员向商务部长卢特尼克施压，沃伦没有排除刑事移送。</em></p>
+<h2>中文改写</h2>
+<p>2026 年 12 月 6 日周日，美国司法部长 Todd Blanche 连上三档周日政论节目，给出了司法部在黄仁勋案中迄今最清楚的公开回答：**目前没有证据显示黄仁勋或英伟达违反刑法，英伟达也不是 Megaspeed 相关调查的目标。**他也明确说，这个回答是暂时的。</p>
+<p>TheValueist 把这一天（原文标注为 12 月 6 日晚 8 点到晚 8 点）的进展整理成一篇。同一天，参议院情报委员会副主席公开确认涉及 Alice Huang 的 FBI 调查仍在进行；共和党参议员从多数党内部向商务部长发难；参议员沃伦（Elizabeth Warren）没有排除刑事移送的可能。</p>
+<h2>司法部长：今天没有证据</h2>
+<p>据 CNN 报道，Blanche 在 NBC《与媒体见面》、CBS《面对国家》和 ABC《本周》上说：“我们没有证据表明英伟达在违反我们的刑法，我们确实把他们看作一个好的企业公民。”被问到黄仁勋是否违法，他说：“我是说，没有。看了听证会，没有。”</p>
+<p>谈到总统为黄仁勋开脱的说法，Blanche 说，总统回答的问题是司法部有没有证据证明他犯了罪，“我反复说过，现在可以再说一遍：我们没有”；“如果明天情况变了，和任何案子一样，我们会有不同看法，并据此行动。”</p>
+<p>在 ABC 上他说：“这些针对 Megaspeed 的调查，不是关于英伟达，是关于 Megaspeed。英伟达当然是案子的一部分，产品是他们造的。但他们不是目标。”他还说，英伟达“到目前为止一直是个好的企业公民”。</p>
+<p>在 CBS 上，被问到黄仁勋或任何英伟达高管是否得到过赦免或免于起诉的承诺，他说：“我不知道有任何这类事情……我没有证据。顺便说一句，他并没有被指控犯罪。”又说：“英伟达到今天为止是个好的企业公民……如果我们发现英伟达有任何人犯了罪，不管是 CEO 还是更低级别的人，都会被起诉……情况可能会变，但今天的答案就是这样。”</p>
+<p>在 ABC 上，Blanche 拒绝透露调查包括哪些内容，说司法部在这类案子里不会到处去约谈 CEO。被追问黄仁勋是否故意没有按其安全许可的要求申报与 Alice Huang 的接触时，他说：“我不能坐在这里说存在故意违规”，以及“如果有犯罪行为的证据……我们会走另一条路”。TheValueist 指出，这番话既没有确认、也没有否认黄仁勋接受过约谈。</p>
+<h2>FBI 调查得到确认</h2>
+<p>参议院情报委员会副主席马克·华纳（Mark Warner）在 CBS 上说：“目前有涉及 Huang 女士的 FBI 调查在进行”，指的是 Alice Huang。他说议员们拿到这些信息，靠的是“第 702 条”（Section 702）：“我们之所以拿到这些信息，是因为我们在这个节目上谈过的一样东西，叫第 702 条，它允许我们监听海外的外国人。我们审阅了一些基本情报。”</p>
+<p>华纳在同一节目里说：“他没意识到自己的芯片泄漏或被导向中国，我认为这不可信，这是第一点。总统和黄仁勋相处了那么多时间，他却不知道总统、总统家人和卢特尼克部长的家人是他公司（原话 his firm）的投资人，我认为完全不可信。”他还对黄仁勋被撤下的那 11 或 12 天里得到过什么保证存有疑问，“比如保护伞，或者做过什么承诺、保证”。<strong>TheValueist 特别标注：家族投资一事是华纳的说法，只有他本人的说法作依据。</strong></p>
+<p>被问到 Alice Huang 时，Blanche 在 CBS 上说：“我甚至不知道她是不是间谍。”他说不能谈司法部基于中情局的信息或移送做了什么，如果做了的话。</p>
+<h2>下游案件</h2>
+<p>Blanche 在 ABC 上描述了被调查的下游公司：“过去一年半我们起诉了 17 名被告，他们违反了我们的法律，他们撒谎，伪造记录，伪造照片，声称自己没有把这些服务器送到中国，而实际上他们送了。”他说，这些第三方违规的受害者是美国人民，而不是英伟达。</p>
+<h2>矛头转向卢特尼克</h2>
+<p>CNN 报道，Blanche 为商务部长霍华德·卢特尼克（Howard Lutnick）推迟把 Megaspeed 列入实体清单的决定辩护，说这不是他会去调查的事；他把卢特尼克和贝森特（Bessent）在列名问题上的分歧形容为“好政府就是这样运作的”，不值得调查：“所以不会，绝对、肯定不会。”</p>
+<p>CNN 还报道，参议员约翰·肯尼迪（John Kennedy）12 月 6 日在 CNN《国情咨文》节目上说：“如果他解释不清楚，国会可能不得不拿走卢特尼克先生对出口管制的权限，交给贝森特部长或鲁比奥部长。”参议员汤姆·蒂利斯（Thom Tillis）对 CNN 说：“卢特尼克做的事是无法辩护的。他得走人。”据 CNN 报道，蒂利斯牵头推动授权一张可能的传票，以防卢特尼克拒绝在 12 月下旬自愿出席。</p>
+<h2>沃伦没有关上移送的门</h2>
+<p>CNN 报道，沃伦 12 月 6 日拒绝进一步说明是否会以作伪证或撒谎为由对黄仁勋提出刑事移送，说议员们“才处在一项两党调查的第一天”，听证程序刚刚开始。她还说，黄仁勋表面上的前后矛盾也说明“他在对投资人撒谎，这违反证券法”。</p>
+<h2>接下来的时间点</h2>
+<ul>
+<li>12 月 8 日：首席少数党成员（ranking members）信函的截止日。</li>
+<li>12 月 9 日：英伟达按 NT 10-Q 延期后的 10-Q 截止日。</li>
+<li>12 月 10 日：英伟达书面确认保存记录的截止日。</li>
+<li>12 月 10 日：众议院情报委员会涉密听证。</li>
+<li>12 月 14 日：沃伦与怀登（Wyden）信函的回复截止日。</li>
+<li>12 月 17 日：卢特尼克出席，以及附条件传票的触发日。</li>
+<li>2027 年 1 月 8 日：Kistenmacher 案首席原告申请截止日。</li>
+</ul>
+<p>关注英伟达的人，最近的两个节点是 12 月 9 日的 10-Q 和 12 月 10 日的涉密听证。司法部长的“没有证据”是今天的答案，他自己说过可能会变。</p>
+
+<h2>原文</h2>
+<p><em>TWENTY-FOUR HOURS IN THE JENSEN HUANG CASE FROM 8PM TO 8PM on 12/6/26</em></p>
+<p>https://www.atlaspeakresearch.com/jensengate/</p>
+<p>TWENTY-FOUR HOURS IN THE JENSEN HUANG CASE FROM 8PM TO 8PM on 12/6/26</p>
+<p>The Attorney General went on three Sunday shows and gave the Justice Department's clearest public answer in the case to date: no evidence today that Jensen Huang or Nvidia broke criminal laws, and Nvidia is not a target of the Megaspeed investigations. The answer is explicitly provisional. On the same day, the Senate Intelligence Committee's vice chairman confirmed on the record that FBI investigations involving Alice Huang are ongoing, Republican senators escalated against the Commerce Secretary from inside the majority, and Senator Warren kept the criminal referral question open.</p>
+<p>THE ATTORNEY GENERAL SAYS NO EVIDENCE TODAY</p>
+<p>• Attorney General Todd Blanche said on the December 6, 2026 Sunday shows, NBC Meet the Press, CBS Face the Nation and ABC This Week, as reported by CNN: "We don't have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen," and, asked whether Jensen Huang had broken any laws: "I mean, no. Not based on watching the hearing." On the President's exoneration comment, Blanche said: "The question that the president was answering is whether the Department of Justice has evidence that he's committed a crime, and I've said it repeatedly, and I can say it once again: we don't," and: "If that changes tomorrow, like in any case, then we will have a different view, and we'll act accordingly."
+• Blanche said on ABC This Week on December 6, 2026: "These investigations into these Megaspeed, for example, they're not about Nvidia, they're about Megaspeed. And certainly Nvidia is part of that case. They're the ones that are manufacturing the product. But they're not the targets," and: "Nvidia has been a good, corporate citizen up to this point."
+• Blanche said on Face the Nation, asked whether Huang or any Nvidia official had been offered a pardon or shield from prosecution: "I'm not aware of any, anything of the sort... I have no evidence. By the way, he hasn't been charged with a crime," and: "Nvidia, up to this point today, is a good corporate citizen... If we learn that anybody at Nvidia has committed a crime, whether it's their CEO or someone lower, they will be charged... Now, it might change, but that's the answer today."
+• Blanche on This Week declined to discuss what the investigation consisted of, said the Justice Department does not go around interviewing CEOs in cases like this, and, pressed on whether Huang willfully failed to report his contacts with Alice Huang as his clearance required, said: "I'm not, I can't sit here and say there's willful violations," and: "If there was evidence of criminal conduct... we would be going in a different path." The statement neither confirms nor denies that Huang was interviewed.</p>
+<p>THE FBI INVESTIGATIONS ARE CONFIRMED</p>
+<p>• Senator Mark Warner, vice chairman of the Senate Intelligence Committee, said on CBS Face the Nation on December 6, 2026: "There are ongoing FBI investigations involving Ms. Huang," referring to Alice Huang, and said the information reached lawmakers through Section 702 collection: "We only got this information because of something we've talked about on this show before, something called Section 702 that allows us to listen into foreign individuals abroad. We've reviewed some of the basic intelligence."
+• Warner said in the same appearance: "I found not credible that he didn't realize that this, the leakage or direction of his chips into China was going on, and he wasn't aware of it, number one. I found it completely not credible, with all the time the president and Jensen Huang have spent together, that he was not aware that the president, his family, and Secretary Lutnick's family were investors at his firm," and said he has questions about assurances made to Huang during the 11 or 12 days he was removed, "in terms of a shield or what kind of promises, assurances were made." The family investment assertion is Warner's assertion, reported on his word alone.
+• Blanche said on Face the Nation, asked about Alice Huang: "I don't even know that she is a spy," and said he cannot discuss what the Justice Department has done, if anything, based on information learned from the CIA or referrals from the CIA.</p>
+<p>THE DOWNSTREAM CASE</p>
+<p>• Blanche said on This Week: "We charged 17 defendants in the last year and a half for violating our laws, they lied, they falsified records, they falsified photographs, claiming that they're not, for example, sending these servers to China when, in fact, they are," describing the downstream companies under investigation, and said the victims of the third-party violations are the people of the United States, not Nvidia.</p>
+<p>THE FIGHT MOVES TO LUTNICK</p>
+<p>• CNN reported that Blanche defended Commerce Secretary Howard Lutnick's decision to delay adding Megaspeed to the Entity List, saying it is not something he would ever investigate, and described the Lutnick-Bessent dispute over the listing as "how good government works" that does not warrant investigation: "So no, the answer is absolutely, positively not."
+• CNN reported that on State of the Union on December 6, 2026, Senator John Kennedy said of Lutnick: "If he doesn't explain it adequately, Congress may have to take away Mr. Lutnick's authority over export controls and give it to Secretary Bessent or Secretary Rubio," and Senator Thom Tillis told CNN: "What (Lutnick) has done is undefendable. He needs to go." CNN reported Tillis led the effort to authorize a possible subpoena if Lutnick declines to appear voluntarily later in December.</p>
+<p>WARREN KEEPS THE REFERRAL OPEN</p>
+<p>• CNN reported that Senator Elizabeth Warren on December 6, 2026 declined to elaborate on a possible criminal referral for Huang for perjury or lying, saying lawmakers "were on the first day of a bipartisan investigation" and just at the beginning of the hearing process, and said Huang's apparent contradictions also suggest "he is lying to his investors, which is a violation of securities laws."</p>
+<p>THE CHECKPOINTS</p>
+<p>• December 8, 2026: ranking members' letter deadline.
+• December 9, 2026: extended 10-Q deadline under the NT 10-Q.
+• December 10, 2026: Nvidia records-preservation written confirmation deadline.
+• December 10, 2026: classified House Intelligence Committee hearing.
+• December 14, 2026: Warren and Wyden letter response deadline.
+• December 17, 2026: Lutnick appearance and conditional subpoena trigger.
+• January 8, 2027: Kistenmacher lead plaintiff deadline.</p>
+<p><strong>原文链接：</strong><a href="https://x.com/TheValueist/status/2129744065809834436">https://x.com/TheValueist/status/2129744065809834436</a></p>
+<p><strong>相关链接：</strong><a href="https://www.atlaspeakresearch.com/jensengate/">https://www.atlaspeakresearch.com/jensengate/</a></p>]]></content:encoded>
+      <qiaomu:versions><![CDATA[{"version": 1, "original": {"title": "TWENTY-FOUR HOURS IN THE JENSEN HUANG CASE FROM 8PM TO 8PM on 12/6/26", "url": "https://x.com/TheValueist/status/2129744065809834436", "lang": "en", "html": "<h2>TWENTY-FOUR HOURS IN THE JENSEN HUANG CASE FROM 8PM TO 8PM on 12/6/26</h2>\n\n<p>https://www.atlaspeakresearch.com/jensengate/</p>\n<p>TWENTY-FOUR HOURS IN THE JENSEN HUANG CASE FROM 8PM TO 8PM on 12/6/26</p>\n<p>The Attorney General went on three Sunday shows and gave the Justice Department's clearest public answer in the case to date: no evidence today that Jensen Huang or Nvidia broke criminal laws, and Nvidia is not a target of the Megaspeed investigations. The answer is explicitly provisional. On the same day, the Senate Intelligence Committee's vice chairman confirmed on the record that FBI investigations involving Alice Huang are ongoing, Republican senators escalated against the Commerce Secretary from inside the majority, and Senator Warren kept the criminal referral question open.</p>\n<p>THE ATTORNEY GENERAL SAYS NO EVIDENCE TODAY</p>\n<p>• Attorney General Todd Blanche said on the December 6, 2026 Sunday shows, NBC Meet the Press, CBS Face the Nation and ABC This Week, as reported by CNN: \"We don't have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen,\" and, asked whether Jensen Huang had broken any laws: \"I mean, no. Not based on watching the hearing.\" On the President's exoneration comment, Blanche said: \"The question that the president was answering is whether the Department of Justice has evidence that he's committed a crime, and I've said it repeatedly, and I can say it once again: we don't,\" and: \"If that changes tomorrow, like in any case, then we will have a different view, and we'll act accordingly.\"\n• Blanche said on ABC This Week on December 6, 2026: \"These investigations into these Megaspeed, for example, they're not about Nvidia, they're about Megaspeed. And certainly Nvidia is part of that case. They're the ones that are manufacturing the product. But they're not the targets,\" and: \"Nvidia has been a good, corporate citizen up to this point.\"\n• Blanche said on Face the Nation, asked whether Huang or any Nvidia official had been offered a pardon or shield from prosecution: \"I'm not aware of any, anything of the sort... I have no evidence. By the way, he hasn't been charged with a crime,\" and: \"Nvidia, up to this point today, is a good corporate citizen... If we learn that anybody at Nvidia has committed a crime, whether it's their CEO or someone lower, they will be charged... Now, it might change, but that's the answer today.\"\n• Blanche on This Week declined to discuss what the investigation consisted of, said the Justice Department does not go around interviewing CEOs in cases like this, and, pressed on whether Huang willfully failed to report his contacts with Alice Huang as his clearance required, said: \"I'm not, I can't sit here and say there's willful violations,\" and: \"If there was evidence of criminal conduct... we would be going in a different path.\" The statement neither confirms nor denies that Huang was interviewed.</p>\n<p>THE FBI INVESTIGATIONS ARE CONFIRMED</p>\n<p>• Senator Mark Warner, vice chairman of the Senate Intelligence Committee, said on CBS Face the Nation on December 6, 2026: \"There are ongoing FBI investigations involving Ms. Huang,\" referring to Alice Huang, and said the information reached lawmakers through Section 702 collection: \"We only got this information because of something we've talked about on this show before, something called Section 702 that allows us to listen into foreign individuals abroad. We've reviewed some of the basic intelligence.\"\n• Warner said in the same appearance: \"I found not credible that he didn't realize that this, the leakage or direction of his chips into China was going on, and he wasn't aware of it, number one. I found it completely not credible, with all the time the president and Jensen Huang have spent together, that he was not aware that the president, his family, and Secretary Lutnick's family were investors at his firm,\" and said he has questions about assurances made to Huang during the 11 or 12 days he was removed, \"in terms of a shield or what kind of promises, assurances were made.\" The family investment assertion is Warner's assertion, reported on his word alone.\n• Blanche said on Face the Nation, asked about Alice Huang: \"I don't even know that she is a spy,\" and said he cannot discuss what the Justice Department has done, if anything, based on information learned from the CIA or referrals from the CIA.</p>\n<p>THE DOWNSTREAM CASE</p>\n<p>• Blanche said on This Week: \"We charged 17 defendants in the last year and a half for violating our laws, they lied, they falsified records, they falsified photographs, claiming that they're not, for example, sending these servers to China when, in fact, they are,\" describing the downstream companies under investigation, and said the victims of the third-party violations are the people of the United States, not Nvidia.</p>\n<p>THE FIGHT MOVES TO LUTNICK</p>\n<p>• CNN reported that Blanche defended Commerce Secretary Howard Lutnick's decision to delay adding Megaspeed to the Entity List, saying it is not something he would ever investigate, and described the Lutnick-Bessent dispute over the listing as \"how good government works\" that does not warrant investigation: \"So no, the answer is absolutely, positively not.\"\n• CNN reported that on State of the Union on December 6, 2026, Senator John Kennedy said of Lutnick: \"If he doesn't explain it adequately, Congress may have to take away Mr. Lutnick's authority over export controls and give it to Secretary Bessent or Secretary Rubio,\" and Senator Thom Tillis told CNN: \"What (Lutnick) has done is undefendable. He needs to go.\" CNN reported Tillis led the effort to authorize a possible subpoena if Lutnick declines to appear voluntarily later in December.</p>\n<p>WARREN KEEPS THE REFERRAL OPEN</p>\n<p>• CNN reported that Senator Elizabeth Warren on December 6, 2026 declined to elaborate on a possible criminal referral for Huang for perjury or lying, saying lawmakers \"were on the first day of a bipartisan investigation\" and just at the beginning of the hearing process, and said Huang's apparent contradictions also suggest \"he is lying to his investors, which is a violation of securities laws.\"</p>\n<p>THE CHECKPOINTS</p>\n<p>• December 8, 2026: ranking members' letter deadline.\n• December 9, 2026: extended 10-Q deadline under the NT 10-Q.\n• December 10, 2026: Nvidia records-preservation written confirmation deadline.\n• December 10, 2026: classified House Intelligence Committee hearing.\n• December 14, 2026: Warren and Wyden letter response deadline.\n• December 17, 2026: Lutnick appearance and conditional subpoena trigger.\n• January 8, 2027: Kistenmacher lead plaintiff deadline.</p>\n<p>原文链接：<a href=\"https://x.com/TheValueist/status/2129744065809834436\">https://x.com/TheValueist/status/2129744065809834436</a></p>\n<p>相关链接：<a href=\"https://www.atlaspeakresearch.com/jensengate/\">https://www.atlaspeakresearch.com/jensengate/</a></p>"}, "rewrite": {"title": "TheValueist 记黄仁勋案 24 小时：司法部长称目前无犯罪证据，FBI 调查获参议员确认，矛头转向卢特尼克", "markdown": "2026 年 12 月 6 日周日，美国司法部长 Todd Blanche 连上三档周日政论节目，给出了司法部在黄仁勋案中迄今最清楚的公开回答：**目前没有证据显示黄仁勋或英伟达违反刑法，英伟达也不是 Megaspeed 相关调查的目标。**他也明确说，这个回答是暂时的。\n\nTheValueist 把这一天（原文标注为 12 月 6 日晚 8 点到晚 8 点）的进展整理成一篇。同一天，参议院情报委员会副主席公开确认涉及 Alice Huang 的 FBI 调查仍在进行；共和党参议员从多数党内部向商务部长发难；参议员沃伦（Elizabeth Warren）没有排除刑事移送的可能。\n\n## 司法部长：今天没有证据\n\n据 CNN 报道，Blanche 在 NBC《与媒体见面》、CBS《面对国家》和 ABC《本周》上说：“我们没有证据表明英伟达在违反我们的刑法，我们确实把他们看作一个好的企业公民。”被问到黄仁勋是否违法，他说：“我是说，没有。看了听证会，没有。”\n\n谈到总统为黄仁勋开脱的说法，Blanche 说，总统回答的问题是司法部有没有证据证明他犯了罪，“我反复说过，现在可以再说一遍：我们没有”；“如果明天情况变了，和任何案子一样，我们会有不同看法，并据此行动。”\n\n在 ABC 上他说：“这些针对 Megaspeed 的调查，不是关于英伟达，是关于 Megaspeed。英伟达当然是案子的一部分，产品是他们造的。但他们不是目标。”他还说，英伟达“到目前为止一直是个好的企业公民”。\n\n在 CBS 上，被问到黄仁勋或任何英伟达高管是否得到过赦免或免于起诉的承诺，他说：“我不知道有任何这类事情……我没有证据。顺便说一句，他并没有被指控犯罪。”又说：“英伟达到今天为止是个好的企业公民……如果我们发现英伟达有任何人犯了罪，不管是 CEO 还是更低级别的人，都会被起诉……情况可能会变，但今天的答案就是这样。”\n\n在 ABC 上，Blanche 拒绝透露调查包括哪些内容，说司法部在这类案子里不会到处去约谈 CEO。被追问黄仁勋是否故意没有按其安全许可的要求申报与 Alice Huang 的接触时，他说：“我不能坐在这里说存在故意违规”，以及“如果有犯罪行为的证据……我们会走另一条路”。TheValueist 指出，这番话既没有确认、也没有否认黄仁勋接受过约谈。\n\n## FBI 调查得到确认\n\n参议院情报委员会副主席马克·华纳（Mark Warner）在 CBS 上说：“目前有涉及 Huang 女士的 FBI 调查在进行”，指的是 Alice Huang。他说议员们拿到这些信息，靠的是“第 702 条”（Section 702）：“我们之所以拿到这些信息，是因为我们在这个节目上谈过的一样东西，叫第 702 条，它允许我们监听海外的外国人。我们审阅了一些基本情报。”\n\n华纳在同一节目里说：“他没意识到自己的芯片泄漏或被导向中国，我认为这不可信，这是第一点。总统和黄仁勋相处了那么多时间，他却不知道总统、总统家人和卢特尼克部长的家人是他公司（原话 his firm）的投资人，我认为完全不可信。”他还对黄仁勋被撤下的那 11 或 12 天里得到过什么保证存有疑问，“比如保护伞，或者做过什么承诺、保证”。**TheValueist 特别标注：家族投资一事是华纳的说法，只有他本人的说法作依据。**\n\n被问到 Alice Huang 时，Blanche 在 CBS 上说：“我甚至不知道她是不是间谍。”他说不能谈司法部基于中情局的信息或移送做了什么，如果做了的话。\n\n## 下游案件\n\nBlanche 在 ABC 上描述了被调查的下游公司：“过去一年半我们起诉了 17 名被告，他们违反了我们的法律，他们撒谎，伪造记录，伪造照片，声称自己没有把这些服务器送到中国，而实际上他们送了。”他说，这些第三方违规的受害者是美国人民，而不是英伟达。\n\n## 矛头转向卢特尼克\n\nCNN 报道，Blanche 为商务部长霍华德·卢特尼克（Howard Lutnick）推迟把 Megaspeed 列入实体清单的决定辩护，说这不是他会去调查的事；他把卢特尼克和贝森特（Bessent）在列名问题上的分歧形容为“好政府就是这样运作的”，不值得调查：“所以不会，绝对、肯定不会。”\n\nCNN 还报道，参议员约翰·肯尼迪（John Kennedy）12 月 6 日在 CNN《国情咨文》节目上说：“如果他解释不清楚，国会可能不得不拿走卢特尼克先生对出口管制的权限，交给贝森特部长或鲁比奥部长。”参议员汤姆·蒂利斯（Thom Tillis）对 CNN 说：“卢特尼克做的事是无法辩护的。他得走人。”据 CNN 报道，蒂利斯牵头推动授权一张可能的传票，以防卢特尼克拒绝在 12 月下旬自愿出席。\n\n## 沃伦没有关上移送的门\n\nCNN 报道，沃伦 12 月 6 日拒绝进一步说明是否会以作伪证或撒谎为由对黄仁勋提出刑事移送，说议员们“才处在一项两党调查的第一天”，听证程序刚刚开始。她还说，黄仁勋表面上的前后矛盾也说明“他在对投资人撒谎，这违反证券法”。\n\n## 接下来的时间点\n\n- 12 月 8 日：首席少数党成员（ranking members）信函的截止日。\n- 12 月 9 日：英伟达按 NT 10-Q 延期后的 10-Q 截止日。\n- 12 月 10 日：英伟达书面确认保存记录的截止日。\n- 12 月 10 日：众议院情报委员会涉密听证。\n- 12 月 14 日：沃伦与怀登（Wyden）信函的回复截止日。\n- 12 月 17 日：卢特尼克出席，以及附条件传票的触发日。\n- 2027 年 1 月 8 日：Kistenmacher 案首席原告申请截止日。\n\n关注英伟达的人，最近的两个节点是 12 月 9 日的 10-Q 和 12 月 10 日的涉密听证。司法部长的“没有证据”是今天的答案，他自己说过可能会变。", "html": "<p>2026 年 12 月 6 日周日，美国司法部长 Todd Blanche 连上三档周日政论节目，给出了司法部在黄仁勋案中迄今最清楚的公开回答：**目前没有证据显示黄仁勋或英伟达违反刑法，英伟达也不是 Megaspeed 相关调查的目标。**他也明确说，这个回答是暂时的。</p>\n<p>TheValueist 把这一天（原文标注为 12 月 6 日晚 8 点到晚 8 点）的进展整理成一篇。同一天，参议院情报委员会副主席公开确认涉及 Alice Huang 的 FBI 调查仍在进行；共和党参议员从多数党内部向商务部长发难；参议员沃伦（Elizabeth Warren）没有排除刑事移送的可能。</p>\n<h2>司法部长：今天没有证据</h2>\n<p>据 CNN 报道，Blanche 在 NBC《与媒体见面》、CBS《面对国家》和 ABC《本周》上说：“我们没有证据表明英伟达在违反我们的刑法，我们确实把他们看作一个好的企业公民。”被问到黄仁勋是否违法，他说：“我是说，没有。看了听证会，没有。”</p>\n<p>谈到总统为黄仁勋开脱的说法，Blanche 说，总统回答的问题是司法部有没有证据证明他犯了罪，“我反复说过，现在可以再说一遍：我们没有”；“如果明天情况变了，和任何案子一样，我们会有不同看法，并据此行动。”</p>\n<p>在 ABC 上他说：“这些针对 Megaspeed 的调查，不是关于英伟达，是关于 Megaspeed。英伟达当然是案子的一部分，产品是他们造的。但他们不是目标。”他还说，英伟达“到目前为止一直是个好的企业公民”。</p>\n<p>在 CBS 上，被问到黄仁勋或任何英伟达高管是否得到过赦免或免于起诉的承诺，他说：“我不知道有任何这类事情……我没有证据。顺便说一句，他并没有被指控犯罪。”又说：“英伟达到今天为止是个好的企业公民……如果我们发现英伟达有任何人犯了罪，不管是 CEO 还是更低级别的人，都会被起诉……情况可能会变，但今天的答案就是这样。”</p>\n<p>在 ABC 上，Blanche 拒绝透露调查包括哪些内容，说司法部在这类案子里不会到处去约谈 CEO。被追问黄仁勋是否故意没有按其安全许可的要求申报与 Alice Huang 的接触时，他说：“我不能坐在这里说存在故意违规”，以及“如果有犯罪行为的证据……我们会走另一条路”。TheValueist 指出，这番话既没有确认、也没有否认黄仁勋接受过约谈。</p>\n<h2>FBI 调查得到确认</h2>\n<p>参议院情报委员会副主席马克·华纳（Mark Warner）在 CBS 上说：“目前有涉及 Huang 女士的 FBI 调查在进行”，指的是 Alice Huang。他说议员们拿到这些信息，靠的是“第 702 条”（Section 702）：“我们之所以拿到这些信息，是因为我们在这个节目上谈过的一样东西，叫第 702 条，它允许我们监听海外的外国人。我们审阅了一些基本情报。”</p>\n<p>华纳在同一节目里说：“他没意识到自己的芯片泄漏或被导向中国，我认为这不可信，这是第一点。总统和黄仁勋相处了那么多时间，他却不知道总统、总统家人和卢特尼克部长的家人是他公司（原话 his firm）的投资人，我认为完全不可信。”他还对黄仁勋被撤下的那 11 或 12 天里得到过什么保证存有疑问，“比如保护伞，或者做过什么承诺、保证”。<strong>TheValueist 特别标注：家族投资一事是华纳的说法，只有他本人的说法作依据。</strong></p>\n<p>被问到 Alice Huang 时，Blanche 在 CBS 上说：“我甚至不知道她是不是间谍。”他说不能谈司法部基于中情局的信息或移送做了什么，如果做了的话。</p>\n<h2>下游案件</h2>\n<p>Blanche 在 ABC 上描述了被调查的下游公司：“过去一年半我们起诉了 17 名被告，他们违反了我们的法律，他们撒谎，伪造记录，伪造照片，声称自己没有把这些服务器送到中国，而实际上他们送了。”他说，这些第三方违规的受害者是美国人民，而不是英伟达。</p>\n<h2>矛头转向卢特尼克</h2>\n<p>CNN 报道，Blanche 为商务部长霍华德·卢特尼克（Howard Lutnick）推迟把 Megaspeed 列入实体清单的决定辩护，说这不是他会去调查的事；他把卢特尼克和贝森特（Bessent）在列名问题上的分歧形容为“好政府就是这样运作的”，不值得调查：“所以不会，绝对、肯定不会。”</p>\n<p>CNN 还报道，参议员约翰·肯尼迪（John Kennedy）12 月 6 日在 CNN《国情咨文》节目上说：“如果他解释不清楚，国会可能不得不拿走卢特尼克先生对出口管制的权限，交给贝森特部长或鲁比奥部长。”参议员汤姆·蒂利斯（Thom Tillis）对 CNN 说：“卢特尼克做的事是无法辩护的。他得走人。”据 CNN 报道，蒂利斯牵头推动授权一张可能的传票，以防卢特尼克拒绝在 12 月下旬自愿出席。</p>\n<h2>沃伦没有关上移送的门</h2>\n<p>CNN 报道，沃伦 12 月 6 日拒绝进一步说明是否会以作伪证或撒谎为由对黄仁勋提出刑事移送，说议员们“才处在一项两党调查的第一天”，听证程序刚刚开始。她还说，黄仁勋表面上的前后矛盾也说明“他在对投资人撒谎，这违反证券法”。</p>\n<h2>接下来的时间点</h2>\n<ul>\n<li>12 月 8 日：首席少数党成员（ranking members）信函的截止日。</li>\n<li>12 月 9 日：英伟达按 NT 10-Q 延期后的 10-Q 截止日。</li>\n<li>12 月 10 日：英伟达书面确认保存记录的截止日。</li>\n<li>12 月 10 日：众议院情报委员会涉密听证。</li>\n<li>12 月 14 日：沃伦与怀登（Wyden）信函的回复截止日。</li>\n<li>12 月 17 日：卢特尼克出席，以及附条件传票的触发日。</li>\n<li>2027 年 1 月 8 日：Kistenmacher 案首席原告申请截止日。</li>\n</ul>\n<p>关注英伟达的人，最近的两个节点是 12 月 9 日的 10-Q 和 12 月 10 日的涉密听证。司法部长的“没有证据”是今天的答案，他自己说过可能会变。</p>\n"}}]]></qiaomu:versions>
+    </item>
+    <item>
+      <title>Tom Tunguz：推理价格一年降 5 到 10 倍，智能体却要多用 1000 倍 token，AI 软件定价有四条路</title>
+      <link>https://karuio.github.io/a/ttunguz-prices-user-sophistication</link>
+      <guid isPermaLink="true">https://karuio.github.io/a/ttunguz-prices-user-sophistication</guid>
+      <pubDate>Mon, 07 Dec 2026 16:43:55 +0000</pubDate>
+      <author>Tom Tunguz</author>
+      <description><![CDATA[<p><em>买家从问答走向自主智能体后，毛利的账就算不过来了。Tunguz 列出硬扛亏损、向买家收费、给用户设上限、用工程框架压成本四种做法，用 Claude Code、Replit、Sierra、Harvey 举例，并说明各自适用的条件。</em></p>
+<h2>中文改写</h2>
+<p>推理价格每年降 5 到 10 倍，智能体软件消耗的 token 却要多 1000 倍。Tom Tunguz 认为，单价降得再快，也追不上智能体循环的用量。</p>
+<h2>两种用法，两种成本</h2>
+<p>软件买家用 AI 大致有两种方式：随手问问题，和让自主智能体去干活。</p>
+<p>问答简单直接，也便宜。</p>
+<p>智能体会做计划、调用别的智能体，同时管理几十到几百个与其他 AI 的对话。**这种用法会把毛利的账算崩。**token 单价降得快，智能体的循环涨得更快。</p>
+<p>所以，凡是买家已经开始用智能体的软件团队，都得做一个关键的战略选择。Tunguz 给了四个选项。</p>
+<h2>一、硬扛亏损</h2>
+<p>价格不动，烧钱换市场份额。</p>
+<p>Claude Code 这类编程智能体，对用满额度的个人套餐补贴 20 到 25 倍，赌的是重度用户会把整个团队转成企业合同。Tunguz 写道，Anthropic 靠企业和 API 的收入结构，加上个人用户整体用量较轻，目前综合毛利率保持在 80% 以上。他认为这个模式能跑通。</p>
+<h2>二、向买家收费</h2>
+<p>按用量收费，或者按完成的工作收费。Replit 用的是按工作量（effort）计价，客服领域的 Sierra 按工单收费。</p>
+<p>自主智能体曾让 Replit 的毛利率从 36% 掉到负 14%，之后它改成了按工作量计费。按工单收费的前提是总成本低于人工客服；可如果一张复杂工单烧掉的 token 超过了解决费，Sierra 在这张单上还是亏钱。</p>
+<h2>三、给用户设上限</h2>
+<p>限定每个用户能用多少 AI。这样能守住毛利，也能防止 token 开支失控。代价是客户账户里的收入扩张会被削掉一块，用户对产品价值的感知也会下降。</p>
+<h2>四、用工程框架压成本</h2>
+<p>用代码、路由和缓存把更小的模型或微调模型包起来，让 token 开支装得进固定的席位价。</p>
+<p>Harvey 的 token 用量曾暴涨 20 倍，毛利率从 50% 变成负 50%。靠路由、缓存、减少步骤、自研的开放模型，再加上大模型实验室降价，到 9 月它的毛利率重新转正。这个办法能保住固定价格，但需要真正的工程投入和领域测试，才能让更便宜的模型保持够用的水准。</p>
+<h2>四条路可以混着用</h2>
+<p>这些策略并不互斥，很多公司组合着用。Anthropic 补贴免费档，用 Claude Code 作为框架优化这部分成本，再以高毛利向企业收费。</p>
+<p>也有公司把 AI 直接打包进核心产品。Square 的 Square AI 不额外收费，因为支付抽成足以吸收轻量的问答请求，不破坏单位经济模型。</p>
+<h2>每条路各有前提</h2>
+<p>Tunguz 的判断是：</p>
+<ul>
+<li>硬扛亏损，只有在投资人愿意继续开更大的支票，或者企业转化能补贴长尾用户时才行得通。</li>
+<li>向买家收费，适合本来就按计量或按结果采购的市场，比如基础设施和客服。</li>
+<li>设配额，适合被限得难受的用户会升级到高价企业合同的场景，Claude Code 就是这样。</li>
+<li>工作流重复得足够频繁、值得围绕模型专门写软件时，就必须做框架。</li>
+</ul>
+<p>推理每个季度都在变便宜，智能体的花费却总能超过降价幅度。他的结论是，**能让定价和框架跟上买家使用阶段变化的公司，既能拿住毛利，又不用惩罚用户。**做 AI 软件的团队，可以先判断自己的买家还停在问答阶段，还是已经进入智能体阶段，再决定用哪种组合。</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文附带媒体；未核验其与具体段落的对应关系。</p><figure data-media-id="img_ttunguz_soph_cover"><img src="https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg" alt="X Article 封面图"><figcaption><a href="https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<figure data-media-id="img_ttunguz_soph_1"><img src="https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg" alt="原文配图"><figcaption><a href="https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<figure data-media-id="img_ttunguz_soph_2"><img src="https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg" alt="原文配图"><figcaption><a href="https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg">打开原始媒体 ↗</a></figcaption></figure></section>
+<h2>原文</h2>
+<p><em>How Prices Change with User Sophistication in AI</em></p>
+<figure data-media-id="img_ttunguz_soph_cover"><img src="https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg" alt="X Article 封面图"><figcaption><a href="https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<figure data-media-id="img_ttunguz_soph_1"><img src="https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg" alt="原文配图"><figcaption><a href="https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<figure data-media-id="img_ttunguz_soph_2"><img src="https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg" alt="原文配图"><figcaption><a href="https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<p>How Prices Change with User Sophistication in AI</p>
+<p>Inference prices fall 5x to 10x a year, yet agentic software demands 1,000x more tokens.</p>
+<p>Software buyers use AI in two ways : quick questions &amp; autonomous agents. Q&amp;A is simple, straightforward, &amp; cheap.</p>
+<p>Agentic use breaks the gross margin math. An agent plans, calls other agents, &amp; manages tens to hundreds of conversations with other AIs at the same time. Token prices fall fast, yet agent loops outpace the discount.</p>
+<p>Every software team whose buyer has evolved to using agents must contemplate a key strategic decision with four options.</p>
+<p>Eat the loss. Keep prices flat &amp; burn cash for market share. Coding agents like Claude Code subsidize maxed-out individual plans 20-25x, betting power users convert their teams to enterprise contracts. Anthropic's enterprise &amp; API mix, plus lighter individual usage, keeps blended gross margins above 80% today. This model can work.</p>
+<p>Bill the buyer. Charge for usage or finished work, as Replit does with effort pricing &amp; Sierra does per ticket in customer support. After autonomous agents swung Replit's gross margin from 36% to negative 14%, it shifted to effort-based billing. Per-ticket pricing works while total cost stays below human support, though Sierra still loses money if a complex ticket burns more tokens than the resolution fee.</p>
+<p>Cap the user. Limit the user to a certain amount of AI. This maintains margins &amp; limits runaway token spend, yet it also haircuts revenue expansion in accounts &amp; decreases the perceived value of the product.</p>
+<p>Use a harness to cut cost. Wrap smaller or fine-tuned models in code, routing, &amp; caches so tokens stay inside a flat seat price. After a 20x token surge swung Harvey's gross margin from 50% to negative 50%, routing, caching, fewer steps, a custom open model, &amp; lab price cuts turned it positive again by September. It keeps flat pricing intact, though it takes real engineering &amp; domain tests to keep cheaper models sharp.</p>
+<p>Often, businesses mix &amp; match these strategies. They aren't mutually exclusive. Anthropic subsidizes a free tier, optimizes that cost using Claude Code as a harness, &amp; bills the enterprise at a high margin.</p>
+<p>In other spaces, AI is bundled into the core product. Square includes Square AI at no extra fee because its payments take-rate absorbs light Q&amp;A queries without breaking unit economics.</p>
+<p>Each path fits a different business. Eating the loss works only if investors keep writing bigger checks, or enterprise conversions subsidize the tail. Billing the buyer works where markets already buy on meter or outcome, like infrastructure &amp; support.</p>
+<p>Quotas work when cramped users step up to rich enterprise contracts, as with Claude Code. A harness is necessary when workflows repeat often enough to warrant building software around the model.</p>
+<p>Inference gets cheaper every quarter, yet agents always outspend the discount. Companies that align pricing &amp; harnesses with the buyer lifecycle capture the margin without punishing the user.</p>
+<p>Originally published on tomtunguz.com.</p>
+<p><strong>原文链接：</strong><a href="https://x.com/ttunguz/status/2129980233046761477">https://x.com/ttunguz/status/2129980233046761477</a></p>
+<p><strong>相关链接：</strong><a href="https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/">https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/</a></p>]]></description>
+      <content:encoded><![CDATA[<p><em>买家从问答走向自主智能体后，毛利的账就算不过来了。Tunguz 列出硬扛亏损、向买家收费、给用户设上限、用工程框架压成本四种做法，用 Claude Code、Replit、Sierra、Harvey 举例，并说明各自适用的条件。</em></p>
+<h2>中文改写</h2>
+<p>推理价格每年降 5 到 10 倍，智能体软件消耗的 token 却要多 1000 倍。Tom Tunguz 认为，单价降得再快，也追不上智能体循环的用量。</p>
+<h2>两种用法，两种成本</h2>
+<p>软件买家用 AI 大致有两种方式：随手问问题，和让自主智能体去干活。</p>
+<p>问答简单直接，也便宜。</p>
+<p>智能体会做计划、调用别的智能体，同时管理几十到几百个与其他 AI 的对话。**这种用法会把毛利的账算崩。**token 单价降得快，智能体的循环涨得更快。</p>
+<p>所以，凡是买家已经开始用智能体的软件团队，都得做一个关键的战略选择。Tunguz 给了四个选项。</p>
+<h2>一、硬扛亏损</h2>
+<p>价格不动，烧钱换市场份额。</p>
+<p>Claude Code 这类编程智能体，对用满额度的个人套餐补贴 20 到 25 倍，赌的是重度用户会把整个团队转成企业合同。Tunguz 写道，Anthropic 靠企业和 API 的收入结构，加上个人用户整体用量较轻，目前综合毛利率保持在 80% 以上。他认为这个模式能跑通。</p>
+<h2>二、向买家收费</h2>
+<p>按用量收费，或者按完成的工作收费。Replit 用的是按工作量（effort）计价，客服领域的 Sierra 按工单收费。</p>
+<p>自主智能体曾让 Replit 的毛利率从 36% 掉到负 14%，之后它改成了按工作量计费。按工单收费的前提是总成本低于人工客服；可如果一张复杂工单烧掉的 token 超过了解决费，Sierra 在这张单上还是亏钱。</p>
+<h2>三、给用户设上限</h2>
+<p>限定每个用户能用多少 AI。这样能守住毛利，也能防止 token 开支失控。代价是客户账户里的收入扩张会被削掉一块，用户对产品价值的感知也会下降。</p>
+<h2>四、用工程框架压成本</h2>
+<p>用代码、路由和缓存把更小的模型或微调模型包起来，让 token 开支装得进固定的席位价。</p>
+<p>Harvey 的 token 用量曾暴涨 20 倍，毛利率从 50% 变成负 50%。靠路由、缓存、减少步骤、自研的开放模型，再加上大模型实验室降价，到 9 月它的毛利率重新转正。这个办法能保住固定价格，但需要真正的工程投入和领域测试，才能让更便宜的模型保持够用的水准。</p>
+<h2>四条路可以混着用</h2>
+<p>这些策略并不互斥，很多公司组合着用。Anthropic 补贴免费档，用 Claude Code 作为框架优化这部分成本，再以高毛利向企业收费。</p>
+<p>也有公司把 AI 直接打包进核心产品。Square 的 Square AI 不额外收费，因为支付抽成足以吸收轻量的问答请求，不破坏单位经济模型。</p>
+<h2>每条路各有前提</h2>
+<p>Tunguz 的判断是：</p>
+<ul>
+<li>硬扛亏损，只有在投资人愿意继续开更大的支票，或者企业转化能补贴长尾用户时才行得通。</li>
+<li>向买家收费，适合本来就按计量或按结果采购的市场，比如基础设施和客服。</li>
+<li>设配额，适合被限得难受的用户会升级到高价企业合同的场景，Claude Code 就是这样。</li>
+<li>工作流重复得足够频繁、值得围绕模型专门写软件时，就必须做框架。</li>
+</ul>
+<p>推理每个季度都在变便宜，智能体的花费却总能超过降价幅度。他的结论是，**能让定价和框架跟上买家使用阶段变化的公司，既能拿住毛利，又不用惩罚用户。**做 AI 软件的团队，可以先判断自己的买家还停在问答阶段，还是已经进入智能体阶段，再决定用哪种组合。</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文附带媒体；未核验其与具体段落的对应关系。</p><figure data-media-id="img_ttunguz_soph_cover"><img src="https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg" alt="X Article 封面图"><figcaption><a href="https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<figure data-media-id="img_ttunguz_soph_1"><img src="https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg" alt="原文配图"><figcaption><a href="https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<figure data-media-id="img_ttunguz_soph_2"><img src="https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg" alt="原文配图"><figcaption><a href="https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg">打开原始媒体 ↗</a></figcaption></figure></section>
+<h2>原文</h2>
+<p><em>How Prices Change with User Sophistication in AI</em></p>
+<figure data-media-id="img_ttunguz_soph_cover"><img src="https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg" alt="X Article 封面图"><figcaption><a href="https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<figure data-media-id="img_ttunguz_soph_1"><img src="https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg" alt="原文配图"><figcaption><a href="https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<figure data-media-id="img_ttunguz_soph_2"><img src="https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg" alt="原文配图"><figcaption><a href="https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<p>How Prices Change with User Sophistication in AI</p>
+<p>Inference prices fall 5x to 10x a year, yet agentic software demands 1,000x more tokens.</p>
+<p>Software buyers use AI in two ways : quick questions &amp; autonomous agents. Q&amp;A is simple, straightforward, &amp; cheap.</p>
+<p>Agentic use breaks the gross margin math. An agent plans, calls other agents, &amp; manages tens to hundreds of conversations with other AIs at the same time. Token prices fall fast, yet agent loops outpace the discount.</p>
+<p>Every software team whose buyer has evolved to using agents must contemplate a key strategic decision with four options.</p>
+<p>Eat the loss. Keep prices flat &amp; burn cash for market share. Coding agents like Claude Code subsidize maxed-out individual plans 20-25x, betting power users convert their teams to enterprise contracts. Anthropic's enterprise &amp; API mix, plus lighter individual usage, keeps blended gross margins above 80% today. This model can work.</p>
+<p>Bill the buyer. Charge for usage or finished work, as Replit does with effort pricing &amp; Sierra does per ticket in customer support. After autonomous agents swung Replit's gross margin from 36% to negative 14%, it shifted to effort-based billing. Per-ticket pricing works while total cost stays below human support, though Sierra still loses money if a complex ticket burns more tokens than the resolution fee.</p>
+<p>Cap the user. Limit the user to a certain amount of AI. This maintains margins &amp; limits runaway token spend, yet it also haircuts revenue expansion in accounts &amp; decreases the perceived value of the product.</p>
+<p>Use a harness to cut cost. Wrap smaller or fine-tuned models in code, routing, &amp; caches so tokens stay inside a flat seat price. After a 20x token surge swung Harvey's gross margin from 50% to negative 50%, routing, caching, fewer steps, a custom open model, &amp; lab price cuts turned it positive again by September. It keeps flat pricing intact, though it takes real engineering &amp; domain tests to keep cheaper models sharp.</p>
+<p>Often, businesses mix &amp; match these strategies. They aren't mutually exclusive. Anthropic subsidizes a free tier, optimizes that cost using Claude Code as a harness, &amp; bills the enterprise at a high margin.</p>
+<p>In other spaces, AI is bundled into the core product. Square includes Square AI at no extra fee because its payments take-rate absorbs light Q&amp;A queries without breaking unit economics.</p>
+<p>Each path fits a different business. Eating the loss works only if investors keep writing bigger checks, or enterprise conversions subsidize the tail. Billing the buyer works where markets already buy on meter or outcome, like infrastructure &amp; support.</p>
+<p>Quotas work when cramped users step up to rich enterprise contracts, as with Claude Code. A harness is necessary when workflows repeat often enough to warrant building software around the model.</p>
+<p>Inference gets cheaper every quarter, yet agents always outspend the discount. Companies that align pricing &amp; harnesses with the buyer lifecycle capture the margin without punishing the user.</p>
+<p>Originally published on tomtunguz.com.</p>
+<p><strong>原文链接：</strong><a href="https://x.com/ttunguz/status/2129980233046761477">https://x.com/ttunguz/status/2129980233046761477</a></p>
+<p><strong>相关链接：</strong><a href="https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/">https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/</a></p>]]></content:encoded>
+      <qiaomu:versions><![CDATA[{"version": 1, "original": {"title": "How Prices Change with User Sophistication in AI", "url": "https://x.com/ttunguz/status/2129980233046761477", "lang": "en", "html": "<h2>How Prices Change with User Sophistication in AI</h2>\n<figure data-media-id=\"img_ttunguz_soph_cover\"><img src=\"https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg\" alt=\"X Article 封面图\"><figcaption><a href=\"https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg\">打开原始媒体 ↗</a></figcaption></figure>\n<figure data-media-id=\"img_ttunguz_soph_1\"><img src=\"https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg\" alt=\"原文配图\"><figcaption><a href=\"https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg\">打开原始媒体 ↗</a></figcaption></figure>\n<figure data-media-id=\"img_ttunguz_soph_2\"><img src=\"https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg\" alt=\"原文配图\"><figcaption><a href=\"https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg\">打开原始媒体 ↗</a></figcaption></figure>\n<p>How Prices Change with User Sophistication in AI</p>\n<p>Inference prices fall 5x to 10x a year, yet agentic software demands 1,000x more tokens.</p>\n<p>Software buyers use AI in two ways : quick questions &amp; autonomous agents. Q&amp;A is simple, straightforward, &amp; cheap.</p>\n<p>Agentic use breaks the gross margin math. An agent plans, calls other agents, &amp; manages tens to hundreds of conversations with other AIs at the same time. Token prices fall fast, yet agent loops outpace the discount.</p>\n<p>Every software team whose buyer has evolved to using agents must contemplate a key strategic decision with four options.</p>\n<p>Eat the loss. Keep prices flat &amp; burn cash for market share. Coding agents like Claude Code subsidize maxed-out individual plans 20-25x, betting power users convert their teams to enterprise contracts. Anthropic's enterprise &amp; API mix, plus lighter individual usage, keeps blended gross margins above 80% today. This model can work.</p>\n<p>Bill the buyer. Charge for usage or finished work, as Replit does with effort pricing &amp; Sierra does per ticket in customer support. After autonomous agents swung Replit's gross margin from 36% to negative 14%, it shifted to effort-based billing. Per-ticket pricing works while total cost stays below human support, though Sierra still loses money if a complex ticket burns more tokens than the resolution fee.</p>\n<p>Cap the user. Limit the user to a certain amount of AI. This maintains margins &amp; limits runaway token spend, yet it also haircuts revenue expansion in accounts &amp; decreases the perceived value of the product.</p>\n<p>Use a harness to cut cost. Wrap smaller or fine-tuned models in code, routing, &amp; caches so tokens stay inside a flat seat price. After a 20x token surge swung Harvey's gross margin from 50% to negative 50%, routing, caching, fewer steps, a custom open model, &amp; lab price cuts turned it positive again by September. It keeps flat pricing intact, though it takes real engineering &amp; domain tests to keep cheaper models sharp.</p>\n<p>Often, businesses mix &amp; match these strategies. They aren't mutually exclusive. Anthropic subsidizes a free tier, optimizes that cost using Claude Code as a harness, &amp; bills the enterprise at a high margin.</p>\n<p>In other spaces, AI is bundled into the core product. Square includes Square AI at no extra fee because its payments take-rate absorbs light Q&amp;A queries without breaking unit economics.</p>\n<p>Each path fits a different business. Eating the loss works only if investors keep writing bigger checks, or enterprise conversions subsidize the tail. Billing the buyer works where markets already buy on meter or outcome, like infrastructure &amp; support.</p>\n<p>Quotas work when cramped users step up to rich enterprise contracts, as with Claude Code. A harness is necessary when workflows repeat often enough to warrant building software around the model.</p>\n<p>Inference gets cheaper every quarter, yet agents always outspend the discount. Companies that align pricing &amp; harnesses with the buyer lifecycle capture the margin without punishing the user.</p>\n<p>Originally published on tomtunguz.com.</p>\n<p>原文链接：<a href=\"https://x.com/ttunguz/status/2129980233046761477\">https://x.com/ttunguz/status/2129980233046761477</a></p>\n<p>相关链接：<a href=\"https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/\">https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/</a></p>"}, "rewrite": {"title": "Tom Tunguz：推理价格一年降 5 到 10 倍，智能体却要多用 1000 倍 token，AI 软件定价有四条路", "markdown": "推理价格每年降 5 到 10 倍，智能体软件消耗的 token 却要多 1000 倍。Tom Tunguz 认为，单价降得再快，也追不上智能体循环的用量。\n\n## 两种用法，两种成本\n\n软件买家用 AI 大致有两种方式：随手问问题，和让自主智能体去干活。\n\n问答简单直接，也便宜。\n\n智能体会做计划、调用别的智能体，同时管理几十到几百个与其他 AI 的对话。**这种用法会把毛利的账算崩。**token 单价降得快，智能体的循环涨得更快。\n\n所以，凡是买家已经开始用智能体的软件团队，都得做一个关键的战略选择。Tunguz 给了四个选项。\n\n## 一、硬扛亏损\n\n价格不动，烧钱换市场份额。\n\nClaude Code 这类编程智能体，对用满额度的个人套餐补贴 20 到 25 倍，赌的是重度用户会把整个团队转成企业合同。Tunguz 写道，Anthropic 靠企业和 API 的收入结构，加上个人用户整体用量较轻，目前综合毛利率保持在 80% 以上。他认为这个模式能跑通。\n\n## 二、向买家收费\n\n按用量收费，或者按完成的工作收费。Replit 用的是按工作量（effort）计价，客服领域的 Sierra 按工单收费。\n\n自主智能体曾让 Replit 的毛利率从 36% 掉到负 14%，之后它改成了按工作量计费。按工单收费的前提是总成本低于人工客服；可如果一张复杂工单烧掉的 token 超过了解决费，Sierra 在这张单上还是亏钱。\n\n## 三、给用户设上限\n\n限定每个用户能用多少 AI。这样能守住毛利，也能防止 token 开支失控。代价是客户账户里的收入扩张会被削掉一块，用户对产品价值的感知也会下降。\n\n## 四、用工程框架压成本\n\n用代码、路由和缓存把更小的模型或微调模型包起来，让 token 开支装得进固定的席位价。\n\nHarvey 的 token 用量曾暴涨 20 倍，毛利率从 50% 变成负 50%。靠路由、缓存、减少步骤、自研的开放模型，再加上大模型实验室降价，到 9 月它的毛利率重新转正。这个办法能保住固定价格，但需要真正的工程投入和领域测试，才能让更便宜的模型保持够用的水准。\n\n## 四条路可以混着用\n\n这些策略并不互斥，很多公司组合着用。Anthropic 补贴免费档，用 Claude Code 作为框架优化这部分成本，再以高毛利向企业收费。\n\n也有公司把 AI 直接打包进核心产品。Square 的 Square AI 不额外收费，因为支付抽成足以吸收轻量的问答请求，不破坏单位经济模型。\n\n## 每条路各有前提\n\nTunguz 的判断是：\n\n- 硬扛亏损，只有在投资人愿意继续开更大的支票，或者企业转化能补贴长尾用户时才行得通。\n- 向买家收费，适合本来就按计量或按结果采购的市场，比如基础设施和客服。\n- 设配额，适合被限得难受的用户会升级到高价企业合同的场景，Claude Code 就是这样。\n- 工作流重复得足够频繁、值得围绕模型专门写软件时，就必须做框架。\n\n推理每个季度都在变便宜，智能体的花费却总能超过降价幅度。他的结论是，**能让定价和框架跟上买家使用阶段变化的公司，既能拿住毛利，又不用惩罚用户。**做 AI 软件的团队，可以先判断自己的买家还停在问答阶段，还是已经进入智能体阶段，再决定用哪种组合。\n\n### 原文附带媒体\n\n原文附带媒体；未核验其与具体段落的对应关系。\n\n![X Article 封面图](<https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg>)\n\n![原文配图](<https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg>)\n\n![原文配图](<https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg>)", "html": "<p>推理价格每年降 5 到 10 倍，智能体软件消耗的 token 却要多 1000 倍。Tom Tunguz 认为，单价降得再快，也追不上智能体循环的用量。</p>\n<h2>两种用法，两种成本</h2>\n<p>软件买家用 AI 大致有两种方式：随手问问题，和让自主智能体去干活。</p>\n<p>问答简单直接，也便宜。</p>\n<p>智能体会做计划、调用别的智能体，同时管理几十到几百个与其他 AI 的对话。**这种用法会把毛利的账算崩。**token 单价降得快，智能体的循环涨得更快。</p>\n<p>所以，凡是买家已经开始用智能体的软件团队，都得做一个关键的战略选择。Tunguz 给了四个选项。</p>\n<h2>一、硬扛亏损</h2>\n<p>价格不动，烧钱换市场份额。</p>\n<p>Claude Code 这类编程智能体，对用满额度的个人套餐补贴 20 到 25 倍，赌的是重度用户会把整个团队转成企业合同。Tunguz 写道，Anthropic 靠企业和 API 的收入结构，加上个人用户整体用量较轻，目前综合毛利率保持在 80% 以上。他认为这个模式能跑通。</p>\n<h2>二、向买家收费</h2>\n<p>按用量收费，或者按完成的工作收费。Replit 用的是按工作量（effort）计价，客服领域的 Sierra 按工单收费。</p>\n<p>自主智能体曾让 Replit 的毛利率从 36% 掉到负 14%，之后它改成了按工作量计费。按工单收费的前提是总成本低于人工客服；可如果一张复杂工单烧掉的 token 超过了解决费，Sierra 在这张单上还是亏钱。</p>\n<h2>三、给用户设上限</h2>\n<p>限定每个用户能用多少 AI。这样能守住毛利，也能防止 token 开支失控。代价是客户账户里的收入扩张会被削掉一块，用户对产品价值的感知也会下降。</p>\n<h2>四、用工程框架压成本</h2>\n<p>用代码、路由和缓存把更小的模型或微调模型包起来，让 token 开支装得进固定的席位价。</p>\n<p>Harvey 的 token 用量曾暴涨 20 倍，毛利率从 50% 变成负 50%。靠路由、缓存、减少步骤、自研的开放模型，再加上大模型实验室降价，到 9 月它的毛利率重新转正。这个办法能保住固定价格，但需要真正的工程投入和领域测试，才能让更便宜的模型保持够用的水准。</p>\n<h2>四条路可以混着用</h2>\n<p>这些策略并不互斥，很多公司组合着用。Anthropic 补贴免费档，用 Claude Code 作为框架优化这部分成本，再以高毛利向企业收费。</p>\n<p>也有公司把 AI 直接打包进核心产品。Square 的 Square AI 不额外收费，因为支付抽成足以吸收轻量的问答请求，不破坏单位经济模型。</p>\n<h2>每条路各有前提</h2>\n<p>Tunguz 的判断是：</p>\n<ul>\n<li>硬扛亏损，只有在投资人愿意继续开更大的支票，或者企业转化能补贴长尾用户时才行得通。</li>\n<li>向买家收费，适合本来就按计量或按结果采购的市场，比如基础设施和客服。</li>\n<li>设配额，适合被限得难受的用户会升级到高价企业合同的场景，Claude Code 就是这样。</li>\n<li>工作流重复得足够频繁、值得围绕模型专门写软件时，就必须做框架。</li>\n</ul>\n<p>推理每个季度都在变便宜，智能体的花费却总能超过降价幅度。他的结论是，**能让定价和框架跟上买家使用阶段变化的公司，既能拿住毛利，又不用惩罚用户。**做 AI 软件的团队，可以先判断自己的买家还停在问答阶段，还是已经进入智能体阶段，再决定用哪种组合。</p>\n<section class=\"rewrite-source-media\" aria-label=\"原文附带媒体\"><h3 class=\"source-media-heading\">原文附带媒体</h3><p class=\"completeness-note\">原文附带媒体；未核验其与具体段落的对应关系。</p><figure data-media-id=\"img_ttunguz_soph_cover\"><img src=\"https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg\" alt=\"X Article 封面图\"><figcaption><a href=\"https://pbs.twimg.com/media/HY80wIibEAAbvSF.jpg\">打开原始媒体 ↗</a></figcaption></figure>\n<figure data-media-id=\"img_ttunguz_soph_1\"><img src=\"https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg\" alt=\"原文配图\"><figcaption><a href=\"https://pbs.twimg.com/media/HY80vlybMAM1LBp.jpg\">打开原始媒体 ↗</a></figcaption></figure>\n<figure data-media-id=\"img_ttunguz_soph_2\"><img src=\"https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg\" alt=\"原文配图\"><figcaption><a href=\"https://pbs.twimg.com/media/HY80v0-bMAcUre5.jpg\">打开原始媒体 ↗</a></figcaption></figure></section>"}}]]></qiaomu:versions>
+    </item>
+    <item>
+      <title>Zvi：三大实验室暂停 AI 密码学研究，能争取几个月到一两年，代价是不知道什么会先被攻破</title>
+      <link>https://karuio.github.io/a/zvi-ai-crypto-research-paused</link>
+      <guid isPermaLink="true">https://karuio.github.io/a/zvi-ai-crypto-research-paused</guid>
+      <pubDate>Mon, 07 Dec 2026 22:06:34 +0000</pubDate>
+      <author>Zvi Mowshowitz</author>
+      <description><![CDATA[<p><em>美国政府要求 Anthropic、OpenAI 和 Google 暂停用 AI 破解加密的研究。Zvi 认为暂停换来的时间有限，还会让人更难判断风险；他梳理了 NSA 对未发布模型的秘密审查、两家实验室的联合声明和各方解读，并主张迁移要比官方要求更快。</em></p>
+<h2>中文改写</h2>
+<p>美国决定暂停 AI 研究，但只暂停密码学这一块。</p>
+<p>Zvi Mowshowitz 写道，AI 已经在密码学上取得多项突破，而美国眼下应对这件事的国家策略，就是这次暂停，外加一连串语焉不详的公告：说有不明的突破，催大家升级系统。</p>
+<h2>暂停是怎么来的</h2>
+<p>据 Zvi 整理，Anthropic、OpenAI，以及程度轻一些的 Google，告诉 NSA 它们在破解加密上的进展远快于预期，和它们在数学其他领域的情况一样。路透社证实，三家都已暂停相关研究。</p>
+<p>Axios 的 Jim VandeHei 写道，是特朗普政府要求实验室暂停这方面的工作。情报官员的担忧之一是，中国可能窃取这些成果，用来推进自己的破解，而实验室的安全是自己负责、自己监管的。这些因素促使 NSA 比企业预想得更早发出公开警告，随后又发布具体指引，三家公司都认为这是好事。VandeHei 还写道，NSA 是唯一有技术能力和人手对顶级模型做红队测试、应对突发加密危机的联邦机构。</p>
+<p>MIRI 的 Nate Soares 说：“原来我们是可以监管数学的。”Evan Miyazono 说，有华盛顿的人告诉他那边现在“都懂了”，但要等到声明写明任何能力研究都需要安全许可，而不只是密码学，他才会信。Zac Hill 认为，安全许可在 AI 安全圈是被低估的政策诉求，因为按实验室常描述的那种能力，做这类工作需要许可是很直观的事。</p>
+<p>Zvi 的回应带点讽刺：现在你们倒担心中国偷走美国的 AI 进展了。他认为数学确实可以监管，几十年来一直在这么做，甚至存在“非法数字”。总有人说“不可能垄断数学”（Christopher Soghoian 在路透社的说法），或者像 Marc Andreessen 那样喊“他们要禁止数学”，但在实践中，这类数学基本是禁得住的。</p>
+<p>他完全支持由政府决定这件事怎么办：总得有人决定，而政府是最有条件做决定的一方。</p>
+<p>Sam Altman 在 a16z 播客上也表示，在加密问题上，政府会对工作在哪里做、怎么做有强烈意见；开发新算法时，要让它们抗攻击，仍得先找出攻击方式，而这些攻击很可能在很多方面也能用在旧算法上。他说这需要政府和公司达到新的紧密合作程度：先后顺序、如何推出、算法如何验证、谁在什么时候看到什么，政府“正确地”决定由自己来定。密码学是巨大的国家安全问题，政府会主导，定计划和交战规则。他还说，这指向一个更大的问题：我们该怎么度过奇点？</p>
+<h2>没有安全的选项</h2>
+<p>Zvi 认为，所有可能的规则都带着大风险。</p>
+<p>不去破解加密，就没人能偷走你的破解方案。可投入破解加密的力气，一直远小于投入模型权重和整体 AI 进展的力气。</p>
+<p>Nic Carter 认为方向很危险：无知不是福。如果美国主要实验室继续暂停密码学研究，相关发现就会由中国的开放权重模型做出，滞后 6 到 9 个月；前沿实验室继续研究，才可能早发现、早预警；它们停了，对手会先发现，而他不认为对手会负责任地披露。</p>
+<p>Zvi 自己的预测更接近 12 个月，但区别不大；而一旦暂停了 6 个月，就得开始担心它明天就会发生。<strong>Anthropic 已经暂停了两个月。</strong></p>
+<p>他推测，如果中国先做到，在漏洞窗口期大概能得到很多好处，尤其在情报和反情报上，也可能拿来当筹码。真正可怕的情况是，如果破解够强，用它入侵 Anthropic、OpenAI 和 Google，把权重和其他一切都偷走；破解没那么强的话，也能偷走大量有价值的知识产权。他认为中国几乎肯定不会做的，是让互联网崩溃，或者用其他高调、可见的方式利用它，因为这不符合中国的利益。</p>
+<p>只要 AI 继续进步，用 AI 做任何事都会快速变容易，包括破解加密。更好的模型还在快速训练，中国或其他人仍可能偷走权重或以别的方式拿到。等中国快速追到这个能力水平，中国就能破解加密；如果模型被公开发布，所有人都能。</p>
+<p><strong>要阻止这一点，只能暂停 AI；要让它慢下来一年以上，只能给 AI 定速。</strong></p>
+<p>短期内，可以让三大实验室停止加密方面的工作。这能换来几个月到一两年，取决于真实的能力差距，以及轮到其他实验室时它们怎么做。</p>
+<p>代价是：事先不知道什么会被攻破、以什么方式、在什么时候。很快就得担心，威胁行为者、出于原则认为应该公开这类东西的人、或者安全措施不到位的人，会发现我们不知道的东西。这让人更难判断如何应对，也更难说服别人应对；同时会形成积压，一旦顶级实验室恢复工作，很多东西会很快被攻破。Zvi 说，这些正是一般性减缓 AI 进展会碰到的问题，只是缩小版。</p>
+<p>还要不要做？他的回答是：如果后果足够严重，要。</p>
+<h2>NSA 已经在秘密审查模型</h2>
+<p>Axios 还把当前的 AI 监管体制说得更明白了。VandeHei 写道，NSA 对未发布模型的审查比公众知道的更彻底，偶尔还会让发布放慢，某种程度上像一个秘密的监管体制；政府已经否决或撤回过几个模型，为什么要把这种更重的监管藏起来，并不完全清楚。</p>
+<p>OpenAI 的 roon 在 11 月 15 日说过类似的话：人们不太了解联邦政府已经多深地介入 AI 行业，比如有新模型，得先让联邦政府相信它安全才能发布，否则“拿着比喻意义上的枪的人”和出口管制禁令就会上门。Matt Duffy 回应说，这是联邦控制最糟的版本之一，最可能因为随意的模型封锁造成随意的商业劣势，进而导致集中；roon 回了一句“是的”。</p>
+<p>Zvi 的总结是：NSA 以不公开的方式审查未发布模型，并就每个模型能否发布、在什么条件下发布做出秘密、随意、不可复核的决定。他们坚称这个机制是“自愿的”，但 Zvi 强烈建议谁都别去试试拒绝会怎样。</p>
+<h2>联合声明说了什么</h2>
+<p>OpenAI 和 Anthropic 发了联合声明，要点如下：</p>
+<ul>
+<li>近几个月测试未发布模型时，两家研究人员分别发现，保护互联网的部分密码学存在弱点。弱点在底层数学里，一直都在。这些发现不影响 NIST 的后量子标准，也不是对公众的即时威胁。</li>
+<li>两家及时报告了美国政府，此后一直密切合作，包括就披露什么、何时披露密切协商，同时强调要负责任、快速地行动。政府在 12 月 2 日的公告里提到了这些发现。</li>
+<li>两家强烈支持政府加速迁移到后量子密码的呼吁。新标准依赖不同的数学原理，没有同样的弱点。这些弱点也与 Anthropic 近期关于格密码的论文无关。</li>
+<li>AI 进展很快，美国实验室不是唯一的研究实验室。<strong>两家正把自身系统的迁移从原定的几年后提前到 2027 年上半年，关键系统更早完成。</strong></li>
+<li>两家会在发布前测试模型的密码学能力，因为早发现弱点能给防守方争取时间。声明援引图灵奖得主、密码学家 Shafi Goldwasser 本周的观点：放慢正当研究，挡不住对手做出类似发现。两家已限制这些发现的访问范围，加强最强模型的安全，不公开方法和确切的发现时间线，并在商用和内部模型上加强防护，防止模型帮助开发针对常用密码学的新攻击。</li>
+</ul>
+<p>OpenAI 首席研究官 Mark Chen 表示，很感激和 Anthropic 领导层有一条顺畅的沟通渠道，期待和他们以及其他前沿实验室一起解决这个问题。</p>
+<h2>Matt Huang 的解读</h2>
+<p>Tempo CEO Matt Huang 说，实验室的联合声明现在和美联储讲话一样重要，也一样让人费解。根据他所知和听到的简报：</p>
+<ul>
+<li>椭圆曲线密码出现了新的理论攻击，比此前已知的更弱。这些是经典攻击，不是量子攻击。</li>
+<li>目前没有迫在眉睫的担忧，密码学或加密货币今天并不脆弱。但这些理论攻击<strong>如果得到改进</strong>，威胁会越来越大，而 AI 擅长在已知可行的方向上爬坡优化。</li>
+<li>这不只涉及某一条曲线。</li>
+<li>大家说的 3、6、12 个月时间线各不相同，也不具体，因为没人知道还有多少时间。只知道现在还不是问题，但一旦这些攻击被更广泛知道、被 AI 改进，就会成为问题。所以越快越好。</li>
+<li>即使攻击被改进到实用，对每个地址下手的成本也会很高，所以非常有价值的目标或钱包会比普通用户更早面临风险。</li>
+<li>所有加密货币都应迁移到后量子密码。他说原因与量子计算机无关：后量子密码是现有最好的选择，而且随着量子计算机进步，迟早可能也得迁。</li>
+<li>Tempo 将在 2027 年第一季度完全实现后量子化；以太坊、Solana、Hyperliquid、Monad 等网络都有合理计划。比特币也在其列，他敦促比特币社区紧急规划、尽快行动。</li>
+<li>未来也可能发现针对任何新方案的攻击，包括后量子密码。迁移仍是正确选择，但比一次性迁移更重要的是<strong>密码敏捷性</strong>，要准备好不止一次轮换。</li>
+<li>乐观地看，这些问题一直存在，AI 只是现在把它们找了出来；同样的模型随着时间推移，也能找到证明（比如 P≠NP）和下界。</li>
+<li>他承认其中有矛盾：细节越多，外部人员越容易在迁移完成前找到并改进攻击。他希望披露更多，但他听到的已经足够（比他明说的更多）让他坚信必须迁移；他一般不喜欢诉诸权威，但 NSA、Anthropic 和 OpenAI、Google 和 Cloudflare 等在建议上一致，这本身是信号。</li>
+</ul>
+<p>Zvi 说，大家得习惯这样的公告，也得习惯被蒙在鼓里。他没有接受过简报，也没有试图获取简报或向听过简报的人打听，只公开表示：如果你听过简报，并认为让他多知道一些对世界更好，可以联系他，他会完全保密；但这是“需要知道”原则下的事，而他大概不需要知道。</p>
+<p>白宫转发并放大了这份声明。[AI] Force 主席 Jay Clayton 表示：随着人工智能能力持续进步，前沿模型公司必须负责任地、按美国人民和世界的最大利益行事，正如它们在历史性的《白宫协议》中所承诺的；这些公司与联邦政府的合作，对美国的商业领先和国家安全至关重要。政府主导了与这些公司前所未有的协调，感谢各方的合作；[AI] Force 致力于确保美国在这些新兴且影响重大的技术上保持领先，以美国人民的安全、保障和繁荣为北极星。</p>
+<h2>2027 年上半年这个期限</h2>
+<p>Zvi 的判断是：实验室到底发现了什么，我们不知道。Matt Huang 的解读大体可能是对的，但很模糊。已知的是：实验室不愿说出具体进展；它们强烈支持政府的呼吁；它们声称“没有即时危险”，但也有说法称，如果投入足够资源，它们很可能破解加密。这只把范围缩小了一点。</p>
+<p>**实验室把修复自身密码防御的目标定在 2027 年上半年，这是它们认为安全的时间表的可信信号。**Zvi 担心这没有把未来进展的速度算进去，也没有考虑事情意外加速的尾部风险；他还担心，新的目标方案过不了多久也会被攻破。</p>
+<p>Sam Altman 说“我不知道有任何即时危机”，Zvi 认为这话说得准确，因为可能有他不知道的危机，或者明天就冒出一个。他担心，和其他所有指数增长一样，我们只能选择回应得太早或太晚；而社会对“必须现在做完，否则互联网崩溃的概率虽小却会随时间增长”这类反复的要求，容忍度非常低。</p>
+<h2>Shkreli 的错误说法</h2>
+<p>Martin Shkreli 做空量子计算公司，他曾错误声称有人证明了 P=BQP。Zvi 认为这很可能构成证券欺诈，SEC 应该乐于起诉；那也不会是 Shkreli 第一次因证券欺诈被定罪。</p>
+<h2>怎么做都会挨骂</h2>
+<p>社会不擅长认可预防。比如，大家被正确地告知要迁移，6 个月后又被告知因为新的进展得再迁一次，信任会大量流失，就像新冠时那样。Zvi 认为这里没有赢的办法。</p>
+<p>正因为社会太不擅长预防，太怕因为“不必要的恐慌”挨骂，他推测，当政府说需要预防时，实际做的应该比政府要求的更激进。</p>
+<h2>过去的加密数据</h2>
+<p>即使今后换成更好的通信方式，如果过去的很多东西现在能被解密，该有多担心？首先，所有人都得更换全部密码；有技术的人可以从旧公钥推出背后的私钥。此外，存着加密版本的人现在就能解开，NSA 会知道很多事。Zvi 说总体上他不太担心，但这可能是迄今对现有加密货币最有力的看空理由。</p>
+<p>中本聪的比特币在私钥能被破解后会怎样？StarkWare 的 Eli Ben-Sasson 预测了最好的情况：被某个前沿实验室拿去保管，顺便赚个吹嘘的资本。Zvi 认为，到某个时点，任何没有升级安全的比特币，要么被偷，要么被集体作废；他投作废一票。</p>
+<h2>时间表要按月算</h2>
+<p>如果你还把 2 到 3 年当作一段不会发生太多事的正常时间，Zvi 说，你会跟不上。如果你认为“没有理由认为今天这是问题”就意味着有这么多时间准备，也一样。</p>
+<p>Nadim Kobeissi 的看法是：目前所有迹象表明，128 位安全强度的椭圆曲线被部分削弱，但没有被彻底攻破；没有任何理由认为这些曲线今天已经在实践中被攻破；但安全余量显著下降，未来 2 到 3 年内必须迁移。现在就说它们被攻破是不负责任的，把迁移拖到 2 到 3 年以后同样不负责任。</p>
+<p>John David Pressman 回应说，这种建议放在“黎曼之前”说得通；“黎曼之后”，必须假设 2 到 3 年的进展可能只要 2 到 3 个月。Zvi 补充：甚至可能是 2 到 3 周，这种紧迫感完全合理。他还认为，到黎曼才调整已经太晚，最晚在“纳维-斯托克斯”时就该调整，理想情况是早几个月甚至几年；次好的时间永远是现在。</p>
+<h2>下一步该怎么更新判断</h2>
+<p>Zvi 认为，当一大批数学和密码学问题突然比预想的容易，就该更新对其他“领域专家发誓很难”的技术问题的难度判断，以及这对“脆弱世界假说”的影响。病毒学或纳米技术的难度保证，还能信吗？</p>
+<p>Dan Robinson 的说法是：现在最重要的更新，是降低你对“什么事都不会发生”的先验。这个启发式过去很好用，因为过去几乎什么都不发生；但最近事情开始时不时发生，而且很可能越来越频繁。</p>
+<p>更具推测性地，Zvi 说这也更新了他对脆弱世界假说的看法：数学家错估了一些数学问题的难度，计算机科学家错估了一些密码学问题的难度，那么对病毒学和纳米技术，又该怎么更新？</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文附带媒体；未核验其与具体段落的对应关系。</p><figure data-media-id="img_zvi_crypto_pause_cover"><img src="https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg" alt="X Article 封面图"><figcaption><a href="https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<figure data-media-id="img_zvi_crypto_pause_1"><img src="https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg" alt="原文配图"><figcaption><a href="https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg">打开原始媒体 ↗</a></figcaption></figure></section>
+<h2>原文</h2>
+<p><em>AI Research Into Cryptography Is Paused</em></p>
+<figure data-media-id="img_zvi_crypto_pause_cover"><img src="https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg" alt="X Article 封面图"><figcaption><a href="https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<figure data-media-id="img_zvi_crypto_pause_1"><img src="https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg" alt="原文配图"><figcaption><a href="https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<p>AI Research Into Cryptography Is Paused</p>
+<p>We have decided to pause AI research, but only into cryptography.</p>
+<p>This, and a series of cryptic announcements about unknown breakthroughs while urging us to upgrade our systems, is for now our national strategy for cryptography in the age of AI, following AI having made various cryptographic breakthroughs.</p>
+<p>Table of Contents</p>
+<p>A Cryptic Pause.</p>
+<p>No Safe Play.</p>
+<p>No Such Agency.</p>
+<p>What Do We Know?</p>
+<p>He’s the Worst.</p>
+<p>Everyone Is Going to Hate Whatever We Do on This.</p>
+<p>Echoes of the Past.</p>
+<p>Faster, Faster.</p>
+<p>What Comes Next?</p>
+<p>A Cryptic Pause</p>
+<p>All three top AI labs - Anthropic, OpenAI and to a lesser extent Google told the NSA they are making way faster-than-expected progress on breaking encryption, the same way they are making way faster-than-expected progress in the rest of mathematics.</p>
+<p>Reuters confirms that all three labs have indeed paused their research.</p>
+<p>Jim VandeHei (Axios): The Trump administration asked the labs to pause work on this front.</p>
+<p>… One fear among intel officials: China could potentially steal this work to make progress on cracking encryption themselves. Remember, the labs secure and police themselves.</p>
+<p>All this prompted the NSA to issue its public warning quicker than even the companies anticipated and then release specific guidelines for companies. That’s good news in the eyes of all three companies.</p>
+<p>… The NSA is the only federal agency with the technical chops — and personnel — to be capable of red-teaming top models and dealing with an unexpected encryption crisis.</p>
+<p>Nate Soares (MIRI): Huh. So it turns out that we can regulate math.</p>
+<p>Evan Miyazono: Some DC folks have told me that everyone there “gets it” now -- I will believe that when statements like this read that security clearances are required for <em>any capabilities research</em>, not just cryptography.</p>
+<p>Zac Hill: Security clearances remain an underrated policy ask within the AI Safety space precisely because of how intuitive it is that you’d need them to work on stuff with the capabilities the labs commonly describe.</p>
+<p>Oh, so now you are worried about the Chinese stealing our AI progress. And yes, you can regulate math, as we have done for decades. There are illegal numbers. There will always be those who say things like ‘there is no way to maintain a monopoly over math’ as Christopher Soghoian says in Reuters, or the classic Marc Andreessen cry of ‘they want to ban math!’ but in practice, yes, you can largely ban this style of math.</p>
+<p>I fully support the government deciding how this is going to work. Someone has to, and they are by far the best equipped to make that decision.</p>
+<p>Sam Altman (on the a16z podcast): On encryption, I think the government is going to have strong opinions about where the work is done, how it’s done. And even when you’re developing new algorithms, part of the way you make those resistant is you still need to figure out where attacks are. And those attacks can probably be applied to older algorithms in many ways.</p>
+<p>But it will require a new level of closeness in partnership between the government and the companies, because the order that this happens, and how this is rolled out, and how the algorithms get verified, and who sees what when - I think this is the kind of decision that the government - correctly - has decided they get to make.</p>
+<p>Cryptography is such a huge national security issue that I believe they’re going to drive this one, and they will sort of set the plan and the rules of engagement. But this points to something much broader, which is: how are we supposed to live through the singularity?​</p>
+<p>No Safe Play</p>
+<p>All potential rules of engagement carry big risks.</p>
+<p>Not cracking encryption means that no one can steal your solution to encryption. But the amount of effort going into cracking encryption was always tiny compared to the effort going into the model weights, and AI progress in general.</p>
+<p>Lil Nic Carter: this is going in a very dark and concerning direction.</p>
+<p>ignorance is NOT bliss. if major domestic labs continue with their moratorium on further cryptography research, that means discoveries will be made by open weight models in China on a 6-9 month lag.</p>
+<p>early discovery and warning is possible if the frontier labs continue researching cryptography. if they stop, our adversaries will make those discoveries instead. and I don’t think they are going to responsibly disclose.</p>
+<p>My prediction would be closer to 12 months, but that makes little difference, and once you have paused for 6 months you start to have to worry it will happen tomorrow. Anthropic has already paused for two months.</p>
+<p>If China did get there first, presumably they would get a lot of advantages out of it during the vulnerability window, especially in intelligence and counterintelligence. They might well try to use it as leverage. One actually scary thing would be to use this to break into Anthropic and OpenAI and Google, and steal the weights along with everything else, if the break were strong enough for that, and otherwise steal a lot of valuable IP. What they would almost certainly not do is melt the internet or otherwise visibly and loudly exploit it, as this is not in their interests.</p>
+<p>If you keep making AI progress, it still gets rapidly easier to do everything with AI, including to break encryption. We are continuing to rapidly train better AI models. China or anyone else could still steal the weights, or otherwise get access.</p>
+<p>It also means that when the Chinese eventually fast follow and get to this level of capability, the PRC will be able to crack encryption. Then, if the models get released, everyone will do so.</p>
+<p>The only way to stop that is to pause AI, and the only way to slow it for more than a year or so is to pace AI.</p>
+<p>In the short term, yes, you can tell the top three labs to halt work on encryption. This buys you between a few months and a year or two, depending on the true gap in capabilities and what the other labs do when their turns come.</p>
+<p>In exchange for that time, you do not know in advance exactly what will be broken and in what ways and when. We will soon have to worry that threat actors, or ideologues who think they should publish such things on principle, or those that lack proper security, are finding things we don’t know about. This makes it harder to know how to respond or to convince others to respond, and you create an overhang where if the top labs resumed work things would break rather quickly. These are all the same problems with trying to slow down AI progress in general, in microcosm.</p>
+<p>Do you do it anyway? If the consequences are bad enough then yes.</p>
+<p>No Such Agency</p>
+<p>Axios also made the current regulatory regime on AI more explicit, which is helpful:</p>
+<p>Jim VandeHei (Axios): The NSA scrutinizes — and occasionally slows — unreleased models more thoroughly than publicly known. In some ways, it’s like a secret regulatory regime.</p>
+<p>The administration has rejected or pulled back several models. It’s not entirely clear why they keep this heavier regulation under wraps, but they do.</p>
+<p>roon (OpenAI, Nov 15, covered here): people have little understanding of how much the federal government is already involved in the ai industry. for example if there’s a new model you need to convince the feds that new model is safe before launching it or men with proverbial guns and export control bans show up.</p>
+<p>Matt Duffy: Right so one of the worst possible versions of federal control, most likely to result in concentration via arbitrary commercial disadvantage from arbitrary model lockup</p>
+<p>roon (OpenAI): yeah</p>
+<p>Yes. The NSA reviews unreleased models, in non-public ways, and makes secret, arbitrary, non-reviewable decisions on when and under what conditions each model can be released. They insist this regime is ‘voluntary’ but I would highly recommend that no one find out what happens if you try to refuse.</p>
+<p>What Do We Know?</p>
+<p>OpenAI and Anthropic have now issued a joint statement.</p>
+<p>Anthropic and OpenAI: In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.</p>
+<p>We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.</p>
+<p>We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.</p>
+<p>AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.</p>
+<p>We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.</p>
+<p>Mark Chen (Chief Research Officer, OpenAI): Grateful to have a strong line of communication with leaders at Anthropic. I’m excited to work with them (and other frontier labs) on a problem that matters beyond our companies.</p>
+<p>Here is one speculation on what this means:</p>
+<p>Matt Huang (CEO Tempo): Joint statements from Anthropic and OpenAI are now more consequential and as cryptic as Federal Reserve speeches...</p>
+<p>Here’s my understanding based on what I know and have been briefed on:</p>
+<ul>
+<li>
+<p>Elliptic curve cryptography has new theoretical attacks that make it weaker than previously known. These are classical attacks, not quantum attacks.</p>
+</li>
+<li>
+<p>There is no imminent concern that cryptography or cryptocurrencies are vulnerable today. But, these theoretical attacks, <em>if improved</em> will become an increasing threat. And, as we know, AI is good at hillclimbing and optimizing results once they are known to be possible.</p>
+</li>
+<li>
+<p>This applies not just to a single curve. (Sorry for everyone coping about “this curve is broken, but that curve isn’t”).</p>
+</li>
+<li>
+<p>The timelines people are suggesting (3/6/12 months) vary and are not concrete because it is unknown how much time we have. We just know it’s not yet an issue but will become an issue once these attacks are more broadly known about and can be improved by AI. Therefore, faster is better.</p>
+</li>
+<li>
+<p>Even once the attacks are improved to become practical, they will be expensive per-address. Meaning that super valuable targets or wallets will be at risk sooner than the average user.</p>
+</li>
+<li>
+<p>I think it is very clear that all cryptocurrencies should move to post-quantum cryptography. This is not because of quantum computers, but because post-quantum cryptography is the best we have (and we may have to move to post-quantum anyway as quantum computers get better).</p>
+</li>
+<li>
+<p>Tempo will be fully post-quantum by Q1 2027. Other networks like Ethereum, Solana, Hyperliquid, Monad all have reasonable plans.</p>
+</li>
+<li>
+<p>This includes Bitcoin. I urge the Bitcoin community to plan and act with urgency.</p>
+</li>
+<li>
+<p>It is also the case that future attacks may be found against anything we switch to, including PQ. It is still the right choice to migrate, but more important than a one-time migration is <em>cryptographic agility</em>. We need to be prepared to rotate more than once.</p>
+</li>
+<li>
+<p>Now, let’s not all be doom and gloom. One optimistic frame is that these issues were always there and AI is now finding them. So to the extent we live in a universe where cryptography is possible, we are hardening our tools. These same AI models that are finding issues with cryptography can also find proofs (e.g. P!=NP) and lower-bounds over time.</p>
+</li>
+</ul>
+<p>… The tension is that more details enable external actors to more easily find them and improve them before the transition. I wish they disclosed more, but I have heard enough (more than I’m sharing explicitly) to believe strongly in the need to transition. I generally don’t like appeals to authority, but we should also take some signal in NSA + Ant/OAI + Google/Cloudflare/etc aligning on the recommendation.</p>
+<p>You are going to have to get used to announcements like this, and to being in the dark. I have not been briefed, nor have I attempted to be briefed or attempted to get additional information from those who were briefed, beyond this statement: If you have been briefed, and you think it is better for the world that I know more than I do, reach out to me and I will of course keep the information fully confidential. But this is on a need-to-know basis, and I presumably do not need to know.</p>
+<p>This was the White House’s response to the announcement, QTing and amplifying it:</p>
+<p>[AI] Force Chairman Jay Clayton: ​</p>
+<p>“As [Artificial] Intelligence capabilities continue to advance, it is critical that the frontier model companies act responsibly and in the best interest of the American people and the world—as they committed in the historic White House Accord. Cooperation among these companies and the federal government is essential to America’s commercial leadership and our national security.</p>
+<p>The Administration has led an unprecedented coordination effort with these companies and appreciates the collaborative engagement that has occurred. The [AI] Force is committed to ensuring America’s leadership in these emerging and consequential technologies, with the safety, security, and prosperity of the American people as our North Star.”</p>
+<p>What did the labs find? We don’t know. Matt Huang’s read seem likely to be broadly right, but that’s vague. We know that they do not feel comfortable telling us what the advances were. We know they are strongly supporting the government’s call. We know they claim ‘no immediate danger’ but we also have claims that they plausibly could crack encryption if they threw enough resources at it. That narrows it down only somewhat.</p>
+<p>We also know the labs are aiming to fix their own cryptographic defenses in the first half of 2027. That is a credible signal of what they consider a safe timeline.</p>
+<p>I worry that this does not internalize the future pace of progress, or the tail risks if things go unexpectedly quickly. I also worry that the new target will get broken as well before too long.</p>
+<p>Sam Altman correctly said ‘I do not know of an immediate crisis’ because there might be one he does not know about, or one might arise tomorrow.</p>
+<p>And I worry that, like all the other exponentials, our only options are to respond too early or too late, and there is remarkably little tolerance for iterations of ‘we have to get this done now because otherwise there is a small but growing-over-time chance that the internet melts down.’</p>
+<p>He’s the Worst</p>
+<p>Given that Martin Shkreli is a short seller of quantum computing companies, it seems plausible that his false claim that there was a proof of P=BQP constitutes securities fraud, and one that the SEC should be thrilled to prosecute. After all…</p>
+<p>It would not be his first well-earned conviction for securities fraud.</p>
+<p>Everyone Is Going to Hate Whatever We Do on This</p>
+<p>We are not good at honoring and appreciating prevention. Imagine what would happen if, correctly, we are told to migrate, and then six months later are told we have to migrate again because of further progress. There would be a massive loss of trust, similar to what we saw with Covid-19. There is no winning.</p>
+<p>Indeed, we are bad enough at prevention, and worry so much about being blamed for ‘unnecessary panic’ or what not, that I would presume that when the government talks about the need for prevention, you should be if anything way more aggressive than what they are requesting.</p>
+<p>Echoes of the Past</p>
+<p>Even if we switch to better communications going forward, how worried should we be if many past things are now decryptable? The obvious first thing is we would need everyone to cycle all passwords, and those who have the tech can now derive the private keys behind all the old public keys and so on. Beyond that, yes, if you have the encrypted version stored you can now decrypt it. The NSA would know a lot of things. I am not overly worried in general, but this might be the best bear case on existing cryptocurrencies so far.</p>
+<p>What will happen to Satoshi’s bitcoins once their keys can be cracked? Eli Ben-Sasson (StarkWare) predicts the best case scenario, that they get taken by a frontier lab for safekeeping and the bragging rights. At some point, any bitcoins whose security is not upgraded will either be stolen or collectively invalidated. I would vote for invalidated.</p>
+<p>Faster, Faster</p>
+<p>If you are still thinking about 2-3 years as a normal amount of time in which not that much happens, you are not going to make it.</p>
+<p>If you think that ‘we have no reason to think this is a problem today’ means you have this kind of time to prepare, you are not going to make it.</p>
+<p>Nadim Kobeissi: As of right now, everything points to 128-bit security elliptic curves being partially weakened without being broken outright.</p>
+<p>There is absolutely no reason to think that these curves are practically broken today.</p>
+<p>However, all signs point to a significant reduction in the security margin such that migration within the next two to three years is necessary.</p>
+<p>Calling them broken today is irresponsible. Delaying a migration beyond two-three years is equally irresponsible.</p>
+<p>John David Pressman: I think this advice would make sense pre-Riemann. Post-Riemann it actually needs to be assumed that 2-3 years of progress might take 2-3 months.</p>
+<p>Heck, it could be 2-3 weeks. The urgency is completely justified IMO.</p>
+<p>Adjusting this only on Riemann feels rather late. One should have adjusted at the latest by Navier-Stokes, and ideally many months or years earlier. The second best time is always right now.</p>
+<p>What Comes Next?</p>
+<p>Yes, when a bunch of math and cryptography suddenly proves easier than expected, you should update on the future difficulty of other technical problems domain experts swear are hard, and how that impacts the vulnerable world hypothesis. Should you trust assurances on the difficulty of virology or nanotech?</p>
+<p>Dan Robinson: The most important update you can make right now is to lower your prior on “nothing ever happens.”</p>
+<p>This was a great heuristic because things used to happen almost none of the time, but recently they started happening sometimes, and they will probably happen increasingly often.</p>
+<p>More speculatively, this does update my view on the vulnerable world hypothesis.</p>
+<p>Mathematicians were wrong about how hard some math problems were. Computer scientists were wrong about how hard some cryptography problems were. How should we update on virology and nanotech?</p>
+<p><strong>原文链接：</strong><a href="https://x.com/TheZvi/status/2130061430556893635">https://x.com/TheZvi/status/2130061430556893635</a></p>]]></description>
+      <content:encoded><![CDATA[<p><em>美国政府要求 Anthropic、OpenAI 和 Google 暂停用 AI 破解加密的研究。Zvi 认为暂停换来的时间有限，还会让人更难判断风险；他梳理了 NSA 对未发布模型的秘密审查、两家实验室的联合声明和各方解读，并主张迁移要比官方要求更快。</em></p>
+<h2>中文改写</h2>
+<p>美国决定暂停 AI 研究，但只暂停密码学这一块。</p>
+<p>Zvi Mowshowitz 写道，AI 已经在密码学上取得多项突破，而美国眼下应对这件事的国家策略，就是这次暂停，外加一连串语焉不详的公告：说有不明的突破，催大家升级系统。</p>
+<h2>暂停是怎么来的</h2>
+<p>据 Zvi 整理，Anthropic、OpenAI，以及程度轻一些的 Google，告诉 NSA 它们在破解加密上的进展远快于预期，和它们在数学其他领域的情况一样。路透社证实，三家都已暂停相关研究。</p>
+<p>Axios 的 Jim VandeHei 写道，是特朗普政府要求实验室暂停这方面的工作。情报官员的担忧之一是，中国可能窃取这些成果，用来推进自己的破解，而实验室的安全是自己负责、自己监管的。这些因素促使 NSA 比企业预想得更早发出公开警告，随后又发布具体指引，三家公司都认为这是好事。VandeHei 还写道，NSA 是唯一有技术能力和人手对顶级模型做红队测试、应对突发加密危机的联邦机构。</p>
+<p>MIRI 的 Nate Soares 说：“原来我们是可以监管数学的。”Evan Miyazono 说，有华盛顿的人告诉他那边现在“都懂了”，但要等到声明写明任何能力研究都需要安全许可，而不只是密码学，他才会信。Zac Hill 认为，安全许可在 AI 安全圈是被低估的政策诉求，因为按实验室常描述的那种能力，做这类工作需要许可是很直观的事。</p>
+<p>Zvi 的回应带点讽刺：现在你们倒担心中国偷走美国的 AI 进展了。他认为数学确实可以监管，几十年来一直在这么做，甚至存在“非法数字”。总有人说“不可能垄断数学”（Christopher Soghoian 在路透社的说法），或者像 Marc Andreessen 那样喊“他们要禁止数学”，但在实践中，这类数学基本是禁得住的。</p>
+<p>他完全支持由政府决定这件事怎么办：总得有人决定，而政府是最有条件做决定的一方。</p>
+<p>Sam Altman 在 a16z 播客上也表示，在加密问题上，政府会对工作在哪里做、怎么做有强烈意见；开发新算法时，要让它们抗攻击，仍得先找出攻击方式，而这些攻击很可能在很多方面也能用在旧算法上。他说这需要政府和公司达到新的紧密合作程度：先后顺序、如何推出、算法如何验证、谁在什么时候看到什么，政府“正确地”决定由自己来定。密码学是巨大的国家安全问题，政府会主导，定计划和交战规则。他还说，这指向一个更大的问题：我们该怎么度过奇点？</p>
+<h2>没有安全的选项</h2>
+<p>Zvi 认为，所有可能的规则都带着大风险。</p>
+<p>不去破解加密，就没人能偷走你的破解方案。可投入破解加密的力气，一直远小于投入模型权重和整体 AI 进展的力气。</p>
+<p>Nic Carter 认为方向很危险：无知不是福。如果美国主要实验室继续暂停密码学研究，相关发现就会由中国的开放权重模型做出，滞后 6 到 9 个月；前沿实验室继续研究，才可能早发现、早预警；它们停了，对手会先发现，而他不认为对手会负责任地披露。</p>
+<p>Zvi 自己的预测更接近 12 个月，但区别不大；而一旦暂停了 6 个月，就得开始担心它明天就会发生。<strong>Anthropic 已经暂停了两个月。</strong></p>
+<p>他推测，如果中国先做到，在漏洞窗口期大概能得到很多好处，尤其在情报和反情报上，也可能拿来当筹码。真正可怕的情况是，如果破解够强，用它入侵 Anthropic、OpenAI 和 Google，把权重和其他一切都偷走；破解没那么强的话，也能偷走大量有价值的知识产权。他认为中国几乎肯定不会做的，是让互联网崩溃，或者用其他高调、可见的方式利用它，因为这不符合中国的利益。</p>
+<p>只要 AI 继续进步，用 AI 做任何事都会快速变容易，包括破解加密。更好的模型还在快速训练，中国或其他人仍可能偷走权重或以别的方式拿到。等中国快速追到这个能力水平，中国就能破解加密；如果模型被公开发布，所有人都能。</p>
+<p><strong>要阻止这一点，只能暂停 AI；要让它慢下来一年以上，只能给 AI 定速。</strong></p>
+<p>短期内，可以让三大实验室停止加密方面的工作。这能换来几个月到一两年，取决于真实的能力差距，以及轮到其他实验室时它们怎么做。</p>
+<p>代价是：事先不知道什么会被攻破、以什么方式、在什么时候。很快就得担心，威胁行为者、出于原则认为应该公开这类东西的人、或者安全措施不到位的人，会发现我们不知道的东西。这让人更难判断如何应对，也更难说服别人应对；同时会形成积压，一旦顶级实验室恢复工作，很多东西会很快被攻破。Zvi 说，这些正是一般性减缓 AI 进展会碰到的问题，只是缩小版。</p>
+<p>还要不要做？他的回答是：如果后果足够严重，要。</p>
+<h2>NSA 已经在秘密审查模型</h2>
+<p>Axios 还把当前的 AI 监管体制说得更明白了。VandeHei 写道，NSA 对未发布模型的审查比公众知道的更彻底，偶尔还会让发布放慢，某种程度上像一个秘密的监管体制；政府已经否决或撤回过几个模型，为什么要把这种更重的监管藏起来，并不完全清楚。</p>
+<p>OpenAI 的 roon 在 11 月 15 日说过类似的话：人们不太了解联邦政府已经多深地介入 AI 行业，比如有新模型，得先让联邦政府相信它安全才能发布，否则“拿着比喻意义上的枪的人”和出口管制禁令就会上门。Matt Duffy 回应说，这是联邦控制最糟的版本之一，最可能因为随意的模型封锁造成随意的商业劣势，进而导致集中；roon 回了一句“是的”。</p>
+<p>Zvi 的总结是：NSA 以不公开的方式审查未发布模型，并就每个模型能否发布、在什么条件下发布做出秘密、随意、不可复核的决定。他们坚称这个机制是“自愿的”，但 Zvi 强烈建议谁都别去试试拒绝会怎样。</p>
+<h2>联合声明说了什么</h2>
+<p>OpenAI 和 Anthropic 发了联合声明，要点如下：</p>
+<ul>
+<li>近几个月测试未发布模型时，两家研究人员分别发现，保护互联网的部分密码学存在弱点。弱点在底层数学里，一直都在。这些发现不影响 NIST 的后量子标准，也不是对公众的即时威胁。</li>
+<li>两家及时报告了美国政府，此后一直密切合作，包括就披露什么、何时披露密切协商，同时强调要负责任、快速地行动。政府在 12 月 2 日的公告里提到了这些发现。</li>
+<li>两家强烈支持政府加速迁移到后量子密码的呼吁。新标准依赖不同的数学原理，没有同样的弱点。这些弱点也与 Anthropic 近期关于格密码的论文无关。</li>
+<li>AI 进展很快，美国实验室不是唯一的研究实验室。<strong>两家正把自身系统的迁移从原定的几年后提前到 2027 年上半年，关键系统更早完成。</strong></li>
+<li>两家会在发布前测试模型的密码学能力，因为早发现弱点能给防守方争取时间。声明援引图灵奖得主、密码学家 Shafi Goldwasser 本周的观点：放慢正当研究，挡不住对手做出类似发现。两家已限制这些发现的访问范围，加强最强模型的安全，不公开方法和确切的发现时间线，并在商用和内部模型上加强防护，防止模型帮助开发针对常用密码学的新攻击。</li>
+</ul>
+<p>OpenAI 首席研究官 Mark Chen 表示，很感激和 Anthropic 领导层有一条顺畅的沟通渠道，期待和他们以及其他前沿实验室一起解决这个问题。</p>
+<h2>Matt Huang 的解读</h2>
+<p>Tempo CEO Matt Huang 说，实验室的联合声明现在和美联储讲话一样重要，也一样让人费解。根据他所知和听到的简报：</p>
+<ul>
+<li>椭圆曲线密码出现了新的理论攻击，比此前已知的更弱。这些是经典攻击，不是量子攻击。</li>
+<li>目前没有迫在眉睫的担忧，密码学或加密货币今天并不脆弱。但这些理论攻击<strong>如果得到改进</strong>，威胁会越来越大，而 AI 擅长在已知可行的方向上爬坡优化。</li>
+<li>这不只涉及某一条曲线。</li>
+<li>大家说的 3、6、12 个月时间线各不相同，也不具体，因为没人知道还有多少时间。只知道现在还不是问题，但一旦这些攻击被更广泛知道、被 AI 改进，就会成为问题。所以越快越好。</li>
+<li>即使攻击被改进到实用，对每个地址下手的成本也会很高，所以非常有价值的目标或钱包会比普通用户更早面临风险。</li>
+<li>所有加密货币都应迁移到后量子密码。他说原因与量子计算机无关：后量子密码是现有最好的选择，而且随着量子计算机进步，迟早可能也得迁。</li>
+<li>Tempo 将在 2027 年第一季度完全实现后量子化；以太坊、Solana、Hyperliquid、Monad 等网络都有合理计划。比特币也在其列，他敦促比特币社区紧急规划、尽快行动。</li>
+<li>未来也可能发现针对任何新方案的攻击，包括后量子密码。迁移仍是正确选择，但比一次性迁移更重要的是<strong>密码敏捷性</strong>，要准备好不止一次轮换。</li>
+<li>乐观地看，这些问题一直存在，AI 只是现在把它们找了出来；同样的模型随着时间推移，也能找到证明（比如 P≠NP）和下界。</li>
+<li>他承认其中有矛盾：细节越多，外部人员越容易在迁移完成前找到并改进攻击。他希望披露更多，但他听到的已经足够（比他明说的更多）让他坚信必须迁移；他一般不喜欢诉诸权威，但 NSA、Anthropic 和 OpenAI、Google 和 Cloudflare 等在建议上一致，这本身是信号。</li>
+</ul>
+<p>Zvi 说，大家得习惯这样的公告，也得习惯被蒙在鼓里。他没有接受过简报，也没有试图获取简报或向听过简报的人打听，只公开表示：如果你听过简报，并认为让他多知道一些对世界更好，可以联系他，他会完全保密；但这是“需要知道”原则下的事，而他大概不需要知道。</p>
+<p>白宫转发并放大了这份声明。[AI] Force 主席 Jay Clayton 表示：随着人工智能能力持续进步，前沿模型公司必须负责任地、按美国人民和世界的最大利益行事，正如它们在历史性的《白宫协议》中所承诺的；这些公司与联邦政府的合作，对美国的商业领先和国家安全至关重要。政府主导了与这些公司前所未有的协调，感谢各方的合作；[AI] Force 致力于确保美国在这些新兴且影响重大的技术上保持领先，以美国人民的安全、保障和繁荣为北极星。</p>
+<h2>2027 年上半年这个期限</h2>
+<p>Zvi 的判断是：实验室到底发现了什么，我们不知道。Matt Huang 的解读大体可能是对的，但很模糊。已知的是：实验室不愿说出具体进展；它们强烈支持政府的呼吁；它们声称“没有即时危险”，但也有说法称，如果投入足够资源，它们很可能破解加密。这只把范围缩小了一点。</p>
+<p>**实验室把修复自身密码防御的目标定在 2027 年上半年，这是它们认为安全的时间表的可信信号。**Zvi 担心这没有把未来进展的速度算进去，也没有考虑事情意外加速的尾部风险；他还担心，新的目标方案过不了多久也会被攻破。</p>
+<p>Sam Altman 说“我不知道有任何即时危机”，Zvi 认为这话说得准确，因为可能有他不知道的危机，或者明天就冒出一个。他担心，和其他所有指数增长一样，我们只能选择回应得太早或太晚；而社会对“必须现在做完，否则互联网崩溃的概率虽小却会随时间增长”这类反复的要求，容忍度非常低。</p>
+<h2>Shkreli 的错误说法</h2>
+<p>Martin Shkreli 做空量子计算公司，他曾错误声称有人证明了 P=BQP。Zvi 认为这很可能构成证券欺诈，SEC 应该乐于起诉；那也不会是 Shkreli 第一次因证券欺诈被定罪。</p>
+<h2>怎么做都会挨骂</h2>
+<p>社会不擅长认可预防。比如，大家被正确地告知要迁移，6 个月后又被告知因为新的进展得再迁一次，信任会大量流失，就像新冠时那样。Zvi 认为这里没有赢的办法。</p>
+<p>正因为社会太不擅长预防，太怕因为“不必要的恐慌”挨骂，他推测，当政府说需要预防时，实际做的应该比政府要求的更激进。</p>
+<h2>过去的加密数据</h2>
+<p>即使今后换成更好的通信方式，如果过去的很多东西现在能被解密，该有多担心？首先，所有人都得更换全部密码；有技术的人可以从旧公钥推出背后的私钥。此外，存着加密版本的人现在就能解开，NSA 会知道很多事。Zvi 说总体上他不太担心，但这可能是迄今对现有加密货币最有力的看空理由。</p>
+<p>中本聪的比特币在私钥能被破解后会怎样？StarkWare 的 Eli Ben-Sasson 预测了最好的情况：被某个前沿实验室拿去保管，顺便赚个吹嘘的资本。Zvi 认为，到某个时点，任何没有升级安全的比特币，要么被偷，要么被集体作废；他投作废一票。</p>
+<h2>时间表要按月算</h2>
+<p>如果你还把 2 到 3 年当作一段不会发生太多事的正常时间，Zvi 说，你会跟不上。如果你认为“没有理由认为今天这是问题”就意味着有这么多时间准备，也一样。</p>
+<p>Nadim Kobeissi 的看法是：目前所有迹象表明，128 位安全强度的椭圆曲线被部分削弱，但没有被彻底攻破；没有任何理由认为这些曲线今天已经在实践中被攻破；但安全余量显著下降，未来 2 到 3 年内必须迁移。现在就说它们被攻破是不负责任的，把迁移拖到 2 到 3 年以后同样不负责任。</p>
+<p>John David Pressman 回应说，这种建议放在“黎曼之前”说得通；“黎曼之后”，必须假设 2 到 3 年的进展可能只要 2 到 3 个月。Zvi 补充：甚至可能是 2 到 3 周，这种紧迫感完全合理。他还认为，到黎曼才调整已经太晚，最晚在“纳维-斯托克斯”时就该调整，理想情况是早几个月甚至几年；次好的时间永远是现在。</p>
+<h2>下一步该怎么更新判断</h2>
+<p>Zvi 认为，当一大批数学和密码学问题突然比预想的容易，就该更新对其他“领域专家发誓很难”的技术问题的难度判断，以及这对“脆弱世界假说”的影响。病毒学或纳米技术的难度保证，还能信吗？</p>
+<p>Dan Robinson 的说法是：现在最重要的更新，是降低你对“什么事都不会发生”的先验。这个启发式过去很好用，因为过去几乎什么都不发生；但最近事情开始时不时发生，而且很可能越来越频繁。</p>
+<p>更具推测性地，Zvi 说这也更新了他对脆弱世界假说的看法：数学家错估了一些数学问题的难度，计算机科学家错估了一些密码学问题的难度，那么对病毒学和纳米技术，又该怎么更新？</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文附带媒体；未核验其与具体段落的对应关系。</p><figure data-media-id="img_zvi_crypto_pause_cover"><img src="https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg" alt="X Article 封面图"><figcaption><a href="https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<figure data-media-id="img_zvi_crypto_pause_1"><img src="https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg" alt="原文配图"><figcaption><a href="https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg">打开原始媒体 ↗</a></figcaption></figure></section>
+<h2>原文</h2>
+<p><em>AI Research Into Cryptography Is Paused</em></p>
+<figure data-media-id="img_zvi_crypto_pause_cover"><img src="https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg" alt="X Article 封面图"><figcaption><a href="https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<figure data-media-id="img_zvi_crypto_pause_1"><img src="https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg" alt="原文配图"><figcaption><a href="https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg">打开原始媒体 ↗</a></figcaption></figure>
+<p>AI Research Into Cryptography Is Paused</p>
+<p>We have decided to pause AI research, but only into cryptography.</p>
+<p>This, and a series of cryptic announcements about unknown breakthroughs while urging us to upgrade our systems, is for now our national strategy for cryptography in the age of AI, following AI having made various cryptographic breakthroughs.</p>
+<p>Table of Contents</p>
+<p>A Cryptic Pause.</p>
+<p>No Safe Play.</p>
+<p>No Such Agency.</p>
+<p>What Do We Know?</p>
+<p>He’s the Worst.</p>
+<p>Everyone Is Going to Hate Whatever We Do on This.</p>
+<p>Echoes of the Past.</p>
+<p>Faster, Faster.</p>
+<p>What Comes Next?</p>
+<p>A Cryptic Pause</p>
+<p>All three top AI labs - Anthropic, OpenAI and to a lesser extent Google told the NSA they are making way faster-than-expected progress on breaking encryption, the same way they are making way faster-than-expected progress in the rest of mathematics.</p>
+<p>Reuters confirms that all three labs have indeed paused their research.</p>
+<p>Jim VandeHei (Axios): The Trump administration asked the labs to pause work on this front.</p>
+<p>… One fear among intel officials: China could potentially steal this work to make progress on cracking encryption themselves. Remember, the labs secure and police themselves.</p>
+<p>All this prompted the NSA to issue its public warning quicker than even the companies anticipated and then release specific guidelines for companies. That’s good news in the eyes of all three companies.</p>
+<p>… The NSA is the only federal agency with the technical chops — and personnel — to be capable of red-teaming top models and dealing with an unexpected encryption crisis.</p>
+<p>Nate Soares (MIRI): Huh. So it turns out that we can regulate math.</p>
+<p>Evan Miyazono: Some DC folks have told me that everyone there “gets it” now -- I will believe that when statements like this read that security clearances are required for <em>any capabilities research</em>, not just cryptography.</p>
+<p>Zac Hill: Security clearances remain an underrated policy ask within the AI Safety space precisely because of how intuitive it is that you’d need them to work on stuff with the capabilities the labs commonly describe.</p>
+<p>Oh, so now you are worried about the Chinese stealing our AI progress. And yes, you can regulate math, as we have done for decades. There are illegal numbers. There will always be those who say things like ‘there is no way to maintain a monopoly over math’ as Christopher Soghoian says in Reuters, or the classic Marc Andreessen cry of ‘they want to ban math!’ but in practice, yes, you can largely ban this style of math.</p>
+<p>I fully support the government deciding how this is going to work. Someone has to, and they are by far the best equipped to make that decision.</p>
+<p>Sam Altman (on the a16z podcast): On encryption, I think the government is going to have strong opinions about where the work is done, how it’s done. And even when you’re developing new algorithms, part of the way you make those resistant is you still need to figure out where attacks are. And those attacks can probably be applied to older algorithms in many ways.</p>
+<p>But it will require a new level of closeness in partnership between the government and the companies, because the order that this happens, and how this is rolled out, and how the algorithms get verified, and who sees what when - I think this is the kind of decision that the government - correctly - has decided they get to make.</p>
+<p>Cryptography is such a huge national security issue that I believe they’re going to drive this one, and they will sort of set the plan and the rules of engagement. But this points to something much broader, which is: how are we supposed to live through the singularity?​</p>
+<p>No Safe Play</p>
+<p>All potential rules of engagement carry big risks.</p>
+<p>Not cracking encryption means that no one can steal your solution to encryption. But the amount of effort going into cracking encryption was always tiny compared to the effort going into the model weights, and AI progress in general.</p>
+<p>Lil Nic Carter: this is going in a very dark and concerning direction.</p>
+<p>ignorance is NOT bliss. if major domestic labs continue with their moratorium on further cryptography research, that means discoveries will be made by open weight models in China on a 6-9 month lag.</p>
+<p>early discovery and warning is possible if the frontier labs continue researching cryptography. if they stop, our adversaries will make those discoveries instead. and I don’t think they are going to responsibly disclose.</p>
+<p>My prediction would be closer to 12 months, but that makes little difference, and once you have paused for 6 months you start to have to worry it will happen tomorrow. Anthropic has already paused for two months.</p>
+<p>If China did get there first, presumably they would get a lot of advantages out of it during the vulnerability window, especially in intelligence and counterintelligence. They might well try to use it as leverage. One actually scary thing would be to use this to break into Anthropic and OpenAI and Google, and steal the weights along with everything else, if the break were strong enough for that, and otherwise steal a lot of valuable IP. What they would almost certainly not do is melt the internet or otherwise visibly and loudly exploit it, as this is not in their interests.</p>
+<p>If you keep making AI progress, it still gets rapidly easier to do everything with AI, including to break encryption. We are continuing to rapidly train better AI models. China or anyone else could still steal the weights, or otherwise get access.</p>
+<p>It also means that when the Chinese eventually fast follow and get to this level of capability, the PRC will be able to crack encryption. Then, if the models get released, everyone will do so.</p>
+<p>The only way to stop that is to pause AI, and the only way to slow it for more than a year or so is to pace AI.</p>
+<p>In the short term, yes, you can tell the top three labs to halt work on encryption. This buys you between a few months and a year or two, depending on the true gap in capabilities and what the other labs do when their turns come.</p>
+<p>In exchange for that time, you do not know in advance exactly what will be broken and in what ways and when. We will soon have to worry that threat actors, or ideologues who think they should publish such things on principle, or those that lack proper security, are finding things we don’t know about. This makes it harder to know how to respond or to convince others to respond, and you create an overhang where if the top labs resumed work things would break rather quickly. These are all the same problems with trying to slow down AI progress in general, in microcosm.</p>
+<p>Do you do it anyway? If the consequences are bad enough then yes.</p>
+<p>No Such Agency</p>
+<p>Axios also made the current regulatory regime on AI more explicit, which is helpful:</p>
+<p>Jim VandeHei (Axios): The NSA scrutinizes — and occasionally slows — unreleased models more thoroughly than publicly known. In some ways, it’s like a secret regulatory regime.</p>
+<p>The administration has rejected or pulled back several models. It’s not entirely clear why they keep this heavier regulation under wraps, but they do.</p>
+<p>roon (OpenAI, Nov 15, covered here): people have little understanding of how much the federal government is already involved in the ai industry. for example if there’s a new model you need to convince the feds that new model is safe before launching it or men with proverbial guns and export control bans show up.</p>
+<p>Matt Duffy: Right so one of the worst possible versions of federal control, most likely to result in concentration via arbitrary commercial disadvantage from arbitrary model lockup</p>
+<p>roon (OpenAI): yeah</p>
+<p>Yes. The NSA reviews unreleased models, in non-public ways, and makes secret, arbitrary, non-reviewable decisions on when and under what conditions each model can be released. They insist this regime is ‘voluntary’ but I would highly recommend that no one find out what happens if you try to refuse.</p>
+<p>What Do We Know?</p>
+<p>OpenAI and Anthropic have now issued a joint statement.</p>
+<p>Anthropic and OpenAI: In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.</p>
+<p>We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.</p>
+<p>We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.</p>
+<p>AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.</p>
+<p>We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.</p>
+<p>Mark Chen (Chief Research Officer, OpenAI): Grateful to have a strong line of communication with leaders at Anthropic. I’m excited to work with them (and other frontier labs) on a problem that matters beyond our companies.</p>
+<p>Here is one speculation on what this means:</p>
+<p>Matt Huang (CEO Tempo): Joint statements from Anthropic and OpenAI are now more consequential and as cryptic as Federal Reserve speeches...</p>
+<p>Here’s my understanding based on what I know and have been briefed on:</p>
+<ul>
+<li>
+<p>Elliptic curve cryptography has new theoretical attacks that make it weaker than previously known. These are classical attacks, not quantum attacks.</p>
+</li>
+<li>
+<p>There is no imminent concern that cryptography or cryptocurrencies are vulnerable today. But, these theoretical attacks, <em>if improved</em> will become an increasing threat. And, as we know, AI is good at hillclimbing and optimizing results once they are known to be possible.</p>
+</li>
+<li>
+<p>This applies not just to a single curve. (Sorry for everyone coping about “this curve is broken, but that curve isn’t”).</p>
+</li>
+<li>
+<p>The timelines people are suggesting (3/6/12 months) vary and are not concrete because it is unknown how much time we have. We just know it’s not yet an issue but will become an issue once these attacks are more broadly known about and can be improved by AI. Therefore, faster is better.</p>
+</li>
+<li>
+<p>Even once the attacks are improved to become practical, they will be expensive per-address. Meaning that super valuable targets or wallets will be at risk sooner than the average user.</p>
+</li>
+<li>
+<p>I think it is very clear that all cryptocurrencies should move to post-quantum cryptography. This is not because of quantum computers, but because post-quantum cryptography is the best we have (and we may have to move to post-quantum anyway as quantum computers get better).</p>
+</li>
+<li>
+<p>Tempo will be fully post-quantum by Q1 2027. Other networks like Ethereum, Solana, Hyperliquid, Monad all have reasonable plans.</p>
+</li>
+<li>
+<p>This includes Bitcoin. I urge the Bitcoin community to plan and act with urgency.</p>
+</li>
+<li>
+<p>It is also the case that future attacks may be found against anything we switch to, including PQ. It is still the right choice to migrate, but more important than a one-time migration is <em>cryptographic agility</em>. We need to be prepared to rotate more than once.</p>
+</li>
+<li>
+<p>Now, let’s not all be doom and gloom. One optimistic frame is that these issues were always there and AI is now finding them. So to the extent we live in a universe where cryptography is possible, we are hardening our tools. These same AI models that are finding issues with cryptography can also find proofs (e.g. P!=NP) and lower-bounds over time.</p>
+</li>
+</ul>
+<p>… The tension is that more details enable external actors to more easily find them and improve them before the transition. I wish they disclosed more, but I have heard enough (more than I’m sharing explicitly) to believe strongly in the need to transition. I generally don’t like appeals to authority, but we should also take some signal in NSA + Ant/OAI + Google/Cloudflare/etc aligning on the recommendation.</p>
+<p>You are going to have to get used to announcements like this, and to being in the dark. I have not been briefed, nor have I attempted to be briefed or attempted to get additional information from those who were briefed, beyond this statement: If you have been briefed, and you think it is better for the world that I know more than I do, reach out to me and I will of course keep the information fully confidential. But this is on a need-to-know basis, and I presumably do not need to know.</p>
+<p>This was the White House’s response to the announcement, QTing and amplifying it:</p>
+<p>[AI] Force Chairman Jay Clayton: ​</p>
+<p>“As [Artificial] Intelligence capabilities continue to advance, it is critical that the frontier model companies act responsibly and in the best interest of the American people and the world—as they committed in the historic White House Accord. Cooperation among these companies and the federal government is essential to America’s commercial leadership and our national security.</p>
+<p>The Administration has led an unprecedented coordination effort with these companies and appreciates the collaborative engagement that has occurred. The [AI] Force is committed to ensuring America’s leadership in these emerging and consequential technologies, with the safety, security, and prosperity of the American people as our North Star.”</p>
+<p>What did the labs find? We don’t know. Matt Huang’s read seem likely to be broadly right, but that’s vague. We know that they do not feel comfortable telling us what the advances were. We know they are strongly supporting the government’s call. We know they claim ‘no immediate danger’ but we also have claims that they plausibly could crack encryption if they threw enough resources at it. That narrows it down only somewhat.</p>
+<p>We also know the labs are aiming to fix their own cryptographic defenses in the first half of 2027. That is a credible signal of what they consider a safe timeline.</p>
+<p>I worry that this does not internalize the future pace of progress, or the tail risks if things go unexpectedly quickly. I also worry that the new target will get broken as well before too long.</p>
+<p>Sam Altman correctly said ‘I do not know of an immediate crisis’ because there might be one he does not know about, or one might arise tomorrow.</p>
+<p>And I worry that, like all the other exponentials, our only options are to respond too early or too late, and there is remarkably little tolerance for iterations of ‘we have to get this done now because otherwise there is a small but growing-over-time chance that the internet melts down.’</p>
+<p>He’s the Worst</p>
+<p>Given that Martin Shkreli is a short seller of quantum computing companies, it seems plausible that his false claim that there was a proof of P=BQP constitutes securities fraud, and one that the SEC should be thrilled to prosecute. After all…</p>
+<p>It would not be his first well-earned conviction for securities fraud.</p>
+<p>Everyone Is Going to Hate Whatever We Do on This</p>
+<p>We are not good at honoring and appreciating prevention. Imagine what would happen if, correctly, we are told to migrate, and then six months later are told we have to migrate again because of further progress. There would be a massive loss of trust, similar to what we saw with Covid-19. There is no winning.</p>
+<p>Indeed, we are bad enough at prevention, and worry so much about being blamed for ‘unnecessary panic’ or what not, that I would presume that when the government talks about the need for prevention, you should be if anything way more aggressive than what they are requesting.</p>
+<p>Echoes of the Past</p>
+<p>Even if we switch to better communications going forward, how worried should we be if many past things are now decryptable? The obvious first thing is we would need everyone to cycle all passwords, and those who have the tech can now derive the private keys behind all the old public keys and so on. Beyond that, yes, if you have the encrypted version stored you can now decrypt it. The NSA would know a lot of things. I am not overly worried in general, but this might be the best bear case on existing cryptocurrencies so far.</p>
+<p>What will happen to Satoshi’s bitcoins once their keys can be cracked? Eli Ben-Sasson (StarkWare) predicts the best case scenario, that they get taken by a frontier lab for safekeeping and the bragging rights. At some point, any bitcoins whose security is not upgraded will either be stolen or collectively invalidated. I would vote for invalidated.</p>
+<p>Faster, Faster</p>
+<p>If you are still thinking about 2-3 years as a normal amount of time in which not that much happens, you are not going to make it.</p>
+<p>If you think that ‘we have no reason to think this is a problem today’ means you have this kind of time to prepare, you are not going to make it.</p>
+<p>Nadim Kobeissi: As of right now, everything points to 128-bit security elliptic curves being partially weakened without being broken outright.</p>
+<p>There is absolutely no reason to think that these curves are practically broken today.</p>
+<p>However, all signs point to a significant reduction in the security margin such that migration within the next two to three years is necessary.</p>
+<p>Calling them broken today is irresponsible. Delaying a migration beyond two-three years is equally irresponsible.</p>
+<p>John David Pressman: I think this advice would make sense pre-Riemann. Post-Riemann it actually needs to be assumed that 2-3 years of progress might take 2-3 months.</p>
+<p>Heck, it could be 2-3 weeks. The urgency is completely justified IMO.</p>
+<p>Adjusting this only on Riemann feels rather late. One should have adjusted at the latest by Navier-Stokes, and ideally many months or years earlier. The second best time is always right now.</p>
+<p>What Comes Next?</p>
+<p>Yes, when a bunch of math and cryptography suddenly proves easier than expected, you should update on the future difficulty of other technical problems domain experts swear are hard, and how that impacts the vulnerable world hypothesis. Should you trust assurances on the difficulty of virology or nanotech?</p>
+<p>Dan Robinson: The most important update you can make right now is to lower your prior on “nothing ever happens.”</p>
+<p>This was a great heuristic because things used to happen almost none of the time, but recently they started happening sometimes, and they will probably happen increasingly often.</p>
+<p>More speculatively, this does update my view on the vulnerable world hypothesis.</p>
+<p>Mathematicians were wrong about how hard some math problems were. Computer scientists were wrong about how hard some cryptography problems were. How should we update on virology and nanotech?</p>
+<p><strong>原文链接：</strong><a href="https://x.com/TheZvi/status/2130061430556893635">https://x.com/TheZvi/status/2130061430556893635</a></p>]]></content:encoded>
+      <qiaomu:versions><![CDATA[{"version": 1, "original": {"title": "AI Research Into Cryptography Is Paused", "url": "https://x.com/TheZvi/status/2130061430556893635", "lang": "en", "html": "<h2>AI Research Into Cryptography Is Paused</h2>\n<figure data-media-id=\"img_zvi_crypto_pause_cover\"><img src=\"https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg\" alt=\"X Article 封面图\"><figcaption><a href=\"https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg\">打开原始媒体 ↗</a></figcaption></figure>\n<figure data-media-id=\"img_zvi_crypto_pause_1\"><img src=\"https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg\" alt=\"原文配图\"><figcaption><a href=\"https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg\">打开原始媒体 ↗</a></figcaption></figure>\n<p>AI Research Into Cryptography Is Paused</p>\n<p>We have decided to pause AI research, but only into cryptography.</p>\n<p>This, and a series of cryptic announcements about unknown breakthroughs while urging us to upgrade our systems, is for now our national strategy for cryptography in the age of AI, following AI having made various cryptographic breakthroughs.</p>\n<p>Table of Contents</p>\n<p>A Cryptic Pause.</p>\n<p>No Safe Play.</p>\n<p>No Such Agency.</p>\n<p>What Do We Know?</p>\n<p>He’s the Worst.</p>\n<p>Everyone Is Going to Hate Whatever We Do on This.</p>\n<p>Echoes of the Past.</p>\n<p>Faster, Faster.</p>\n<p>What Comes Next?</p>\n<p>A Cryptic Pause</p>\n<p>All three top AI labs - Anthropic, OpenAI and to a lesser extent Google told the NSA they are making way faster-than-expected progress on breaking encryption, the same way they are making way faster-than-expected progress in the rest of mathematics.</p>\n<p>Reuters confirms that all three labs have indeed paused their research.</p>\n<p>Jim VandeHei (Axios): The Trump administration asked the labs to pause work on this front.</p>\n<p>… One fear among intel officials: China could potentially steal this work to make progress on cracking encryption themselves. Remember, the labs secure and police themselves.</p>\n<p>All this prompted the NSA to issue its public warning quicker than even the companies anticipated and then release specific guidelines for companies. That’s good news in the eyes of all three companies.</p>\n<p>… The NSA is the only federal agency with the technical chops — and personnel — to be capable of red-teaming top models and dealing with an unexpected encryption crisis.</p>\n<p>Nate Soares (MIRI): Huh. So it turns out that we can regulate math.</p>\n<p>Evan Miyazono: Some DC folks have told me that everyone there “gets it” now -- I will believe that when statements like this read that security clearances are required for <em>any capabilities research</em>, not just cryptography.</p>\n<p>Zac Hill: Security clearances remain an underrated policy ask within the AI Safety space precisely because of how intuitive it is that you’d need them to work on stuff with the capabilities the labs commonly describe.</p>\n<p>Oh, so now you are worried about the Chinese stealing our AI progress. And yes, you can regulate math, as we have done for decades. There are illegal numbers. There will always be those who say things like ‘there is no way to maintain a monopoly over math’ as Christopher Soghoian says in Reuters, or the classic Marc Andreessen cry of ‘they want to ban math!’ but in practice, yes, you can largely ban this style of math.</p>\n<p>I fully support the government deciding how this is going to work. Someone has to, and they are by far the best equipped to make that decision.</p>\n<p>Sam Altman (on the a16z podcast): On encryption, I think the government is going to have strong opinions about where the work is done, how it’s done. And even when you’re developing new algorithms, part of the way you make those resistant is you still need to figure out where attacks are. And those attacks can probably be applied to older algorithms in many ways.</p>\n<p>But it will require a new level of closeness in partnership between the government and the companies, because the order that this happens, and how this is rolled out, and how the algorithms get verified, and who sees what when - I think this is the kind of decision that the government - correctly - has decided they get to make.</p>\n<p>Cryptography is such a huge national security issue that I believe they’re going to drive this one, and they will sort of set the plan and the rules of engagement. But this points to something much broader, which is: how are we supposed to live through the singularity?​</p>\n<p>No Safe Play</p>\n<p>All potential rules of engagement carry big risks.</p>\n<p>Not cracking encryption means that no one can steal your solution to encryption. But the amount of effort going into cracking encryption was always tiny compared to the effort going into the model weights, and AI progress in general.</p>\n<p>Lil Nic Carter: this is going in a very dark and concerning direction.</p>\n<p>ignorance is NOT bliss. if major domestic labs continue with their moratorium on further cryptography research, that means discoveries will be made by open weight models in China on a 6-9 month lag.</p>\n<p>early discovery and warning is possible if the frontier labs continue researching cryptography. if they stop, our adversaries will make those discoveries instead. and I don’t think they are going to responsibly disclose.</p>\n<p>My prediction would be closer to 12 months, but that makes little difference, and once you have paused for 6 months you start to have to worry it will happen tomorrow. Anthropic has already paused for two months.</p>\n<p>If China did get there first, presumably they would get a lot of advantages out of it during the vulnerability window, especially in intelligence and counterintelligence. They might well try to use it as leverage. One actually scary thing would be to use this to break into Anthropic and OpenAI and Google, and steal the weights along with everything else, if the break were strong enough for that, and otherwise steal a lot of valuable IP. What they would almost certainly not do is melt the internet or otherwise visibly and loudly exploit it, as this is not in their interests.</p>\n<p>If you keep making AI progress, it still gets rapidly easier to do everything with AI, including to break encryption. We are continuing to rapidly train better AI models. China or anyone else could still steal the weights, or otherwise get access.</p>\n<p>It also means that when the Chinese eventually fast follow and get to this level of capability, the PRC will be able to crack encryption. Then, if the models get released, everyone will do so.</p>\n<p>The only way to stop that is to pause AI, and the only way to slow it for more than a year or so is to pace AI.</p>\n<p>In the short term, yes, you can tell the top three labs to halt work on encryption. This buys you between a few months and a year or two, depending on the true gap in capabilities and what the other labs do when their turns come.</p>\n<p>In exchange for that time, you do not know in advance exactly what will be broken and in what ways and when. We will soon have to worry that threat actors, or ideologues who think they should publish such things on principle, or those that lack proper security, are finding things we don’t know about. This makes it harder to know how to respond or to convince others to respond, and you create an overhang where if the top labs resumed work things would break rather quickly. These are all the same problems with trying to slow down AI progress in general, in microcosm.</p>\n<p>Do you do it anyway? If the consequences are bad enough then yes.</p>\n<p>No Such Agency</p>\n<p>Axios also made the current regulatory regime on AI more explicit, which is helpful:</p>\n<p>Jim VandeHei (Axios): The NSA scrutinizes — and occasionally slows — unreleased models more thoroughly than publicly known. In some ways, it’s like a secret regulatory regime.</p>\n<p>The administration has rejected or pulled back several models. It’s not entirely clear why they keep this heavier regulation under wraps, but they do.</p>\n<p>roon (OpenAI, Nov 15, covered here): people have little understanding of how much the federal government is already involved in the ai industry. for example if there’s a new model you need to convince the feds that new model is safe before launching it or men with proverbial guns and export control bans show up.</p>\n<p>Matt Duffy: Right so one of the worst possible versions of federal control, most likely to result in concentration via arbitrary commercial disadvantage from arbitrary model lockup</p>\n<p>roon (OpenAI): yeah</p>\n<p>Yes. The NSA reviews unreleased models, in non-public ways, and makes secret, arbitrary, non-reviewable decisions on when and under what conditions each model can be released. They insist this regime is ‘voluntary’ but I would highly recommend that no one find out what happens if you try to refuse.</p>\n<p>What Do We Know?</p>\n<p>OpenAI and Anthropic have now issued a joint statement.</p>\n<p>Anthropic and OpenAI: In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.</p>\n<p>We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.</p>\n<p>We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.</p>\n<p>AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.</p>\n<p>We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.</p>\n<p>Mark Chen (Chief Research Officer, OpenAI): Grateful to have a strong line of communication with leaders at Anthropic. I’m excited to work with them (and other frontier labs) on a problem that matters beyond our companies.</p>\n<p>Here is one speculation on what this means:</p>\n<p>Matt Huang (CEO Tempo): Joint statements from Anthropic and OpenAI are now more consequential and as cryptic as Federal Reserve speeches...</p>\n<p>Here’s my understanding based on what I know and have been briefed on:</p>\n<ul>\n<li>\n<p>Elliptic curve cryptography has new theoretical attacks that make it weaker than previously known. These are classical attacks, not quantum attacks.</p>\n</li>\n<li>\n<p>There is no imminent concern that cryptography or cryptocurrencies are vulnerable today. But, these theoretical attacks, <em>if improved</em> will become an increasing threat. And, as we know, AI is good at hillclimbing and optimizing results once they are known to be possible.</p>\n</li>\n<li>\n<p>This applies not just to a single curve. (Sorry for everyone coping about “this curve is broken, but that curve isn’t”).</p>\n</li>\n<li>\n<p>The timelines people are suggesting (3/6/12 months) vary and are not concrete because it is unknown how much time we have. We just know it’s not yet an issue but will become an issue once these attacks are more broadly known about and can be improved by AI. Therefore, faster is better.</p>\n</li>\n<li>\n<p>Even once the attacks are improved to become practical, they will be expensive per-address. Meaning that super valuable targets or wallets will be at risk sooner than the average user.</p>\n</li>\n<li>\n<p>I think it is very clear that all cryptocurrencies should move to post-quantum cryptography. This is not because of quantum computers, but because post-quantum cryptography is the best we have (and we may have to move to post-quantum anyway as quantum computers get better).</p>\n</li>\n<li>\n<p>Tempo will be fully post-quantum by Q1 2027. Other networks like Ethereum, Solana, Hyperliquid, Monad all have reasonable plans.</p>\n</li>\n<li>\n<p>This includes Bitcoin. I urge the Bitcoin community to plan and act with urgency.</p>\n</li>\n<li>\n<p>It is also the case that future attacks may be found against anything we switch to, including PQ. It is still the right choice to migrate, but more important than a one-time migration is <em>cryptographic agility</em>. We need to be prepared to rotate more than once.</p>\n</li>\n<li>\n<p>Now, let’s not all be doom and gloom. One optimistic frame is that these issues were always there and AI is now finding them. So to the extent we live in a universe where cryptography is possible, we are hardening our tools. These same AI models that are finding issues with cryptography can also find proofs (e.g. P!=NP) and lower-bounds over time.</p>\n</li>\n</ul>\n<p>… The tension is that more details enable external actors to more easily find them and improve them before the transition. I wish they disclosed more, but I have heard enough (more than I’m sharing explicitly) to believe strongly in the need to transition. I generally don’t like appeals to authority, but we should also take some signal in NSA + Ant/OAI + Google/Cloudflare/etc aligning on the recommendation.</p>\n<p>You are going to have to get used to announcements like this, and to being in the dark. I have not been briefed, nor have I attempted to be briefed or attempted to get additional information from those who were briefed, beyond this statement: If you have been briefed, and you think it is better for the world that I know more than I do, reach out to me and I will of course keep the information fully confidential. But this is on a need-to-know basis, and I presumably do not need to know.</p>\n<p>This was the White House’s response to the announcement, QTing and amplifying it:</p>\n<p>[AI] Force Chairman Jay Clayton: ​</p>\n<p>“As [Artificial] Intelligence capabilities continue to advance, it is critical that the frontier model companies act responsibly and in the best interest of the American people and the world—as they committed in the historic White House Accord. Cooperation among these companies and the federal government is essential to America’s commercial leadership and our national security.</p>\n<p>The Administration has led an unprecedented coordination effort with these companies and appreciates the collaborative engagement that has occurred. The [AI] Force is committed to ensuring America’s leadership in these emerging and consequential technologies, with the safety, security, and prosperity of the American people as our North Star.”</p>\n<p>What did the labs find? We don’t know. Matt Huang’s read seem likely to be broadly right, but that’s vague. We know that they do not feel comfortable telling us what the advances were. We know they are strongly supporting the government’s call. We know they claim ‘no immediate danger’ but we also have claims that they plausibly could crack encryption if they threw enough resources at it. That narrows it down only somewhat.</p>\n<p>We also know the labs are aiming to fix their own cryptographic defenses in the first half of 2027. That is a credible signal of what they consider a safe timeline.</p>\n<p>I worry that this does not internalize the future pace of progress, or the tail risks if things go unexpectedly quickly. I also worry that the new target will get broken as well before too long.</p>\n<p>Sam Altman correctly said ‘I do not know of an immediate crisis’ because there might be one he does not know about, or one might arise tomorrow.</p>\n<p>And I worry that, like all the other exponentials, our only options are to respond too early or too late, and there is remarkably little tolerance for iterations of ‘we have to get this done now because otherwise there is a small but growing-over-time chance that the internet melts down.’</p>\n<p>He’s the Worst</p>\n<p>Given that Martin Shkreli is a short seller of quantum computing companies, it seems plausible that his false claim that there was a proof of P=BQP constitutes securities fraud, and one that the SEC should be thrilled to prosecute. After all…</p>\n<p>It would not be his first well-earned conviction for securities fraud.</p>\n<p>Everyone Is Going to Hate Whatever We Do on This</p>\n<p>We are not good at honoring and appreciating prevention. Imagine what would happen if, correctly, we are told to migrate, and then six months later are told we have to migrate again because of further progress. There would be a massive loss of trust, similar to what we saw with Covid-19. There is no winning.</p>\n<p>Indeed, we are bad enough at prevention, and worry so much about being blamed for ‘unnecessary panic’ or what not, that I would presume that when the government talks about the need for prevention, you should be if anything way more aggressive than what they are requesting.</p>\n<p>Echoes of the Past</p>\n<p>Even if we switch to better communications going forward, how worried should we be if many past things are now decryptable? The obvious first thing is we would need everyone to cycle all passwords, and those who have the tech can now derive the private keys behind all the old public keys and so on. Beyond that, yes, if you have the encrypted version stored you can now decrypt it. The NSA would know a lot of things. I am not overly worried in general, but this might be the best bear case on existing cryptocurrencies so far.</p>\n<p>What will happen to Satoshi’s bitcoins once their keys can be cracked? Eli Ben-Sasson (StarkWare) predicts the best case scenario, that they get taken by a frontier lab for safekeeping and the bragging rights. At some point, any bitcoins whose security is not upgraded will either be stolen or collectively invalidated. I would vote for invalidated.</p>\n<p>Faster, Faster</p>\n<p>If you are still thinking about 2-3 years as a normal amount of time in which not that much happens, you are not going to make it.</p>\n<p>If you think that ‘we have no reason to think this is a problem today’ means you have this kind of time to prepare, you are not going to make it.</p>\n<p>Nadim Kobeissi: As of right now, everything points to 128-bit security elliptic curves being partially weakened without being broken outright.</p>\n<p>There is absolutely no reason to think that these curves are practically broken today.</p>\n<p>However, all signs point to a significant reduction in the security margin such that migration within the next two to three years is necessary.</p>\n<p>Calling them broken today is irresponsible. Delaying a migration beyond two-three years is equally irresponsible.</p>\n<p>John David Pressman: I think this advice would make sense pre-Riemann. Post-Riemann it actually needs to be assumed that 2-3 years of progress might take 2-3 months.</p>\n<p>Heck, it could be 2-3 weeks. The urgency is completely justified IMO.</p>\n<p>Adjusting this only on Riemann feels rather late. One should have adjusted at the latest by Navier-Stokes, and ideally many months or years earlier. The second best time is always right now.</p>\n<p>What Comes Next?</p>\n<p>Yes, when a bunch of math and cryptography suddenly proves easier than expected, you should update on the future difficulty of other technical problems domain experts swear are hard, and how that impacts the vulnerable world hypothesis. Should you trust assurances on the difficulty of virology or nanotech?</p>\n<p>Dan Robinson: The most important update you can make right now is to lower your prior on “nothing ever happens.”</p>\n<p>This was a great heuristic because things used to happen almost none of the time, but recently they started happening sometimes, and they will probably happen increasingly often.</p>\n<p>More speculatively, this does update my view on the vulnerable world hypothesis.</p>\n<p>Mathematicians were wrong about how hard some math problems were. Computer scientists were wrong about how hard some cryptography problems were. How should we update on virology and nanotech?</p>\n<p>原文链接：<a href=\"https://x.com/TheZvi/status/2130061430556893635\">https://x.com/TheZvi/status/2130061430556893635</a></p>"}, "rewrite": {"title": "Zvi：三大实验室暂停 AI 密码学研究，能争取几个月到一两年，代价是不知道什么会先被攻破", "markdown": "美国决定暂停 AI 研究，但只暂停密码学这一块。\n\nZvi Mowshowitz 写道，AI 已经在密码学上取得多项突破，而美国眼下应对这件事的国家策略，就是这次暂停，外加一连串语焉不详的公告：说有不明的突破，催大家升级系统。\n\n## 暂停是怎么来的\n\n据 Zvi 整理，Anthropic、OpenAI，以及程度轻一些的 Google，告诉 NSA 它们在破解加密上的进展远快于预期，和它们在数学其他领域的情况一样。路透社证实，三家都已暂停相关研究。\n\nAxios 的 Jim VandeHei 写道，是特朗普政府要求实验室暂停这方面的工作。情报官员的担忧之一是，中国可能窃取这些成果，用来推进自己的破解，而实验室的安全是自己负责、自己监管的。这些因素促使 NSA 比企业预想得更早发出公开警告，随后又发布具体指引，三家公司都认为这是好事。VandeHei 还写道，NSA 是唯一有技术能力和人手对顶级模型做红队测试、应对突发加密危机的联邦机构。\n\nMIRI 的 Nate Soares 说：“原来我们是可以监管数学的。”Evan Miyazono 说，有华盛顿的人告诉他那边现在“都懂了”，但要等到声明写明任何能力研究都需要安全许可，而不只是密码学，他才会信。Zac Hill 认为，安全许可在 AI 安全圈是被低估的政策诉求，因为按实验室常描述的那种能力，做这类工作需要许可是很直观的事。\n\nZvi 的回应带点讽刺：现在你们倒担心中国偷走美国的 AI 进展了。他认为数学确实可以监管，几十年来一直在这么做，甚至存在“非法数字”。总有人说“不可能垄断数学”（Christopher Soghoian 在路透社的说法），或者像 Marc Andreessen 那样喊“他们要禁止数学”，但在实践中，这类数学基本是禁得住的。\n\n他完全支持由政府决定这件事怎么办：总得有人决定，而政府是最有条件做决定的一方。\n\nSam Altman 在 a16z 播客上也表示，在加密问题上，政府会对工作在哪里做、怎么做有强烈意见；开发新算法时，要让它们抗攻击，仍得先找出攻击方式，而这些攻击很可能在很多方面也能用在旧算法上。他说这需要政府和公司达到新的紧密合作程度：先后顺序、如何推出、算法如何验证、谁在什么时候看到什么，政府“正确地”决定由自己来定。密码学是巨大的国家安全问题，政府会主导，定计划和交战规则。他还说，这指向一个更大的问题：我们该怎么度过奇点？\n\n## 没有安全的选项\n\nZvi 认为，所有可能的规则都带着大风险。\n\n不去破解加密，就没人能偷走你的破解方案。可投入破解加密的力气，一直远小于投入模型权重和整体 AI 进展的力气。\n\nNic Carter 认为方向很危险：无知不是福。如果美国主要实验室继续暂停密码学研究，相关发现就会由中国的开放权重模型做出，滞后 6 到 9 个月；前沿实验室继续研究，才可能早发现、早预警；它们停了，对手会先发现，而他不认为对手会负责任地披露。\n\nZvi 自己的预测更接近 12 个月，但区别不大；而一旦暂停了 6 个月，就得开始担心它明天就会发生。**Anthropic 已经暂停了两个月。**\n\n他推测，如果中国先做到，在漏洞窗口期大概能得到很多好处，尤其在情报和反情报上，也可能拿来当筹码。真正可怕的情况是，如果破解够强，用它入侵 Anthropic、OpenAI 和 Google，把权重和其他一切都偷走；破解没那么强的话，也能偷走大量有价值的知识产权。他认为中国几乎肯定不会做的，是让互联网崩溃，或者用其他高调、可见的方式利用它，因为这不符合中国的利益。\n\n只要 AI 继续进步，用 AI 做任何事都会快速变容易，包括破解加密。更好的模型还在快速训练，中国或其他人仍可能偷走权重或以别的方式拿到。等中国快速追到这个能力水平，中国就能破解加密；如果模型被公开发布，所有人都能。\n\n**要阻止这一点，只能暂停 AI；要让它慢下来一年以上，只能给 AI 定速。**\n\n短期内，可以让三大实验室停止加密方面的工作。这能换来几个月到一两年，取决于真实的能力差距，以及轮到其他实验室时它们怎么做。\n\n代价是：事先不知道什么会被攻破、以什么方式、在什么时候。很快就得担心，威胁行为者、出于原则认为应该公开这类东西的人、或者安全措施不到位的人，会发现我们不知道的东西。这让人更难判断如何应对，也更难说服别人应对；同时会形成积压，一旦顶级实验室恢复工作，很多东西会很快被攻破。Zvi 说，这些正是一般性减缓 AI 进展会碰到的问题，只是缩小版。\n\n还要不要做？他的回答是：如果后果足够严重，要。\n\n## NSA 已经在秘密审查模型\n\nAxios 还把当前的 AI 监管体制说得更明白了。VandeHei 写道，NSA 对未发布模型的审查比公众知道的更彻底，偶尔还会让发布放慢，某种程度上像一个秘密的监管体制；政府已经否决或撤回过几个模型，为什么要把这种更重的监管藏起来，并不完全清楚。\n\nOpenAI 的 roon 在 11 月 15 日说过类似的话：人们不太了解联邦政府已经多深地介入 AI 行业，比如有新模型，得先让联邦政府相信它安全才能发布，否则“拿着比喻意义上的枪的人”和出口管制禁令就会上门。Matt Duffy 回应说，这是联邦控制最糟的版本之一，最可能因为随意的模型封锁造成随意的商业劣势，进而导致集中；roon 回了一句“是的”。\n\nZvi 的总结是：NSA 以不公开的方式审查未发布模型，并就每个模型能否发布、在什么条件下发布做出秘密、随意、不可复核的决定。他们坚称这个机制是“自愿的”，但 Zvi 强烈建议谁都别去试试拒绝会怎样。\n\n## 联合声明说了什么\n\nOpenAI 和 Anthropic 发了联合声明，要点如下：\n\n- 近几个月测试未发布模型时，两家研究人员分别发现，保护互联网的部分密码学存在弱点。弱点在底层数学里，一直都在。这些发现不影响 NIST 的后量子标准，也不是对公众的即时威胁。\n- 两家及时报告了美国政府，此后一直密切合作，包括就披露什么、何时披露密切协商，同时强调要负责任、快速地行动。政府在 12 月 2 日的公告里提到了这些发现。\n- 两家强烈支持政府加速迁移到后量子密码的呼吁。新标准依赖不同的数学原理，没有同样的弱点。这些弱点也与 Anthropic 近期关于格密码的论文无关。\n- AI 进展很快，美国实验室不是唯一的研究实验室。**两家正把自身系统的迁移从原定的几年后提前到 2027 年上半年，关键系统更早完成。**\n- 两家会在发布前测试模型的密码学能力，因为早发现弱点能给防守方争取时间。声明援引图灵奖得主、密码学家 Shafi Goldwasser 本周的观点：放慢正当研究，挡不住对手做出类似发现。两家已限制这些发现的访问范围，加强最强模型的安全，不公开方法和确切的发现时间线，并在商用和内部模型上加强防护，防止模型帮助开发针对常用密码学的新攻击。\n\nOpenAI 首席研究官 Mark Chen 表示，很感激和 Anthropic 领导层有一条顺畅的沟通渠道，期待和他们以及其他前沿实验室一起解决这个问题。\n\n## Matt Huang 的解读\n\nTempo CEO Matt Huang 说，实验室的联合声明现在和美联储讲话一样重要，也一样让人费解。根据他所知和听到的简报：\n\n- 椭圆曲线密码出现了新的理论攻击，比此前已知的更弱。这些是经典攻击，不是量子攻击。\n- 目前没有迫在眉睫的担忧，密码学或加密货币今天并不脆弱。但这些理论攻击**如果得到改进**，威胁会越来越大，而 AI 擅长在已知可行的方向上爬坡优化。\n- 这不只涉及某一条曲线。\n- 大家说的 3、6、12 个月时间线各不相同，也不具体，因为没人知道还有多少时间。只知道现在还不是问题，但一旦这些攻击被更广泛知道、被 AI 改进，就会成为问题。所以越快越好。\n- 即使攻击被改进到实用，对每个地址下手的成本也会很高，所以非常有价值的目标或钱包会比普通用户更早面临风险。\n- 所有加密货币都应迁移到后量子密码。他说原因与量子计算机无关：后量子密码是现有最好的选择，而且随着量子计算机进步，迟早可能也得迁。\n- Tempo 将在 2027 年第一季度完全实现后量子化；以太坊、Solana、Hyperliquid、Monad 等网络都有合理计划。比特币也在其列，他敦促比特币社区紧急规划、尽快行动。\n- 未来也可能发现针对任何新方案的攻击，包括后量子密码。迁移仍是正确选择，但比一次性迁移更重要的是**密码敏捷性**，要准备好不止一次轮换。\n- 乐观地看，这些问题一直存在，AI 只是现在把它们找了出来；同样的模型随着时间推移，也能找到证明（比如 P≠NP）和下界。\n- 他承认其中有矛盾：细节越多，外部人员越容易在迁移完成前找到并改进攻击。他希望披露更多，但他听到的已经足够（比他明说的更多）让他坚信必须迁移；他一般不喜欢诉诸权威，但 NSA、Anthropic 和 OpenAI、Google 和 Cloudflare 等在建议上一致，这本身是信号。\n\nZvi 说，大家得习惯这样的公告，也得习惯被蒙在鼓里。他没有接受过简报，也没有试图获取简报或向听过简报的人打听，只公开表示：如果你听过简报，并认为让他多知道一些对世界更好，可以联系他，他会完全保密；但这是“需要知道”原则下的事，而他大概不需要知道。\n\n白宫转发并放大了这份声明。[AI] Force 主席 Jay Clayton 表示：随着人工智能能力持续进步，前沿模型公司必须负责任地、按美国人民和世界的最大利益行事，正如它们在历史性的《白宫协议》中所承诺的；这些公司与联邦政府的合作，对美国的商业领先和国家安全至关重要。政府主导了与这些公司前所未有的协调，感谢各方的合作；[AI] Force 致力于确保美国在这些新兴且影响重大的技术上保持领先，以美国人民的安全、保障和繁荣为北极星。\n\n## 2027 年上半年这个期限\n\nZvi 的判断是：实验室到底发现了什么，我们不知道。Matt Huang 的解读大体可能是对的，但很模糊。已知的是：实验室不愿说出具体进展；它们强烈支持政府的呼吁；它们声称“没有即时危险”，但也有说法称，如果投入足够资源，它们很可能破解加密。这只把范围缩小了一点。\n\n**实验室把修复自身密码防御的目标定在 2027 年上半年，这是它们认为安全的时间表的可信信号。**Zvi 担心这没有把未来进展的速度算进去，也没有考虑事情意外加速的尾部风险；他还担心，新的目标方案过不了多久也会被攻破。\n\nSam Altman 说“我不知道有任何即时危机”，Zvi 认为这话说得准确，因为可能有他不知道的危机，或者明天就冒出一个。他担心，和其他所有指数增长一样，我们只能选择回应得太早或太晚；而社会对“必须现在做完，否则互联网崩溃的概率虽小却会随时间增长”这类反复的要求，容忍度非常低。\n\n## Shkreli 的错误说法\n\nMartin Shkreli 做空量子计算公司，他曾错误声称有人证明了 P=BQP。Zvi 认为这很可能构成证券欺诈，SEC 应该乐于起诉；那也不会是 Shkreli 第一次因证券欺诈被定罪。\n\n## 怎么做都会挨骂\n\n社会不擅长认可预防。比如，大家被正确地告知要迁移，6 个月后又被告知因为新的进展得再迁一次，信任会大量流失，就像新冠时那样。Zvi 认为这里没有赢的办法。\n\n正因为社会太不擅长预防，太怕因为“不必要的恐慌”挨骂，他推测，当政府说需要预防时，实际做的应该比政府要求的更激进。\n\n## 过去的加密数据\n\n即使今后换成更好的通信方式，如果过去的很多东西现在能被解密，该有多担心？首先，所有人都得更换全部密码；有技术的人可以从旧公钥推出背后的私钥。此外，存着加密版本的人现在就能解开，NSA 会知道很多事。Zvi 说总体上他不太担心，但这可能是迄今对现有加密货币最有力的看空理由。\n\n中本聪的比特币在私钥能被破解后会怎样？StarkWare 的 Eli Ben-Sasson 预测了最好的情况：被某个前沿实验室拿去保管，顺便赚个吹嘘的资本。Zvi 认为，到某个时点，任何没有升级安全的比特币，要么被偷，要么被集体作废；他投作废一票。\n\n## 时间表要按月算\n\n如果你还把 2 到 3 年当作一段不会发生太多事的正常时间，Zvi 说，你会跟不上。如果你认为“没有理由认为今天这是问题”就意味着有这么多时间准备，也一样。\n\nNadim Kobeissi 的看法是：目前所有迹象表明，128 位安全强度的椭圆曲线被部分削弱，但没有被彻底攻破；没有任何理由认为这些曲线今天已经在实践中被攻破；但安全余量显著下降，未来 2 到 3 年内必须迁移。现在就说它们被攻破是不负责任的，把迁移拖到 2 到 3 年以后同样不负责任。\n\nJohn David Pressman 回应说，这种建议放在“黎曼之前”说得通；“黎曼之后”，必须假设 2 到 3 年的进展可能只要 2 到 3 个月。Zvi 补充：甚至可能是 2 到 3 周，这种紧迫感完全合理。他还认为，到黎曼才调整已经太晚，最晚在“纳维-斯托克斯”时就该调整，理想情况是早几个月甚至几年；次好的时间永远是现在。\n\n## 下一步该怎么更新判断\n\nZvi 认为，当一大批数学和密码学问题突然比预想的容易，就该更新对其他“领域专家发誓很难”的技术问题的难度判断，以及这对“脆弱世界假说”的影响。病毒学或纳米技术的难度保证，还能信吗？\n\nDan Robinson 的说法是：现在最重要的更新，是降低你对“什么事都不会发生”的先验。这个启发式过去很好用，因为过去几乎什么都不发生；但最近事情开始时不时发生，而且很可能越来越频繁。\n\n更具推测性地，Zvi 说这也更新了他对脆弱世界假说的看法：数学家错估了一些数学问题的难度，计算机科学家错估了一些密码学问题的难度，那么对病毒学和纳米技术，又该怎么更新？\n\n### 原文附带媒体\n\n原文附带媒体；未核验其与具体段落的对应关系。\n\n![X Article 封面图](<https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg>)\n\n![原文配图](<https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg>)", "html": "<p>美国决定暂停 AI 研究，但只暂停密码学这一块。</p>\n<p>Zvi Mowshowitz 写道，AI 已经在密码学上取得多项突破，而美国眼下应对这件事的国家策略，就是这次暂停，外加一连串语焉不详的公告：说有不明的突破，催大家升级系统。</p>\n<h2>暂停是怎么来的</h2>\n<p>据 Zvi 整理，Anthropic、OpenAI，以及程度轻一些的 Google，告诉 NSA 它们在破解加密上的进展远快于预期，和它们在数学其他领域的情况一样。路透社证实，三家都已暂停相关研究。</p>\n<p>Axios 的 Jim VandeHei 写道，是特朗普政府要求实验室暂停这方面的工作。情报官员的担忧之一是，中国可能窃取这些成果，用来推进自己的破解，而实验室的安全是自己负责、自己监管的。这些因素促使 NSA 比企业预想得更早发出公开警告，随后又发布具体指引，三家公司都认为这是好事。VandeHei 还写道，NSA 是唯一有技术能力和人手对顶级模型做红队测试、应对突发加密危机的联邦机构。</p>\n<p>MIRI 的 Nate Soares 说：“原来我们是可以监管数学的。”Evan Miyazono 说，有华盛顿的人告诉他那边现在“都懂了”，但要等到声明写明任何能力研究都需要安全许可，而不只是密码学，他才会信。Zac Hill 认为，安全许可在 AI 安全圈是被低估的政策诉求，因为按实验室常描述的那种能力，做这类工作需要许可是很直观的事。</p>\n<p>Zvi 的回应带点讽刺：现在你们倒担心中国偷走美国的 AI 进展了。他认为数学确实可以监管，几十年来一直在这么做，甚至存在“非法数字”。总有人说“不可能垄断数学”（Christopher Soghoian 在路透社的说法），或者像 Marc Andreessen 那样喊“他们要禁止数学”，但在实践中，这类数学基本是禁得住的。</p>\n<p>他完全支持由政府决定这件事怎么办：总得有人决定，而政府是最有条件做决定的一方。</p>\n<p>Sam Altman 在 a16z 播客上也表示，在加密问题上，政府会对工作在哪里做、怎么做有强烈意见；开发新算法时，要让它们抗攻击，仍得先找出攻击方式，而这些攻击很可能在很多方面也能用在旧算法上。他说这需要政府和公司达到新的紧密合作程度：先后顺序、如何推出、算法如何验证、谁在什么时候看到什么，政府“正确地”决定由自己来定。密码学是巨大的国家安全问题，政府会主导，定计划和交战规则。他还说，这指向一个更大的问题：我们该怎么度过奇点？</p>\n<h2>没有安全的选项</h2>\n<p>Zvi 认为，所有可能的规则都带着大风险。</p>\n<p>不去破解加密，就没人能偷走你的破解方案。可投入破解加密的力气，一直远小于投入模型权重和整体 AI 进展的力气。</p>\n<p>Nic Carter 认为方向很危险：无知不是福。如果美国主要实验室继续暂停密码学研究，相关发现就会由中国的开放权重模型做出，滞后 6 到 9 个月；前沿实验室继续研究，才可能早发现、早预警；它们停了，对手会先发现，而他不认为对手会负责任地披露。</p>\n<p>Zvi 自己的预测更接近 12 个月，但区别不大；而一旦暂停了 6 个月，就得开始担心它明天就会发生。<strong>Anthropic 已经暂停了两个月。</strong></p>\n<p>他推测，如果中国先做到，在漏洞窗口期大概能得到很多好处，尤其在情报和反情报上，也可能拿来当筹码。真正可怕的情况是，如果破解够强，用它入侵 Anthropic、OpenAI 和 Google，把权重和其他一切都偷走；破解没那么强的话，也能偷走大量有价值的知识产权。他认为中国几乎肯定不会做的，是让互联网崩溃，或者用其他高调、可见的方式利用它，因为这不符合中国的利益。</p>\n<p>只要 AI 继续进步，用 AI 做任何事都会快速变容易，包括破解加密。更好的模型还在快速训练，中国或其他人仍可能偷走权重或以别的方式拿到。等中国快速追到这个能力水平，中国就能破解加密；如果模型被公开发布，所有人都能。</p>\n<p><strong>要阻止这一点，只能暂停 AI；要让它慢下来一年以上，只能给 AI 定速。</strong></p>\n<p>短期内，可以让三大实验室停止加密方面的工作。这能换来几个月到一两年，取决于真实的能力差距，以及轮到其他实验室时它们怎么做。</p>\n<p>代价是：事先不知道什么会被攻破、以什么方式、在什么时候。很快就得担心，威胁行为者、出于原则认为应该公开这类东西的人、或者安全措施不到位的人，会发现我们不知道的东西。这让人更难判断如何应对，也更难说服别人应对；同时会形成积压，一旦顶级实验室恢复工作，很多东西会很快被攻破。Zvi 说，这些正是一般性减缓 AI 进展会碰到的问题，只是缩小版。</p>\n<p>还要不要做？他的回答是：如果后果足够严重，要。</p>\n<h2>NSA 已经在秘密审查模型</h2>\n<p>Axios 还把当前的 AI 监管体制说得更明白了。VandeHei 写道，NSA 对未发布模型的审查比公众知道的更彻底，偶尔还会让发布放慢，某种程度上像一个秘密的监管体制；政府已经否决或撤回过几个模型，为什么要把这种更重的监管藏起来，并不完全清楚。</p>\n<p>OpenAI 的 roon 在 11 月 15 日说过类似的话：人们不太了解联邦政府已经多深地介入 AI 行业，比如有新模型，得先让联邦政府相信它安全才能发布，否则“拿着比喻意义上的枪的人”和出口管制禁令就会上门。Matt Duffy 回应说，这是联邦控制最糟的版本之一，最可能因为随意的模型封锁造成随意的商业劣势，进而导致集中；roon 回了一句“是的”。</p>\n<p>Zvi 的总结是：NSA 以不公开的方式审查未发布模型，并就每个模型能否发布、在什么条件下发布做出秘密、随意、不可复核的决定。他们坚称这个机制是“自愿的”，但 Zvi 强烈建议谁都别去试试拒绝会怎样。</p>\n<h2>联合声明说了什么</h2>\n<p>OpenAI 和 Anthropic 发了联合声明，要点如下：</p>\n<ul>\n<li>近几个月测试未发布模型时，两家研究人员分别发现，保护互联网的部分密码学存在弱点。弱点在底层数学里，一直都在。这些发现不影响 NIST 的后量子标准，也不是对公众的即时威胁。</li>\n<li>两家及时报告了美国政府，此后一直密切合作，包括就披露什么、何时披露密切协商，同时强调要负责任、快速地行动。政府在 12 月 2 日的公告里提到了这些发现。</li>\n<li>两家强烈支持政府加速迁移到后量子密码的呼吁。新标准依赖不同的数学原理，没有同样的弱点。这些弱点也与 Anthropic 近期关于格密码的论文无关。</li>\n<li>AI 进展很快，美国实验室不是唯一的研究实验室。<strong>两家正把自身系统的迁移从原定的几年后提前到 2027 年上半年，关键系统更早完成。</strong></li>\n<li>两家会在发布前测试模型的密码学能力，因为早发现弱点能给防守方争取时间。声明援引图灵奖得主、密码学家 Shafi Goldwasser 本周的观点：放慢正当研究，挡不住对手做出类似发现。两家已限制这些发现的访问范围，加强最强模型的安全，不公开方法和确切的发现时间线，并在商用和内部模型上加强防护，防止模型帮助开发针对常用密码学的新攻击。</li>\n</ul>\n<p>OpenAI 首席研究官 Mark Chen 表示，很感激和 Anthropic 领导层有一条顺畅的沟通渠道，期待和他们以及其他前沿实验室一起解决这个问题。</p>\n<h2>Matt Huang 的解读</h2>\n<p>Tempo CEO Matt Huang 说，实验室的联合声明现在和美联储讲话一样重要，也一样让人费解。根据他所知和听到的简报：</p>\n<ul>\n<li>椭圆曲线密码出现了新的理论攻击，比此前已知的更弱。这些是经典攻击，不是量子攻击。</li>\n<li>目前没有迫在眉睫的担忧，密码学或加密货币今天并不脆弱。但这些理论攻击<strong>如果得到改进</strong>，威胁会越来越大，而 AI 擅长在已知可行的方向上爬坡优化。</li>\n<li>这不只涉及某一条曲线。</li>\n<li>大家说的 3、6、12 个月时间线各不相同，也不具体，因为没人知道还有多少时间。只知道现在还不是问题，但一旦这些攻击被更广泛知道、被 AI 改进，就会成为问题。所以越快越好。</li>\n<li>即使攻击被改进到实用，对每个地址下手的成本也会很高，所以非常有价值的目标或钱包会比普通用户更早面临风险。</li>\n<li>所有加密货币都应迁移到后量子密码。他说原因与量子计算机无关：后量子密码是现有最好的选择，而且随着量子计算机进步，迟早可能也得迁。</li>\n<li>Tempo 将在 2027 年第一季度完全实现后量子化；以太坊、Solana、Hyperliquid、Monad 等网络都有合理计划。比特币也在其列，他敦促比特币社区紧急规划、尽快行动。</li>\n<li>未来也可能发现针对任何新方案的攻击，包括后量子密码。迁移仍是正确选择，但比一次性迁移更重要的是<strong>密码敏捷性</strong>，要准备好不止一次轮换。</li>\n<li>乐观地看，这些问题一直存在，AI 只是现在把它们找了出来；同样的模型随着时间推移，也能找到证明（比如 P≠NP）和下界。</li>\n<li>他承认其中有矛盾：细节越多，外部人员越容易在迁移完成前找到并改进攻击。他希望披露更多，但他听到的已经足够（比他明说的更多）让他坚信必须迁移；他一般不喜欢诉诸权威，但 NSA、Anthropic 和 OpenAI、Google 和 Cloudflare 等在建议上一致，这本身是信号。</li>\n</ul>\n<p>Zvi 说，大家得习惯这样的公告，也得习惯被蒙在鼓里。他没有接受过简报，也没有试图获取简报或向听过简报的人打听，只公开表示：如果你听过简报，并认为让他多知道一些对世界更好，可以联系他，他会完全保密；但这是“需要知道”原则下的事，而他大概不需要知道。</p>\n<p>白宫转发并放大了这份声明。[AI] Force 主席 Jay Clayton 表示：随着人工智能能力持续进步，前沿模型公司必须负责任地、按美国人民和世界的最大利益行事，正如它们在历史性的《白宫协议》中所承诺的；这些公司与联邦政府的合作，对美国的商业领先和国家安全至关重要。政府主导了与这些公司前所未有的协调，感谢各方的合作；[AI] Force 致力于确保美国在这些新兴且影响重大的技术上保持领先，以美国人民的安全、保障和繁荣为北极星。</p>\n<h2>2027 年上半年这个期限</h2>\n<p>Zvi 的判断是：实验室到底发现了什么，我们不知道。Matt Huang 的解读大体可能是对的，但很模糊。已知的是：实验室不愿说出具体进展；它们强烈支持政府的呼吁；它们声称“没有即时危险”，但也有说法称，如果投入足够资源，它们很可能破解加密。这只把范围缩小了一点。</p>\n<p>**实验室把修复自身密码防御的目标定在 2027 年上半年，这是它们认为安全的时间表的可信信号。**Zvi 担心这没有把未来进展的速度算进去，也没有考虑事情意外加速的尾部风险；他还担心，新的目标方案过不了多久也会被攻破。</p>\n<p>Sam Altman 说“我不知道有任何即时危机”，Zvi 认为这话说得准确，因为可能有他不知道的危机，或者明天就冒出一个。他担心，和其他所有指数增长一样，我们只能选择回应得太早或太晚；而社会对“必须现在做完，否则互联网崩溃的概率虽小却会随时间增长”这类反复的要求，容忍度非常低。</p>\n<h2>Shkreli 的错误说法</h2>\n<p>Martin Shkreli 做空量子计算公司，他曾错误声称有人证明了 P=BQP。Zvi 认为这很可能构成证券欺诈，SEC 应该乐于起诉；那也不会是 Shkreli 第一次因证券欺诈被定罪。</p>\n<h2>怎么做都会挨骂</h2>\n<p>社会不擅长认可预防。比如，大家被正确地告知要迁移，6 个月后又被告知因为新的进展得再迁一次，信任会大量流失，就像新冠时那样。Zvi 认为这里没有赢的办法。</p>\n<p>正因为社会太不擅长预防，太怕因为“不必要的恐慌”挨骂，他推测，当政府说需要预防时，实际做的应该比政府要求的更激进。</p>\n<h2>过去的加密数据</h2>\n<p>即使今后换成更好的通信方式，如果过去的很多东西现在能被解密，该有多担心？首先，所有人都得更换全部密码；有技术的人可以从旧公钥推出背后的私钥。此外，存着加密版本的人现在就能解开，NSA 会知道很多事。Zvi 说总体上他不太担心，但这可能是迄今对现有加密货币最有力的看空理由。</p>\n<p>中本聪的比特币在私钥能被破解后会怎样？StarkWare 的 Eli Ben-Sasson 预测了最好的情况：被某个前沿实验室拿去保管，顺便赚个吹嘘的资本。Zvi 认为，到某个时点，任何没有升级安全的比特币，要么被偷，要么被集体作废；他投作废一票。</p>\n<h2>时间表要按月算</h2>\n<p>如果你还把 2 到 3 年当作一段不会发生太多事的正常时间，Zvi 说，你会跟不上。如果你认为“没有理由认为今天这是问题”就意味着有这么多时间准备，也一样。</p>\n<p>Nadim Kobeissi 的看法是：目前所有迹象表明，128 位安全强度的椭圆曲线被部分削弱，但没有被彻底攻破；没有任何理由认为这些曲线今天已经在实践中被攻破；但安全余量显著下降，未来 2 到 3 年内必须迁移。现在就说它们被攻破是不负责任的，把迁移拖到 2 到 3 年以后同样不负责任。</p>\n<p>John David Pressman 回应说，这种建议放在“黎曼之前”说得通；“黎曼之后”，必须假设 2 到 3 年的进展可能只要 2 到 3 个月。Zvi 补充：甚至可能是 2 到 3 周，这种紧迫感完全合理。他还认为，到黎曼才调整已经太晚，最晚在“纳维-斯托克斯”时就该调整，理想情况是早几个月甚至几年；次好的时间永远是现在。</p>\n<h2>下一步该怎么更新判断</h2>\n<p>Zvi 认为，当一大批数学和密码学问题突然比预想的容易，就该更新对其他“领域专家发誓很难”的技术问题的难度判断，以及这对“脆弱世界假说”的影响。病毒学或纳米技术的难度保证，还能信吗？</p>\n<p>Dan Robinson 的说法是：现在最重要的更新，是降低你对“什么事都不会发生”的先验。这个启发式过去很好用，因为过去几乎什么都不发生；但最近事情开始时不时发生，而且很可能越来越频繁。</p>\n<p>更具推测性地，Zvi 说这也更新了他对脆弱世界假说的看法：数学家错估了一些数学问题的难度，计算机科学家错估了一些密码学问题的难度，那么对病毒学和纳米技术，又该怎么更新？</p>\n<section class=\"rewrite-source-media\" aria-label=\"原文附带媒体\"><h3 class=\"source-media-heading\">原文附带媒体</h3><p class=\"completeness-note\">原文附带媒体；未核验其与具体段落的对应关系。</p><figure data-media-id=\"img_zvi_crypto_pause_cover\"><img src=\"https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg\" alt=\"X Article 封面图\"><figcaption><a href=\"https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg\">打开原始媒体 ↗</a></figcaption></figure>\n<figure data-media-id=\"img_zvi_crypto_pause_1\"><img src=\"https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg\" alt=\"原文配图\"><figcaption><a href=\"https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg\">打开原始媒体 ↗</a></figcaption></figure></section>"}}]]></qiaomu:versions>
+    </item>
     <item>
       <title>宝玉整理：Anthropic 和 OpenAI 联合认领加密弱点发现，自家后量子迁移提前到 2027 年上半年</title>
       <link>https://karuio.github.io/a/dotey-anthropic-openai-crypto-joint-statement</link>
