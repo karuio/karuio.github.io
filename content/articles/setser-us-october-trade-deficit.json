@@ -1,0 +1,142 @@
+{
+  "id": "setser-us-october-trade-deficit",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T14:01:27+00:00",
+  "ingested_at": "2026-12-09T08:20:00+08:00",
+  "sector": "投资/宏观",
+  "source": {
+    "type": "x_post",
+    "url": "https://x.com/Brad_Setser/status/2130301734144684199",
+    "author": "Brad Setser",
+    "handle": "Brad_Setser",
+    "title_en": "One thing the President's friends in Silicon Valley are unquestionably good at is raising money to finance a ton of imports --  the October U.S. goods trade deficit is back at the tariff front running peak level of ~$2 trillion on strong imports",
+    "related_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+  },
+  "title": "Brad Setser 读美国 10 月贸易数据：商品逆差回到约 2 万亿美元年化峰值，主因是计算机和芯片进口",
+  "dek": "按他的数据，计算机和芯片进口从去年秋天每年约 4000 亿美元涨到 10 月年化近 1.2 万亿美元，从墨西哥、东南亚和台湾的进口大增，爱尔兰是例外。他承认逆差主要来自未加关税的资本品，也点出其中的讽刺。",
+  "tags": [
+    "美国贸易",
+    "贸易逆差",
+    "芯片",
+    "AI 投资",
+    "关税"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "One thing the President's friends in Silicon Valley are unquestionably good at is raising money to finance a ton of imports --  the October U.S. goods trade deficit is back at the tariff front running peak level of ~$2 trillion on strong imports",
+    "text_md": "One thing the President's friends in Silicon Valley are unquestionably good at is raising money to finance a ton of imports --  the October U.S. goods trade deficit is back at the tariff front running peak level of ~$2 trillion on strong imports\n\n1/\n\n**Thread post, https://x.com/Brad_Setser/status/2130302890656821455**\n\nThere is almost no point in doing a detailed analysis of the rise in the deficit -- it is all because imports of imports and chips have gone from a $400b pace last fall to an October pace (annualized) of close to $1.2 trillion ...\n\n2/\n\n**Thread post, https://x.com/Brad_Setser/status/2130303484058915059**\n\nThe Trump administration talking point that this deficit is due to (mostly untarifed b/c of the electronics exclusion) imports of capital goods and not from the (mostly tariffed) imports of consumer goods is true ...\n\n3/\n\n**Thread post, https://x.com/Brad_Setser/status/2130304195077046337**\n\nBut there is still something a tad ironic about a President who thinks a trade deficit is losing presiding over a whooper of a deficit.\n\nSo much losing that the US will soon get tired of loosing?\n\n4/\n\n**Thread post, https://x.com/Brad_Setser/status/2130304586972025164**\n\nDisaggregating into the oil and non-oil deficit shows that the surge in non oil imports (i.e. chips and computers) has overwhelmed the small oil surplus\n\n5/\n\n**Thread post, https://x.com/Brad_Setser/status/2130305139441598789**\n\nLooking at the regional/ bilateral data, imports are up from everyone other than Canada, even Europe.\n\nThe big rise from Mexico is mostly computers.  As of course is the big rise in the deficit with SE Asia and Taiwan\n\n6/\n\n**Thread post, https://x.com/Brad_Setser/status/2130305573828870521**\n\nImports from SE Asia + Taiwan are really something right now (don't ask what tariff would emerge out of the old liberation data formula ... )\n\nand direct imports from China are also hopping\n\n7/\n\n**Thread post, https://x.com/Brad_Setser/status/2130306000787787993**\n\nImports from Ireland by contrast are subdued.  I think that is almost entirely b/c Lilly front ran the tariffs so hard that imports of GLPs have disappeared from the data ... but Lilly also may have fiddled with its transfer pricing\n\n8/\n\n**Thread post, https://x.com/Brad_Setser/status/2130306604213887403**\n\nBut this is a trade balance where the numbers basically speak for themselves, not much interpretation is needed\n\nhttps://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026\n\n9/\n\n**Thread post, https://x.com/Brad_Setser/status/2130307334194766325**\n\nAnd a challenge for the services trade ayatollahs, who will point out, correctly, that the US exports chip designs (an IP service) and imports chips and computers .... where are Nvidia's IP exports appearing in the services data (category and ideally country)?\n\nThey should be",
+    "media": [
+      {
+        "id": "img_setser_usoct_01",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZBaHmeXgAAEKpM.png",
+        "alt": "第 1 条帖子配图"
+      },
+      {
+        "id": "img_setser_usoct_02",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZBbJbjWAAANi5i.png",
+        "alt": "第 2 条帖子配图"
+      },
+      {
+        "id": "img_setser_usoct_03",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZBbt50XYAA30vp.png",
+        "alt": "第 3 条帖子配图"
+      },
+      {
+        "id": "img_setser_usoct_04",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZBcIHjXQAA74rn.png",
+        "alt": "第 4 条帖子配图"
+      },
+      {
+        "id": "img_setser_usoct_05",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZBctoXXoAABcaO.png",
+        "alt": "第 5 条帖子配图"
+      },
+      {
+        "id": "img_setser_usoct_06",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZBdMkyWoAAmdKP.png",
+        "alt": "第 6 条帖子配图"
+      },
+      {
+        "id": "img_setser_usoct_07",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZBdlyzWYAASxAt.png",
+        "alt": "第 7 条帖子配图"
+      },
+      {
+        "id": "img_setser_usoct_08",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZBd9dWX0AA9sJG.png",
+        "alt": "第 8 条帖子配图"
+      },
+      {
+        "id": "img_setser_usoct_09",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZBefpSWUAA7HI9.png",
+        "alt": "第 9 条帖子配图"
+      }
+    ]
+  },
+  "body_md": "美国 10 月的商品贸易逆差，又回到了去年企业赶在关税前抢进口时的峰值，按年化算大约 2 万亿美元。Brad Setser 开头就揶揄了一句：总统在硅谷的朋友们有一件事无疑很擅长，就是融到大笔资金，去买大量进口货。\n\n## 逆差扩大几乎全来自计算机和芯片\n\nSetser 认为这次逆差上升没什么好细拆的：原因全在计算机和芯片进口，它们从去年秋天每年约 4000 亿美元的节奏，涨到 10 月年化接近 1.2 万亿美元。他原帖这句写的是 “imports of imports and chips”，从下文“芯片和计算机”的说法看，指的应是计算机和芯片。\n\n特朗普政府的说法是，这轮逆差来自资本品进口，并非来自消费品进口：资本品因为电子产品豁免，大多没有被加关税；消费品大多已被加了关税。Setser 承认这个说法属实。\n\n他还是觉得有点讽刺：一位认为贸易逆差就等于“输”的总统，正主持着一个超大的逆差。他反问，输了这么多，美国是不是很快就会输到厌倦？\n\n## 非石油进口压倒了石油顺差\n\n把逆差拆成石油和非石油两部分，Setser 看到的是：非石油进口激增，也就是芯片和计算机，已经完全压过了美国那一点小小的石油顺差。\n\n## 分地区看：除了加拿大，从哪里进口都在涨\n\n按地区和双边数据，美国从几乎所有地方的进口都在增加，加拿大除外，欧洲也在涨。从墨西哥进口的大幅增加主要是计算机；对东南亚和台湾的逆差大幅扩大，同样主要来自计算机。\n\n他写道，从东南亚加台湾的进口眼下相当惊人，还补了一句：别问用当初“解放日”的那套公式会算出多高的关税。从中国的直接进口也在快速增长。\n\n## 爱尔兰是例外\n\n从爱尔兰的进口反而低迷。Setser 的判断是，这几乎完全是因为礼来（Lilly）此前为抢在关税前进口囤货太猛，以至于 GLP 类药物的进口从数据里消失了；不过他也提到，礼来可能调整过转移定价。这两条都是他的推测。\n\n## 数字自己会说话\n\n他认为这份贸易收支的数字基本不需要解读，并附上了美国经济分析局（BEA）的 10 月贸易公告。按该公告，10 月美国商品和服务贸易逆差为 1203 亿美元，比 9 月修正后的 1045 亿美元增加 157 亿美元。\n\n## 留给服务贸易派的一道题\n\n最后，Setser 给他称为“服务贸易阿亚图拉”的那群人出了道题。他们会正确地指出，美国出口芯片设计，这是一种知识产权服务，同时进口芯片和计算机。那么，英伟达的知识产权出口出现在服务贸易数据的哪一项、记在哪个国家名下？他认为这些数据里应该能找到它们。\n\n读这份数据时，可以先把计算机和芯片进口单独拿出来，再看剩下的逆差；关税政策对消费品的效果和 AI 投资带来的进口，需要分开评估。2 万亿美元年化、1.2 万亿美元年化这些数字来自 Setser 的图表和估算，本站只核对了 BEA 公告中的 10 月月度总逆差。\n",
+  "rewrite_media": [
+    {
+      "media_id": "img_setser_usoct_01",
+      "placement": "after_paragraph",
+      "after_md": "美国 10 月的商品贸易逆差，又回到了去年企业赶在关税前抢进口时的峰值，按年化算大约 2 万亿美元。Brad Setser 开头就揶揄了一句：总统在硅谷的朋友们有一件事无疑很擅长，就是融到大笔资金，去买大量进口货。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_usoct_02",
+      "placement": "after_paragraph",
+      "after_md": "Setser 认为这次逆差上升没什么好细拆的：原因全在计算机和芯片进口，它们从去年秋天每年约 4000 亿美元的节奏，涨到 10 月年化接近 1.2 万亿美元。他原帖这句写的是 “imports of imports and chips”，从下文“芯片和计算机”的说法看，指的应是计算机和芯片。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_usoct_03",
+      "placement": "after_paragraph",
+      "after_md": "特朗普政府的说法是，这轮逆差来自资本品进口，并非来自消费品进口：资本品因为电子产品豁免，大多没有被加关税；消费品大多已被加了关税。Setser 承认这个说法属实。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_usoct_04",
+      "placement": "after_paragraph",
+      "after_md": "他还是觉得有点讽刺：一位认为贸易逆差就等于“输”的总统，正主持着一个超大的逆差。他反问，输了这么多，美国是不是很快就会输到厌倦？",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_usoct_05",
+      "placement": "after_paragraph",
+      "after_md": "把逆差拆成石油和非石油两部分，Setser 看到的是：非石油进口激增，也就是芯片和计算机，已经完全压过了美国那一点小小的石油顺差。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_usoct_06",
+      "placement": "after_paragraph",
+      "after_md": "按地区和双边数据，美国从几乎所有地方的进口都在增加，加拿大除外，欧洲也在涨。从墨西哥进口的大幅增加主要是计算机；对东南亚和台湾的逆差大幅扩大，同样主要来自计算机。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_usoct_07",
+      "placement": "after_paragraph",
+      "after_md": "他写道，从东南亚加台湾的进口眼下相当惊人，还补了一句：别问用当初“解放日”的那套公式会算出多高的关税。从中国的直接进口也在快速增长。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_usoct_08",
+      "placement": "after_paragraph",
+      "after_md": "从爱尔兰的进口反而低迷。Setser 的判断是，这几乎完全是因为礼来（Lilly）此前为抢在关税前进口囤货太猛，以至于 GLP 类药物的进口从数据里消失了；不过他也提到，礼来可能调整过转移定价。这两条都是他的推测。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_usoct_09",
+      "placement": "after_paragraph",
+      "after_md": "他认为这份贸易收支的数字基本不需要解读，并附上了美国经济分析局（BEA）的 10 月贸易公告。按该公告，10 月美国商品和服务贸易逆差为 1203 亿美元，比 9 月修正后的 1045 亿美元增加 157 亿美元。",
+      "evidence": "source_position_verified"
+    }
+  ]
+}

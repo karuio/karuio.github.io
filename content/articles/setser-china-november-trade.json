@@ -1,0 +1,153 @@
+{
+  "id": "setser-china-november-trade",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T04:09:36+00:00",
+  "ingested_at": "2026-12-09T08:20:00+08:00",
+  "sector": "投资/宏观",
+  "source": {
+    "type": "x_post",
+    "url": "https://x.com/Brad_Setser/status/2130152792706986170",
+    "author": "Brad Setser",
+    "handle": "Brad_Setser",
+    "title_en": "Maybe the best place to start analyzing the Chinese November trade data is with autos.   Vehicle exports again easily topped 1 million a month, while imports where around 25,000. 12m a year v 400K.  Y/y growth in the trailing 12m sum is 50%/ 4m cars ...",
+    "related_url": "https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c"
+  },
+  "title": "Brad Setser 读中国 11 月贸易数据：汽车出口月超 100 万辆，不含黄金顺差已超 1.5 万亿美元",
+  "dek": "他从汽车讲起：剔除油价后基础顺差仍在上行，制造业顺差约 2.5 万亿美元。他认为把中国对美国、东南亚和台湾的出口合起来看，比中美双边数字更能说明问题；按他的估算，出口量同比增长约 12%。",
+  "tags": [
+    "中国宏观",
+    "贸易",
+    "汽车出口",
+    "中国冲击 2.0"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "Maybe the best place to start analyzing the Chinese November trade data is with autos.   Vehicle exports again easily topped 1 million a month, while imports where around 25,000. 12m a year v 400K.  Y/y growth in the trailing 12m sum is 50%/ 4m cars ...",
+    "text_md": "Maybe the best place to start analyzing the Chinese November trade data is with autos.   Vehicle exports again easily topped 1 million a month, while imports where around 25,000. 12m a year v 400K.  Y/y growth in the trailing 12m sum is 50%/ 4m cars ...\n\n1/\n\n**Thread post, https://x.com/Brad_Setser/status/2130153843199463763**\n\nImports were also generally solid in November.  But there is no mystery there -- China imports (and exports) a lot of chips, and chip prices are way up.   Crude import volumes also recovered to pre-war levels, and imports of oil were $18b more than in November last year\n\n2/\n\n**Thread post, https://x.com/Brad_Setser/status/2130154413415416171**\n\nTake out that $18b monthly increase in China's oil import bill and the y/y increase is the surplus is more like $25b -- the underlying surplus is thus still trend up\n\n3/\n\n**Thread post, https://x.com/Brad_Setser/status/2130155108562334063**\n\nThe headline surplus over the last 12ms is approaching $1.3 trillion; the non-gold surplus (my preferred measure) is already over $1.5 trillion (1.5 pp of world GDP net of China)\n\n4/\n\n**Thread post, https://x.com/Brad_Setser/status/2130155425840668689**\n\nThe manufacturing surplus (November estimated based on the headline data) is now $2.5 trillion, up $1.5 trillion v its pre pandemic levels (net of the 26 gold surge)\n\n5/\n\n**Thread post, https://x.com/Brad_Setser/status/2130156012942282780**\n\nThe Trump administration likes to pretend that China's surplus with the US/ the US deficit with China has gone down.   China's combined exports to the US, SE Asia and Taiwan tell a more accurate story ... it is relatively easy to find ways around the most prohibitive US tariffs.\n\n**Thread post, https://x.com/Brad_Setser/status/2130156807473508841**\n\nAnd in the Chinese data (less so the US data) China's exports to the US are almost back to pre-tariff levels\n\n(The Peterson institute has also noticed the gigantic gap between the US and Chinese numbers, the US data is likely off)\n\n7/\n\n**Thread post, https://x.com/Brad_Setser/status/2130157115180544425**\n\nAnd Europe's deficit with China/ China's surplus with Europe keeps on growing\n\n8/\n\n**Thread post, https://x.com/Brad_Setser/status/2130157516776472771**\n\nChina's exports to HK (used to be a bit of flow through HK to the US and EU too) are also way up\n\n9/\n\n**Thread post, https://x.com/Brad_Setser/status/2130158305058419142**\n\nI estimate that export volumes were up something like 12% y/y (assuming november export prices matched october prices) -- which is obviously way faster than the overall growth in global trade\n\n10/\n\n**Thread post, https://x.com/Brad_Setser/status/2130158914662547563**\n\nIt goes without saying that \"China shock 2.0\" is a real shock, bigger in most ways than the first China shock.   It is still stunning to me that the IMF more or less completely missed it; guess it was too sensitive. Others tho have taken note\n\n11/11\n\nhttps://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c",
+    "media": [
+      {
+        "id": "img_setser_cnnov_01",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HY_SnieWcAAoU24.png",
+        "alt": "第 1 条帖子配图"
+      },
+      {
+        "id": "img_setser_cnnov_02",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HY_TV67WcAApvVa.png",
+        "alt": "第 2 条帖子配图"
+      },
+      {
+        "id": "img_setser_cnnov_03",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HY_UIbLWIAA_PnZ.png",
+        "alt": "第 3 条帖子配图"
+      },
+      {
+        "id": "img_setser_cnnov_04",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HY_UxMaXcAADbku.png",
+        "alt": "第 4 条帖子配图"
+      },
+      {
+        "id": "img_setser_cnnov_05",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HY_VDlJXwAA1Byj.png",
+        "alt": "第 5 条帖子配图"
+      },
+      {
+        "id": "img_setser_cnnov_06",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HY_Vd5eW0AAKYYA.png",
+        "alt": "第 6 条帖子配图"
+      },
+      {
+        "id": "img_setser_cnnov_07",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HY_WRoWWsAAnuwn.png",
+        "alt": "第 7 条帖子配图"
+      },
+      {
+        "id": "img_setser_cnnov_08",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HY_Wl97W8AAFGbZ.png",
+        "alt": "第 8 条帖子配图"
+      },
+      {
+        "id": "img_setser_cnnov_09",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HY_W9thWIAEGdcV.png",
+        "alt": "第 9 条帖子配图"
+      },
+      {
+        "id": "img_setser_cnnov_10",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HY_XqGbWMAAUnvZ.png",
+        "alt": "第 10 条帖子配图"
+      }
+    ]
+  },
+  "body_md": "中国每个月出口的汽车超过 100 万辆，进口只有 2.5 万辆左右。Brad Setser 读 11 月贸易数据，第一眼就看汽车。\n\n## 汽车：一年出口 1200 万辆，进口 40 万辆\n\nSetser 写道，11 月中国整车出口再次轻松超过每月 100 万辆，进口大约 2.5 万辆。折成全年，是 1200 万辆出口对 40 万辆进口。按过去 12 个月合计计算，出口同比增长 50%，增量大约 400 万辆。\n\n## 进口也不弱，原因是芯片和原油\n\n11 月进口整体也比较扎实。Setser 认为这里没有什么谜团：中国进口和出口的芯片都很多，而芯片价格涨了一大截。原油进口量也回到了战前水平，石油进口额比去年 11 月多出 180 亿美元。\n\n他接着做了一个扣减：把每月多付的这 180 亿美元石油账单拿掉，顺差的同比增幅大约是 250 亿美元。按他的理解，**剔除油价因素后，中国的基础顺差仍在上行。**\n\n## 顺差的三个口径\n\n按官方口径，过去 12 个月的顺差合计正逼近 1.3 万亿美元。Setser 更偏好不含黄金的口径，这个数字已经超过 1.5 万亿美元，相当于除中国以外世界 GDP 的 1.5 个百分点。\n\n制造业顺差更大。他用整体数据估算了 11 月的值，得出制造业顺差已到 2.5 万亿美元，比疫情前高出 1.5 万亿美元，这里已扣除 2026 年黄金激增的影响。\n\n## 对美顺差下降，是一种说法\n\nSetser 写道，特朗普政府喜欢装作中国对美顺差、也就是美国对华逆差已经下降。他认为把中国对美国、东南亚和台湾的出口加在一起看，更能说明真实情况：绕开美国最严厉的关税并不难。\n\n在中国的数据里，中国对美出口几乎回到了加征关税前的水平；美国的数据没那么明显。他提到，彼得森研究所也注意到中美两边数字之间的巨大差距，并判断美国的数据可能有偏差。\n\n## 欧洲和香港\n\n欧洲对华逆差、也就是中国对欧顺差，还在继续扩大。\n\n中国对香港的出口也大幅上升。Setser 补充，过去有一部分货物会经香港转往美国和欧盟。\n\n## 出口量增速约 12%\n\n他估算 11 月出口量同比增长 12% 左右，前提是 11 月出口价格与 10 月持平。这个增速明显快于全球贸易的整体增长。\n\n## “中国冲击 2.0”\n\n最后，Setser 写道，“中国冲击 2.0”是真实存在的冲击，从多数角度看都比第一次中国冲击更大。他说至今仍感到震惊的是，国际货币基金组织几乎完全没看到这一点，并调侃大概是话题太敏感；不过其他人已经注意到了，他附上了《华尔街日报》一篇关于中国制造业倾销与关税的报道。\n\n这串帖子里的估算，例如剔除油价后的顺差增幅、11 月制造业顺差和出口量增速，都是 Setser 基于已公布数据做的推算，本站没有独立重算。读中国贸易数据时，可以照他的顺序看三件事：汽车出口量、扣掉油价和芯片价格之后的顺差，以及中国对美国加上东南亚和台湾的合并出口。单看中美双边数字，容易低估中国顺差的实际规模。\n",
+  "rewrite_media": [
+    {
+      "media_id": "img_setser_cnnov_01",
+      "placement": "after_paragraph",
+      "after_md": "Setser 写道，11 月中国整车出口再次轻松超过每月 100 万辆，进口大约 2.5 万辆。折成全年，是 1200 万辆出口对 40 万辆进口。按过去 12 个月合计计算，出口同比增长 50%，增量大约 400 万辆。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_cnnov_02",
+      "placement": "after_paragraph",
+      "after_md": "11 月进口整体也比较扎实。Setser 认为这里没有什么谜团：中国进口和出口的芯片都很多，而芯片价格涨了一大截。原油进口量也回到了战前水平，石油进口额比去年 11 月多出 180 亿美元。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_cnnov_03",
+      "placement": "after_paragraph",
+      "after_md": "他接着做了一个扣减：把每月多付的这 180 亿美元石油账单拿掉，顺差的同比增幅大约是 250 亿美元。按他的理解，**剔除油价因素后，中国的基础顺差仍在上行。**",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_cnnov_04",
+      "placement": "after_paragraph",
+      "after_md": "按官方口径，过去 12 个月的顺差合计正逼近 1.3 万亿美元。Setser 更偏好不含黄金的口径，这个数字已经超过 1.5 万亿美元，相当于除中国以外世界 GDP 的 1.5 个百分点。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_cnnov_05",
+      "placement": "after_paragraph",
+      "after_md": "制造业顺差更大。他用整体数据估算了 11 月的值，得出制造业顺差已到 2.5 万亿美元，比疫情前高出 1.5 万亿美元，这里已扣除 2026 年黄金激增的影响。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_cnnov_06",
+      "placement": "after_paragraph",
+      "after_md": "Setser 写道，特朗普政府喜欢装作中国对美顺差、也就是美国对华逆差已经下降。他认为把中国对美国、东南亚和台湾的出口加在一起看，更能说明真实情况：绕开美国最严厉的关税并不难。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_cnnov_07",
+      "placement": "after_paragraph",
+      "after_md": "在中国的数据里，中国对美出口几乎回到了加征关税前的水平；美国的数据没那么明显。他提到，彼得森研究所也注意到中美两边数字之间的巨大差距，并判断美国的数据可能有偏差。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_cnnov_08",
+      "placement": "after_paragraph",
+      "after_md": "欧洲对华逆差、也就是中国对欧顺差，还在继续扩大。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_cnnov_09",
+      "placement": "after_paragraph",
+      "after_md": "中国对香港的出口也大幅上升。Setser 补充，过去有一部分货物会经香港转往美国和欧盟。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "img_setser_cnnov_10",
+      "placement": "after_paragraph",
+      "after_md": "他估算 11 月出口量同比增长 12% 左右，前提是 11 月出口价格与 10 月持平。这个增速明显快于全球贸易的整体增长。",
+      "evidence": "source_position_verified"
+    }
+  ]
+}
