@@ -1,5 +1,70 @@
 [
   {
+    "id": "setser-china-november-trade",
+    "date": "2026-12-08",
+    "title": "Brad Setser 读中国 11 月贸易数据：汽车出口月超 100 万辆，不含黄金顺差已超 1.5 万亿美元",
+    "dek": "他从汽车讲起：剔除油价后基础顺差仍在上行，制造业顺差约 2.5 万亿美元。他认为把中国对美国、东南亚和台湾的出口合起来看，比中美双边数字更能说明问题；按他的估算，出口量同比增长约 12%。",
+    "url": "/a/setser-china-november-trade",
+    "source_url": "https://x.com/Brad_Setser/status/2130152792706986170",
+    "tags": [
+      "中国宏观",
+      "贸易",
+      "汽车出口",
+      "中国冲击 2.0"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
+    "id": "setser-us-october-trade-deficit",
+    "date": "2026-12-08",
+    "title": "Brad Setser 读美国 10 月贸易数据：商品逆差回到约 2 万亿美元年化峰值，主因是计算机和芯片进口",
+    "dek": "按他的数据，计算机和芯片进口从去年秋天每年约 4000 亿美元涨到 10 月年化近 1.2 万亿美元，从墨西哥、东南亚和台湾的进口大增，爱尔兰是例外。他承认逆差主要来自未加关税的资本品，也点出其中的讽刺。",
+    "url": "/a/setser-us-october-trade-deficit",
+    "source_url": "https://x.com/Brad_Setser/status/2130301734144684199",
+    "tags": [
+      "美国贸易",
+      "贸易逆差",
+      "芯片",
+      "AI 投资",
+      "关税"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
+    "id": "thevalueist-post-quantum-security-revenue",
+    "date": "2026-12-08",
+    "title": "TheValueist 拆后量子安全：迁移是真的，网络设备超级周期没有证据",
+    "dek": "他用已申报收入搭情景：选定厂商 2027 至 2035 年与 PQC 相关的硬件采购和实施服务累计约 8 亿到 126 亿美元，2030 年峰值约 2.3 亿到 30.1 亿美元。大部分迁移靠软件完成；他点名思科、Palo Alto、Fortinet、Marvell、Lattice 为主要候选，并给出逐家检查点和证伪条件。",
+    "url": "/a/thevalueist-post-quantum-security-revenue",
+    "source_url": "https://x.com/TheValueist/status/2130395152439185485",
+    "tags": [
+      "后量子密码",
+      "网络安全",
+      "思科",
+      "Palo Alto Networks",
+      "Marvell",
+      "Lattice"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
+    "id": "zvi-california-ab1-sb27",
+    "date": "2026-12-08",
+    "title": "Zvi 读加州 AB 1 与 SB 27：政府指派评估员进驻实验室，SB 27 要给 AI 研发算力设上限",
+    "dek": "加州 12 月 7 日同日提出两部前沿 AI 法案。Zvi 逐节拆解：AB 1 在 SB 53 基础上加入政府指派的嵌入式评估员、24 小时事故报告和紧急关停，门槛降到 10^25 FLOPs；SB 27 允许监管者限制 AI 研发占用的算力比例，并设新模型冷却期。他两部都支持，也指出日志、灾难性风险和 RSI 的定义需要修改。",
+    "url": "/a/zvi-california-ab1-sb27",
+    "source_url": "https://x.com/TheZvi/status/2130440868783878428",
+    "tags": [
+      "AI 监管",
+      "加州立法",
+      "AI 安全",
+      "递归自我改进",
+      "前沿模型",
+      "Anthropic"
+    ],
+    "sector": "AI"
+  },
+  {
     "id": "dotey-design-patterns-ai-era",
     "date": "2026-12-07",
     "title": "宝玉：AI 时代大部分设计模式不重要，甚至有害，精力该放在模块边界和测试闭环上",
