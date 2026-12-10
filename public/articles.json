@@ -1,5 +1,55 @@
 [
   {
+    "id": "dotey-nvidia-kress-acting-ceo-pay",
+    "date": "2026-12-09",
+    "title": "宝玉整理英伟达 8-K：Kress 代理 CEO 11 天获 25 万美元现金加 2000 万美元股票，黄仁勋年薪降到 1 美元",
+    "dek": "英伟达 12 月 9 日提交的 8-K 显示，薪酬委员会给代理过 CEO 的 Kress 25 万美元现金和目标价值 2000 万美元的 RSU，另给包括她在内的四位高管各 1500 万美元留任 RSU，均分两年按季度归属；黄仁勋辞职时放弃约 1.89 亿美元未归属股票，复职后年薪降到 1 美元，到 2028 财年结束前不拿现金奖金。",
+    "url": "/a/dotey-nvidia-kress-acting-ceo-pay",
+    "source_url": "https://x.com/dotey/status/2130798489487774137",
+    "tags": [
+      "英伟达",
+      "高管薪酬",
+      "8-K",
+      "公司治理",
+      "黄仁勋"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "pettis-csis-industrial-policy-update",
+    "date": "2026-12-09",
+    "title": "Michael Pettis 评 CSIS 产业政策报告更新：汇率和利率补贴没算进去，各国跟进是在抵消外来扭曲",
+    "dek": "CSIS 更新 2022 年报告，显示各大经济体的产业政策支持都在上升，但仍远不及中国。Pettis 称赞报告，同时指出低估汇率和利率补贴两大遗漏，主张用家庭留存的 GDP 份额衡量累计影响；他还认为，很多国家的产业政策是在抵消顺差国通过外部失衡强加给它们的产业政策。",
+    "url": "/a/pettis-csis-industrial-policy-update",
+    "source_url": "https://x.com/michaelxpettis/status/2130526096768843964",
+    "tags": [
+      "产业政策",
+      "中国宏观",
+      "贸易失衡",
+      "CSIS",
+      "补贴"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
+    "id": "zvi-perplexity-pace-frontier",
+    "date": "2026-12-09",
+    "title": "Zvi 谈困惑度与前沿定速：Anthropic 公开预训练损失曲线，SB 27 被指留有 1e25 漏洞",
+    "dek": "Anthropic 跟进 OpenAI 公开预训练损失，并指出单靠困惑度的三个缺点；McCandlish 透露今年多数前沿 Claude 训练用量不到 1e26 FLOPs。Zvi 还梳理了 AI Futures Project 对 SB 27 的批评、Dario 对游说旧账与全球暂停的回应，以及 Altman 与 Horowitz 在播客里谈 RSI 限速。",
+    "url": "/a/zvi-perplexity-pace-frontier",
+    "source_url": "https://x.com/TheZvi/status/2130698560911905190",
+    "tags": [
+      "AI 安全",
+      "前沿定速",
+      "困惑度",
+      "加州立法",
+      "Anthropic",
+      "OpenAI",
+      "递归自我改进"
+    ],
+    "sector": "AI"
+  },
+  {
     "id": "setser-china-november-trade",
     "date": "2026-12-08",
     "title": "Brad Setser 读中国 11 月贸易数据：汽车出口月超 100 万辆，不含黄金顺差已超 1.5 万亿美元",
