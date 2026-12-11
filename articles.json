@@ -1,5 +1,75 @@
 [
   {
+    "id": "dnystedt-tsmc-texas-town-hall",
+    "date": "2026-12-10",
+    "title": "Dan Nystedt 整理台积电德州 College Station 市民大会：一通陌生电话引来设厂，居民担心化学品和噪音",
+    "dek": "据 5 个多小时的市民大会，当地招商机构是靠一通陌生电话联系上台积电的；台积电准备投入 3.5 亿到 5 亿美元改善道路、全额出资建污水处理厂，并回收大部分用水。居民反对集中在化学品、离住宅学校太近、地权和噪音。",
+    "url": "/a/dnystedt-tsmc-texas-town-hall",
+    "source_url": "https://x.com/dnystedt/status/2130830371898139082",
+    "tags": [
+      "台积电",
+      "半导体",
+      "美国建厂",
+      "德州",
+      "基础设施"
+    ],
+    "sector": "半导体"
+  },
+  {
+    "id": "kyleichan-house-robotics-testimony",
+    "date": "2026-12-10",
+    "title": "Kyle Chan 在美国众议院作证：中国机器人靠深圳供应链和训练中心提速，美国要“跑得更快”",
+    "dek": "Kyle Chan 刚从深圳回来，在众议院外交事务委员会的机器人听证会上发表开场陈述：中国去年装机的工业机器人比世界其他地区加起来还多，今年上半年人形机器人出货超过 2.3 万台；他建议美国靠通用模型、资本市场和盟友供应链追赶，并逐步而非一刀切地减少对中国的依赖。",
+    "url": "/a/kyleichan-house-robotics-testimony",
+    "source_url": "https://x.com/kyleichan/status/2131054277833495001",
+    "tags": [
+      "机器人",
+      "人形机器人",
+      "中国",
+      "产业政策",
+      "美国国会",
+      "供应链"
+    ],
+    "sector": "中国产业/对华战略"
+  },
+  {
+    "id": "thevalueist-broadcom-q4-fy2026-read-throughs",
+    "date": "2026-12-10",
+    "title": "TheValueist 读博通四季度电话会：AI 指引升到 1250 亿美元，残值担保敞口预计增至约 500 亿",
+    "dek": "博通把 2027 财年 AI 收入指引从 1150 亿美元上调到 1250 亿美元，同时预计残值担保敞口从 15 亿美元增至约 500 亿美元。TheValueist 据此逐条推演对美光、SK 海力士、台积电、英伟达、Arista、Alphabet、Vertiv、伊顿和几家金融机构的基本面含义，判断 AI 投资板块内部分化会加大。",
+    "url": "/a/thevalueist-broadcom-q4-fy2026-read-throughs",
+    "source_url": "https://x.com/TheValueist/status/2130834492310925503",
+    "tags": [
+      "博通",
+      "AI 芯片",
+      "HBM",
+      "定制加速器",
+      "以太网",
+      "残值担保"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
+    "id": "zvi-ai-198-introduction-to-cryptography",
+    "date": "2026-12-10",
+    "title": "Zvi AI 周报 #198：Claude 协助“重写”数论，椭圆曲线密码危机细节浮出，他转而支持禁止超级智能法案",
+    "dek": "Levent Alpoge 称借助 Claude 拿下 abc 等一批数论难题；《纽约时报》证实 OpenAI 与 Anthropic 发现的是椭圆曲线密码的非量子弱点，NSA 要求研究收归隔离小组，MiniMax 也因此推迟开源。Zvi 还梳理了 OpenAI 收入停在 500 亿美元 ARR、美国三季度生产率增长 4.9%、联邦与加州的监管信号，并在逐条读完桑德斯的《禁止人工超级智能法案》后表示乐见修正版通过。",
+    "url": "/a/zvi-ai-198-introduction-to-cryptography",
+    "source_url": "https://x.com/TheZvi/status/2131044682398355856",
+    "tags": [
+      "AI 安全",
+      "AI 周报",
+      "密码学",
+      "后量子密码",
+      "AI 数学",
+      "AI 监管",
+      "超级智能",
+      "Anthropic",
+      "OpenAI"
+    ],
+    "sector": "AI"
+  },
+  {
     "id": "dotey-nvidia-kress-acting-ceo-pay",
     "date": "2026-12-09",
     "title": "宝玉整理英伟达 8-K：Kress 代理 CEO 11 天获 25 万美元现金加 2000 万美元股票，黄仁勋年薪降到 1 美元",
