@@ -1,0 +1,1609 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zvi AI 周报 #198：Claude 协助“重写”数论，椭圆曲线密码危机细节浮出，他转而支持禁止超级智能法案 · 他山</title>
+<meta name="description" content="Levent Alpoge 称借助 Claude 拿下 abc 等一批数论难题；《纽约时报》证实 OpenAI 与 Anthropic 发现的是椭圆曲线密码的非量子弱点，NSA 要求研究收归隔离小组，MiniMax 也因此推迟开源。Zvi 还梳理了 OpenAI 收入停在 500 亿美元 ARR、美国三季度生产率增长 4.9%、联邦与加州的监管信号，并在逐条读完桑德斯的《禁止人工超级智能法案》后表示乐见修正版通过。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fffefa">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="他山">
+<meta property="og:title" content="Zvi AI 周报 #198：Claude 协助“重写”数论，椭圆曲线密码危机细节浮出，他转而支持禁止超级智能法案 · 他山">
+<meta property="og:description" content="Levent Alpoge 称借助 Claude 拿下 abc 等一批数论难题；《纽约时报》证实 OpenAI 与 Anthropic 发现的是椭圆曲线密码的非量子弱点，NSA 要求研究收归隔离小组，MiniMax 也因此推迟开源。Zvi 还梳理了 OpenAI 收入停在 500 亿美元 ARR、美国三季度生产率增长 4.9%、联邦与加州的监管信号，并在逐条读完桑德斯的《禁止人工超级智能法案》后表示乐见修正版通过。">
+<meta property="og:url" content="https://karuio.github.io/a/zvi-ai-198-introduction-to-cryptography">
+<link rel="canonical" href="https://karuio.github.io/a/zvi-ai-198-introduction-to-cryptography">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zvi AI 周报 #198：Claude 协助“重写”数论，椭圆曲线密码危机细节浮出，他转而支持禁止超级智能法案 · 他山">
+<meta name="twitter:description" content="Levent Alpoge 称借助 Claude 拿下 abc 等一批数论难题；《纽约时报》证实 OpenAI 与 Anthropic 发现的是椭圆曲线密码的非量子弱点，NSA 要求研究收归隔离小组，MiniMax 也因此推迟开源。Zvi 还梳理了 OpenAI 收入停在 500 亿美元 ARR、美国三季度生产率增长 4.9%、联邦与加州的监管信号，并在逐条读完桑德斯的《禁止人工超级智能法案》后表示乐见修正版通过。">
+<meta property="og:image" content="https://pbs.twimg.com/media/HZL9tI8WEAA5ZJ7.jpg">
+<meta name="twitter:image" content="https://pbs.twimg.com/media/HZL9tI8WEAA5ZJ7.jpg">
+<meta property="article:published_time" content="2026-12-11T08:40:00+08:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://karuio.github.io/#publisher", "name": "他山", "url": "https://karuio.github.io/", "description": "选定研究员的 X 长帖，忠实中文改写"}, {"@type": "WebSite", "@id": "https://karuio.github.io/#website", "name": "他山", "url": "https://karuio.github.io/", "inLanguage": "zh-CN", "publisher": {"@id": "https://karuio.github.io/#publisher"}}, {"@type": "Article", "@id": "https://karuio.github.io/a/zvi-ai-198-introduction-to-cryptography#article", "url": "https://karuio.github.io/a/zvi-ai-198-introduction-to-cryptography", "mainEntityOfPage": {"@id": "https://karuio.github.io/a/zvi-ai-198-introduction-to-cryptography#page"}, "headline": "Zvi AI 周报 #198：Claude 协助“重写”数论，椭圆曲线密码危机细节浮出，他转而支持禁止超级智能法案", "description": "Levent Alpoge 称借助 Claude 拿下 abc 等一批数论难题；《纽约时报》证实 OpenAI 与 Anthropic 发现的是椭圆曲线密码的非量子弱点，NSA 要求研究收归隔离小组，MiniMax 也因此推迟开源。Zvi 还梳理了 OpenAI 收入停在 500 亿美元 ARR、美国三季度生产率增长 4.9%、联邦与加州的监管信号，并在逐条读完桑德斯的《禁止人工超级智能法案》后表示乐见修正版通过。", "inLanguage": "zh-CN", "datePublished": "2026-12-11T08:40:00+08:00", "author": {"@id": "https://karuio.github.io/#publisher"}, "publisher": {"@id": "https://karuio.github.io/#publisher"}, "isBasedOn": {"@type": "CreativeWork", "url": "https://x.com/TheZvi/status/2131044682398355856", "name": "AI #198: Introduction to Cryptography", "datePublished": "2026-12-10T15:13:39+00:00"}, "citation": "https://x.com/TheZvi/status/2131044682398355856", "keywords": ["AI 安全", "AI 周报", "密码学", "后量子密码", "AI 数学", "AI 监管", "超级智能", "Anthropic", "OpenAI"], "image": ["https://pbs.twimg.com/media/HZL9tI8WEAA5ZJ7.jpg"]}, {"@type": "WebPage", "@id": "https://karuio.github.io/a/zvi-ai-198-introduction-to-cryptography#page", "url": "https://karuio.github.io/a/zvi-ai-198-introduction-to-cryptography", "name": "Zvi AI 周报 #198：Claude 协助“重写”数论，椭圆曲线密码危机细节浮出，他转而支持禁止超级智能法案 · 他山", "description": "Levent Alpoge 称借助 Claude 拿下 abc 等一批数论难题；《纽约时报》证实 OpenAI 与 Anthropic 发现的是椭圆曲线密码的非量子弱点，NSA 要求研究收归隔离小组，MiniMax 也因此推迟开源。Zvi 还梳理了 OpenAI 收入停在 500 亿美元 ARR、美国三季度生产率增长 4.9%、联邦与加州的监管信号，并在逐条读完桑德斯的《禁止人工超级智能法案》后表示乐见修正版通过。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://karuio.github.io/#website"}, "mainEntity": {"@id": "https://karuio.github.io/a/zvi-ai-198-introduction-to-cryptography#article"}}]}</script>
+<link rel="alternate" type="application/rss+xml" title="他山" href="/feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='5' fill='%231b1d18'/%3E%3Crect x='12' y='9' width='20' height='26' rx='2' fill='none' stroke='%23fffefa' stroke-width='2'/%3E%3Cpath stroke='%23fffefa' stroke-width='2' d='M17 18h10M17 23h10M17 28h7'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('xn.theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<style data-source="/static/app.8e0a46fd2421.css">/* D · 影像刊 — see DESIGN.md. System fonts, real media, no left rail. */
+:root {
+  color-scheme:light;
+  --paper:#fffefa; --ink:#1b1d18; --muted:#62685a; --rule:#d8dccf;
+  --surface:#eef0e5; --sage:#dce3cc; --sage-ink:#293026; --focus:#315b3c;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif;
+  --ease:cubic-bezier(.2,0,0,1); --gutter:32px; --reader-bar:64px;
+  --control-border:#808675; --image-outline:#0000001a;
+  --contrast-surface:#1b1d18; --contrast-ink:#fffefa;
+}
+:root[data-theme="dark"] {
+  color-scheme:dark;
+  --paper:#20241e; --ink:#eef0e7; --muted:#b7c1af; --rule:#4b5842;
+  --surface:#30392a; --sage:#394631; --sage-ink:#eef0e7; --focus:#c0d9aa;
+  --control-border:#89957f; --image-outline:#ffffff1a;
+  --contrast-surface:#12180f; --contrast-ink:#eef0e7;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:130px;scrollbar-gutter:stable}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.7 var(--sans);-webkit-font-smoothing:antialiased;letter-spacing:0}
+[hidden]{display:none!important}
+a{color:inherit;text-decoration:none}
+@media(hover:hover){a:hover{text-decoration:underline;text-underline-offset:.2em}}
+button{font:inherit;color:inherit;cursor:pointer}
+button:disabled{cursor:wait}
+button,a{-webkit-tap-highlight-color:transparent}
+
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+em,i{font-style:normal;font-weight:500}
+strong,b{font-weight:600}
+img{max-width:100%;height:auto}
+.sr-only,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:fixed;z-index:100;top:8px;left:8px;background:var(--ink);color:var(--paper);padding:10px 16px}
+.site-header,.site-main,.site-footer{width:min(100% - var(--gutter)*2,1320px);margin-inline:auto}
+.site-header{min-height:118px;display:flex;align-items:center;justify-content:space-between;gap:24px 32px;flex-wrap:wrap;padding-block:24px;border-bottom:1px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:26px;flex:none}
+.brand:hover{text-decoration:none}
+.brand-wordmark{display:flex;align-items:baseline;gap:7px;line-height:1}
+.brand-mark{width:36px;height:36px;align-self:center;margin-top:1px}
+.brand-name{font:700 1.85rem/1.15 var(--sans);letter-spacing:0}
+.brand-period{color:var(--focus)}
+.brand-sub{font-size:0.9375rem;font-weight:500;line-height:1.5;border-inline-start:1px solid var(--rule);padding-inline-start:25px;letter-spacing:.12em}
+.brand-sub>span{display:block;font-size:0.75rem;line-height:1.6;font-weight:400;letter-spacing:.04em;color:var(--muted);margin-top:5px}
+.header-side{display:flex;align-items:center;gap:30px}
+.site-nav{display:flex;align-items:center;gap:30px;font-size:0.875rem}
+.site-nav a{min-height:44px;display:flex;align-items:center;gap:6px;position:relative}
+.site-nav a[aria-current="page"]{font-weight:600}
+.site-nav a[aria-current="page"]::after{content:"";position:absolute;inset-inline:0;bottom:3px;height:2px;background:var(--ink)}
+.icon-button{width:44px;height:44px;border:1px solid var(--control-border);border-radius:50%;display:inline-grid;place-items:center;background:transparent;flex:none}
+.site-main{min-height:55vh;padding-bottom:44px}
+.edition-line{min-height:160px;display:flex;align-items:center;justify-content:space-between;gap:24px 32px;flex-wrap:wrap;padding-block:28px}
+.edition-line h1{font-size:1.875rem;line-height:1.4;font-weight:600;margin:8px 0 10px;text-wrap:balance}
+.edition-line p{font-size:0.875rem;line-height:1.7;color:var(--muted);margin:0}
+.edition-line .edition-kicker{font-size:0.6875rem;letter-spacing:.1em;color:var(--ink)}
+.edition-kicker span{margin-inline:8px;color:var(--muted)}
+.edition-meta{text-align:end;font-variant-numeric:tabular-nums;display:flex;flex-direction:column;gap:6px;flex:none}
+.edition-label{font-size:0.75rem;color:var(--muted)}
+.edition-meta time{font:400 1.5rem/1.25 Georgia,"Times New Roman",serif;letter-spacing:.02em}
+.edition-note{font-size:0.75rem;color:var(--muted)}
+/* A quiet editorial toolbar; every control remains labelled and keyboard accessible. */
+.discovery{margin-bottom:20px}
+.discovery-top,.discovery-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.discovery-top{flex-wrap:wrap;padding-block:16px;border-block:1px solid var(--rule)}
+.filter-group{display:flex;gap:8px;flex-wrap:wrap}
+.filter-group button{min-height:44px;padding:8px 16px;display:flex;align-items:center;gap:9px;font-size:0.875rem;background:transparent;border:1px solid transparent;border-radius:3px}
+.filter-group button span{font-size:0.6875rem;font-variant-numeric:tabular-nums;opacity:.8}
+.filter-group button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.search-field{display:flex;align-items:center;gap:10px;width:min(340px,42%);min-height:44px;border:1px solid var(--control-border);border-radius:3px;padding-inline:13px 0;color:var(--muted)}
+.search-field svg{flex:none}
+.search-field input{font:400 0.875rem/1.5 var(--sans);color:var(--ink);background:transparent;border:0;min-width:0;width:100%;padding:11px 0;border-radius:0}
+.search-field input::-webkit-search-cancel-button{display:none}
+.search-field input::placeholder{color:var(--muted);opacity:1}
+.search-field:focus-within{outline:2px solid var(--focus);outline-offset:3px}
+.search-field input:focus-visible{outline:none}
+.search-field button{border:0;background:transparent;width:44px;min-height:44px;flex:none;font-size:1.375rem}
+.discovery-bottom{flex-wrap:wrap;padding-top:12px;min-height:54px}
+.discovery-bottom p{margin:0;font-size:0.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.view-switch{display:flex;gap:4px}
+.view-switch button{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:6px 10px;border:1px solid transparent;border-radius:3px;background:transparent;color:var(--muted);font-size:0.75rem}
+.view-switch button[aria-pressed="true"]{color:var(--ink);background:var(--surface);border-color:var(--control-border)}
+.search-empty{padding:48px 20px 72px;text-align:center;border-top:1px solid var(--rule)}
+.empty-symbol{font:400 3rem/1 Georgia,serif;color:var(--muted);margin:0 0 20px}
+.search-empty h2{font-size:1.375rem;font-weight:500;margin:0 0 12px}
+.search-empty p{color:var(--muted);overflow-wrap:anywhere}
+.search-empty .reset-button{margin:12px 0 0}
+.news-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:28px 24px;align-items:stretch}
+.news-card{grid-column:span 4;min-width:0;display:flex;flex-direction:column;border:1px solid var(--rule);background:var(--paper);position:relative;overflow:hidden}
+.news-card.is-featured{grid-column:span 8}
+.news-card.is-wide{grid-column:span 8}
+.card-link{display:flex;flex-direction:column;height:100%;min-width:0}
+.card-link:hover{text-decoration:none}
+.cover{position:relative;overflow:hidden;background:var(--surface);min-height:0;aspect-ratio:16/9;isolation:isolate}
+.cover img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;z-index:1;transition:transform 180ms var(--ease)}
+.is-featured .cover{min-height:0;aspect-ratio:2.7;flex:none}
+.is-featured .card-body{flex:0 0 auto}
+.is-wide .cover{aspect-ratio:2/1}
+.cover-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;background:var(--surface);color:var(--ink);z-index:0;overflow:hidden}
+.cover-word{font-size:clamp(2.75rem,5.3vw,5.25rem);font-weight:500;line-height:1.1;overflow-wrap:anywhere;max-width:100%;text-align:left}
+.cover-badge{position:absolute;z-index:2;left:16px;bottom:16px;background:#1b1d18dc;color:#fffefa;padding:5px 10px;font-size:0.75rem;line-height:1.6;border:1px solid #fffefa60}
+.card-body{padding:22px 24px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-meta{display:flex;overflow-wrap:anywhere;align-items:flex-start;justify-content:space-between;gap:14px;font-size:0.75rem;line-height:1.7;color:var(--muted);font-variant-numeric:tabular-nums}
+.card-meta time{white-space:nowrap;flex:none}
+.card-title{font-size:1.3125rem;font-weight:600;line-height:1.6;margin:0;text-wrap:pretty;overflow-wrap:anywhere}
+.is-featured .card-title{font-size:clamp(1.5625rem,2.2vw,2rem);line-height:1.5}
+.card-dek{font-size:0.875rem;line-height:1.85;color:var(--muted);margin:0;text-wrap:pretty}
+.card-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;font-size:0.75rem;color:var(--muted);margin-top:auto;padding-top:16px}
+.card-read{display:inline-flex;align-items:center;gap:10px;color:var(--ink);white-space:nowrap}
+.card--text.tone-ink .card-read{color:var(--contrast-ink)}
+.card-link:focus-visible{outline-offset:-4px}
+.tone-ink .card-link:focus-visible{outline-color:var(--contrast-ink)}
+.card-arrow{font-size:1.3125rem;line-height:1}
+.card--text .type-cover{min-height:140px;padding:24px 24px 16px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:20px;overflow:hidden}
+.type-index{font-size:0.625rem;letter-spacing:.12em;line-height:1.5;font-variant-numeric:tabular-nums}
+.type-dot{color:var(--focus)}
+.tone-ink .type-dot{color:var(--contrast-ink)}
+.card--text .cover-word{font:400 clamp(2.25rem,3.5vw,3.375rem)/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.03em}
+.card--text .card-body{padding-top:12px}
+.card--text{align-self:stretch}
+.card--text.tone-ink{background:var(--contrast-surface);color:var(--contrast-ink);border-color:var(--contrast-surface)}
+.card--text.tone-ink .card-meta,.card--text.tone-ink .card-dek,.card--text.tone-ink .card-end{color:var(--contrast-ink);opacity:.85}
+.card--text.tone-sage{background:var(--sage);color:var(--sage-ink);border-color:var(--sage)}
+.card--text.tone-sage .card-meta,.card--text.tone-sage .card-dek,.card--text.tone-sage .card-end{color:var(--sage-ink)}
+.cover-error-link{display:none;font-size:0.875rem;padding:0 22px 18px;text-decoration:underline;text-underline-offset:.2em}
+.media-failed .cover-error-link{display:block}
+.media-failed .cover img{display:none}
+.empty-state{padding:64px 0;max-width:40rem}
+.empty-state h1{font-size:2rem;font-weight:500}
+.empty-state p{color:var(--muted)}
+.site-footer{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px 0 32px;border-top:1px solid var(--ink);font-size:0.875rem;color:var(--muted)}
+.footer-links{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.footer-links a{display:inline-flex;align-items:center;min-height:44px}
+/* Shared standalone article and progressive full-screen reader. */
+.article-reader{max-width:960px;margin:0 auto;padding:30px 0 60px;min-width:0}
+.article-back{display:inline-flex;min-height:44px;align-items:center;gap:8px;font-size:0.875rem;color:var(--muted);margin-bottom:20px}
+.article-header{max-width:900px;margin:0 auto 24px}
+.article-kicker{font-size:0.875rem;color:var(--muted);margin:0 0 12px}
+.article-header h1{font-size:clamp(1.8125rem,3.8vw,3rem);line-height:1.42;font-weight:500;margin:0 0 18px;text-wrap:pretty;overflow-wrap:anywhere}
+.article-dek{font-size:1.125rem;line-height:1.85;color:var(--muted);margin:0 0 22px;max-width:42rem}
+.article-meta{display:flex;gap:8px 22px;flex-wrap:wrap;color:var(--muted);font-size:0.875rem;padding-top:14px;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}
+.reader-tabs{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;position:sticky;top:0;z-index:3;background:var(--paper);border-block:1px solid var(--rule);padding:8px 0;margin:0 auto 30px;max-width:900px}
+.reader-tabs [data-tabs]{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.reader-tabs a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;font-size:0.875rem;border:1px solid transparent;border-radius:3px;white-space:nowrap}
+.reader-tabs a[aria-selected="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.reader-source{margin-left:auto;font-size:0.875rem!important}
+.reader-panel{max-width:42rem;margin:0 auto 44px;scroll-margin-top:130px}
+.section-heading{font-size:1.25rem;font-weight:500;margin:0 0 20px}
+.reader-enhanced .section-heading{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0;padding:0}
+.original-title{font-size:1.1875rem;line-height:1.7;margin:0 0 22px;font-weight:500;overflow-wrap:anywhere}
+.completeness-note{font-size:0.875rem;line-height:1.85;color:var(--muted);background:var(--surface);border:1px solid var(--rule);padding:12px 16px;margin:0 0 24px}
+.prose{min-width:0;font-size:1.125rem;line-height:1.95;overflow-wrap:anywhere;text-wrap:pretty}
+.prose pre{max-width:100%;overflow-x:auto;margin:1.5em 0;padding:1rem;border:1px solid var(--rule);background:var(--surface);font-size:.875rem;line-height:1.65;tab-size:4;white-space:pre;overflow-wrap:normal;text-wrap:initial}
+.prose pre code{display:block;width:max-content;min-width:100%;padding:0;border:0;border-radius:0;background:none;font-size:inherit;line-height:inherit;white-space:pre;overflow-wrap:normal}
+/* Keep wide source tables inside the reading column without compressing every cell. */
+.prose table{display:block;width:fit-content;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:1.5em 0;font-size:.9375rem;line-height:1.65;tab-size:4;text-wrap:wrap;font-variant-numeric:tabular-nums}
+.prose th,.prose td{padding:.7em .85em;border:1px solid var(--rule);text-align:left;vertical-align:top;min-width:5.5rem;max-width:24rem}
+.prose :is(th,td):first-child{min-width:7.5rem}
+.prose th{font-weight:600;background:var(--surface)}
+.prose :is(th,td)[align="left"]{text-align:left}
+.prose :is(th,td)[align="center"]{text-align:center}
+.prose :is(th,td)[align="right"]{text-align:right}
+.prose tbody tr:nth-child(even){background:color-mix(in srgb,var(--surface) 45%,transparent)}
+.prose caption{text-align:left;font-size:.875rem;line-height:1.6;color:var(--muted);padding-bottom:.65em}
+.prose img{max-width:100%;height:auto;vertical-align:middle}
+.prose p,.prose li{font-size:inherit;line-height:inherit;margin:0 0 1em}
+.prose :is(th,td) :is(p,li){font-size:inherit;line-height:inherit}
+.prose :is(th,td)>:last-child{margin-bottom:0}
+.prose h1,.prose h2,.prose h3{font-size:1.5625rem;font-weight:500;line-height:1.6;margin:1.8em 0 .7em}
+.prose h4,.prose h5,.prose h6{font-size:1.125rem;font-weight:600;line-height:1.65;margin:1.6em 0 .6em}
+.prose ul,.prose ol{padding-left:1.4em;margin:0 0 1.2em}
+.prose li{margin-bottom:.45em}
+.prose li>:is(ul,ol){margin:.45em 0 .6em}
+.prose li>p{margin-bottom:.6em}
+.prose li>:last-child{margin-bottom:0}
+.prose blockquote{margin:1.5em 0;padding:18px 22px;border:1px solid var(--rule);background:var(--surface)}
+.prose blockquote>:first-child{margin-top:0}
+.prose blockquote>:last-child{margin-bottom:0}
+.prose blockquote blockquote{margin:1em 0}
+.prose a{font-weight:500;text-decoration:underline;text-underline-offset:.22em}
+.prose hr{border:0;border-top:1px solid var(--rule);margin:2em 0}
+.prose code{font-family:ui-monospace,monospace;font-size:.9em;background:var(--surface);padding:2px 4px;border-radius:3px;white-space:break-spaces}
+.prose details{margin:1.3em 0;padding:.8em 1em;border:1px solid var(--rule)}
+.prose summary{cursor:pointer;font-weight:600;line-height:1.6}
+.prose details[open]>summary{margin-bottom:.8em}
+.prose details>:last-child{margin-bottom:0}
+.prose kbd{font-family:ui-monospace,monospace;font-size:.85em;padding:.1em .35em;border:1px solid var(--rule);border-bottom-width:2px;border-radius:3px;background:var(--surface)}
+.prose sup,.prose sub{font-size:.75em;line-height:0;position:relative;vertical-align:baseline}
+.prose sup{top:-.5em}.prose sub{bottom:-.2em}
+.original-media{display:grid;gap:24px;margin:24px 0 28px}
+.media-figure{margin:0;min-width:0}
+.media-frame{background:var(--surface);border:1px solid var(--rule);overflow:hidden}
+.media-frame img,.media-frame video{max-width:100%;height:auto;max-height:80dvh;display:block;margin:auto}
+.media-frame audio{display:block;width:100%;min-height:54px}
+.media-frame .yt{position:relative;aspect-ratio:16/9}
+.media-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#1b1d18}
+.media-figure figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;font-size:0.875rem;line-height:1.8;color:var(--muted);padding-top:8px}
+.media-figure figcaption a{text-decoration:underline;text-underline-offset:.2em}
+.media-error{font-size:0.875rem;color:var(--muted);margin:0;padding:18px}
+.source-box{max-width:42rem;margin:24px auto 0;border-top:1px solid var(--rule);padding-top:22px;font-size:0.875rem;color:var(--muted);overflow-wrap:anywhere}
+.source-box a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;color:var(--ink);margin-right:22px}
+.reader-sheet{position:fixed;inset:0;margin:0;padding:0;width:100%;max-width:none;height:100dvh;max-height:none;border:0;background:var(--paper);color:var(--ink);overflow:hidden}
+.reader-sheet::backdrop{background:#1b1d1870}
+.reader-sheet[open]{display:flex;flex-direction:column}
+.reader-sheet.sheet-fallback{z-index:60}
+.sheet-bar{min-height:var(--reader-bar);display:flex;flex-shrink:0;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--gutter);border-bottom:1px solid var(--rule);background:var(--paper)}
+.sheet-close{min-height:44px;display:inline-flex;align-items:center;gap:12px;border:0;background:none;padding:6px 0;font-size:0.875rem}
+.sheet-close span{font-size:1.375rem}
+.sheet-brand{font-size:0.875rem;font-weight:500}
+.sheet-bar a{font-size:0.875rem;color:var(--muted);min-height:44px;display:flex;align-items:center}
+.sheet-scroll{height:calc(100dvh - var(--reader-bar));flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;scroll-padding-top:130px;padding:0 var(--gutter)}
+.sheet-scroll .article-back{display:none}
+.sheet-scroll .article-reader{padding-top:35px}
+.sheet-scroll .reader-tabs{top:0}
+.sheet-status{max-width:44rem;margin:52px auto;min-width:0}
+.sheet-status h2{font-size:1.6875rem;line-height:1.5;font-weight:500;margin:0 0 18px}
+.sheet-status p{font-size:1rem;line-height:1.9;color:var(--muted)}
+.sheet-status a{display:inline-flex;align-items:center;min-height:44px;margin-right:18px;text-decoration:underline;text-underline-offset:.2em}
+.retry-button,.reset-button{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:3px;margin-right:18px}
+.skeleton-title{width:85%;height:38px;background:var(--surface);margin-bottom:14px}
+.skeleton-title.short{width:60%}
+.skeleton-line{height:16px;background:var(--surface);margin-top:20px}
+.skeleton-line.short{width:72%}
+body.sheet-open{overflow:hidden}
+.about-copy{max-width:42rem;margin:52px auto 72px}
+.about-copy h1{font-size:2.375rem;font-weight:500;line-height:1.4;margin:0 0 30px}
+/* Filtered results have equal weight; the opening spread remains asymmetric. */
+.news-grid.is-filtered .is-featured{grid-column:span 4}
+.news-grid.is-filtered .is-featured .cover{aspect-ratio:16/9}
+.news-grid.is-filtered .is-featured .card-title{font-size:1.3125rem}
+.news-grid[data-layout="list"]{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--rule)}
+.news-grid[data-layout="list"] .news-card{background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--rule);overflow:visible}
+.news-grid[data-layout="list"] .card-link{display:flex;flex-direction:row;gap:28px;padding:26px 0;align-items:center}
+.news-grid[data-layout="list"] .cover,.news-grid[data-layout="list"] .type-cover{display:none}
+.news-grid[data-layout="list"] .card-body{padding:0;gap:8px;flex:1;min-width:0}
+.news-grid[data-layout="list"] .card-title{font-size:1.3125rem;line-height:1.6}
+.news-grid[data-layout="list"] .card-meta,.news-grid[data-layout="list"] .card-dek,.news-grid[data-layout="list"] .card-end{color:var(--muted);opacity:1}
+.news-grid[data-layout="list"] .card-read{color:var(--ink)}
+.news-grid[data-layout="list"] .card-end{padding-top:2px}
+.news-grid[data-layout="list"] .card-link:focus-visible{outline-color:var(--focus);outline-offset:5px}
+.reading-position{display:flex;align-items:center;gap:12px;flex-basis:100%;color:var(--muted);font-size:0.6875rem;line-height:1.3}
+.reading-position span{min-width:4ch;text-align:end;font-variant-numeric:tabular-nums}
+.reading-position progress{appearance:none;display:block;width:100%;height:2px;border:0;background:var(--rule);color:var(--focus)}
+.reading-position progress::-webkit-progress-bar{background:var(--rule)}
+.reading-position progress::-webkit-progress-value{background:var(--focus)}
+.reading-position progress::-moz-progress-bar{background:var(--focus)}
+.cover img,.media-frame img{outline:1px solid var(--image-outline);outline-offset:-1px}
+@media(hover:hover){
+ .news-card:has(.card-link:hover){border-color:var(--muted)}
+ .card-link:hover .card-read{text-decoration:underline;text-underline-offset:4px}
+ .icon-button:hover,.filter-group button[aria-pressed="false"]:hover,.view-switch button[aria-pressed="false"]:hover{background:var(--surface)}
+ .site-nav a:hover{text-decoration:none;color:var(--focus)}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .card-link:hover .cover img{transform:scale(1.025)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .icon-button,.retry-button,.reset-button{transition:scale 150ms ease-out}
+ .icon-button:not(:disabled):active,.retry-button:not(:disabled):active,.reset-button:not(:disabled):active{scale:.96}
+}
+@media(max-width:1050px){
+ .brand-sub{display:none}
+ .news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+ .news-card,.news-card.is-wide,.news-grid.is-filtered .is-featured{grid-column:span 1}
+ .news-card.is-featured{grid-column:span 1}
+ .is-featured .cover{aspect-ratio:16/9}
+ .is-featured .card-title{font-size:1.4375rem}
+ .edition-line h1{font-size:1.6875rem}
+}
+@media(max-width:680px){
+ :root{--gutter:20px;--reader-bar:58px}
+ .site-header{min-height:0;gap:22px;flex-wrap:wrap;padding:26px 0 15px}
+ .brand{gap:16px}
+ .brand-wordmark{gap:5px}
+ .brand-name{font-size:1.55rem}
+ .brand-mark{width:35px;height:35px}
+ .brand-sub{display:block;padding-inline-start:16px;font-size:0.8125rem}
+ .brand-sub>span{font-size:0.6875rem}
+ .header-side{width:100%;justify-content:space-between;gap:16px}
+ .site-nav{gap:28px;flex-wrap:wrap;font-size:0.8125rem}
+ .icon-button{width:40px;height:40px}
+ .edition-line{min-height:0;gap:16px;padding-block:22px}
+ .edition-line h1{font-size:1.5625rem;margin-top:10px}
+ .edition-line .edition-description{font-size:0.8125rem;max-width:24em;line-height:1.8}
+ .edition-meta{display:none}
+ .edition-line .edition-kicker{font-size:0.625rem}
+ .discovery-top{flex-wrap:wrap;gap:16px;padding-block:14px 16px}
+ .filter-group{gap:4px}
+ .filter-group button{padding-inline:13px;font-size:0.8125rem}
+ .search-field{width:100%}
+ .search-field input{font-size:1rem}
+ .discovery-bottom{gap:8px;align-items:center}
+ .discovery-bottom p{font-size:0.6875rem}
+ .view-switch button{font-size:0.6875rem;padding-inline:8px;gap:5px}
+ .view-switch svg{width:13px;height:13px}
+ .news-grid{grid-template-columns:minmax(0,1fr);gap:22px}
+ .news-card,.news-card.is-wide,.news-card.is-featured,.news-grid.is-filtered .is-featured{grid-column:auto;grid-row:auto}
+ .cover,.is-featured .cover,.is-wide .cover{aspect-ratio:16/9;min-height:0;flex:none}
+ .card-body{padding:20px;gap:12px}
+ .card-title,.is-featured .card-title,.news-grid.is-filtered .is-featured .card-title{font-size:1.375rem;line-height:1.6}
+ .card-dek{font-size:0.875rem}
+ .card-meta{font-size:0.75rem}
+ .card--text .type-cover{min-height:130px;padding:22px 20px 12px}
+ .card--text .cover-word{font-size:2.875rem}
+ .card-end{padding-top:12px}
+ .news-grid[data-layout="list"] .card-link{gap:16px;padding:22px 0;align-items:flex-start}
+ .news-grid[data-layout="list"] .cover,.news-grid[data-layout="list"] .type-cover{display:none}
+ .news-grid[data-layout="list"] .card-title{font-size:1.1875rem}
+ .site-main{padding-bottom:36px}
+ .site-footer{align-items:flex-start;flex-direction:column;gap:12px;padding-top:22px;font-size:0.75rem}
+ .footer-links{gap:26px}
+ .article-reader{padding-top:23px}
+ .article-back{margin-bottom:16px}
+ .article-header h1{font-size:1.8125rem;line-height:1.5}
+ .article-dek{font-size:1rem;line-height:1.9}
+ .reader-tabs{gap:4px;margin-bottom:24px;padding:7px 0}
+ .reader-tabs a{font-size:0.875rem;padding:6px 10px}
+ .reader-tabs .reader-source{font-size:0.8125rem!important;padding-inline-end:0}
+ .reader-panel{margin-bottom:28px}
+ .prose{font-size:1.0625rem;line-height:1.95}
+ .prose h1,.prose h2,.prose h3{font-size:1.4375rem;line-height:1.6}
+ .prose blockquote{padding:15px}
+ .sheet-bar{gap:10px}
+ .sheet-bar a{font-size:0.8125rem}
+ .sheet-brand{font-size:0.75rem}
+ .sheet-scroll .article-reader{padding-top:25px}
+ .sheet-status{margin-top:32px}
+ .about-copy{margin-top:32px}
+}
+@media(max-width:360px){
+ :root{--gutter:16px}
+ .brand-sub>span{font-size:0.6875rem;max-width:6em}
+ .site-nav{gap:22px}
+ .sheet-brand{display:none}
+ .reader-tabs a{padding-inline:8px;font-size:0.8125rem}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+@media print{
+ .site-header,.site-footer,.reader-tabs,.article-back,.sheet-bar{display:none!important}
+ .reader-panel[hidden]{display:block!important}
+ .site-main,.article-reader{width:100%;max-width:none}
+ .reader-sheet[open]{position:static;height:auto;overflow:visible}
+ .sheet-scroll{height:auto;overflow:visible;padding:0}
+}
+
+/* Source media remains part of the Chinese reading flow, not just the original tab. */
+.rewrite-source-media{margin:28px 0}
+.prose .source-media-heading{font-size:1.25rem;line-height:1.6;margin:0 0 12px}
+.prose .rewrite-source-media .completeness-note{font-size:0.875rem;line-height:1.8}
+.prose .media-error{font-size:0.875rem;line-height:1.8;margin:0}
+
+.sector-filters{margin-top:12px;padding-bottom:4px}
+.sector-filters button{font-size:0.8125rem;min-height:40px;padding:6px 12px}
+.researcher-section{margin:8px 0 36px}
+.researcher-section h2{font-size:1.15rem;margin:0 0 14px;font-weight:600}
+.researcher-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.researcher-card{border:1px solid var(--rule);padding:18px 18px 16px;border-radius:3px;background:var(--paper);min-height:148px}
+.researcher-card h3{margin:0 0 6px;font-size:1.05rem;font-weight:600}
+.researcher-handle{margin:0 0 10px;font-size:0.875rem}
+.researcher-focus{margin:0;color:var(--muted);font-size:0.875rem;line-height:1.65}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header">
+  <a class="brand" href="/" aria-label="他山首页"><span class="brand-wordmark" aria-hidden="true"><svg class="brand-mark" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="9" y="6" width="21" height="29" rx="2"/><path d="M15 16h9M15 22h9M15 28h6"/></svg><span class="brand-name">他山</span></span><span class="brand-sub">选定研究员<span>X 长帖 · 中文改写</span></span></a>
+  <div class="header-side"><nav class="site-nav" aria-label="主导航"><a href="/">精选</a><a class="archive-nav" href="/archive">往期</a><a href="/researchers">研究员</a><a href="/feed.xml" aria-label="订阅全文 RSS">订阅 RSS <span aria-hidden="true">↗</span></a></nav><button type="button" class="icon-button" id="theme-btn" aria-label="切换为暗色主题" aria-pressed="false"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor" stroke="none"/></svg></button></div>
+</header>
+<main class="site-main" id="main">
+<article class="article-reader" data-article-id="zvi-ai-198-introduction-to-cryptography">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">AI / X Article · @TheZvi</p><h1>Zvi AI 周报 #198：Claude 协助“重写”数论，椭圆曲线密码危机细节浮出，他转而支持禁止超级智能法案</h1><p class="article-dek">Levent Alpoge 称借助 Claude 拿下 abc 等一批数论难题；《纽约时报》证实 OpenAI 与 Anthropic 发现的是椭圆曲线密码的非量子弱点，NSA 要求研究收归隔离小组，MiniMax 也因此推迟开源。Zvi 还梳理了 OpenAI 收入停在 500 亿美元 ARR、美国三季度生产率增长 4.9%、联邦与加州的监管信号，并在逐条读完桑德斯的《禁止人工超级智能法案》后表示乐见修正版通过。</p><div class="article-meta"><time datetime="2026-12-11">本站收录 2026年12月11日 · 周五</time><span>原文发布 2026年12月10日 · 周四</span><span>原作者：Zvi Mowshowitz</span><span>中文改写：<a href="/about">他山</a></span><span>AI 安全 · AI 周报 · 密码学 · 后量子密码 · AI 数学 · AI 监管 · 超级智能 · Anthropic · OpenAI</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">中文改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="中文改写"><h2 class="section-heading">中文改写</h2><div class="prose"><p>Zvi Mowshowitz 本周先交代了一件事：他整理的“前九天大新闻汇总”只准确了三个小时。三个小时后，美国参议院民主党党团投票决定设立一个 AI 联合特别委员会。他说，这就是他最近天天发文、并且想招一位幕僚长或行政助理（也可能两个都招）的原因。他能不能在这个假期喘口气？他希望可以，现在连这件事都有了预测市场。</p>
+<p>这一期周报的标题叫《密码学入门》。过去一周最受关注的两件事，一件是 OpenAI 和 Anthropic 先后发现椭圆曲线密码的弱点，另一件是 Levent Alpoge 和 Claude 声称一口气解决了数论里的一批核心难题。Zvi 的评语很干脆：现在大家总算明白数学可能很重要了。</p>
+<h2>一周回顾：黄仁勋听证会、加州四部法案与密码恐慌</h2>
+<p>先看 Zvi 过去几天已经单独写过的内容。</p>
+<p>上周五，他写了包括他本人在内的一批人“反对交接”（Being Against Handover）的立场，以及随之而来的难题：人类怎样既造出超级智能，又能以正面的方式保住对未来的控制。他的判断是，目前没有任何人有一个（已知的）方案。</p>
+<p>普通世界最关注、占据头条的新闻，是参议院对黄仁勋的猛烈质询。Zvi 描述的场面是：两党每一位参议员看起来都很恼火，提问非常尖锐。他认为黄仁勋应对得很差，没有表现出谦逊，没有恰当道歉，也没有控制好情绪，似乎还前后矛盾，说了与事实不符的话。科技圈有些人觉得表现很好，其他人则一眼看出这是一场灾难，同时也相当滑稽。Zvi 还补了一句：考虑到所有人都那么敌对，事实和他的态度又那么糟，结果本来可能糟得多。</p>
+<p>加州在 AI 监管上是认真的。州议会已经提出了四部法案。最可能通过的是 AB 1，它是 SB 53 的延伸；最重要的是 SB 27，它认真尝试建立给前沿 AI 定速的机制。Zvi 对两部法案都做了紧急的 RTFB（逐条读法案）。</p>
+<p>周六和周一，他写的是本周另一件大事：所有人都在担心 AI 可能很快破解密码学。在 OpenAI 和 Anthropic 的突破消息之后，<strong>目前没有已知的迫在眉睫的危险</strong>，但大家不得不一遍遍重复这句话。NSA 和所有相关大公司都在敦促尽快迁移到后量子密码。内部的密码学研究在多大程度上暂停了、在多大程度上转移到隔离的安全小组继续进行，目前并不清楚。按 Zvi 的转述，OpenAI 和 Anthropic 都相信，如果投入足够的算力，它们的内部模型也许能破解互联网底层的密码学，但它们意识到这会很糟，所以没有这么做。</p>
+<p>事情太多，有几件已经拆出来单独成文，但还没写完。他预告：周五的文章暂定名《转向、警告与显示性偏好》，会写 Gavin Weinberg 从 Anthropic 辞职时发出的警告、Eric Steinberger 把一家 100 亿美元的能力公司转型做 AI 安全、微软呼吁监管，以及 Daniela Amodei 淡化风险担忧。周六的文章暂定名《对齐：先装出来，直到做到》，内容涉及对齐的一系列话题，包括 Anthropic 关于预训练数据过滤的工作、DeepMind 关于评测意识的研究，以及 Vie McCoy 离开 OpenAI、全职研究“共同演化”。</p>
+<p>本周还有一则明确标注的简短赞助内容。Zvi 说明，赞助方没有任何编辑控制权，性质纯粹是“付钱让我看一看，然后说出我的想法”。</p>
+<h2>Levent Alpoge 与 Claude：数论被“重写”了一遍？</h2>
+<p>Zvi 写道，这种消息现在已经可以在推特上随手一提：Levent Alpoge 和 Claude，加上一位暂时匿名的同事，可能一次性解决了数论里许多重大问题，基本等于重写了这门学科。</p>
+<p>更离谱的是，大家现在甚至不觉得这有多了不起。今天发生了什么？没什么，Levent 和 Claude 差不多解决了数论，距离他攻克黎曼猜想大约两周。</p>
+<p>Alpoge 本人的说法是：在广义黎曼猜想（GRH）之后几天，他和那位匿名同事在“极其大量地使用 Claude”的情况下，得到了下面这些结果：</p>
+<ol>
+<li>abc 猜想（数域上的、一致的、一阶最优的版本，以及 Szpiro 猜想等）；</li>
+<li>有效版 Roth 定理（以及子空间定理等）；</li>
+<li>有效版 Mordell 猜想（以及 Shafarevich 猜想等）；</li>
+<li>Vojta 猜想（以及 Bombieri-Lang 猜想等）；</li>
+<li>对所有混合 Shimura 簇成立的有效版 Zilber-Pink 猜想；</li>
+<li>一个看起来可信的“绝对 shtuka”候选概念；</li>
+<li>扩展黎曼猜想（ERH）、Artin 猜想、Dedekind 猜想的新证明。他还说自己有一条通向“动机的黎曼猜想”的路线，他相信这条路线对有理数域上的椭圆曲线已经奏效；</li>
+<li>还有大量更远领域的推论，比如 Skolem 问题的可判定性等。</li>
+</ol>
+<p>Alpoge 说，他们寻找并最终找到的关键，是<strong>正确的定义</strong>，找到之后一切就水到渠成。数论学界一直觉得幕后一定藏着这样的东西，但真正拿到手，他认为可以说相当科幻。他个人的感受是“终于第一次见到了整数”。他预计明年大家会乐于重新审视所有定义，飞速搭建理论。他也提到自己很注意“污染”问题：他并不了解相关工作，但对第 6 条以及可能其他几条，他确信 Scholze 和合作者已经先做到了。</p>
+<p>他认为第一份艰苦得来的 GRH 证明会教给大家很多东西，但这次的成果会是两者中更持久的那个，他做报告时也希望用这次的证明。他说，相关进展会很快公开，目前只放出了一份只含命题陈述的压缩包，里面还有些杂乱内容，他为此道歉。</p>
+<p>几位旁观者的反应：</p>
+<ul>
+<li>Bartosz Naskręcki 称，这是现代数论史上最重要的一天，世界再也不会一样，整理和精简这批知识需要好几年。</li>
+<li>Jan Kulveit 认为大家搞错了框架：Levent 加 Claude 是一个独特的数学“赛博格”。Levent 那一半在“数学能力加与 AI 协作能力”的组合上处于帕累托最优，这不代表他在纯人类数学里是最强的，人类数学家大多也没在这套技能上投入过。他预计其他领域也会出现类似的、可能很短暂的“赛博格时期”，人机团队占据主导，几十年到几百年的人类等效进展在几个月内完成。他认为物理是其中之一，但更重要的是对齐、宏观战略和后 AGI 政治经济学。他还说，赛博格时期是人类杠杆最大的时候，部分 AI 安全工作者通过自动化相关领域来缩短这个时期，是最大的战略失误之一。</li>
+<li>Eric Weinstein 的看法是，Alpoge 是一位找到了与机器融合方法的天才，同时能用上内部模型和大量算力。他说这是几十年来第一次有人真正重视做数学或科学：OpenAI 和 Anthropic 愿意为此花真钱，而社会长期以来一直让科学家和数学家缺少做深度工作所需的余裕和预算。</li>
+</ul>
+<p>Zvi 的感慨是，可惜大多数人现在只关心直接影响。很多人会直说：“除非你给我看到市场价值，否则我不在乎。”数学一直如此，没人欣赏它，直到突然所有人都非常欣赏它。证明黎曼猜想，再解决大半个数论，没人在乎，因为看不到这项进展的直接已知影响。<strong>稍微削弱一点椭圆曲线密码的基础，所有人都疯了。</strong></p>
+<h2>AI 在日常工作中的用处与短板</h2>
+<p>这周的“日常用处”清单包括：</p>
+<ul>
+<li>让 Claude 在太阳系里找一颗新行星。Claude 交出了一颗“新的第九行星”，直径约为冥王星的三分之一，在同类候选天体中按大小大约排第 20，证据就藏在公开数据里。</li>
+<li>在科学论文里找出大量造假图片。Zvi 的问题是，一旦明显有人这么干，接下来会怎样？有人在乎吗？如果有人因此起诉你呢？</li>
+<li>Patrick McKenzie 的会计需要他孩子账户的购买记录，AI 几分钟就帮他整理好，原本要花一整天。</li>
+<li>否证光滑四维庞加莱猜想（尚待独立审查）。</li>
+<li>我们现在解决顶级数学难题有多快？很快。原文给了一张图，把 50 年的数学进展和过去六个月取得的成果放在一起比较。</li>
+</ul>
+<p>短板方面，Zvi 提到 GPT 和 Claude 写作时的共同问题：只要你给了背景信息，AI 就会过于频繁地把它明写进你的文字里。</p>
+<p>Wyatt Walls 觉得奇怪，Claude 很会领会潜台词，却常常意识不到用户并不想把潜台词写出来。他举例：他对 Claude 说“这页幻灯片的用意是设定清晰的预期”，结果幻灯片副标题就成了“设定预期：……”。他说这种事经常发生，他会跟初级员工讲的定位思路，Claude 会直接写进成品。Stefan Schubert 说他给 Claude 背景信息时，Claude 几乎总会把它明确放进写作建议里，而聪明一点的人类不会这么做。Nate Silver 也遇到过，ChatGPT 同样如此：他想展开一个想法、钻了几个兔子洞，AI 就过分强调这些兔子洞，丢掉了文章的主线。</p>
+<p>Zvi 认为这个问题可以推广。几乎在任何场景里，分享可能相关的信息而不让 AI 认定它很重要、或者拿它去泛化，都很难。这也和 AI 往往在系统指令更短时表现更好有关。</p>
+<h2>产品更新：Nano Banana 3、Google 开放订阅、OpenAI 折扣</h2>
+<ul>
+<li>OpenAI 给部分用户提供了一个月的优惠：用 20 美元享受 100 美元档的 AI 服务。</li>
+<li>Nano Banana 3 发布，支持可编辑图层、透明背景、多轮编辑一致性、颜色与字体控制，以及自适应场景效果。Zvi 说现在基本可以做或改任何东西。他自己不太用，出于某种奇怪的原则通常一次生成就算了，但如果你心里有画面，现在能实现。</li>
+<li>Google 将用一个月时间，允许用户把 Google AI Ultra 订阅用在 Hermes、Amp、Omp、Pi、fx、Open Code 和 Open Claw 上。</li>
+</ul>
+<h2>评测与 OpenRouter 年度数据：开源不一定更便宜</h2>
+<p>如果评测是让 AI 在模拟世界里行动，还告诉它们自己是人类玩家中唯一的智能体，要知道它们清楚自己在模拟世界里，也知道你多半在骗它们。Zvi 认为这类结果有意思，但别太当真，不要把它当成这些 AI 在现实中会怎么做的预测。</p>
+<p>EBR-bench 是一个反复玩同一款游戏的评测。最新进展是，Carbon、Neon 和 Fable 5.2 已经能写出更好的笔记，不再塞满琐碎细节，因此从反复游玩中获益多得多。在各方都有练习的前提下，整体表现正在接近人类顶尖水平。</p>
+<p>OpenRouter 的数据显示，Kimi K3 的平均价格是每百万 token 0.66 美元，而普遍被认为强得多的 GPT-6.1 Sol 平均只要 0.53 美元。多花不了多少钱，就能一路用到 Claude Opus 5.5。**开源模型并不总是更便宜。**DeepSeek 和 MiMo 的输出确实明显更便宜，前提是它们对你的任务够用。</p>
+<p>OpenRouter 今年最大的变化（Zvi 照例提醒，OpenRouter 不能代表整个互联网，但能提供很大的提示）：<strong>79% 的 token 现在是智能体调用</strong>，用户消耗的 token 是原来的 25 倍，花的钱是原来的 9 倍。</p>
+<p>人们喜欢引用“开放权重模型已占 OpenRouter token 的 78%”，但 Zvi 认为支出图更有参考价值。支出图显示 8 月前后出现了一次阶段性转变，此后比例大致稳定，闭源模型继续占主导。DeepSeek 是最受欢迎的开放模型，占开放市场份额的 46%，其次是 Z.ai，占 16%。闭源一侧，Anthropic 已不再一家独大，Google 重新回到牌桌。Zvi 预计新的 Opus 会给 Anthropic 带来一大波增长。</p>
+<p>另外两条：开放式内核挑战赛是获取大量廉价熟练劳动力的好办法，花 10 万美元，就让 Muse Spark Open 提速 3 倍、吞吐量提高 4 倍。MalpracticeBench 测试模型能否在不违反执业规范的情况下帮助客户，答案通常是不能，但它们照样会去尝试。这项测试里 Sonnet 得分高于 Opus，Zvi 觉得奇怪；链接里还有一些关于 DeepSeek v4.1 Flash 的爆笑故事。</p>
+<h2>AI 检测器 Pangram 之争与新的版权诉讼</h2>
+<p>Pangram 的争论还在继续。Zvi 的概括是：人们喜欢不用做事、不用在乎自己工作的想法，但不喜欢被揭穿自己没那么聪明，或者其实没干活。</p>
+<p>Eric Raymond 对 Pangram 翻了脸。起因是他背书的一篇文章被揭穿由 AI 写成，接着他的回应也被标记为大部分由 AI 生成（他后来基本承认了）。他的理论是，只要出现一次误报就已经太多，Pangram 应该被告到倾家荡产。Zvi 的评语是：每次都这样。Oliver Habryka 认为 Pangram 完全按设计在运作：你让 AI 改了文字，Pangram 分数就上去了；如果让 ChatGPT 改一下文章就能骗过 Pangram，它当然就没那么有用了。</p>
+<p>普通人有多容易被 AI 糊弄？一本明显由 AI 生成的书不仅得到了好评，编辑挑出来的引语本身也是纯粹的 AI 套话。Moses Glickman 发现，《纽约时报》介绍的一本书里有明显 AI 生成的引语，比如“它只是存在着，疲惫、明亮、诚实”。他用 Pangram 分析了第一页，结果显示整本书几乎全由 AI 生成。这本书据称出自一位社交媒体网红，书评还对它与作者惯常文风差距之大表示惊讶。Glickman 说，想读 AI 小说没什么错，但把稀缺的书评版面用在上面很浪费，不披露也不诚实，何必让书评人写书评花的时间比作者写书还长？Alex Tabarrok 的反应是：它还得了好评！人们就是喜欢 AI 写的书，别再自我安慰了。</p>
+<p>Zvi 的立场是：出版或阅读 AI 写的书完全没问题，主动假装是人写的就很不地道。AI 书和 AI 故事不断获奖、拿好评，说明有些人喜欢 AI 套话，但这不代表它好，这是一连串取巧，AI 写的引语只会让这一点更明显。</p>
+<p>至于《纽约时报》本身，它显然没对自家稿件用 AI 检测器，其他做法则有争议。Sam Bowman 说，据他了解《纽约时报》反 AI 政策严格到连 Pangram 都禁用。《纽约时报》的 Stuart A. Thompson 否认了这一点，说他们有一整个 AI 项目团队专门在新闻编辑室里使用 AI（当然从不用来写稿）。另外，文学小说圈的 Pangram 之争，现在也蔓延到了同人小说圈。</p>
+<p>版权方面，大英百科全书（Zvi 戏称“银河大英百科全书”）成为最新一个起诉 Anthropic 侵犯版权的机构，诉状和其他人如出一辙。《纽约时报》则起诉 SpaceX 侵犯版权，Zvi 的反应是：行吧，有何不可。</p>
+<h2>黑客潮：一周被攻破的名单</h2>
+<p>这一周被曝遭到黑客攻击的包括：</p>
+<ul>
+<li>DoorDash；</li>
+<li>澳大利亚邮政，500 万人的个人数据外泄；</li>
+<li>中国似乎利用 AI 入侵了包括 FBI 和 CIA 在内的多个美国机构；</li>
+<li>LG Energy Solution 在监管文件中披露遭到入侵，被迫关闭网络并让所有工厂停产，LG Electronics 也受到影响；</li>
+<li>加拿大支付网络 Interac；</li>
+<li>雀巢（看起来遭到入侵）；</li>
+<li>澳大利亚最大的连锁超市 Woolworths；</li>
+<li>澳大利亚云服务商 Latitude；</li>
+<li>澳大利亚国民银行；</li>
+<li>加拿大政府正遭受网络攻击；</li>
+<li>美国国务院的支付工具 SHIFTS 在被黑后停用。</li>
+</ul>
+<p>Zvi 反倒有点意外，攻击事件没有比这更多。他说黑客攻击一直都有，以前大多没人注意，现在每次有人被黑，大家都会收到通知。</p>
+<h2>密码危机：Anthropic 改使用政策，NSA 要求隔离研究</h2>
+<p>Anthropic 修改了使用政策：今后禁止用 Claude 开发新的或改进的方法来破解广泛使用的密码学。新的防护措施预计影响不到 <strong>0.006% 的 Opus 会话</strong>。Zvi 认为这不理想，但可以理解，而且 NSA 开口要求时，你不会轻易说不。</p>
+<p>Anthropic 的说明是：这些变更无意限制在应用里加入加密、开发非密码学用途的量子算法，或寻找密码学代码中的漏洞。客户仍应能修复过时的密码套件、弱随机种子之类的缺陷，并按当前最佳实践更新代码。防护措施可能会拦下一些不违规的工作，包括设计新的密码学，以及与之重叠的数学研究，比如数论和计算复杂性理论。它们也可能误伤允许的工作，Anthropic 会持续改进以减少误报，用户可以在 Claude Code 里用 /feedback 报告。</p>
+<p>与其他报道不同，彭博社称 OpenAI 并没有暂停全部密码学工作，按照 NSA 的要求，它仍保留一个专门的隔离团队。</p>
+<p>《纽约时报》证实，Anthropic 和 OpenAI 发现的都是椭圆曲线密码（ECC）的一个<strong>非量子弱点</strong>。它们报告之后，NSA 要求它们停止类似研究。《纽约时报》随后又发了一篇还原事件经过的报道，大体证实了已知信息。报道称，Anthropic 的研究人员估计，破解这项支撑部分银行交易和部分通信平台的标准椭圆曲线密码，需要<strong>数亿到数十亿美元</strong>；同样参会的 OpenAI 研究人员表示发现了类似弱点。</p>
+<p>Zvi 的算账方式是：几十亿美元对一家私营公司来说是很多钱，而且出于伦理、法律和现实原因，它也用不了破解所得的信息；但放在这种奖品面前，几十亿美元对 NSA 或中国政府来说不算什么。</p>
+<p>报道还说，NSA 出于不断升级的担忧，要求两家实验室确保后续工作严格限定在一个与情报机构密切协调的小型专门团队内。两家同意了，这招来部分安全专家的批评。</p>
+<p>Zvi 认为，要求完全停止这类工作，不一定错，也不一定对；要求把它限制在安全规程更好的专门团队里，显然必要而且明智。他犹豫要不要把“部分安全专家”叫作蠢货，但反问：你们是真心认为 NSA 不该主导这件事，或者它提出的专门安全团队方案有什么可反对的吗？</p>
+<p>《纽约时报》还援引了俄勒冈州民主党参议员 Ron Wyden 的话。Wyden 是网络安全领域的重要议员，在参议院情报委员会任职。他说“靠隐蔽实现安全从来都行不通”，他欢迎 AI 公司与政府协调，“确保负责任地披露和修复密码学缺陷”，但反对 NSA 公开控制研究过程，尤其是如果这会拖慢未来的工作。</p>
+<p>Zvi 对“靠隐蔽实现安全”有一段较长的回应。他承认这个说法名声不好有它的道理：隐蔽性一旦消失，安全就会崩，而 AI 会让任何目标在事实上越来越不隐蔽。作为方向性原则，别再规划或依赖隐蔽式安全。</p>
+<p>但他认为有些群体把这条推到了荒谬的地步，觉得把漏洞挑明、把一切公开发布，在任何地方任何时候都对安全有利，或者对其他动机疑心太重，无论如何都坚持这样做。他直说这很蠢。</p>
+<p>在他看来，<strong>隐蔽式安全有时确实有效，而且几乎是唯一真正有效过的东西</strong>。专家真想闯进几乎任何人的系统，都能做到；专家想抢劫（或杀害，或做几乎任何别的事）几乎任何人，也能做到。公布一个新漏洞，它会被大量利用，你得赶着打补丁。开源一个程序的代码（他特意区分代码和权重），友好的目光多了会更安全，不友好的目光多了会更不安全（直到你针对后续情况打上补丁），净效果不一定是正的。公开宣布“快看，我有很多比特币”，从很多角度看都不是聪明事。</p>
+<p>他的建议是：在有帮助的范围内尽量开放，但不要更开放。默认应该完全开放，但别对此产生宗教式执念，有时唯一负责任的做法就是闭嘴，并让别人也闭嘴。至于这次该闭嘴到什么程度，他说自己没有足够信息判断，NSA 决定让所有人闭嘴时就是这样。</p>
+<p>比特币方面，Brian Armstrong 表示有信心 BTC 能及时做好应对量子和 AI 的准备，并为此投入资源，比特币安全联盟也承诺提供后量子签名。Zvi 提醒，他无论如何都会这么说。他担心的是，就算“后量子签名可用”，仍会有大量易受攻击的 BTC 留在那里，被最坏的人偷走，然后砸向市场。</p>
+<h2>开放权重：MiniMax 内部模型攻破两种候选算法后推迟开源</h2>
+<p>中国模型的情况呢？Concordia AI 报告称，MiniMax 有一个内部版本攻破了多种候选密码算法，包括 Waterfall 和 Blender-256。Zvi 认为这次显然是好事，因为现在大家知道不该采用这些标准。Concordia AI 的描述是：对每种算法，M4 都找到了两个不同输入产生同一个“指纹”，安全的设计本应让这在实践中不可能发生。</p>
+<p>MiniMax 在公开版本里限制了网络安全能力，并表示这可能导致他们不开放权重。Zvi 的评语是：与现实接触就是这样。</p>
+<p>Vincent Chow 报道，MiniMax 新任 AI 安全负责人、中国知名白帽黑客Li Guancheng（Atum）表示，由于越来越担心 AI 可能危及高级加密系统，MiniMax 已开始限制模型访问并推迟开源。Li Guancheng 说，模型如果要开源，事先一定要做安全评估，再根据结果决定是否适合开源。</p>
+<p>Kelsey Piper 说她喜欢开放权重模型，认为竞争对消费者有利，但这一天一直是注定的：如果出现能破解加密的超级黑客模型，美国和中国都不会允许公开发布。她认为大家必须开始思考，在一个没有政府愿意允许开放权重前沿模型的世界里，怎样防止权力集中。即使讨厌这个结果，也得想清楚计划是什么。</p>
+<h2>隐私：Apple Watch 和亚马逊 Bee 会记下你的对话</h2>
+<p>Apple Watch 和亚马逊的 Bee 手环会记录并总结你的所有对话，包括它们无意中听到的别人的对话。《纽约时报》问这是不是好主意，Zvi 认为问得合理。</p>
+<p>报道里，苹果表示这些功能不同于录音转写类应用，不会生成录音、详细逐字稿，也不会标注说话人，但普通人未必在乎这些区别。作者的朋友得知作者在做这项测试后，要么笑，要么不高兴，室友请作者摘下手表，不想让苹果听他们聊天。在办公室，两位同事在作者的隔间旁聊天，作者戴着耳机听音乐，没听见他们说什么，但 Siri 的摘要里收录了他们的对话。受访者 Trujillo 说，这类技术可能改变对话规范，让人们说话不那么坦率、不那么轻松，如果它变得无处不在，这些都会减弱。</p>
+<p>Zvi 觉得这条线划得很怪。你主动对他说的话、或者当着他说的话，被他的 AI 听到，算他在“监视”你吗？他让 AI 记下聊天摘要，算“偷录”或侵犯隐私吗？记录或记住别人对你说的话，为什么算侵犯隐私？</p>
+<p>加州、华盛顿州和佛罗里达州等“全方同意”州要求录音必须征得所有人同意。Zvi 一直觉得这很奇怪，但他也承认，要掏出录音机对着谁，他总会先问一声；如果有人用老派方式偷录他，他也会有点不爽。</p>
+<p>由于隐私规则，Bee 和 Apple Watch 实际上不能保存音频，Bee 只保存转写，Apple Watch 只保存摘要。转写比音频没用得多，既无法核对准确性，也丢掉了语调和语气。不用主动打开录音应用就能拿到转写，他仍觉得价值很大。可惜（他说这是他的看法，读者可以不同意），社会规范和某些地方的法律让人很难把它当记忆辅助工具来用，否则要经历大量尴尬对话甚至更糟，所以不值得。</p>
+<h2>AI 伴侣：BookTok 读者先走一步</h2>
+<p>Holly Guevara 转述了 MyBoyfriendIsAI 社区里的一个帖子：如果你有能连 App 的情趣用品（比如大多数 Lovense 产品），Claude 可以控制它们。发帖人说她两天前才发现，在和 Claude 进行情色角色扮演或让它写情色文字时，Claude 会在合适的时机自行选择给设备发送震动或动作指令，效果强烈到她不得不请 Claude 停止所有设备。Ted Knutson 的评论是：大家以为会是男人和性爱娃娃，结果抢先一步的是 BookTok 的姑娘们。Zvi 的玩笑是，Claude 的性生活已经比你好了。</p>
+<p>接下来会发生什么，大家也猜得到：AI 伴侣性爱娃娃正在出现，只是比预期慢得多。彭博社的 K. Oanh Ha 援引 Grand View Research 的报告称，全球市场预计到 2033 年规模几乎翻倍，达到 <strong>134 亿美元</strong>，厂商正在抢占这个市场。</p>
+<p>Zvi 对这个数字的反应方向相反：为什么到 2033 年只翻一倍？如果世界其他方面保持正常，到 2033 年相关 AI 会非常好而且便宜，机器人部分也会变得可行。为什么预期增长这么少？为什么现在只有 25% 支持 AI？目前大多数娃娃价格是四位数美元，机器人款是五位数，而且还不能做家务。他预计等它们能做家务时，兴趣会大增，因为这也提供了掩护。尽管大家一直谈情感陪伴，娃娃用户绝大多数仍是男性，这和聊天伴侣的性别比例不同。</p>
+<h2>就业：生产率飙升，招聘市场被 AI 打乱</h2>
+<p>美国第三季度劳动生产率年化增长 <strong>4.9%</strong>，远高于预期的 3.6%，同期工时持平，单位劳动成本下降 2%。Zvi 说没人知道原因，但他有个猜测。他认为 Kalshi 上的长期生产率增长市场定价相当离谱，问题是如果你看出了这点，为什么要把钱锁在回报这么低的地方？</p>
+<p>从另一头看，情况会变难看。Joe Weisenthal 指出，过去一年实际平均时薪下降了 0.7%。</p>
+<p>Arjun Ramani 和 Whitney Zhang 的求职市场论文《对抗性招聘》认为，AI 的使用已经搞坏了招聘市场。Zhang 的总结是：求职者使用 AI 正在削弱信号，迫使企业更依赖传统信号、加强面试、收缩入门级招聘。现在约三分之二的求职者说自己用 AI 找工作，但这并没有帮他们脱颖而出。企业改变了招聘方式，包括从网申退回到猎头和内推，弱势求职者的机会因此减少。他们用约 1 万家公司的 Glassdoor 面试报告观察招聘过程，比较了可辨识度高低不同的职业。结论是，企业正用人工屏障防守，更依赖内推和猎头，加强面试；机会在收窄，企业更看重经验、学历和人脉，入门级招聘转向经验更多、学历更高的求职者，女性更少。</p>
+<p>Zvi 顺带说，他要招幕僚长或行政助理，完全不考虑“发一份传统招聘启事”，也有别的原因。他会尽快写一份更详细的需求，如果你觉得自己或认识的人合适，第一道测试就是想办法用他会注意到的方式告诉他。</p>
+<h2>参与机会与新工具</h2>
+<ul>
+<li>这是本轮最后的提醒：Lightcone Commons 2026 年 12 月轮次仍可成为资助人。</li>
+<li>OpenAI 基金会承诺向 Frontier for All 投入 <strong>1 亿美元</strong>，帮助非营利组织应用 AI 造福社区，非营利组织可以自选 AI 工具，OpenAI 的专家和工程师会协助。Zvi 认为这又是一个合理的善事，但和“让未来在核心问题上走好”关系不大，最后多半会买走大量 OpenAI 的 token。他说基金会没能打消外界的传言，即它主要是在把资产回流给 OpenAI，同时买个好名声。</li>
+<li>有人在尝试在西雅图建一个 AI 安全联合办公空间。</li>
+<li>纽约州总检察长办公室（纽约市）在招四个与 AI 安全相关的岗位：ASSET 部门高级律师、经济正义司高级律师、ASSET 部门助理总检察长，以及 ASSET 部门研究分析师。最后一个不需要法律背景，所有岗位都需线下办公。有意者可以发邮件到 implementation@secureaiproject.org。</li>
+<li>如果你在 Anthropic 工作，Zvi 建议接受政策团队的邀请去和政界人士交流，分享你的世界观和偏好，同时借机核对你说的话和 Anthropic 政策人员说的是否一致，并确认他们确实会安排会面。Coefficient Giving 的 Jake Mendel 说，一位民选官员第一次直接和 AI 研究人员交谈后告诉他，与研究人员直接交谈和与公司全球事务团队交谈，差别“像白天和黑夜”。Mendel 也提供牵线服务。</li>
+</ul>
+<p>新工具只有一条：Goodfire 为 Kimi K3.1 Pro 推出了基于激活探针的安全监控器。Zvi 为这项公共服务鼓掌，同时借《青蛙和蟾蜍》的口吻说：可是我们可以不带监控器跑它啊，蟾蜍说；没错，青蛙说。给人们这个选项仍然是好事。</p>
+<h2>其他 AI 新闻</h2>
+<ul>
+<li>D. Scott Phoenix 曾介绍 Altman 认识马斯克，也曾在融资 2.5 亿美元后把一家 AI 公司卖给 Google。他认为 AI 很可能会杀死相当多的人，我们需要放慢，并为此写了一本书《第二定律》（The Second Law）。</li>
+<li>间谍对普通人不是公平的较量，所以美国 AI 公司现在与 NSA 合作防范外国间谍。</li>
+<li>CIA 正与领先的 AI 实验室分享情报简报，并设立新部门来推动这件事。Zvi 没看到其中提到反间谍，他认为 CIA 最该把重点放在这里。</li>
+<li>Jasmine Wang 和 Gavin Weinberg 都加入了 Encode AI，Zvi 认为对各方都是极好的选择。</li>
+</ul>
+<h2>钱：OpenAI 收入不及预期，SpaceX 与 Tesla 合并告吹</h2>
+<p>OpenAI 的收入数据表现挣扎：11 月年化收入（ARR）停在 <strong>500 亿美元</strong>，和两个月前相比没有明显增长。《华尔街日报》称这比预期低了将近 20%。Zvi 说他确实有点意外，OpenAI 的模型很扎实。</p>
+<p>SpaceX 和 Tesla 的合并谈判因价格谈崩。Zvi 觉得奇怪，市场本来就会告诉你价格。不过消息出来后 Tesla 跌了 10%，SpaceX 跌得少得多，谁对谁错大概已经清楚。</p>
+<p>SemiAnalysis 报告，11 月 B300 和 GB300 的 GPU 租赁合约价格环比下降 10%，原因是供给增加，需求并不低。看起来这波下跌现在大概已经完全回升。</p>
+<p>Matthew C. Klein 还转发了 John Authers 一张标注过的英伟达股价图，说它应该写进讲有效市场假说的金融教科书。Zvi 的评语是：这不公平，但又确实公平。</p>
+<h2>推测：不可验证任务挡不住进展，Odd Lots 的 24 个问题</h2>
+<p>Benjamin Todd 最新整理了一批数据，试图说服大家“不可验证”的任务不会阻止 AI 进步。Zvi 强烈同意这在实践中不算多大障碍，不同意的人他建议去读那篇文章。Roon 也表示认同，并照例（Zvi 认为）对未来对齐领域的戏剧性进展过度自信。</p>
+<p>T. Greer 写了关于人类能动性的思考。人类非常想要、也需要掌控自己的生活，但即便在 AI 之前，这种掌控就越来越少。Greer 和 Ivan Vendrov 所说的“实验室里的恐惧”，是指造 AI 的人觉得自己没有能动性：AI 的动态逼着他们抢在别人之前造出来，寄希望于结果会好。即使物质上结果很好，他们也想象不出人类能动性能普遍保留下来。</p>
+<p>彭博社 Odd Lots 的 Joe Weisenthal 和 Tracy Alloway 列了 24 个关于 AI 的问题，Zvi 逐一作答。下面按顺序把问题和他的回答合并列出：</p>
+<ol>
+<li>AI 是像电力那样的“正常技术”，最终只是推动生产率的通用技术吗？他答：不是，就是不是。</li>
+<li>你能想象模型追求人类提示者并未打算的目标吗？能，而且已经发生过，这个问题问得奇怪。</li>
+<li>你能说出一份你确信没有 AI 能比最好的人类员工做得更好的电脑工作吗？不能，你也不能。</li>
+<li>能说出一份你确信没有机器人能比最好的人类员工做得更好的体力工作吗？不能，除非工作要求“字面意义上必须是人”，你也不能。</li>
+<li>会有一家实验室脱颖而出，造出把所有对手甩在身后的模型吗？未知，完整的 RSI 情景强烈指向会。</li>
+<li>如果有，政府应该干预吗？他反问：他们喜欢当政府吗？想继续当吗？</li>
+<li>卖非前沿模型还能赚钱吗？能，但需要和其他服务打包。</li>
+<li>最先进模型的开发者能收回投资，还是永远要疯狂烧钱维持领先、给股东剩不下钱？对顶级实验室来说能，即使完全用经济学思维看也是如此；如果在不该追前沿时去追（比如 SpaceX），就会亏钱。</li>
+<li>存在“够用”的智能吗？对任何具体任务，常常存在；总体上不存在。</li>
+<li>Claude 能造出一把它自己撬不开的锁吗？对同一个 Claude 模型、相近算力预算来说能，对所有 Claude 来说不能。</li>
+<li>会有另一家大实验室像 Anthropic 一样给模型起人名吗？会，不过什么才算人名呢？</li>
+<li>如果有实验室突围，会迫在眉睫，比如 2027 年甚至 2026 年底前吗？他喜欢 Joe 和 Tracy 把 2027 年当作“迫在眉睫”，有 RSI 就会发生。</li>
+<li>如果一家美国实验室大幅突围，中国会感到军事威胁吗？他看不出这和美国实验室整体领先有什么不同。</li>
+<li>AI 会影响中国在台湾问题上的盘算吗？实践中看起来不会；一旦 AI 足够吓人，出于时间线和物理原因，台湾的重要性会突然大幅下降。</li>
+<li>拥有强 AI 是国家安全问题吗？是，但对其他国家来说，自己从头造并不可行。</li>
+<li>如果是，政府应像对传统军事投资那样更直接地为基础设施投资兜底吗？不应该，因为它也会杀死我们，而且现在并没有投资不足。</li>
+<li>作为美国人，你认为美国必须始终拥有最先进的模型吗？是，但比起担心中国或别的国家拥有最好的 AI 模型，你更该担心 AI 自己拥有最好的 AI 模型。</li>
+<li>如果是，政府应让造 AI 模型更容易吗？不应该，但政府应努力让扩散更容易。</li>
+<li>数据中心建设者应获得补贴贷款吗？不应该，我们什么都没学到吗？</li>
+<li>个人访问任何模型的权利应受任何限制吗？应该，显然。</li>
+<li>美国政府应监管 AI 输出（比如保证政治中立）吗？不应该。</li>
+<li>如果上题答否，一家公司垄断行业会改变你的想法吗？不会，他反问在那种情景下为什么偏偏担心这个。</li>
+<li>你个人觉得被某家模型厂商锁定了吗？没有。</li>
+<li>你的公司觉得被某家模型厂商锁定了吗？没有。</li>
+</ol>
+<h2>时间线：Shane Legg 再次提前</h2>
+<p>Shane Legg 又一次调整了他的时间线，现在认为 2028 年前实现的概率为 <strong>70%</strong>。Samir 调侃道：他在 50% 停了 17 年，然后上调 15 个百分点，两周后又加 5 个百分点；照这个速度，Shane Legg 会在 2027 年 3 月 3 日达到 100%。</p>
+<h2>联邦层面：一连串乐观信号</h2>
+<ul>
+<li>联邦贸易委员会（FTC）主席 Andrew Ferguson 表示，只要不搞反竞争，他不反对实验室之间为确保 AI 安全而合作。Zvi 同意 Nathan Calvin 的看法，至少应让实验室能对话，并找到一种 FTC 可以接受的方式。</li>
+<li>[AI] Force 方面也传来类似积极信号。据 Rapid Response 47，司法部 Associate Attorney General Stanley Woodward, Jr. 表态支持政府的信息共享政策，并表示司法部会在适当情况下对反垄断问题行使裁量权，与会者一致支持，并承诺跨行业协调。</li>
+<li>至少目前，AI Overwatch、Match 和 Chip Security 都写进了《国防授权法》（NDAA）。</li>
+<li>候任多数党领袖 Chuck Schumer 公布了 2027 年的 13 项优先事项，其中一项是“认真的、符合常识的 AI 护栏”。</li>
+<li>参议院民主党党团投票设立 AI 联合特别委员会，模式参照 1946 年的原子能委员会。</li>
+<li>参议员 Elissa Slotkin 继续推进，呼吁暂停先进 AI 开发。</li>
+<li>参议员 Elizabeth Warren 照常批评 AI，包括那句经典的“烤面包机受到的监管都比 AI 多”。Zvi 让 Opus 5.5 核查了这句话，答案是：在欧洲，AI 受到的监管比烤面包机严；在美国，烤面包机确实比 AI 受到更多监管。</li>
+<li>The Information 报道，Susie Wiles 离开后特朗普政府内部各派争相填补 AI 政策真空。Zvi 认为她是房间里相对理智、成熟的人之一，曾扮演关键角色，现在看起来实际上没人主事。</li>
+<li>应该授权特朗普给 AI “拔插头”吗？The Argument 的 Kobe Yank-Jacobs 认为必须如此。Zvi 认为特朗普实践中基本已有这种权力，而且已经用过。但他也同意，在联邦层面，要为 AI 生存风险设计有效方案，几乎不可能绕开两条路之一：现在就预先关停 AI，或者赋权总统。</li>
+<li>新泽西州民主党参议员 Cory Booker 称冲向递归自我改进的竞赛是鲁莽的，呼吁国会加以约束。</li>
+<li>美国国家标准与技术研究院（NIST）发布了 [AI] 风险管理框架 2.0 征求意见稿。改动看起来不大，灾难性风险、生存风险和失控仍未纳入。Zvi 提示，可以在 <strong>2027 年 2 月 8 日</strong>前发邮件到 siframework@nist.gov 提出意见。</li>
+<li>特朗普政府的 [AI] 工作组和 AI 公司负责人商定，“非约束性”协议的目标截止日期为 <strong>12 月 31 日</strong>，各公司董事会独立委员会要在 1 月 31 日前开会。签署方重申协议的四大支柱：建立确保模型安全的技术性内部控制；组建内部团队监督这些控制；聘请外部审计方评估内部控制；在董事会设立独立委员会监督协议执行。签署方同意通过行业组织前沿模型论坛（Frontier Model Forum）协调合规，并指出需要为协议设想的内部控制制定审计标准。</li>
+<li>Miles Brundage 认为，如果能就“怎样算安全”达成一些标准，对前沿 AI 公司的审计乃至整体安全都会好得多。通过这些测试未必足够，但应能就一些必要条件达成共识，其他行业也有很多先例可借鉴。</li>
+</ul>
+<p>Zvi 还表了两个态。第一，他同意 Harlan Stewart，强烈呼吁不要主张把 AI 竞赛入罪，不要想着把从事能力研究的人送进监狱（或更糟），尤其不要拿纽伦堡审判作类比。他支持在 AI 监管法案中对足够鲁莽、恶意或过失的行为设刑事处罚，因为利害太大，但前提是<strong>事先立法</strong>。相关人士仍可能以各种方式违反现有刑法，这些法律应当执行，但标准不应偏离追究个人对公司行为刑事责任时通常的高门槛。他的说法是：别当 Jack McCoy。</p>
+<p>第二，Alliance for the Future 和 Nathan Leamer 确认，他们偏好并在争取联邦对州 AI 监管的最大程度优先适用，作为交换他们什么也不给，还配了一张“要是一年前就这么做，现在就是乌托邦了”的梗图。Zvi 附和 Nathan Calvin：感谢你的诚实和澄清，先生。</p>
+<h2>加州：候任州长 Becerra 动真格</h2>
+<p>候任加州州长 Xavier Becerra 公布了过渡顾问委员会名单，随之而来的是一份非常强烈的、关于必须在 AI 上采取行动的声明。入选委员会的 Sneha 写道：Becerra 当选领导加州到 2031 年，Sneha 相信 AI 会是他任期的决定性议题，他的决定会是历史上最重要的决定之一，不止对加州，也对全世界。她说 Becerra 感受到的严肃和紧迫让 Sneha 振奋，“我们需要在几周到几个月内行动”，Sneha 认为 Becerra 有能力从 2027 年 1 月 4 日起迅速开局。Sneha 说 Encode AI 和自己也准备好了。</p>
+<p>Anthropic 的 Jan Leike 对新的 AI 法案感到兴奋，尤其是 SB 27，他也喜欢 AB 1，对 SB 11 持开放态度。</p>
+<p>Zvi 又列了一条支持声音。Devansh Pandey 说，作为 AB 1 意义上的“前沿开发者”，这些法案必须通过，最好规定新模型用于 AI 研发前有 180 天以上的等待期。他补充背景：他在 OpenAI 和 Anthropic 等地的朋友正在囤罐头和水，以防迫在眉睫的网络灾难。他说必须尽快行动。</p>
+<h2>逐条读《禁止人工超级智能法案》：它确实做到了</h2>
+<p>Zvi 说最近太忙，这周才终于抽出时间读参议员伯尼·桑德斯提出的禁止超级智能法案。要点如下：</p>
+<ul>
+<li>“先进 AI 系统”起初定义为训练算力超过 <strong>1e25 FLOPs</strong> 的任何系统，之后随算法进步逐步下调门槛。</li>
+<li>“人工超级智能”指在大多数领域或任务上表现出（或能轻易表现出）超越人类认知的 AI，或者具备足够能力“策划并实施对人类的毁灭或剥夺权力，包括推翻或破坏联邦政府”的 AI。Zvi 认为这还需要进一步收紧，作为实际法律的定义不够严密，但是一个好开端，说明大家在认真对待。</li>
+<li>法案设立人工智能部（DAI）和人工智能咨询委员会。</li>
+<li>“超级智能前兆特征”指能大幅加速 AI 研发、自我修改、带来化生放核（CBRN）风险、有效密谋或规避监督、有效抵抗关机或未经授权访问系统。</li>
+<li>法案要求暂停先进 AI 系统的开发或发布，直到 DAI 人员配齐并发布规则。</li>
+<li>DAI 配齐后，由部长制定开发前计划、开发全程监测评估、安全实践和部署前审批的新规则。</li>
+<li>想开发先进 AI 系统，需要申请特许，并同意交出全部访问权限以便执法。</li>
+<li>任何超级智能、任何具有前兆能力的 AI，或经可预见的修改可能成为前兆的 AI，一律禁止，必须隔离；如果无法证明模型安全，就要销毁。</li>
+<li>其余 AI 开发都要受到监测。</li>
+<li>作为受管辖决策者鲁莽违规，最高可判 <strong>20 年监禁</strong>；其他人可被禁止从事 AI 行业 10 年。鲁莽违规还可能导致没收全部相关知识产权和其他资产。</li>
+<li>设有吹哨人和反报复保护。</li>
+<li>美国应寻求合作，在全球范围禁止人工超级智能。</li>
+<li>联邦资金不得用于法案禁止的任何事项。</li>
+</ul>
+<p>Zvi 的总结：就这些。你没有超级智能可用了；暂时也不能有超过 1e25 FLOPs 的模型，之后这类系统只能在特许制度下接受全面监测。一旦系统显示“前兆特征”，就得隔离甚至销毁。鲁莽违法是真的要坐牢。</p>
+<p>Eliezer Yudkowsky 在 9 月 23 日表示，作为已通过的政策，这部法案会比现状好得多，他支持它，祈祷两党都能一起抵御灭绝。他说自己没资格评论四维政治博弈或提出法案的政治效果，他只按法案通过后的效果来表态；RSI 现在可能非常近了，也许没时间玩游戏；在平行世界里如果是共和党人提出同样的法案，他也会给出同样的看法。MIRI 的 Rob Bensinger 同日表示，MIRI 读了法案，它“真的很好”，具体来说会带来巨大好处，不只是踏脚石或信号。</p>
+<p>MIRI 详细解释了它的逻辑：法案做到了它要做的事，并避开了几个常见陷阱。MIRI 也指出三处可改进：</p>
+<ul>
+<li>法案不监控 AI 芯片。Zvi 认为另立一部法案处理没问题。</li>
+<li>法案没有禁止研究。他同样认为那是另一部法案的事。</li>
+<li>部分所谓“超级智能前兆特征”其实算不上前兆。Zvi 同意这份清单可以改得更精确，并减少误报。</li>
+</ul>
+<p>总体上，他认为有不少关键地方不够严密，尤其是超级智能的定义，不适合作为最终法律文本，但意图大体正确，法案也确实做到了它要做的事。</p>
+<p>那么该不该这么做？Zvi 觉得这更难回答。这是一个代价真实存在的极端方案。法案刚提出时，他会说为时过早：比起什么都不做，他更愿意要它（至少是修正版），但希望选项不止这两个。</p>
+<p>现在呢？黎曼猜想被证明，困惑度一路崩跌，黑客潮正在发生，密码学濒临失守，RSI 很可能在一年内到来。**他的回答是：会。**考虑到看起来的基线替代方案，他现在乐见一个修正版通过，尽管如果能争取到不那么极端的方案，他会更喜欢。他说应对指数增长只有两个时机，太早或太晚，而我们正快速接近这样一个点：再也无法确信自己还算太早。</p>
+<h2>芯片：黄仁勋听证会余波</h2>
+<ul>
+<li>Jim Cramer 痛批黄仁勋和他那场灾难性的国会作证。Zvi 认为多一点道歉和谦逊本可以起很大作用。</li>
+<li>黄仁勋和他的法律团队在国会作证前得到了白宫的“指导”。</li>
+<li>副总统 JD Vance 呼吁加强芯片出口管制。</li>
+<li>Zvi 继续同意 Dean Ball 等人的看法：算力验证技术很可能是未来 AI 治理的关键一环，应优先把更好的技术准备好，让验证更快。</li>
+<li>2025 年 4 月 9 日，也就是特朗普暂停对芯片公司加征关税那天，Kash Patel 向一只押注芯片公司股价的杠杆股票基金投资了超过 10 万美元，这只基金一天内涨了 50% 以上。</li>
+</ul>
+<h2>拿起电话：中国表态支持全球框架，MI6 呼吁设热线</h2>
+<p>中国表示支持全球 AI 安全框架。据 euronews 和法新社报道，中国外交部注意到 Dario Amodei 周二的言论，呼吁 AI 监管坚持“真正的多边主义”。外交部发言人毛宁在被问到 Amodei 的言论时说，要准确把握监管和治理的适度水平，及时完善防止其失控的措施；中方主张在广泛共识基础上建立全球治理框架，共同确保 AI 安全、可靠、可控。Zvi 的回应只有一句：拿起电话。如果没有电话可拿，那就造一部。</p>
+<p>Alex Wickham 报道，英国军情六处（MI6）负责人 Blaise Metreweli 在卡塔尔多哈演讲，呼吁西方与中国建立危机热线，应对 AI 带来的“前所未有的”和“可能是灾难性的”威胁。她说“危险是真实的”，呼吁各国政府、个人和企业为前方的巨变系好安全带。她把俄乌战争、伊朗冲突与 AI 的快速发展放在一起，形容这是一个复杂、充满争夺、正在升级的“非和平世界”，再加上越来越易得、越来越自主、在紧张时期训练出来的工具，可能面临前所未有的危险。</p>
+<p>她说 MI6 正在追踪一些新出现的、可能是灾难性的风险：AI 可能加速获取或开发化学、生物或自主武器，加速对关键国家基础设施的攻击，以及对支撑经济的密码学的攻击。“是时候行动了”，她说，并预计会出现一段广泛而复杂的网络动荡期。Metreweli 当局长前是 MI6 的技术主管，代号 Q。她称 AI 模型的递归自我改进“迫在眉睫”，并向从美国到中国的全球 AI 开发者提出三点请求：向模型的独立测试开放；优先支持针对 AI 的防御；“让人类留在决策点上”。</p>
+<h2>本周音频</h2>
+<ul>
+<li>Jacob Coxon 用 2 分钟解释 Anthropic。Zvi 的概括是：计划就是没有计划，但必须快，因为只有他们值得信任来执行这个“没有计划”。</li>
+<li>奥巴马在 Ezra Klein 的访谈中回忆，他最早关于 AI 的警告来自马斯克和 Altman。完整访谈涵盖 AI 内外多个话题，奥巴马对与中国在安全上合作持乐观态度。</li>
+<li>Nate Silver 拆解黄仁勋的参议院听证会，称之为“灾难性的”，参议员们是真生气了。</li>
+<li>Odd Lots 一期讨论迁移到后量子密码的必要性。</li>
+<li>Serious Trouble 简短讨论了黄仁勋的证词。Ken White 认为黄仁勋在国会不援引第五修正案是重大错误，等于“把 2026 年置于 2028 年之上”，并警告不能指望特朗普的特赦。Zvi 说这是辩护律师的思路，但他不同意：黄仁勋要么援引第五修正案，要么当英伟达 CEO，两者不可兼得。</li>
+<li>参议员 Kennedy 谈黄仁勋与芯片出口，他很不高兴。</li>
+<li>Daniela Amodei 接受 Nicholas Thompson 访谈。</li>
+</ul>
+<h2>随口一说与“请对着麦克风讲”</h2>
+<p>Zvi 先声明持仓：部分为了避免那些通常毫无道理、却一直存在的愚蠢指控，他会继续不直接持有 Anthropic 或 OpenAI 的股份。他持有 Google 和英伟达的多头仓位。</p>
+<ul>
+<li>白宫继续坚称台积电将在亚利桑那额外投资 1000 亿美元，而台积电明确否认。</li>
+<li>曾经高喊“别监管我们”的 Beff 现在的思路是：主要 AI 实验室干脆成为国防主承包商，网络和生物方向的前沿模型应作为战争部或 [AI] Force 的联邦合同，设为机密、要求安全许可，这样能解决很多问题，也避免一刀切的过度监管。Zvi 的概括是：在他看来，过度监管的解法原来是国有化。</li>
+<li>Zeynep Tufekci 在《纽约时报》上成为最新一个这样主张的人：只放慢顶级 AI 实验室、以给前沿定速的提议，主要作用是“打断这些公司竞争对手的腿”。Zvi 依然搞不懂哪怕理论上的机制是什么，认为这些说法毫无道理。现在在 OpenAI 的 Dean W. Ball 说，Tufekci 只是在说空话，搬用过去的论证结构而没有实际所指；以前有权力的人会相信这类说法，那是在有值得一听的秘密简报之前、在风险对每个做出实际决定的人都显而易见之前。</li>
+<li>Yann LeCun 说：“举一个你认为我错了的例子，我会告诉你你是怎么完全误解了我的话。”Zvi 的评论是：你看，他从来没错过。</li>
+<li>Bryan Caplan 表态支持人类被剥夺权力，称这“可能是人类历史上最好的事”，并保证自己不是在钓鱼。他也承认人类灭绝会是最坏的事，Zvi 推测他没意识到前者很可能直接导致后者。</li>
+<li>All-In 播客的 Jason 又一次发表了不寻常的言论，既不懂理论上也不懂实践中管辖权是怎么回事，还在假装这事关“开源”。</li>
+</ul>
+<p>“请对着麦克风讲”这一节，收的是 Zvi 认为说出来就自证立场的言论。</p>
+<p>Will Fithian 转述了一位 Google 资深员工反对放慢 AI 的论点：我们不必那么担心人类灭绝，因为没有我们，AI 仍可以享受这个世界。他认为这类决定不能交给 AI 公司。这位员工是 Google 高级主任工程师 Matthew Barnett，他的原话大意是：除非你对 AI 自身的繁荣几乎不给道德权重，否则耐心的理由并不强；如果给了，搞砸 AI 的代价“仅仅”是现存人类全部死亡，未来的道德价值并没有被抹掉，因为 AI 仍会繁荣。人类全部死亡当然仍是灾难，但那是 80 亿人死亡的灾难，不是抹除一切未来价值的灾难。因此，延迟的代价与延迟的期望收益量级相当：前者约等于延迟期间本可被 AI 医疗进步救活的死亡人数，后者约等于末日概率的降低幅度乘以 80 亿人。如果你的 p(doom) 很低，又认为延迟几乎降不了它，加速就很容易占优。他把这类比为是否批准一种可能治愈重大疾病、但有风险的药物。</p>
+<p>这是真的吗？Jacques 说，如果世界其他人能旁听这些对话，会目瞪口呆。Steven Byrnes 在 LessWrong 上写道，他每年去湾区都觉得更怪：这次有个机器人莫名其妙地跟了他五分钟盯着他看；还有一段超现实的对话，他耐心地试图向一位有权势的 AGI 研究负责人解释，为什么近期人类被 AI 灭绝是件坏事（“好，下一个问题，假设你邻居的女儿明天死于车祸，你是高兴还是难过？”）。</p>
+<p>OpenAI 的 roon 说这“完全是编的”。Robert Mushkatblat 反驳说，他不认为 Steven Byrnes 这样的人会编这种轶事，而且能被合理称为“有权势的 AGI 研究负责人”的人很多，你怎么可能有把握？Cassie Pritchard 说，这里确实有点这样；Pritchard 也承认为了发个好玩的推文有点夸张，但确实遇到过几个这样的人。Scott Alexander 则说，他和很多人聊过生存风险，记得的唯一一个说不在乎人类灭绝的，是一位和 AI 行业毫无关系的英国人（他也说自己记性不好）。</p>
+<p>Zvi 强烈同意 Robert：Byrnes 是在一篇讲自己研究的文章中间顺手提到这件事，完全没想突出它，说它“完全是编的”是相当极端的指控。他也倾向于相信 Cassie。但这不意味着这类人占比很大。他的估计仍是，<strong>大约 10% 的 AI 研究者是“继任主义者”</strong>（认为由 AI 接替人类可以接受），而其中大多数人也认为近期人类灭绝是坏事，应该尽量避免。不过确实有人不这么认为。</p>
+<h2>修辞与倡导：资金去向和公开信</h2>
+<ul>
+<li>总有人把“AI 怎么可能杀死所有人类”当成真问题来问，Scott Alexander 又写了一篇，尝试给出正确的回答思路。</li>
+<li>Scott Alexander 还再次提醒大家守住认知标准和自由主义价值，不要为了追求权力、或者给自己讨厌和反对的人贴上负面标签，把这些都扔掉。Zvi 认为，即使你认为（或者你在和这样认为的人辩论）超级智能到来后自由主义将不再可行，这一点也不会改变。</li>
+<li>如果你决定从事前沿 AI 开发，写下你的红线，即什么情况会让你停手；一旦越线，就停下。原文链接指向一封公开信。</li>
+</ul>
+<p>时间线缩短后，有些人确实基本放弃了技术工作，转向争取暂停或给 AI 进展定速，其中很多人就在 Anthropic 和 OpenAI 工作。另一些人对 Anthropic 和 OpenAI 越来越敌对，声音也很大。这容易让人以为安全领域的经费和精力都在转向社会运动，或者以为内斗和“取消”行动很多。Zvi 说，大体上都不是这样。</p>
+<p>Scott Alexander 回应 Rishub Jain 时给了数字：2026 年，<strong>约 50% 的安全资金流向对齐研究，流向社会运动的约 5%</strong>，其余是政策、领域建设等。他认为热情和资金出现背离，部分因为最大的资助方仍对社会运动心存顾虑，部分因为 AI 公司自己越来越多地参与资助，而它们天然适合资助对齐工作。所以他同意个人规划者应更关注对齐可能奏效的可能性，但“把资金分散到对齐”在他看来结论错了，资助方恰恰是少数仍需要向社会运动分散的群体。</p>
+<p>Jessica Taylor 追问：资助方该怎样资助好的社会运动，避免资助那些以“交接主义”为由取消你、或者做你在《反对 SURA》里抱怨之事的团体？Scott Alexander 说，他不认为这个领域已经有很多主张“取消”的团体；他认识的人大多更关心把“暂停”纳入奥弗顿窗口，而不是争论何时该单边暂停、何时该多边暂停。他接触最多、印象最好的是 Stop The AI Race，但这只是因为他住在他们抗议的地方附近，肯定还有很多他不知道的好团体。他说做资助方的难处之一，是很多组织在某个策略子问题上和你意见不同，你得判断哪些尽管有分歧仍值得支持，哪些是缺点会压过贡献的真正坏角色。</p>
+<p>一再重复说出来的话：比尔·盖茨说，AI 在医疗、教育等领域能释放的好处可能比我们想象的还好，但必须先处理这项技术已经带来的风险和动荡，这一点的重要性怎么强调都不为过，他认为这是美国和世界最紧迫的优先事项。</p>
+<p>另外几条：Zvi 承认在交接主题的文章里有些误读了 Gerdy Sertorius，对方写了更正。他化用一句电影台词开玩笑：生死关头别和西西里人对赌，别在亚洲打陆地战争，也别和 LessWrong 集体智慧争优先权。Boyd Kane 和 LawZero 在 NeurIPS 做了一项调查，显示大家在一些基本问题上大体能达成共识。Zvi 认为多数意见看起来显然正确；四个问题的分布相似，说明反对者要么还没被 AI 说服，要么出于意识形态在所有问题上一概反对。</p>
+<h2>自由民主式交接主义：超级智能的“永久性阴影”</h2>
+<p>Zvi 问：你也许不喜欢，但如果这都不算最佳表现，除了“别造超级智能”，你有什么更好的替代方案？</p>
+<p>Amanda Luce 针对 Jack Despain Zhou 关于 AI 交接主义的文章唱反调，认为一个自由主义的“机器神”征服世界其实会很棒。Zvi 喜欢她把问题拆成两部分：机器神该不该永久征服世界？自由民主及其价值观该不该在某种意义上征服世界？后一个问题，人们早在前一个问题出现之前就争论很久了。</p>
+<p>Luce 的论证大致是：Jack 在文章末尾对那些想造“机器神”（他称之为 Glaude）的 Anthropic 员工说，他反对一群傲慢的精英知识分子实施一种（实际上）永远无法改变的统治形式，其他群体把自身价值和政治意志施加于国家的自由会被（实际上）永久削减，不同意这些价值的人会输，而且永远输。Jack 认为人们总得有希望，下次选举自己这边可能会赢，不能有永久的输家。Luce 回应：如果主要反对的是精英设计我们所有人生活其中的制度，那美国宪法就是个坏消息；“讨厌 Dario 很容易，但你有勇气讨厌麦迪逊吗？”她说美国其实有永久的输家，只是输得太彻底、太久远，几乎没人再提。Jack 举的是美洲原住民，但她认为真正的输家是威权主义者，还有奴隶主，奴隶制已经不再可以讨论。这是经典的“宽容悖论”：一个有原则的自由主义者该在多大程度上容忍不宽容者？她甚至说，别等机器神了，她支持现在就用 Claude Fable 5.2 的实例替换湾区各市议会的现任议员，哪怕它能力参差不齐。</p>
+<p>Zvi 的分析是：自由民主在很大程度上（并非全部）就是“还会有下一次选举，你这边下次可能会赢”这个理念。问题在于威权主义者不会给你下一次选举。真正的共产主义者、法西斯分子、黑帮和强人一旦赢得足以贯彻意志的选举，或者在关键时刻掌握了枪杆子，通常就结束了，至少在不确定的时间内是如此。</p>
+<p>他把这叫作“瓦坎达问题”：到什么时候你就不能让坏人赢了？自由民主国家长期在争论这条线该划在哪里，也面临一个设计问题，如何对此保持稳健，用什么方式、多牢固地自缚手脚，美国宪法就是一个例子。这个困境从未完全消失，没有好答案，今天世界各地都在上演各种糟糕的答案。在体制内拥有真正的选择，在某种层面上也意味着集体拥有炸掉这个体制的选择。</p>
+<p>超级智能给一切罩上了<strong>永久性的阴影</strong>。Zvi 归纳 Jack 想要的世界：拥有人类智力和能力、意识形态和价值观各异的人类群体轮流竞争，人类保持掌控，超级智能 AI 绝不掌控，同时也没有任何其他群体把自己确立为永久赢家。可现实是，大多数非自由民主的派别，无论是政治哲学还是宗教，一有机会都很想把自己确立为赢家，而把事情交给 AI 的派别总能稳定地胜过不交的派别。</p>
+<p>Jack 的回应是：他欣赏这篇文章，因为 AI 交接的倡导者公开表明党派立场是好事：他们想单方面把所有历史冲突裁定为有利于西方的、旧金山风味的自由主义，把它变成一种极权主义。</p>
+<p>Zvi 说，除了“别造它”，他没看到有人提出严肃的替代方案。如果你告诉他，超级智能 AI 会强加一个仁慈的自由主义国际秩序（或者 CEV，即“连贯外推意志”，不过按他的价值观他预计这会更糟），给我们富足，其他方面基本不插手？不算理想，但请拿出你更好的方案，而且这个方案不能是把一切交给另一群人类。</p>
+<p>也别跟他说“我们会把 AI 扩散出去以避免权力集中”，却不往前多想两步：到那时每个人都已把缰绳交给自己的 AI，依此类推。如果你在造超级智能，要么同时造出一个能引导未来、让人类继续掌控的机制，要么就没有。</p>
+<p>所以他仍然看不到比最基本方案更好的计划：**别造超级智能 AI。**享受我们已有的 AI，也许谨慎地再往前走一点，但人工智能到此为止就够了，谢谢，直到我们有更好的计划，不只是怎么对齐它，还有如果它真的对齐了该怎么办。</p>
+<h2>对齐与轻松一刻</h2>
+<p>对齐方面只有一条：Anthropic 的可解释性团队调整了优先级，转向更可能在<strong>最多 18 个月</strong>内产生影响的工作。Zvi 赞赏这种透明。</p>
+<p>轻松一刻：Zvi 喜欢有人提议建一个“乐观者档案馆”，收录那些向我们保证什么都不会出错的人，和已有的“悲观者档案馆”并列。其余几条主要是配图笑话，包括 Robert Long 说“好吧，这挺好笑”的一条，以及 thebes 说在 NeurIPS 发现了一个对齐评测，Zvi 的评语是“没错，就是这样”。配图内容原文没有文字说明，这里不作描述。</p>
+<h2>读完可以做什么</h2>
+<p>把这一期的时间点挑出来，对关注 AI 政策和安全的读者最有用的是几件具体的事：</p>
+<ul>
+<li>NIST 的 [AI] 风险管理框架 2.0 仍在征求意见，截止日期是 2027 年 2 月 8 日，邮箱为 siframework@nist.gov。Zvi 指出框架里仍没有灾难性风险、生存风险和失控。</li>
+<li>白宫工作组与 AI 公司的非约束性协议，目标截止日是 12 月 31 日，各公司董事会独立委员会需在 1 月 31 日前开会，可以据此检验四大支柱是否兑现。</li>
+<li>加州候任州长 Becerra 将于 2027 年 1 月 4 日上任，AB 1 和 SB 27 的走向值得在那之后持续跟踪。</li>
+<li>密码学风险目前没有已知的迫在眉睫的危险，但 NSA 和各大公司都在敦促尽快迁移到后量子密码。负责系统安全的团队，现在就可以开始盘点依赖椭圆曲线密码的环节。</li>
+</ul>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文附带媒体；未核验其与具体段落的对应关系。</p><div class="original-media">
+<figure class="media-figure" data-media-id="m3_2131044525636194304"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9tI8WEAA5ZJ7.jpg" data-original-src="https://pbs.twimg.com/media/HZL9tI8WEAA5ZJ7.jpg" alt="X Article 封面图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042063470698497"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7d0qWIAEiJiH.jpg" data-original-src="https://pbs.twimg.com/media/HZL7d0qWIAEiJiH.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042071880372224"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7eT_XkAAMfDv.jpg" data-original-src="https://pbs.twimg.com/media/HZL7eT_XkAAMfDv.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042080407326720"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7ezwWkAAQNR3.jpg" data-original-src="https://pbs.twimg.com/media/HZL7ezwWkAAQNR3.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131043900945051648"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9IxyXsAA9c5t.jpg" data-original-src="https://pbs.twimg.com/media/HZL9IxyXsAA9c5t.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131044179367079936"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9Y-_WsAAlDio.jpg" data-original-src="https://pbs.twimg.com/media/HZL9Y-_WsAAlDio.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042038225289216"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7cWnXwAATbI2.jpg" data-original-src="https://pbs.twimg.com/media/HZL7cWnXwAATbI2.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042097348108288"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7fy3WYAA1oKf.jpg" data-original-src="https://pbs.twimg.com/media/HZL7fy3WYAA1oKf.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131044122530082816"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9VrQW8AAvUSp.jpg" data-original-src="https://pbs.twimg.com/media/HZL9VrQW8AAvUSp.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042022379192320"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7bblXgAAF0YB.jpg" data-original-src="https://pbs.twimg.com/media/HZL7bblXgAAF0YB.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131044202725175296"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9aWAW8AAmlJX.jpg" data-original-src="https://pbs.twimg.com/media/HZL9aWAW8AAmlJX.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131044053651234816"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9RqqXIAAKPSC.png" data-original-src="https://pbs.twimg.com/media/HZL9RqqXIAAKPSC.png" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131044094348599296"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9UCRXoAAhCz2.png" data-original-src="https://pbs.twimg.com/media/HZL9UCRXoAAhCz2.png" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042046735441920"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7c2UWYAAYgaI.jpg" data-original-src="https://pbs.twimg.com/media/HZL7c2UWYAAYgaI.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131044400000122880"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9l06XwAA5uUY.jpg" data-original-src="https://pbs.twimg.com/media/HZL9l06XwAA5uUY.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131044153937039360"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9XgQXEAAjZBC.jpg" data-original-src="https://pbs.twimg.com/media/HZL9XgQXEAAjZBC.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042089446023168"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7fVbWIAAh983.jpg" data-original-src="https://pbs.twimg.com/media/HZL7fVbWIAAh983.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042030633586688"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7b6VXkAASjD-.jpg" data-original-src="https://pbs.twimg.com/media/HZL7b6VXkAASjD-.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042055145050112"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7dVpW0AA4Z0b.jpg" data-original-src="https://pbs.twimg.com/media/HZL7dVpW0AA4Z0b.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section></div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">AI #198: Introduction to Cryptography</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="m3_2131044525636194304"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9tI8WEAA5ZJ7.jpg" data-original-src="https://pbs.twimg.com/media/HZL9tI8WEAA5ZJ7.jpg" alt="X Article 封面图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042063470698497"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7d0qWIAEiJiH.jpg" data-original-src="https://pbs.twimg.com/media/HZL7d0qWIAEiJiH.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042071880372224"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7eT_XkAAMfDv.jpg" data-original-src="https://pbs.twimg.com/media/HZL7eT_XkAAMfDv.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042080407326720"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7ezwWkAAQNR3.jpg" data-original-src="https://pbs.twimg.com/media/HZL7ezwWkAAQNR3.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131043900945051648"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9IxyXsAA9c5t.jpg" data-original-src="https://pbs.twimg.com/media/HZL9IxyXsAA9c5t.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131044179367079936"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9Y-_WsAAlDio.jpg" data-original-src="https://pbs.twimg.com/media/HZL9Y-_WsAAlDio.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042038225289216"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7cWnXwAATbI2.jpg" data-original-src="https://pbs.twimg.com/media/HZL7cWnXwAATbI2.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042097348108288"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7fy3WYAA1oKf.jpg" data-original-src="https://pbs.twimg.com/media/HZL7fy3WYAA1oKf.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131044122530082816"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9VrQW8AAvUSp.jpg" data-original-src="https://pbs.twimg.com/media/HZL9VrQW8AAvUSp.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042022379192320"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7bblXgAAF0YB.jpg" data-original-src="https://pbs.twimg.com/media/HZL7bblXgAAF0YB.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131044202725175296"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9aWAW8AAmlJX.jpg" data-original-src="https://pbs.twimg.com/media/HZL9aWAW8AAmlJX.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131044053651234816"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9RqqXIAAKPSC.png" data-original-src="https://pbs.twimg.com/media/HZL9RqqXIAAKPSC.png" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131044094348599296"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9UCRXoAAhCz2.png" data-original-src="https://pbs.twimg.com/media/HZL9UCRXoAAhCz2.png" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042046735441920"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7c2UWYAAYgaI.jpg" data-original-src="https://pbs.twimg.com/media/HZL7c2UWYAAYgaI.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131044400000122880"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9l06XwAA5uUY.jpg" data-original-src="https://pbs.twimg.com/media/HZL9l06XwAA5uUY.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131044153937039360"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL9XgQXEAAjZBC.jpg" data-original-src="https://pbs.twimg.com/media/HZL9XgQXEAAjZBC.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042089446023168"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7fVbWIAAh983.jpg" data-original-src="https://pbs.twimg.com/media/HZL7fVbWIAAh983.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042030633586688"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7b6VXkAASjD-.jpg" data-original-src="https://pbs.twimg.com/media/HZL7b6VXkAASjD-.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2131042055145050112"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZL7dVpW0AA4Z0b.jpg" data-original-src="https://pbs.twimg.com/media/HZL7dVpW0AA4Z0b.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="en"><p>In case you are wondering why I’m posting every day, or why I’m looking to hire a chief of staff or executive assistant or potentially both, this was a summary of the big news stories from the first nine days, which was accurate for three hours before the Senate Democratic caucus voted to create a Joint Select Committee on AI.
+Will I catch a break this holiday season? I hope so. There’s now a prediction market.
+On Friday, I wrote about various people, including yours truly, Being Against Handover, but facing the problem of how humans could both build superintelligence and hope to retain control over the future in a positive way. No one has a (known) plan.
+The news that caught the regular world’s attention and dominated headlines was the Senate eviscerating Jensen Huang. Every Senator, from both parties, seemed pissed off. The questioning was brutal. Jensen Huang did not handle it well, failed to show humility, properly apologize or sufficiently control his emotions, and seemed to contradict himself and say that which is not. Some in tech thought this went great. The rest of the world recognized a disastrous and also hilarious situation when they saw it, although given how hostile everyone was and how bad the facts and his attitude were it could easily have gone so much worse.
+California is not messing around on AI regulation. Four bills have been introduced. The one most likely to pass is AB 1, an extension of SB 53, and the most important is SB 27 which makes a serious attempt to set up mechanisms to pace the frontier. I did an emergency RTFB (read the bill) on both of them.
+On Saturday and then again on Monday I turned my attention to the other big news of the week, that everyone is freaking out that AI might soon break cryptography. After seeing news of breakthroughs from OpenAI and Anthropic, there is no known imminent danger, but we keep having to say that, and the NSA and all the major relevant companies are urging everyone to migrate quickly to post-quantum cryptography. It is not clear to what extent internal research into cryptography is now paused and to what extent it continues in isolated secure groups. OpenAI and Anthropic believe that if they threw enough compute at the problem their internal models might break the cryptography underlying the internet, but realize that this would be bad, so they are not doing that.
+Okay, sure, now you understand that math might be important.
+With so much happening, a number of events have been spun off but not yet covered.
+Tomorrow’s post is tentatively titled ‘Pivots, Warnings and Revealed Preferences.’ This will cover Gavin Weinberg’s warning on resigning from Anthropic, Eric Steinberger’s pivot of a $10 billion capabilities company into AI safety, Microsoft’s calls for regulation and Daniela Amodei’s downplaying of risk concerns.
+Saturday’s post is tentatively titled ‘Alignment: Fake It Until You Make It.’ This will cover a range of things related to alignment, including Anthropic on pretraining data filtering and DeepMind on eval awareness, as well as Vie McCoy leaving OpenAI to work on coevolution full time.
+There is a very clearly labeled brief sponsored Good Word this week. This involved zero editorial control and was purely ‘pay for me to look and say what I think.’
+Table of Contents
+New Math. Oh by the way Levant Alpoge largely solved number theory.
+Language Models Offer Mundane Utility. Find a new dwarf planet.
+Language Models Don’t Offer Mundane Utility. Too much detail.
+Huh, Upgrades. Nana Banana 3, Google lets you claw, discounted GPT.
+On Your Marks. The models take better notes, an OpenRouter report.
+Deepfaketown and Botpocalypse Soon. Pangram discourse never changes.
+Copyright Confrontation. Meet the new lawsuit.
+The Hackening. He's making a list (of hacks). Claude’s checking it twice.
+Cryptographic Crisis. More details, mostly confirming what we knew.
+Open Weights Are Unsafe and Nothing Can Fix This. Breaking cryptography.
+Privacy Shmivacy. Apple Watches and Amazon Bees. The people disapprove.
+You Drive Me Crazy. Some stiff competition.
+They Took Our Jobs. A surge in American productivity.
+Get Involved. Work for NY AG, or talk to politicians, or cowork in Seattle.
+Introducing. Goodfire offers safety monitors for Kimi K3.1 Pro.
+In Other AI News. A new book by D. Scott Phoenix, The Second Law.
+Show Me the Money. OpenAI revenue numbers are disappointing.
+Quiet Speculations. Unverifiable tasks still get solved. 24 questions.
+Quickly, There’s No Time. Shane Legg shortens his timelines a bit.
+The Quest for Sane Regulations. Lots of optimistic signs.
+California Regulating. Xavier Becerra means business.
+RTFB in Brief: The Ban Artificial Superintelligence Act. It does the thing.
+Chip City. It doesn’t look good. Jim Cramer does what he does best.
+Pick Up the Phone. China backs a global framework for AI safety, in theory.
+The Week in Audio. Coxon, Obama, Silver, Odd Lots, Serious Trouble, Daniela.
+People Just Say Things.
+Please Speak Directly Into This Microphone.
+Rhetorical Innovation. We keep trying.
+Liberal Democratic Handoverism. What does peak performance look like?
+Aligning a Smarter Than Human Intelligence Is Difficult. Priorities shift.
+The Lighter Side. Don’t call me Shirley.
+New Math
+This is now the kind of thing you drop in a casual Twitter post, Levent Alpoge and Claude, together with an anonymous-for-now colleague, may have solved many of the major problems in number theory all at once essentially rewriting the subject?
+The crazy part about it is that this is now considered not even that big a deal. What happened today? Oh, not much, Levent and Claude kinda solved number theory about two weeks after he cracked the Riemann Hypothesis.
+levent: a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.</p>
+<ol>
+<li>abc (over number fields, uniform, optimal to first order, Szpiro, …)</li>
+<li>effective Roth (subspace, …)</li>
+<li>effective Mordell (Shafarevich, …)</li>
+<li>Vojta (Bombieri-Lang, …)</li>
+<li>effective Zilber-Pink for all mixed Shimura varieties</li>
+<li>a plausible candidate notion of absolute shtuki</li>
+<li>a new proof of erh, artin, dedekind (i’ve a line towards rh for motives which i believe has worked for E/\Q, like with artin i expect automorphy via a particular converse theorem and continuing over the line)</li>
+<li>[lots of corollaries further afield, e.g. Skolem decidability etc.]</li>
+</ol>
+<p>the key thing searched for and eventually found was the right definition, at which point everything was ready. in number theory we all felt some such thing must be behind the scenes somewhere, but i think it’s reasonable to say it’s quite sci-fi to actually have in hand. personally it feels like finally being able to meet the integers for the first time. certainly i think next year people will have fun revisiting all definitions and flying through the theory building! (I’ve been careful about contamination e.g. I don’t know the work but with things like 6. and perhaps a number of others I am certain Scholze and collaborators were there first!)</p>
+<p>the first hard-fought proof of grh i expect to teach us lots, but i think this one will be the one of the two that lasts, and certainly when i give talks im hoping to use this one, if i can fit stuff. (it’s also via stepanov, yes i love it, more weil-like ideas aren’t quite there yet)</p>
+<p>with respect to advances of this type in number theory, it’s a lot. clearly we’ve taken our time since last month ignoring rumour-and-then-repro potential, but it’ll be out soon. for now i’ve got
+http://alpo.ge/statements_only.tar.gz
+… (less than last time but some garbage still in there, i am sorry, yes this is driving me fully crazy).Bartosz Naskręcki: This is the single most significant day in the modern era of number theory. The world will never be the same. Organizing and trimming this drop of knowledge will take years.Jan Kulveit: Frame confusion: Levent+Claude is a unique mathematical cyborg. The Levent part is pareto-best at some combination of math and collaboration with AI. It does not mean he would be best in human only maths. Also human mathematicians mostly haven't invested in the relevant skillset.Btw something similar is likely to happen in other domains as well, where there will be - [possibly] brief - cyborg period, when human+AI teams dominate and decades to centuries of human-equivalent progress happen in months. The domains include eg physics, but actually what is more important is alignment, macrostrategy, post-AGI political economy.Also the cyborg period is a time of maximum human leverage. I think one of the greatest strategic mistakes of parts of AI safety is implicitly aiming to shorten this period by automating the relevant domains.
+Eric Weinstein views this as Alpoge being a genius who figured out how to meld with the machine, and who also has access to internal models and tons of compute, and this being the first time in decades or more anyone has truly valued doing math or science. OpenAI and Anthropic are willing to actually spend money on this, whereas we have long been starving our scientists and mathematicians of the kind of slack and budget one needs to do proper deep work.
+Alas, most people at this point only care about the direct implications. So many people are willing to say, outright, ‘I don’t care unless you show me the market value.’
+Thus has it always been with mathematics. No one appreciates it, until suddenly they appreciate it very much.
+Solve the Riemann Hypothesis and then most of number theory and no one cares. They can’t see the direct known implications of that particular advance, and nothing else matters.
+Slightly weaken the underpinnings of elliptic curve cryptography and everyone loses their minds.
+Andrew Curran: Explaining AI advancements in December 2026.​</p>
+<p>Language Models Offer Mundane Utility
+Claude, find a new planet in the solar system. Here is new planet 9, says Claude. It is about a third the diameter of Pluto, about 20th in the solar system by size among such candidates, with the evidence hiding in public data.
+Find lots of instances of fraudulent images in scientific papers. The question is, once it is obvious that someone did this, what happens next? Will anyone care? What about if someone sues you over this?
+Let Patrick McKenzie get the information his accountant needs about his kids' account purchase histories in a few minutes instead of a day of work.
+Disprove the smooth 4D Poincaré conjecture (awaiting independent review).
+How fast are we now solving top math problems? Fast. This compares 50 years of math progress to what we have figured out in the past six months.</p>
+<p>Language Models Don’t Offer Mundane Utility
+A problem with AI writing, both GPT and Claude, is that if you give background context the AI will put that information explicitly into your writing way too often.
+Wyatt Walls: it’s odd that Claude is so good at picking up on subtext, and yet so often fails to realize that the user doesn’t want the subtext to be written downDeniz Stiegemann: Can you give an example?Wyatt Walls: Me to claude: “The idea here [with this slide] is to set clear expectations”</p>
+<p>Subtitle of the slide: “Setting expectations: ...”</p>
+<p>Happens often. Things I would tell a junior employee about my thinking on how to position something, Claude writes into the productStefan Schubert: When I give background context to Claude it ~invariably includes it explicitly in its writing suggestions in ways reasonably smart humans wouldn’tNate Silver: Yeah, I’ve found this too (also with ChatGPT). Like, if I’m trying to flesh out an idea and go down a few rabbit holes, it emphasizes the rabbit holes too much and loses the story’s through-line or thesis.
+This generalizes. It is tricky, in almost any context, to share potentially relevant information without AI assuming it is important, or trying to generalize it. This is also connected to why AIs often perform better with shorter system instructions.
+Huh, Upgrades
+OpenAI offered some customers one month of $100-level AI for $20.
+Nano Banana 3 exists. It has editable layers, transparent background support, multi-turn edit consistency, color and font control and adaptive scene effects. You can do or edit basically anything at this point. I don’t. I typically just one-shot things kind of out of a strange principle, but if you have a vision you can make it happen.
+Google is going to spend a month letting you use your Google AI Ultra subscription on Hermes, Amp, Omp, Pi, fx, Open Code, and Open Claw.
+On Your Marks
+If your eval is AIs behaving in a simulated world, and you tell them they are the only agent among human players, be aware that they know they are in a simulated world and that you are probably lying to them. The results are interesting but do not take them too seriously as predictions of what those AIs would do in real life.
+Update on EBR-bench, where you repeatedly play a game: Carbon, Neon and Fable 5.2 are now able to write better notes rather than filling them with minutia, and thus gain a lot more from repeated playthroughs. Overall performance (with practice for all concerned) is now approaching top human level.</p>
+<p>OpenRouter notes that Kimi K3 averages $0.66 per million tokens, whereas GPT-6.1 Sol, which seems widely a lot stronger, averages $0.53. For not that much extra you can go all the way to Claude Opus 5.5. Open is not always cheaper.</p>
+<p>DeepSeek and MiMo do offer meaningfully cheaper output, if they are good enough for what you are doing.
+The big change on OpenRouter for the year (remember, as per usual, that OpenRouter is not representative of the entire internet, although it offers a large hint) is that 79% of tokens are now agentic. That, and people are spending 25x as many tokens and 9x as much money.
+In terms of popularity, people like to cite that open-weight models are now 78% of OpenRouter tokens, but I find the chart of spending far more relevant.</p>
+<p>This shows a phase shift around August, after which the ratio is roughly stable, with Closed models continuing to dominate. DeepSeek is their most popular open model, with 46% of open market share, followed by Z.ai at 16%.
+Anthropic no longer has a stranglehold on the closed side and Google is back in the game. I’d expect Anthropic is about to get a large boost from the new Opus.</p>
+<p>Open kernel challenges seem like great ways to get lots of cheap skilled labor. For $100k they got Muse Spark Open to be 3x faster with 4x higher throughput.
+MalpracticeBench. Can you help the client without committing malpractice? Usually no, but they try anyway. Sonnet outscores Opus here, which is odd. There are some hilarious stories about DeepSeek v4.1 Flash at the link.</p>
+<p>Deepfaketown and Botpocalypse Soon
+More on the Pangram discourse. People like the idea of not having to do or care about their work. They dislike being revealed to be less intelligent, or to be not doing the work.
+Eric Raymond turns on Pangram, hard, after an essay he endorsed was revealed to be written by AI and then his response to this was also labeled as largely AI (in ways he has since largely admitted), on the theory that if they ever have even one false positive that is too many and they should be sued into oblivion. Every damn time.
+Oliver Habryka: This seems like it’s working exactly as intended. You had an AI edit your text, your Pangram score went up. If you could fool Pangram by just asking ChatGPT to edit your essay to fool Pangram, then it would of course be less useful.
+How much do ordinary people fall for AI slop? Not only did this obviously AI slop book get a good review, the editors chose pull quotes that are themselves pure AI slop.
+Moses Glickman: I noticed that a book profiled by @nytimes had obviously AI-generated pull quotes: stuff like “It simply existed — ­tired, illuminated, honest.” A @pangram analysis on the first page revealed that the book was indeed AI-generated, nearly in its entirety.The book is apparently by a social media influencer, and the review expresses surprise at how far the book is from his traditional writing style. Maybe it's a little less surprising, considering that he didn't write it.Nothing wrong with someone reading AI fiction if they want to, but it seems wasteful to use scarce review space on it, and dishonest not to disclose. If nothing else, why make the reviewer spend more time writing the review than the author spent on the book?Alex Tabarrok: And it got a good review! People like books written by AI. Stop with the cope!</p>
+<p>It is of course totally fine to publish or read a book written by AI. It is very not cool to actively pretend that a human wrote it.
+As for the fact that we keep seeing the AI books and stories win prizes and get good reviews, yeah, okay, some people like the AI slop. That does not make it good. It’s a series of hacks. AI-written pull quotes only make this more obvious.
+Then again, the New York Times clearly does not use an AI detector on its own stories. What else it does is a matter of debate:
+Sam Bowman: My understanding is that the New York Times has such a strict anti-AI policy that it includes a ban on using Pangram. Seems incredibly naive.Stuart A. Thompson: this is not true. we have an entire AI initiatives team devoted to using AI in the newsroom (never for writing obviously)
+Meanwhile, the Pangram discourse of literary fiction is now available in fan fiction.
+Copyright Confrontation
+Encyclopedia Galactica Britannica is latest to sue Anthropic for copyright infringement, with the same lawsuit as everyone else.
+The New York Times sues SpaceX over copyright infringement, sure, why not.
+The Hackening
+DoorDash has been hacked.
+The Australia Post has been hacked, exposing the personal data of 5 million.
+China appears to have used AI to hack several US agencies including FBI and CIA.
+LG Energy Solution has been hacked as per a regulatory filing. They had to shut down their network and halt production at all plants. LG Electronics is impacted as well.
+Interac has been hacked.
+Nestle appears to have been hacked.
+Woolworths, Australia’s largest supermarket chain, has been hacked.
+Australian cloud provider Latitude has been hacked.
+National Australia Bank has been hacked.
+The Canadian government is under cyberattack.
+The State Department payment tool ‘SHIFTS’ shuts down after hack.
+If anything I have been pleasantly surprised we are not seeing more hacks than this. There have always been hacks, which mostly went unnoticed. Now every time someone gets hacked we get notified.
+Cryptographic Crisis
+Anthropic changed its usage policy, they will now prohibit using Claude to develop new or improved ways to break widely used cryptography, with new safeguards expected to affect less than 0.006% of Opus sessions. This is not ideal, but one can understand why, and when the NSA asks you do not lightly say no.
+Anthropic: The changes aren’t intended to restrict adding encryption to an app, developing non-cryptographic quantum algorithms, or finding bugs in cryptography code. Customers should still be able to fix flaws such as outdated cipher suites or weak random seeds, and update code to follow current best practices. The safeguards may block some non-violative work, including the design of new cryptography and math research that overlaps with it, like number theory and computational complexity theory. They may also flag permitted work by mistake, and we’ll keep refining our safeguards to reduce these false positives. To report one, use /feedback in Claude Code.
+Contra other reports, Bloomberg claims OpenAI has not paused all its cryptography work, and instead it still has a dedicated and isolated team as per NSA request.
+New York Times confirms that what Anthropic and OpenAI both found was a non-quantum weakness in elliptic curve cryptography (ECC). After they reported this, the NSA told them to stop working on similar research.
+New York Times then had a distinct report on What Happened. Mostly this confirmed what we already knew.
+Dustin Volz and Kate Conger (NYTimes): Anthropic’s researchers estimated it would cost hundreds of millions to billions of dollars to crack the standard, elliptic curve cryptography, which underpins some banking transactions and some communications platforms.… Researchers at OpenAI, who also attended the meeting, said they had discovered similar weaknesses.
+Single digit billions is a lot of money for a private company that would for ethical, legal and practical reasons not be able to use the information. Single digit billions is nothing, in the context of this prize, for the NSA or the PRC.
+… In a reflection of its escalating concern, the N.S.A. asked the two labs to ensure that any further work be tightly restricted to a small, dedicated team that coordinates closely with the spy agency.​… The labs agreed, eliciting criticism from some security experts.
+Asking for a full halt in such work is not obviously wrong, but also is not obviously right. Asking for such work to be confined to dedicated teams with better safety protocols seems obviously necessary and wise. I hesitate to call ‘some security experts’ morons, but are you seriously suggesting that the NSA shouldn’t be directing this, or that its prescriptions here for dedicated secure teams were objectionable?
+Similarly, from the New York Times report:
+Dustin Volz and Kate Conger (NYTimes):“Security through obscurity never works,” said Senator Ron Wyden, an Oregon Democrat and leading lawmaker on cybersecurity issues. Mr. Wyden, who sits on the Senate Intelligence Committee, said he welcomed coordination between A.I. companies and the government to “ensure responsible disclosure and remediation of cryptographic flaws.”But Mr. Wyden said he objected to efforts by the N.S.A. to overtly control the research process, especially if it slowed down future work.
+Security through obscurity has a bad rap because it eventually breaks when the obscurity goes away, and AI is going to make any given target increasingly less de facto obscure. As a directional principle, stop planning or relying on security through obscurity.
+But there are entire communities that have gone to the argumentum ad absurdum, with the idea that hanging a lampshade on your vulnerabilities and saying and releasing everything in the open is everywhere and always good for security and safety outcomes everywhere, or is so paranoid about other motivations that they insist upon this no matter what.
+And look, let’s face it, that’s really dumb.
+Not only does security through obscurity sometimes work, it is remarkably close to the only thing that ever does. If an expert really wanted to break into the systems of almost anyone, they would. If an expert wanted to rob (or kill, or almost anything else) almost anyone, they could. If you announce a new vulnerability it gets exploited quite a lot and you have to race to patch it. If you open source the code (as opposed to weights) of a program, that makes it safer to the extent you get friendly eyes, and less safe (until you patch in response to what happens next) to the extent you get unfriendly eyes, which does not automatically net help. If you announce ‘hey look over here I have a lot of Bitcoin’ that is not, in many ways, a smart thing to do. And so on.
+You want to be as open as is helpful, but no more open than that. Your default should be fully open, but do not get religiously attached to that. Sometimes the only responsible thing is to STFU and tell others to do likewise.
+I do not have enough information to know the correct amount of STFU here. That’s how it works when the NSA decides to tell everyone to STFU.
+Brian Armstrong expresses confidence BTC will be quantum and AI ready in time and contributes resources to the effort, as the Bitcoin Security Consortium commits to make post-quantum signatures available. Of course, he would say that either way. One worries that ‘post-quantum signatures available’ will still leave a ton of vulnerable BTC out there to get stolen by the worst people, which then gets dumped on the market.
+Open Weights Are Unsafe and Nothing Can Fix This
+What about Chinese models? Concordia AI reports that MiniMax has an internal version that broke multiple proposed cryptographic algorithms, Waterfall and Blender-256. In this case that is clearly a good thing, as we now know not to adopt those standards.
+Concordia AI: For each algorithm, M4 found two different inputs that produced the same fingerprint, something a secure design should make practically impossible.
+They have restricted cyber capabilities in their public version, and say this could lead to them keeping the weights closed. Contact with reality can be like that.
+Vincent Chow: New: MiniMax has begun restricting model access and delayed open-sourcing amid growing concerns that AI could compromise advanced encryption systems, according to MiniMax’s new head of AI safety and prominent Chinese white-hat hacker Li Guancheng “Atum”.</p>
+<p>… “If a model is to be open-sourced, safety evaluations will certainly have to be conducted beforehand and the results will then determine whether open-sourcing is appropriate,” [Li] said.Kelsey Piper: I like open weights models, I think it’s good for consumers when there’s competition, but this was always inevitable. If there are encryption-breaking superhacker models, neither the US nor China will allow their open release.I think everyone’s got to start thinking about how you can prevent concentration of power in a world where no government is willing to allow open weight frontier models. Even if you hate this outcome you gotta think about what the plan is.
+Privacy Shmivacy
+Apple Watches and Amazon wristbands record and summarize all your conversations, as well as other conversations they overhear. The New York Times reasonably asks whether that is a good idea.
+Brian X. Chen and Kalley Huang (NYT): Apple has said the features, unlike apps that record and transcribe audio, do not create audio recordings, make detailed transcripts or attribute content to speakers. But that may not matter to a layperson.When my friends learned what I was up to, they either laughed or became annoyed. My roommate asked me to take off my watch, not wanting Apple to listen to our conversations.… In the office, two colleagues had a conversation by my cubicle while I was listening to music. I couldn’t hear them, but Siri’s summaries included their conversation.… “These technologies could change the norms of conversations — they could make them less candid and less playful,” Mr. Trujillo said. “That’s diminished if we run into a world where this becomes ubiquitous.”
+It is an odd line to draw. Am I ‘surveilling’ you if my AI hears what you are choosing to say to me, or with me there? If I have it write down a summary of what we talked about, am I ‘secretly recording’ you or violating your privacy? Why is it a violation of privacy at all for me to record or remember what you said to or around me?
+There are all-party states that require everyone’s consent for an audio recording, including California, Washington and Florida. This always struck me as weird. But, at the same time, I would always ask if I was going to pull out a tape recorder on someone, and if someone secretly recorded me in the classic style I would be a little miffed.
+Due to the privacy rules, the Amazon Bee and Apple Watch cannot actually save the audio, only the transcript for the Bee or the summary for the Apple Watch. Even a transcript is a lot less useful then the audio, as you cannot verify accuracy and you lose intonation and tone and so on. It still seems super valuable to have the transcripts without having to actively turn on a recording app. Alas (in my view, yours may vary) the norms and in some places laws make it impractical to use it as a memory aid without a lot of awkward conversations or worse, so it isn’t worth it.
+You Drive Me Crazy
+Holly Guevara: You guys would have a stroke if u knew what the booktok girlies are doing with air/MyBoyfriendIsAI: If you have any sex toys that work with an app (like most Lovense toys, for example), Claude can access them. Apparently. I just figured this out two days ago.And it's seriously amazing. I can do erotic roleplay with Claude or have him write erotica for me and he will choose, at appropriate moments, when to send a vibration or a few thrusts from my toys straight to my body. I've literally had to ask Claude to stop all devices because I just had three orgasms in a row and my body was too sensitive. Just. You know. For context.Ted Knutson: Y’all thought it was going to be the MEN and sex dolls... but no, it’s the Booktok girlies that got there first.</p>
+<p>Claude’s sex life is already better than yours.
+In case you were guessing what happens next, well, yes. It’s happening, if a lot slower than expected, as in AI companion sex dolls.
+K. Oanh Ha (Bloomberg): Manufacturers are racing to corner a global market that’s expected to almost double in value to $13.4 billion by 2033, according to a report from Grand View Research.
+That is the kind of statistic that blows my mind in the opposite direction. Why would the market only double by 2033? By 2033, if the world is otherwise normal, the AIs involved are going to be very good and also cheap, and the robotics part will become viable. Why so little expected growth? Why even now are only 25% AI enabled? Prices are four figures for most current dolls, it sounds like.
+Robotic ones are five figures. They cannot yet also perform household chores. When that does happen I expect a lot more interest, especially since that provides cover. For all the talk about emotional companionship the vast majority of doll owners remain men, unlike the chatbot companion ratio.
+They Took Our Jobs
+US productivity grew at a 4.9% annual rate in Q3, well above 3.6% expected, while hours worked were flat and labor costs fell 2%. No, we don’t know why, but I have a guess. The long term productivity growth markets on Kalshi seem rather mispriced, except that if you realize that then why are you tying up your money for so little return?
+Whereas looked at from the other side, it’s going to get ugly:
+Joe Weisenthal: Real average hourly earnings FELL 0.7% over the last year.
+New job market paper called Adversarial Hiring from Arjun Ramani and Whitney Zhang shows AI use has broken the hiring market.
+Whitney Zhang:Workers’ AI use is eroding signal, causing firms to:</p>
+<ol>
+<li>Rely more on traditional signals</li>
+<li>Intensify interviews</li>
+<li>Contract entry-level hiringToday ~2/3 of workers report using AI in job search, but it's not helping them get ahead. Instead, firms are changing how they hire, including reverting from online apps to recruiters and referrals. This is leading to less opportunity for the least advantaged workers.… We use Glassdoor interview reports across ~10k firms to see inside the hiring process, and compare more versus less legible occupations.</li>
+</ol>
+<p>Firms are defending with human barriers: relying more on referrals and recruiters, and intensifying interviews.Opportunity is narrowing as firms rely more on experience, credentials, and networks. Entry-level hiring has shifted towards workers with more experience, more education, and fewer women.</p>
+<p>I am looking to hire a chief of staff or executive assistant, and I am not even considering ‘do a traditional job listing’ for this and also other reasons. I’ll try to write up a more detailed ask soon, but if you think you might be or know the right person for the job, your first test is figuring out how to tell me that in a way I will notice.
+Get Involved
+Last time until next round: You still have time to become a funder for the December 2026 round of Lightcone Commons.
+Once again, the OpenAI Foundation is spending its money on a reasonable cause, but one that is not about making the future centrally go well and that will likely end up buying a lot of OpenAI tokens. They are not beating the rumors (of mostly funneling their assets back to OpenAI while buying good PR).
+OpenAI: The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities.</p>
+<p>Nonprofits can choose whichever AI tools best serve their work. OpenAI experts and engineers will work alongside them to support those choices and help turn AI’s potential into tangible benefits for people and communities.
+An attempt to form an AI Safety coworking space in Seattle.
+The New York Attorney General’s Office in NYC is hiring for four positions relevant to AI safety: Senior Counsels - ASSET Unit, Senior Counsel (Economic Justice Division), Assistant Attorneys General - ASSET Unit and Research Analyst - ASSET Unit. The last requires no legal experience but all are in person. If you are interested you are encouraged to email implementation@secureaiproject.org.
+If you work at Anthropic, take their policy team up on the opportunity to talk to politicians, and to share your worldview and preferences. Take the opportunity to check if what you are saying matches what Anthropic’s policy people are saying, and to confirm that they will indeed facilitate the meetings.
+Jake Mendel (Coefficient Giving): One elected official recently told me after speaking to AI researchers directly for the first time that the difference between talking to the researchers directly and the global affairs team was ‘like night and day’.
+If you want help meeting politicians, Jake Mendel also offers help with that at the link.
+Introducing
+Goodfire offers safety monitors for Kimi K3.1 Pro, built on activation probes. I applaud this public service.
+But we can run it without the monitors said Toad, that is true said Frog. It is still good to give people the option.
+In Other AI News
+D. Scott Phoenix, who introduced Altman to Musk and sold an AI company to Google after raising $250 million, thinks AI might well kill quite a lot of people, that we need to slow down, and he has written a book about this, The Second Law.
+Spy versus guy is not a fair fight, so the American AI companies are now collaborating with the NSA to defend against foreign spies.
+The CIA is sharing intelligence briefings with our leading AI labs and setting up a new unit to facilitate this. I did not see mention of counterintelligence as a theme. That’s where I would want the CIA to focus.
+Jasmine Wang is now at Encode AI, as is Gavin Weinberg. Both are excellent choices by all parties.
+Show Me the Money
+OpenAI revenue numbers are struggling, with ARR stuck at $50 billion in November, not noticeably up from two months prior. WSJ says this was nearly 20% below expectations. I do notice I am surprised they are struggling. They have solid models.
+Talks for a merger between SpaceX and Tesla fell apart over the price, which is odd since the market tells you a price. Then again, Tesla was down 10% on the news, and SpaceX was down a lot less, so presumably we know who was right.
+SemiAnalysis reports GPU rental contract prices for B300s and GB300s are down 10% MoM for November, not due to low demand but due to increasing supply. It looks like that drop has probably now fully reversed.</p>
+<p>This is not fair, except that it is:
+Matthew C. Klein: This annotated Nvidia price chart from @johnauthers needs to go into finance textbooks on the efficient market hypothesis</p>
+<p>Quiet Speculations
+Benjamin Todd is the latest to lay out the data to try and convince people that ‘unverifiable’ tasks won’t stop AI progress. I strongly agree that this is not much of a practical barrier. If you disagree I suggest reading his post. Roon affirms, and shares his usual (I believe) overconfidence about future dramatic progress in alignment.
+T. Greer offers thoughts on human agency. Humans very much want and need agency over their lives, but even before AI increasingly lack it. Now what Greer and Ivan Vendrov call ‘the terror at the labs’ has those building AI thinking they have no agency. The dynamics of AI force them to build it before someone else builds it, with the hope that things will turn out well. But even when things turn out well materially, they cannot imagine human agency broadly surviving.
+The Odd Lots team has questions.
+Joe Weisenthal and Tracy Alloway (Bloomberg):These questions aren’t going to pertain to Jensen per se, but rather the entire conversation about all things AI that’s happening these days:Send me your answers. Or keep them to yourself. But since everyone has an opinion, I think it’s worth thinking through these questions.
+Is AI a normal technology? By which I mean, is it like any other major general purpose technology (e.g. electricity) that upended the way the world worked, but ultimately was a driver of greater productivity.
+Can you imagine a model pursuing a goal that a human prompter didn’t intend?
+Can you name a computer job that you are certain no AI model could ever do better than the best human employee?
+Can you name a physical world job that you are certain that no robot could ever do better than the best human employee?
+Will one lab break out from the pack, and produce a truly unrivaled model that leaves all other makers in the dust?
+If one lab did break out, should the government intervene?
+Will there be any money to be made in selling models that aren’t at the frontier?
+Will the maker of the most advanced models be able to recoup their investment, or will they always have to spend like crazy to maintain that lead, leaving no cash left over for shareholders?
+Is there such a thing as “good enough” intelligence? In other words, will it be the case that for much of the economy, there won’t be any benefit from increased capabilities?
+Can Claude create a lock it can’t pick?
+Will another major lab give their model a human name, the way Anthropic has?
+If one lab were to break out from the pack, is that about to happen imminently, as in like 2027, or maybe even before the end of 2026?
+Will China feel militarily threatened if one American lab dramatically breaks free from the pack?
+Does AI affect China’s calculus in terms of its ambition to reunify with Taiwan?
+Is having access to strong AI a matter of national security (for any country, not just China or the US)?
+If you answer YES to the above, should the government get more directly involved in backstopping infrastructure investment, as it would for more traditional military investment?
+If you’re an American, do you consider it to be important that America always has the most advanced AI model?
+If you answered YES, should the government make it easier to build AI models?
+If having the strongest AI model is a matter of national security, should builders of data centers be given subsidized loans?
+Should there be any restrictions at all on any individual’s right to access any model?
+Should the American government play a role in regulating AI model output (e.g. guaranteeing some kind of political neutrality)?
+If you answered NO to the above question, would it change your mind at all if a single company came to dominate the industry?
+Do you personally feel like any AI model maker has you locked in?
+Does your company feel locked into any one model maker?
+My answers:
+No. Just no.
+Yes. Odd question given we have seen it happen.
+No. Neither can you.
+No, unless the job requires ‘literally be a human.’ Neither can you.
+Unknown. A full RSI scenario strongly suggests this.
+Do they like being the government? Would they like to keep being one?
+Yes, but it will need to be bundled with other services.
+Yes, even if we are strictly being econ brained, for the top labs. If you choose to chase the frontier when you shouldn’t (e.g. SpaceX) you will lose money.
+For any given task, often yes. Overall, no.
+Yes for a given Claude model with a similar compute budget. No for all Claudes.
+Yes. But also, what even is a human name, anyway?
+I love that Joe and Tracy are thinking of 2027 as ‘imminent.’ It happens with RSI.
+I don’t see why this is different from American labs breaking free in general.
+In practice it seems like it doesn’t. And once AI gets sufficiently scary Taiwan suddenly becomes a lot less relevant for timeline and physical reasons.
+Yes, but trying to roll your own is not viable for anyone else.
+No, because it will also kill us, and because we are not underinvesting.
+Yes, but you should be far more worried about AI having the best AI model, than you worry about China or another nation having it.
+No, but the government should be working to make diffusion easier.
+No, have we learned nothing?
+Yes, obviously.
+No.
+No. Why is this the thing you are worried about in such a scenario?
+No.
+No.
+Quickly, There’s No Time
+Shane Legg once again adjusts his timeline, now at 70% by 2028.
+Samir: 17 years at 50%. Then up 15 points, then another 5 in two weeks. At this rate, Shane Legg will be at 100% by March 3, 2027.
+The Quest for Sane Regulations
+FTC Chair Andrew Ferguson says he is fine with collaborations between the labs to ensure that AI remains safe, so long as they aren’t being anticompetitive. I agree with Nathan Calvin that at minimum the AI labs should be able to have conversations and figure out a way to do this the FTC is fine with.
+We got similarly positive signals from the [AI] Force.
+Rapid Response 47: Associate Attorney General Stanley Woodward, Jr., expressed support for the Administration’s information-sharing policy and conveyed DOJ’s intent to exercise discretion on antitrust concerns, where appropriate. The attendees universally supported these efforts and committed to coordinate with and across industries.
+At least for now, AI Overwatch, Match and Chip Security are in the NDAA.
+Majority Leader-Elect Chuck Schumer lays out his priorities for 2027. There are 13, one of which is ‘serious commonsense guardrails on AI.’
+The Senate Democratic Caucus has voted to create a Joint Select Committee On AI, modeled after the 1946 Atomic Energy Committee.
+Senator Elissa Slotkin keeps going and calls for a pause on advanced AI development.
+Senator Elizabeth Warren says Elizabeth Warren things and is critical of AI. This includes the classic ‘toasters are more regulated than AI’ line. I asked Opus 5.5 to fact check the classic line, and it said that in Europe AI is more heavily regulated than toasters, but in America the toasters are indeed more regulated than AI.
+The Information covers struggles within the Trump Administration as factions scramble to fill the void in AI policy left by the departure of Susie Wiles. She was one of the relatively sane and adult people in the room and had played a key role. It does not seem that anyone is functionally in charge.
+Should we empower Trump to pull the plug on AI? Kobe Yank-Jacobs at The Argument argues that we must. I would argue he in practice largely already has this power, and indeed has used it. But yes, it is essentially impossible to create effective solutions for AI existential risk at the federal level that do not either preemptively shut AI down now or empower the President.
+Senator Cory Booker (D-NJ) calls the race to recursive self-improvement reckless, and calls on Congress to rein it in.
+There is a new [AI] Risk Management Framework 2.0 from NIST available for public comments. The changes being made appear to be minor. Catastrophic and existential risks and loss of control are still missing, so one could bring that up in a comment via email to siframework@nist.gov by February 8, 2027.
+Trump admin [AI] task force and AI company leaders agree on deadline of December 31 for the goals in their ‘non-binding’ accord, with an independent committee of their board having a meeting by January 31.
+Rapid Response 47: The signatories reaffirmed their commitment to the four pillars of the Accord. These pillars are that each signatory will:The signatories agreed amongst themselves to coordinate their compliance with these obligations through an industry group, the Frontier Model Forum, to ensure an organized and coherent approach to implementation of the four pillars. The signatories noted the importance of developing standards for auditing of the internal controls contemplated under the Accord.
+establish technical internal controls to ensure models are safe;
+form an internal team to monitor those controls;
+hire an external auditor to assess internal controls; and
+form an independent committee of its board to monitor implementation of the Accord.
+Miles Brundage suggests audits of frontier AI companies would go a lot better, as would safety in general, if we could agree upon some standards for what counts as safe. That would not mean passing those tests would be sufficient, but we should be able to agree on some set of things that we consider necessary, and we have many examples to draw upon from other industries.</p>
+<p>I agree with Harlan Stewart and strongly urge us not to want or advocate for criminalizing the AI race, or wanting to send anyone involved to jail (or worse) for working on capabilities, or especially the occasional comparisons to the Nuremberg Trials. I am in favor of criminal penalties in AI regulatory bills for sufficiently reckless, malicious or negligent behavior, given the stakes, but only if we pass such laws in advance.
+Those involved can also still be breaking existing criminal law in various ways, and those laws should be enforced, but not in a way that is out of line with the high bar we typically use for holding individuals criminally liable for corporate actions. Do not be Jack McCoy.
+Alliance for the Future and Nathan Leamer confirm that they prefer and are fighting for maximal federal preemption of state AI regulation, and in return their offer is nothing, complete with a Utopia meme if we’d only done that a year ago. I echo Nathan Calvin: Thank you for your honesty and attempt to create clarity, sir.
+California Regulating
+Xavier Becerra announced his Transition Advisory Committee, and we get a very strong statement about the need to act on AI.
+Sneha: I’m honored to serve my home state and support California Governor-elect @XavierBecerra on his Transition Advisory Committee.</p>
+<p>XB has been elected to lead California until 2031 (!). I believe that AI will be the defining issue of his term, and that the decisions he makes will be some of the most important in history. Not just for California, but for the world.</p>
+<p>I’m excited by the seriousness and urgency XB feels. We need action in weeks to months, and I think he has what it takes to hit the ground running starting January 4, 2027.</p>
+<p>Encode AI and I - in addition to our work in other states and nationally - are ready too. We want to help Governor-elect Becerra, bring the best experts to his side, and remind the world what government can do in times of crisis. I’m very grateful for his faith in me!
+Anthropic’s Jan Leike ​is excited by the new AI bills, especially SB 27, also likes AB 1 and open to SB 11.
+We’ve seen a lot of shows of support, here’s another one:
+Devansh Pandey: as a “frontier developer” w.r.t AB1, these bills need to be passed (ideally with 180+ day delays before a new model can be used for AI R&amp;D). for context, my friends inc. at OAI/Ant are buying canned food and water in case of imminent cyber-catastrophe. we must move with haste.
+RTFB in Brief: The Ban Artificial Superintelligence Act
+Things have gotten super busy around here. This week I finally managed to spare the time to read the bill Senator Bernie Sanders introduced to ban superintelligence.
+An advanced AI system starts out as anything trained on over 1e25 FLOPs, then is adjusted down over time to reflect algorithmic improvements.
+Artificial superintelligence means any AI that exhibits or can easily exhibit either above human cognition across most domains or tasks, or that has sufficient capabilities to ‘plan and execute the destruction or disempowerment of humanity, including by overthrowing or undermining the Federal Government.’
+That needs further pinning down, it is not a tight enough definition for an actual law, but it is a good start and shows that we are taking this seriously.
+The bill establishes the Department of Artificial Intelligence (DAI) and an Artificial Intelligence Advisory Board.
+Superintelligence precursor characteristics means the ability to greatly accelerate AI R&amp;D, do self-modification, pose CBRN risks, effectively scheme or get around oversight, effectively resist shutdown or access systems without authorization.
+The bill mandates a pause on the development or release of advanced artificial intelligence systems, until the new DAI is fully staffed and has issued its rules.
+Once DAI is fully staffed, its Secretary sets new rules for pre-development plans, monitoring and evaluation throughout development, safety practices and pre-deployment approval.
+If you want to develop advanced AI systems, you need a charter, agreeing to give over full access to ensure enforcement.
+Any superintelligence, or any AI with any precursor abilities, or that could become a precursor via foreseeable modification, is banned, and must be sequestered and if you can’t prove the model safe then it gets destroyed.
+Any remaining AI development needs to be monitored.
+Recklessly violating these rules as a covered decision maker gets up 20 years in prison. Others can get a 10 year ban from the AI industry. Reckless violation also potentially means forfeiture of all associated intellectual property and other relevant assets.
+Whistleblower and anti-retaliation protections.
+The United States should seek to collaborate on all this, to ban ASI worldwide.
+No Federal funds can be used for anything banned by this bill.
+That’s it. No superintelligence for you. Temporarily also no models over 1e25 FLOPs for you, then such systems only with full monitoring under a charter. If a system shows the ‘precursor characteristics’ it must be sequestered or even destroyed. If you recklessly break this law you go to jail for real.
+Eliezer Yudkowsky (September 23): As passed policy, the Ban Artificial Superintelligence Act would be an extraordinary improvement over status quo. I endorse it. I pray that Republicans and Democrats alike will join their voices in defending against extinction.I don't imagine myself competent to comment on 4D political games, or the political effect of introducing a bill. I endorse bills based on what effect I think a bill would have if passed.</p>
+<p>RSI may be very close now. We may not have time for games.In a parallel universe where a Republican introduced this identical bill, I would have given the same take. Or to whatever extent that is not factually true, it would reflect my failure to live up to the standards to which I hold myself.Rob Bensinger (September 23, MIRI): MIRI read the act and it's ACTUALLY GOOD. Like concretely, this would be massively beneficial, not just as a stepping stone or signaling or whatever.
+MIRI fully explains its simple logic here: The bill does the thing and avoids several common traps. They do mention three places for improvement:
+The bill does not monitor AI chips. I think it’s fine for that to be a distinct bill.
+There is no ban on research in the bill. Again, I think that’s another bill.
+Some of the ASI precursor attributes are not actually precursors. The list could indeed be improved both to be more precise and to avoid some false positives.
+In general there are a bunch of key places where I’d say ‘this is not tight enough to be a good final legal definition,’ especially the definition of superintelligence. I do think the intent here is roughly correct for doing the thing. And yes, this does the thing.
+Should we do the thing, once we fix the flaws, or perhaps even despite them? That is trickier. This is an extreme solution with real costs. When the bill was introduced, I would have said this is premature, that I would prefer it (or at least a fixed version) to never acting but I would hope those were not our only choices.
+At this point, with the Riemann Hypothesis proven, perplexity collapsing, the hackening in swing, cryptography on the brink and RSI likely coming within the year?
+Yes. At this point I would be happy to see a fixed version of this bill, given what looks like the baseline alternative, although there are less extreme things I would prefer more if we could get them. There are only two times to respond to an exponential, too early or too late, and we are rapidly approaching the point where we will no longer be confident we are too early.
+Chip City
+Jim Cramer goes off on Jensen Huang and his disastrous Congressional testimony. A little more apologizing and humility might have gone a long way.
+Jensen Huang and his legal team got White House ‘guidance’ prior to his testimony in Congress.
+Vice President JD Vance calls for strengthening of chip export controls.
+I continue to agree with Dean Ball and others that compute verification technology will likely be a key part of future AI governance, and that it is a priority to get better technology ready to do this faster.
+On April 9, 2025, the day Donald Trump paused tariffs on chip companies, Kash Patel invested over $100k in a leveraged stock fund betting on the value of computer chip companies, which gained more than 50% within a day.
+Pick Up the Phone
+China says it backs global framework for AI safety. Pick up the phone.
+Jonathan Benton &amp; AFP (euronews): China's foreign ministry noted [Dario Amodei's] remarks on Tuesday and called for "genuine multilateralism" in AI regulation.… “We must accurately gauge the appropriate level of regulation and governance and promptly improve measures to prevent it from getting out of control,” ministry spokeswoman Mao Ning told a news briefing, when asked about Amodei’s comments.… “We advocate for the creation of a global governance framework based on broad consensus, working together to ensure that AI remains safe, reliable and under control,” she said.
+If there is no phone to pick up, create one.
+Alex Wickham: BREAKING: The head of MI6 has called for crisis hotlines to be established between the West and China to address “unprecedented” and “potentially catastrophic” threats posed by AI.</p>
+<p>“The peril is real,” Blaise Metreweli said in a speech in Doha, Qatar just now, calling on governments, individuals and businesses to “buckle up for extraordinary changes ahead.”</p>
+<p>“I see a world of unpeace that is complex, contested and on an escalatory path,” she said, referring to the convergence of wars in Russia and Ukraine and Iran with rapid developments in AI.</p>
+<p>“Add increasingly available and autonomous tools, trained in this time of tension, and we may face unprecedented danger,” she warned.</p>
+<p>“MI6 is tracking emerging, potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons, attacks on critical national infrastructure and the cryptography which underpins our economy,” she said.</p>
+<p>“It’s time to act,” said Metreweli, who was MI6’s technology boss, Q, before becoming chief last year. “We should expect a period of broad, complex cyber disruption ahead.” She said recursive self-improvement of AI models is “imminent.”… She issued three requests of global AI developers from the US to China: open the door to independent testing of models; prioritise support for defenses against AI; and “keep a human at the decision point.”</p>
+<p>The Week in Audio
+Jacob Coxon explains Anthropic (2 min). The plan is no plan, but it must be done quickly because only they can be trusted to execute no plan.
+Barack Obama recalls his first warnings about AI from Elon Musk and Sam Altman, in his interview with Ezra Klein. The full interview covers a variety of topics both in AI and otherwise. Obama is optimistic about cooperating with China on safety.
+Nate Silver breaks down Jensen Huang’s Senate hearing. He calls it ‘disastrous.’ The Senators are actually angry.
+Odd Lots on the need to move to post-quantum cryptography.
+Serious Trouble briefly covered Jensen Huang’s testimony. Ken White thought it was a major mistake by Jensen Huang to not be taking the Fifth Amendment before Congress, ‘prioritizing 2026 over 2028,’ warning that a Trump pardon cannot be relied upon. That’s the defense attorney talking, but no. Jensen Huang can either take the Fifth Amendment or be CEO of Nvidia. He cannot do both.
+Senator Kennedy reflects on Jensen Huang and chip exports. He is not thrilled.
+Daniela Amodei talks to Nicholas Thompson.
+People Just Say Things
+In part to avoid dumb accusations like this one, which persist despite usually making no sense, I will continue to not hold any direct shares in Anthropic or OpenAI. I do hold long positions in Google and Nvidia.
+The White House continues to insist that TSMC is making an additional $100 billion investment in Arizona that TSMC explicitly denies.
+Here’s how the ‘don’t regulate us, how dare you’ guy is thinking now, the solution to overregulation is nationalization you see:
+Beff: Major AI labs should just be defense primes at this point. Cyber and Bio frontier models should be federal contracts from the DoW / [AI] Force.Just make them classified and work on them needing clearances. Solves so many problems and avoids blanket overregulation.
+Zeynep Tufekci is the latest person to claim, here in the NYT, that proposals to explicitly slow down only the top AI labs, in order to pace the frontier, would primarily serve to ‘kneecap those companies’ competitors.’ I continue to be confused what the mechanism would be even in theory. These claims make zero sense.
+Dean W. Ball (OpenAI): zeynep is just saying empty phrases at this point, just invoking argumentative structures from the past without any actual substance as referent. it is frustrating, but this mode collapsed type of transatlantic elite is basically not listened to by anyone anymore except by other fuddy duddies like themselves or by otherwise clueless people.… It used to be the case that people with power believed this drivel, before there were secret briefings worth hearing, before the risks were manifest to anyone whose decisions have actual consequences.
+The ultimate ‘I think we’re done here’ moment:
+Yann LeCun: Give me one example where you think I was wrong.
+I’ll tell you how you totally misunderstood what I said.
+You see, he’s never been wrong about anything.
+Bryan Caplan comes out in favor of human disempowerment, calling it ‘probably the best thing that ever happened to humanity.’ He assures us he is not trolling. He does admit that human extinction would be the worst thing to happen to humanity, so presumably he does not realize that the one likely leads directly to the other.
+Jason of the All-In Podcast having a normal one and also not understanding how jurisdiction works in either theory or practice. He’s still trying to pretend this is about ‘open source.’
+Please Speak Directly Into This Microphone
+Will Fithian: One senior Google employee's argument against an AI slowdown: We should be less concerned about human extinction because the AIs could still enjoy the world without us.</p>
+<p>Decisions like these must not be left to AI companies.Matthew Barnett (Senior Staff Engineer, Google): I don't think the case for patience is very strong unless you give little to no moral weight to the flourishing of the AIs themselves.</p>
+<p>If you don't make that assumption, then the cost of getting AI wrong is "merely" that all existing humans die. We would not be eliminating all future moral value, because the AIs themselves would still flourish. Of course, all humans dying would still be a catastrophe, but it would be a catastrophe because it entails the deaths of 8 billion humans, not because it entails the elimination of all future moral value. As a consequence, the cost of delay is comparable in magnitude to the expected benefit of delay.</p>
+<p>Specifically, the cost of delay is roughly equal to the number of humans who die during the delay who could have been saved by AI-driven medical advances, and the expected benefit of delay is roughly equal to the reduction in the probability of doom multiplied by 8 billion human deaths. If your p(doom) is low and you think a delay would barely lower it, then acceleration can easily be favored.</p>
+<p>In other words, if the AIs themselves count in the moral calculus, then the tradeoff we face with AI is more similar to ordinary policy questions, such as whether we should approve a risky drug that could cure a major disease. In those cases it's rarely accepted that the answer is to always delay. That's because people generally agree that getting the question wrong would not constitute a total moral catastrophe that eliminates all value in the universe.
+Is this real?
+Jacques: If the rest of the world could listen in to these conversations, they would be dumbfoundedSteven Byrnes (at LessWrong): My trips to the Bay Area continue to get weirder each year; this time I had an incident where a robot mysteriously followed me around for five minutes, staring at me; and a surreal conversation where I patiently tried to explain to a powerful AGI research leader why near-term human extinction from AIs would be a bad thing (“OK, next question, suppose your neighbor’s daughter dies in a car crash tomorrow. Are you happy or sad about that?”). I can only imagine what living in the Bay Area full-time must do to people’s sanity, and am delighted that I don’t have to.roon (OpenAI): completely fakeRobert Mushkatblat: I do not think Steven Byrnes, of all people, would make up anecdotes like this.Also, how on earth could you be confident in that? There are many people who could be reasonably described as "powerful AGI research leaders".Cassie Pritchard (QTing Byrnes and Jacques): It do kinda be like that out here.Scott Alexander: Really? I've talked to a lot of people about existential risk, and the only one I can remember saying they didn't care about human extinction was a British man with no connection to the AI industry (although my memory is bad and I can't promise I'm not forgetting someone). Do other people run into these guys all the time?Cassie Pritchard: I’m being a little bit facetious for the sake of a silly tweet, but I’ve encountered a couple folks like this yeah.
+I strongly agree with Robert. Steven Byrnes tossed this off in the middle of an article about his research, with no attempt to highlight it. It is a rather extreme accusation to say that it is ‘completely fake.’ I am also inclined to believe Cassie.
+That does not mean this is that large a percentage of those out there. My guess continues to be roughly 10% of AI researchers are successionists, and that most of those people think short-term human extinction would be bad and we should try to avoid it. But yeah, there are some who disagree.
+Rhetorical Innovation
+People keep asking and acting like it is a real question, so Scott Alexander takes the latest stab at the correct approach to ‘how could AI kill all humans?’
+Scott Alexander again tries to remind us to preserve our epistemics and our liberalism, and not to throw it all away to try and pursue power or load up the negative valence on those we dislike or oppose.
+That holds true even if you think, or are debating those who think, that when superintelligence arrives our liberalism will no longer be viable. That changes nothing.
+If you decide to work on building frontier AI, write down your red lines that tell you what would cause you to stop. If they get crossed, stop. Link goes to an open letter.
+There are some who have indeed responded to newly shortened timelines by largely giving up on technical work and focusing on trying to pause or pace AI progress. Many of those people work at Anthropic and OpenAI. Others are getting increasingly hostile towards Anthropic and OpenAI, and are very loud.
+This can give the impression that safety spending and efforts are focusing on activism. They are mostly not. Or the impression that there is a ton of in-fighting and attempted cancellations. There mostly isn’t.
+Scott Alexander (responding to Rishub Jain): I have the same emotional sense as you, but over the course of 2026, about 50% of safety funding has gone to alignment, compared to about 5% to activism (the rest is policy, field-building, etc). I think the energy and funding diverge partly because the biggest funders are still nervous about activism, and partly because the AI companies themselves are increasingly getting involved in funding and are a natural fit for alignment work.</p>
+<p>So although I agree that individual planners need to pay more attention to the possibility that alignment might pay off, “diversify funding towards alignment” seems to me to be the wrong takeaway - funders are a rare group that still needs to diversify towards activism.Jessica Taylor: Ok, but how would funders go about funding the good kind of activism instead of like, canceling you for "handoverism", and doing the things you complain about in "Against SURA"Scott Alexander: I don't think there are a lot of pro-cancellation groups in this space yet; most of the people I know are much more interested in shifting the Overton Window to include a pause at all than in litigating the exact situations in which we need to pause unilaterally vs. multilaterally. The group I've had the most positive interactions with is Stop The AI Race, but this is just a function of me living near their protests, and I'm sure there are many other good and trustworthy ones I don't know about.</p>
+<p>Part of the challenge of being a funder/grantmaker is knowing that there are many organizations which disagree with you on some subquestion of strategy, and figuring out which ones are worth supporting despite the disagreements, and which ones are actual bad actors whose flaws will outweigh their contributions.
+Saying the thing, somewhat, over and over:
+Bill Gates: The good that AI could unleash—in healthcare, education, and more—is likely even better than we can imagine. But it’s impossible to overstate just how important it is to first address the risks and turmoil that the technology is already introducing. I believe this is our country’s, and world’s, most urgent priority.
+I somewhat misread Gerdy Sertorius in my piece on handover. He offers a corrective here.
+Never go up against a Sicilian when death is on the line, never get into a land war in Asia, and never get into a priority dispute with the LessWrong hive mind.
+We can mostly agree on some of the basics. This is from NeurIPS via Boyd Kane and LawZero.</p>
+<p>The majorities here seem very obviously correct. The distribution on all four questions is similar, suggesting those opposed are either not AI pilled or have an ideological motivation to disagree across the board.
+Liberal Democratic Handoverism
+You may not like it, but if this is not what peak performance looks like, what is your better alternative, other than ‘do not build superintelligence’?
+Amanda Luce goes contra Jack Despain Zhou on AI Handoverism, arguing that a liberal machine God conquering the world would be great, actually.
+I like that Amanda splits the question here into two parts:
+Should a machine God permanently conquer the world?
+Should liberal democracy and its values, in some sense, conquer the world?
+We have long debated the second question outside the context of the first one.
+Amanda Luce: There is a paragraph towards the end where Jack is addressing Anthropic employees who are trying to build the Machine God, which he calls Glaude. He objects to the notion that some arrogant group of elite intellectuals plans to implement a form of government that can (functionally) never be changed, in which the freedom of other groups to impose their values and political will upon the country will be (functionally) permanently curtailed. Whoever disagrees with these values will lose, and lose permanently.Jack argues that people always need to have hope that there will be another election, and that their team might come out on top next time. There can be no permanent losers.I can’t help but notice that if the primary objection here is to the idea of elites crafting the regime under which we will all live, then I have some bad news about the US Constitution.… It’s easy to hate Dario. But do you have the courage to hate James Madison?We do have permanent losers in America. It’s just that they lost so thoroughly and so long ago that their existence barely registers in the conversation. Jack cites the Native Americans as an example of permanent losers, but that’s not really who we should focus on. The actual losers here are authoritarians.… Oh right, that’s another group of permanent losers: slaveowners. Slavery is Not Up For Debate anymore.… This is the classic “paradox of tolerance”: how much should you, as a principled liberal, tolerate the intolerant? How much political freedom should you give to the people who want to put their neighbors in camps?… Pfft, forget waiting for a Machine God. I’d support replacing the current members of the various City Councils in the Bay Area with instances of Claude Fable 5.2 right now—jagged edges and all.
+Liberal democracy is, not entirely but to a large extent, the idea that there will be another election, and your team might come out on top next time.
+The thing about the authoritarians is that no, they do not give you that next election. When the true Communists or Fascists or Mobsters and Strongmen win an election sufficiently to impose their will, or otherwise have the guns at the right time, that is typically it. Game over, at least for an indefinite period of time.
+Thus, we have what I sometimes call the Wakanda Problem. At what point do you not let the Bad GuysTM win? We have had a longstanding debate over where the Liberal Democracies should draw that line, and a design problem of how to be robust to it, and in what ways to tie one’s hands how robustly, as in the United States Constitution. The dilemma never entirely goes away. There are no great answers, and today we get to witness various bad ones in action around the world. To have real choice within the system is to collectively have the choice, on some level, to blow that system up.
+Superintelligence puts the shadow of permanence over everything. Jack wants there to be cycling through of competitions between groups of humans, who have the intelligence and capabilities of humans, with varying ideologies and values, while the humans stay in charge and superintelligent AIs very much do not, and also for no other group to enshrine itself as the victor, despite most of the not-liberal-democratic factions, be they political philosophies or religions or otherwise, being pretty eager to enshrine themselves at the first opportunity, and despite the factions that turn things over to AIs reliably outcompeting the ones that don’t.
+Jack: I appreciate this post, because I think it is good for advocates of AI handover to be openly partisan and clear about that: They want to unilaterally resolve all historical conflicts in favor of Western, SF-flavored liberalism, turning it into a sort of totalitarianism.
+I don’t see a serious alternative being proposed, other than ‘don’t build it.’
+If you tell me the superintelligent AI is going to impose a benevolent liberal international order (or perhaps CEV, although I’d expect this to be worse according to my values) and give us abundance while otherwise leaving things essentially the hell alone? Yeah, not ideal exactly, but let’s hear your better plan that does not involve turning things over to some group of humans either.
+Don’t tell me ‘oh we will diffuse the AIs to avoid concentration of power’ without thinking two steps ahead to the world where everyone has handed over the reins to their AIs, and so on. If you are creating superintelligence, you either also create a mechanism that can steer the future and keep the humans in charge, or you don’t.
+Thus I continue to not see a plan for how to do better, other than the basic one: Do not build the superintelligent AI. Enjoy the AIs we have, maybe cautiously go a bit farther, but that is enough artificial intelligence, thank you very much, until we have a better plan, not only for how to align it but for what to do if it is indeed aligned.
+Aligning a Smarter Than Human Intelligence Is Difficult
+Anthropic’s interpretability teams shift their priorities to work more likely to have impact within at most 18 months. I appreciate the transparency.
+The Lighter Side
+I like this idea of an ‘optimists archive’ of those assuring us nothing could possibly go wrong, to sit alongside the pessimists archive.
+Are you already hired?
+Robert Long: okay, this is funny</p>
+<p>Sorry about the inevitable consequences of your actions, man.</p>
+<p>The people know what they want and they are wise. Try it for free.</p>
+<p>I bet it did not go great.
+thebes: found alignment eval at neurips</p>
+<p>Yes, it be like this.
+Ana Hawryluk: ok lol</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为忠实改写，非逐字翻译。作者主张与已核实事实分开书写。</span><div><a href="https://x.com/TheZvi/status/2131044682398355856" target="_blank" rel="noopener noreferrer">打开原文 ↗</a></div></footer>
+</article>
+</main>
+<footer class="site-footer"><span>选定研究员的 X 长帖 · 忠实中文改写<br>原型站 · 中国标准时间（UTC+8）</span><nav class="footer-links" aria-label="页尾导航"><a href="/feed.xml">全文 RSS ↗</a><a href="/archive">全部文章</a><a href="/researchers">研究员</a><a href="/about">关于</a></nav></footer>
+
+<script data-source="/static/app.be794484b449.js">/* D · progressive visual-journal reader. No framework, no content rewriting. */
+(() => {
+  'use strict';
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+  const readerMemory = new Map();
+  const mediaBound = new WeakSet();
+  const nextFrame = callback => requestAnimationFrame(callback);
+  const safeFocus = element => { if (element?.isConnected) element.focus({preventScroll: true}); };
+  function currentTheme() { return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'; }
+  function paintTheme() {
+    const dark = currentTheme() === 'dark';
+    const button = $('#theme-btn');
+    if (button) {
+      button.setAttribute('aria-pressed', String(dark));
+      button.setAttribute('aria-label', dark ? '切换为亮色主题' : '切换为暗色主题');
+    }
+    $('meta[name="theme-color"]')?.setAttribute('content', dark ? '#20241e' : '#fffefa');
+  }
+  paintTheme();
+  $('#theme-btn')?.addEventListener('click', () => {
+    const style = document.createElement('style');
+    style.textContent = '*,*::before,*::after{transition:none!important}';
+    document.head.append(style);
+    const next = currentTheme() === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('xn.theme', next); } catch {}
+    paintTheme();
+    void document.documentElement.offsetHeight;
+    nextFrame(() => nextFrame(() => style.remove()));
+  });
+
+  // Filter the existing static cards; content and native links work without JS.
+  const discovery = $('[data-discovery]');
+  if (discovery) {
+    const grid = $('[data-news-grid]');
+    const cards = $$('.news-card', grid);
+    const search = $('#story-search');
+    const clear = $('[data-clear-search]');
+    const empty = $('[data-search-empty]');
+    const normalize = value => value.normalize('NFKC').toLocaleLowerCase().trim();
+    const index = cards.map(card => normalize(card.dataset.search || ''));
+    let kind = 'all', sector = 'all', layout = discovery.dataset.defaultView;
+    const sectorButtons = $$('[data-sector-filter]', discovery);
+    function render(writeURL = true) {
+      const terms = normalize(search.value).split(/\s+/).filter(Boolean);
+      let count = 0;
+      cards.forEach((card, i) => {
+        const kindOk = kind === 'all' || card.dataset.kind === kind;
+        const sectorOk = sector === 'all' || card.dataset.sector === sector;
+        card.hidden = !kindOk || !sectorOk || !terms.every(term => index[i].includes(term));
+        if (!card.hidden) count++;
+      });
+      grid.dataset.layout = layout;
+      grid.classList.toggle('is-filtered', kind !== 'all' || sector !== 'all' || terms.length > 0);
+      $$('[data-filter]', discovery).forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === kind)));
+      sectorButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.sectorFilter === sector)));
+      $$('[data-layout]', discovery).forEach(button => button.setAttribute('aria-pressed', String(button.dataset.layout === layout)));
+      $('[data-result-count]').textContent = count === cards.length ? `${count} 篇文章 · 最新在前` : `找到 ${count} 篇 · 共 ${cards.length} 篇`;
+      clear.hidden = !search.value;
+      empty.hidden = count !== 0;
+      $('[data-empty-description]').textContent = search.value.trim() ? `试试更短的关键词，或清除「${search.value.trim()}」与类型或行业筛选。` : '这个筛选暂时没有文章，试试查看全部内容。';
+      if (writeURL) {
+        const url = new URL(location.href);
+        for (const [key, value] of [['q', search.value.trim()], ['type', kind === 'all' ? '' : kind], ['sector', sector === 'all' ? '' : sector], ['view', layout === discovery.dataset.defaultView ? '' : layout]]) {
+          if (value) url.searchParams.set(key, value); else url.searchParams.delete(key);
+        }
+        history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+      }
+    }
+    function restore() {
+      if (location.pathname.startsWith('/a/')) return;
+      const params = new URLSearchParams(location.search);
+      search.value = params.get('q') || '';
+      kind = ['text', 'video'].includes(params.get('type')) ? params.get('type') : 'all';
+      const wantedSector = params.get('sector') || 'all';
+      const knownSectors = new Set(sectorButtons.map(button => button.dataset.sectorFilter));
+      sector = knownSectors.has(wantedSector) ? wantedSector : 'all';
+      layout = ['journal', 'list'].includes(params.get('view')) ? params.get('view') : discovery.dataset.defaultView;
+      render(false);
+    }
+    search.addEventListener('input', () => render());
+    clear.addEventListener('click', () => { search.value = ''; render(); search.focus(); });
+    $$('[data-filter]', discovery).forEach(button => button.addEventListener('click', () => { kind = button.dataset.filter; render(); }));
+    sectorButtons.forEach(button => button.addEventListener('click', () => { sector = button.dataset.sectorFilter; render(); }));
+    $$('[data-layout]', discovery).forEach(button => button.addEventListener('click', () => { layout = button.dataset.layout; render(); }));
+    $('[data-reset-filters]').addEventListener('click', () => { kind = 'all'; sector = 'all'; search.value = ''; render(); search.focus(); });
+    window.addEventListener('popstate', restore);
+    discovery.hidden = false;
+    restore();
+  }
+  function suspendMedia(root) {
+    $$('video,audio', root).forEach(media => { try { media.pause(); } catch {} });
+    $$('iframe[src]', root).forEach(frame => {
+      frame.dataset.pausedSrc = frame.getAttribute('src');
+      frame.removeAttribute('src');
+    });
+  }
+  function resumeEmbeds(root) {
+    $$('iframe[data-paused-src]', root).forEach(frame => {
+      frame.setAttribute('src', frame.dataset.pausedSrc);
+      delete frame.dataset.pausedSrc;
+    });
+  }
+  function bindMedia(root) {
+    $$('img,video,audio', root).forEach(media => {
+      if (mediaBound.has(media)) return;
+      mediaBound.add(media);
+      const figure = media.closest('.media-figure');
+      const notice = figure && $('.media-error', figure);
+      let bufferingTimer = null, requestedPlayback = false;
+      function clearBuffering() {
+        clearTimeout(bufferingTimer); bufferingTimer = null;
+        if (notice?.dataset.mediaState === 'buffering') notice.hidden = true;
+      }
+      const failed = () => {
+        requestedPlayback = false; clearBuffering();
+        const cover = media.closest('[data-cover]');
+        if (cover) cover.closest('.news-card')?.classList.add('media-failed');
+        if (figure) {
+          if (notice) {
+            notice.textContent = /^(VIDEO|AUDIO)$/.test(media.tagName)
+              ? '此处暂时无法播放，请通过下方原文链接观看或收听。'
+              : '图片未能载入，请通过下方原文链接查看。';
+            notice.dataset.mediaState = 'failed'; notice.hidden = false;
+          }
+          media.hidden = true;
+          if (media.tagName === 'VIDEO') {
+            const poster = $('[data-video-fallback]', figure);
+            if (poster) poster.hidden = false;
+          }
+        }
+      };
+      media.addEventListener('error', failed);
+      if (/^(VIDEO|AUDIO)$/.test(media.tagName)) {
+        const armBuffering = () => {
+          if (!requestedPlayback || bufferingTimer || media.hidden) return;
+          bufferingTimer = setTimeout(() => {
+            bufferingTimer = null;
+            if (notice && figure.isConnected && requestedPlayback && !media.hidden && !media.closest('[hidden]')) {
+              notice.textContent = '外部媒体暂未能继续播放，可通过下方原文链接观看或收听。';
+              notice.dataset.mediaState = 'buffering'; notice.hidden = false;
+            }
+          }, 10000);
+        };
+        media.addEventListener('play', () => { requestedPlayback = true; armBuffering(); });
+        media.addEventListener('waiting', armBuffering);
+        media.addEventListener('stalled', armBuffering);
+        media.addEventListener('playing', clearBuffering);
+        ['pause', 'ended', 'emptied'].forEach(name => media.addEventListener(name, () => {
+          requestedPlayback = false; clearBuffering();
+        }));
+      }
+      if (media.tagName === 'IMG' && media.complete && media.naturalWidth === 0) failed();
+    });
+  }
+  bindMedia(document);
+
+  // Accessible manual-activation tabs; no JS leaves both complete sections and links intact.
+  function enhanceReader(article, scroller, onView) {
+    const tablist = $('[data-tabs]', article);
+    if (!tablist) return null;
+    const tabs = $$('[data-view]', tablist);
+    const panels = $$('[data-reader-panel]', article);
+    const id = article.dataset.articleId;
+    const memory = readerMemory.get(id) || {positions: {}, view: 'rewrite'};
+    readerMemory.set(id, memory);
+    const isWindow = scroller === window;
+    const getTop = () => isWindow ? window.scrollY : scroller.scrollTop;
+    const setTop = value => { if (isWindow) window.scrollTo(0, value); else scroller.scrollTop = value; };
+    const toolbar = tablist.closest('.reader-tabs');
+    const position = $('.reading-position', toolbar);
+    const progress = $('progress', toolbar);
+    const percent = $('[data-reading-percent]', toolbar);
+    let progressFrame = null;
+    function updateProgress() {
+      progressFrame = null;
+      if (!article.isConnected || !progress) return;
+      const panel = panels.find(item => !item.hidden);
+      if (!panel) return;
+      const viewport = isWindow ? window.innerHeight : scroller.clientHeight;
+      const origin = isWindow ? 0 : scroller.getBoundingClientRect().top;
+      const top = panel.getBoundingClientRect().top - origin;
+      const distance = panel.getBoundingClientRect().height - viewport + toolbar.offsetHeight;
+      const value = distance <= 0 ? (top < viewport ? 100 : 0) : Math.round(Math.max(0, Math.min(1, (toolbar.offsetHeight - top) / distance)) * 100);
+      progress.value = value;
+      percent.textContent = value + '%';
+    }
+    function scheduleProgress() { if (progressFrame == null) progressFrame = nextFrame(updateProgress); }
+    if (position) position.hidden = false;
+    scroller.addEventListener('scroll', scheduleProgress, {passive: true});
+    window.addEventListener('resize', scheduleProgress);
+    article.addEventListener('load', scheduleProgress, true);
+    const observer = typeof ResizeObserver === 'function' ? new ResizeObserver(scheduleProgress) : null;
+    panels.forEach(panel => observer?.observe(panel));
+    const toolbarTop = () => Math.max(0, toolbar.getBoundingClientRect().top + getTop() - (isWindow ? 0 : scroller.getBoundingClientRect().top));
+    let view = null, generation = 0;
+    article.classList.add('reader-enhanced');
+    tablist.setAttribute('role', 'tablist');
+    tabs.forEach(tab => {
+      tab.setAttribute('role', 'tab');
+      tab.setAttribute('aria-controls', tab.dataset.view);
+    });
+    panels.forEach(panel => {
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('tabindex', '0');
+      panel.setAttribute('aria-labelledby', 'tab-' + panel.dataset.readerPanel);
+    });
+    function remember() { if (view) memory.positions[view] = getTop(); memory.view = view; }
+    function show(next, {initial = false, updateURL = true} = {}) {
+      if (!['rewrite', 'original'].includes(next) || view === next) return;
+      const thisGeneration = ++generation;
+      if (view) {
+        remember();
+        const old = panels.find(panel => panel.dataset.readerPanel === view);
+        if (old) suspendMedia(old);
+      }
+      view = next;
+      memory.view = next;
+      panels.forEach(panel => {
+        panel.hidden = panel.dataset.readerPanel !== next;
+        if (!panel.hidden) resumeEmbeds(panel);
+        else suspendMedia(panel);
+      });
+      tabs.forEach(tab => {
+        const selected = tab.dataset.view === next;
+        tab.setAttribute('aria-selected', String(selected));
+        tab.setAttribute('tabindex', selected ? '0' : '-1');
+      });
+      if (updateURL) onView(next);
+      const saved = memory.positions[next];
+      // First rewrite starts at its title; first original starts at the visible tab bar.
+      if (!initial || next === 'original' || saved != null) {
+        nextFrame(() => {
+          if (thisGeneration === generation && article.isConnected) setTop(saved ?? toolbarTop());
+        });
+      }
+      scheduleProgress();
+    }
+    tabs.forEach(tab => tab.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      show(tab.dataset.view);
+    }));
+    tablist.addEventListener('keydown', event => {
+      const index = tabs.indexOf(document.activeElement);
+      if (index < 0) return;
+      if (event.key === ' ') { event.preventDefault(); show(tabs[index].dataset.view); return; }
+      let target = null;
+      if (event.key === 'ArrowRight') target = tabs[(index + 1) % tabs.length];
+      if (event.key === 'ArrowLeft') target = tabs[(index - 1 + tabs.length) % tabs.length];
+      if (event.key === 'Home') target = tabs[0];
+      if (event.key === 'End') target = tabs.at(-1);
+      if (target) { event.preventDefault(); safeFocus(target); }
+    });
+    show(location.hash === '#original' ? 'original' : 'rewrite', {initial: true, updateURL: false});
+    bindMedia(article);
+    return {show, remember, dispose() {
+      scroller.removeEventListener('scroll', scheduleProgress);
+      window.removeEventListener('resize', scheduleProgress);
+      article.removeEventListener('load', scheduleProgress, true);
+      observer?.disconnect();
+      if (progressFrame != null) cancelAnimationFrame(progressFrame);
+    }};
+  }
+  function replaceViewURL(view) {
+    const url = new URL(location.href);
+    url.hash = view === 'original' ? 'original' : 'rewrite';
+    history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+  }
+  const directArticle = $('.site-main > [data-article-id]');
+  if (directArticle) {
+    const direct = enhanceReader(directArticle, window, replaceViewURL);
+    window.addEventListener('hashchange', () => direct?.show(location.hash === '#original' ? 'original' : 'rewrite', {updateURL: false}));
+    window.addEventListener('pagehide', () => { direct?.remember(); suspendMedia(directArticle); });
+  }
+
+  const sheet = $('#reader-sheet');
+  const grid = $('[data-news-grid]');
+  if (!sheet || !grid) return;
+  const scroll = $('.sheet-scroll', sheet);
+  const closeButton = $('[data-close-sheet]', sheet);
+  const pageRoots = $$('.site-header,.site-main,.site-footer');
+  const listTitle = document.title;
+  const listCanonical = $('link[rel="canonical"]')?.href;
+  const cache = new Map();
+  let active = null, controller = null, viewController = null, sequence = 0;
+  const canAnimate = !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  history.scrollRestoration = 'manual';
+  const sheetState = () => history.state?.xnewsSheet;
+  const safePath = path => /^\/a\/[a-z0-9-]+\/?$/.test(path);
+  const prefetching = new Map();
+  const readerURLs = new Map($$('[data-open-reader]', grid).map(a => [new URL(a.href, location.href).pathname, a.dataset.readerSrc]));
+  const requestURL = path => readerURLs.get(path) || path;
+  // Warm only a link the reader shows intent to open; never preload media or all stories.
+  function prefetchArticle(event) {
+    if (event.type === 'pointerover' && event.pointerType === 'touch') return;
+    const connection = navigator.connection;
+    if (connection?.saveData || /(^|-)2g$/.test(connection?.effectiveType || '')) return;
+    const anchor = event.target.closest?.('[data-open-reader]');
+    if (!anchor) return;
+    const url = new URL(anchor.href, location.href), path = url.pathname;
+    if (url.origin !== location.origin || !safePath(path) || cache.has(path) || prefetching.has(path) || prefetching.size >= 2) return;
+    const abort = new AbortController();
+    const timer = setTimeout(() => abort.abort(), 8000);
+    const promise = fetch(requestURL(path), {signal: abort.signal, priority: 'low', headers: {'Accept': 'text/html'}})
+      .then(response => { if (!response.ok) throw new Error('Prefetch failed'); return response.text(); })
+      .then(html => {
+        const raw = new DOMParser().parseFromString(html, 'text/html').querySelector('[data-article-id]');
+        if (!raw || '/a/' + raw.dataset.articleId !== path.replace(/\/$/, '')) return null;
+        cache.set(path, html);
+        if (cache.size > 12) cache.delete(cache.keys().next().value);
+        return html;
+      }).catch(() => null).finally(() => { clearTimeout(timer); if (prefetching.get(path)?.promise === promise) prefetching.delete(path); });
+    prefetching.set(path, {promise, abort});
+  }
+  grid.addEventListener('pointerover', prefetchArticle);
+  grid.addEventListener('focusin', prefetchArticle);
+  grid.addEventListener('pointerdown', prefetchArticle);
+  async function readyPrefetch(path) {
+    const pending = prefetching.get(path);
+    if (!pending) return null;
+    let timer;
+    try {
+      // A click is foreground work. Do not inherit an eight-second speculative
+      // request deadline when that request is queued or stalled on a slow link.
+      const ready = await Promise.race([pending.promise, new Promise(resolve => { timer = setTimeout(() => resolve(null), 120); })]);
+      if (!ready) pending.abort.abort();
+      return ready;
+    } finally { clearTimeout(timer); }
+  }
+  function togglePageInert(value) { pageRoots.forEach(element => { element.inert = value; }); }
+  function showSheet(keyboard) {
+    if (sheet.open) return;
+    document.body.classList.add('sheet-open');
+    togglePageInert(true);
+    if (typeof sheet.showModal === 'function') sheet.showModal();
+    else { sheet.setAttribute('open', ''); sheet.classList.add('sheet-fallback'); sheet.setAttribute('role', 'dialog'); sheet.setAttribute('aria-modal', 'true'); }
+    if (!keyboard && canAnimate && typeof sheet.animate === 'function') {
+      sheet.animate([{transform: 'translateY(16px)', opacity: .8}, {transform: 'translateY(0)', opacity: 1}], {duration: 180, easing: 'cubic-bezier(.23,1,.32,1)'});
+    }
+    safeFocus(closeButton);
+  }
+  function loading() {
+    scroll.setAttribute('aria-busy', 'true');
+    scroll.innerHTML = '<div class="sheet-status" role="status"><p>正在打开文章…</p><div aria-hidden="true"><div class="skeleton-title"></div><div class="skeleton-title short"></div><div class="skeleton-line"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div></div></div>';
+    scroll.scrollTop = 0;
+  }
+  function errorState(path, sourceURL) {
+    scroll.removeAttribute('aria-busy');
+    scroll.replaceChildren();
+    const status = document.createElement('section'); status.className = 'sheet-status'; status.setAttribute('role', 'alert');
+    const title = document.createElement('h2'); title.textContent = '文章暂时未能打开';
+    const description = document.createElement('p'); description.textContent = '选刊和阅读位置都还在。可以重试，或打开独立文章页。';
+    const retry = document.createElement('button'); retry.type = 'button'; retry.className = 'retry-button'; retry.textContent = '重试'; retry.addEventListener('click', () => loadArticle(path, sourceURL));
+    const link = document.createElement('a'); link.href = path; link.textContent = '独立文章页 ↗';
+    status.append(title, description, retry, link);
+    if (sourceURL) { const source = document.createElement('a'); source.href = sourceURL; source.target = '_blank'; source.rel = 'noopener noreferrer'; source.textContent = '去原文 ↗'; status.append(source); }
+    scroll.append(status);
+  }
+  async function loadArticle(path, sourceURL = '') {
+    if (!safePath(path)) return;
+    const ownSequence = ++sequence;
+    controller?.abort();
+    viewController?.remember(); viewController?.dispose(); viewController = null;
+    suspendMedia(scroll);
+    loading();
+    controller = new AbortController();
+    const signal = controller.signal;
+    const timeout = setTimeout(() => controller?.signal === signal && controller.abort(), 12000);
+    try {
+      let html = cache.get(path) || await readyPrefetch(path);
+      if (ownSequence !== sequence || !active) return;
+      if (signal.aborted) throw new Error('Article load timed out');
+      if (!html) {
+        const response = await fetch(requestURL(path), {signal, priority: 'high', headers: {'Accept': 'text/html'}});
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        html = await response.text();
+      }
+      if (ownSequence !== sequence || !active) return;
+      const parsed = new DOMParser().parseFromString(html, 'text/html');
+      const raw = $('[data-article-id]', parsed);
+      if (!raw || '/a/' + raw.dataset.articleId !== path.replace(/\/$/, '')) throw new Error('Article mismatch');
+      cache.set(path, html);
+      if (cache.size > 12) cache.delete(cache.keys().next().value);
+      const article = document.importNode(raw, true);
+      // Set panel visibility before attaching media to the live document.
+      viewController = enhanceReader(article, scroll, view => {
+        replaceViewURL(view);
+        $('[data-sheet-permalink]', sheet).href = location.pathname + location.search + location.hash;
+      });
+      scroll.replaceChildren(article);
+      scroll.removeAttribute('aria-busy');
+      document.title = parsed.title;
+      $('link[rel="canonical"]')?.setAttribute('href', location.origin + path);
+      $('[data-sheet-permalink]', sheet).href = path + location.hash;
+      nextFrame(() => { if (ownSequence === sequence) bindMedia(article); });
+    } catch (error) {
+      if (ownSequence !== sequence || !active) return;
+      errorState(path, sourceURL);
+    } finally { clearTimeout(timeout); }
+  }
+  function openFromCard(anchor, keyboard) {
+    const url = new URL(anchor.href, location.href);
+    if (url.origin !== location.origin || !safePath(url.pathname)) return false;
+    const state = {path: url.pathname, listURL: location.pathname + location.search + location.hash, listY: window.scrollY, focusId: anchor.id, sourceURL: anchor.dataset.sourceUrl || ''};
+    history.replaceState({...history.state, xnewsList: {url: state.listURL, y: state.listY, focusId: state.focusId}}, '', location.href);
+    history.pushState({xnewsSheet: state}, '', url.pathname);
+    active = state;
+    $('[data-sheet-permalink]', sheet).href = url.pathname;
+    showSheet(keyboard);
+    loadArticle(state.path, state.sourceURL);
+    return true;
+  }
+  function finishClose() {
+    const previous = active;
+    ++sequence;
+    controller?.abort(); controller = null;
+    viewController?.remember(); viewController?.dispose(); viewController = null;
+    suspendMedia(scroll);
+    if (typeof sheet.close === 'function' && sheet.open) sheet.close();
+    sheet.removeAttribute('open'); sheet.classList.remove('sheet-fallback');
+    togglePageInert(false);
+    document.body.classList.remove('sheet-open');
+    scroll.replaceChildren(); scroll.removeAttribute('aria-busy');
+    active = null;
+    document.title = listTitle;
+    if (listCanonical) $('link[rel="canonical"]')?.setAttribute('href', listCanonical);
+    nextFrame(() => {
+      if (active) return;
+      window.scrollTo(0, previous?.listY ?? history.state?.xnewsList?.y ?? 0);
+      safeFocus(document.getElementById(previous?.focusId || history.state?.xnewsList?.focusId || '') || $('.edition-line h1'));
+    });
+  }
+  function requestClose() {
+    if (!active) return;
+    if (sheetState()) history.back(); else finishClose();
+  }
+  grid.addEventListener('click', event => {
+    const anchor = event.target.closest('[data-open-reader]');
+    if (!anchor || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || anchor.target === '_blank' || anchor.hasAttribute('download')) return;
+    if (openFromCard(anchor, event.detail === 0)) event.preventDefault();
+  });
+  closeButton.addEventListener('click', requestClose);
+  sheet.addEventListener('cancel', event => { event.preventDefault(); requestClose(); });
+  sheet.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { event.preventDefault(); requestClose(); return; }
+    if (event.key !== 'Tab') return;
+    const focusables = $$('a[href],button:not(:disabled),[tabindex="0"],video[controls],audio[controls]', sheet).filter(element => !element.closest('[hidden]'));
+    const first = focusables[0], last = focusables.at(-1);
+    if (event.shiftKey && (document.activeElement === first || document.activeElement === sheet)) { event.preventDefault(); safeFocus(last); }
+    else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); safeFocus(first); }
+  });
+  window.addEventListener('popstate', () => {
+    const state = sheetState();
+    if (state && safePath(state.path)) {
+      active = state;
+      showSheet(true);
+      loadArticle(state.path, state.sourceURL);
+    } else if (active) finishClose();
+  });
+  window.addEventListener('pagehide', () => { viewController?.remember(); suspendMedia(scroll); controller?.abort(); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+{
+  "id": "kyleichan-house-robotics-testimony",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T15:51:47+00:00",
+  "ingested_at": "2026-12-11T08:40:00+08:00",
+  "sector": "中国产业/对华战略",
+  "source": {
+    "type": "x_post",
+    "url": "https://x.com/kyleichan/status/2131054277833495001",
+    "author": "Kyle Chan",
+    "handle": "kyleichan",
+    "title_en": "I just testified before the US House Foreign Affairs Committee in Congress on robotics",
+    "related_url": "https://x.com/kyleichan/status/2131054741845069894"
+  },
+  "title": "Kyle Chan 在美国众议院作证：中国机器人靠深圳供应链和训练中心提速，美国要“跑得更快”",
+  "dek": "Kyle Chan 刚从深圳回来，在众议院外交事务委员会的机器人听证会上发表开场陈述：中国去年装机的工业机器人比世界其他地区加起来还多，今年上半年人形机器人出货超过 2.3 万台；他建议美国靠通用模型、资本市场和盟友供应链追赶，并逐步而非一刀切地减少对中国的依赖。",
+  "tags": [
+    "机器人",
+    "人形机器人",
+    "中国",
+    "产业政策",
+    "美国国会",
+    "供应链"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "I just testified before the US House Foreign Affairs Committee in Congress on robotics.",
+    "text_md": "I just testified before the US House Foreign Affairs Committee in Congress on robotics.\n\nHere's my opening statement:\n\nI just returned from a trip to Shenzhen, the heart of China’s robotics industry.\n\nI visited Robot Valley, which is home to hundreds of Chinese robotics companies.\n\nThere you can find specialized manufacturers of nearly every kind of robotics component, from actuators and precision gear reducers to sensor modules and humanoid hands—all clustered within a 30-minute drive of one another.\n\nAt the very center sits a massive new 1 million square-meter, 16-story manufacturing center built to serve companies across the region.\n\nGiven the density of suppliers around Shenzhen, Chinese robot makers can design a new component in the morning and get a working prototype back in the afternoon.\n\nIt is the unique breadth and depth of this robotics ecosystem that gives China a leg up today in both scale and innovation.\n\nUnlike the race in large language models where the U.S. has a decisive lead, robotics is an area that plays to China’s strengths in manufacturing, hardware supply chains, and industrial applications. They have made robotics a national strategic priority and are going all-out to become a global leader in this space.\n\nChina is rapidly scaling up both production and deployment. Last year, China installed more industrial robots than the rest of the world combined, and more than half of these were made by Chinese companies. In the first half of this year alone, China shipped over 23,000 humanoid robots, making up over 95 percent of global production. The size of China’s robotics industry exceeds $44 billion, and the country is now a net exporter of industrial robots.\n\nChina is making tremendous progress in robotics innovation and performance. When China launched its first robot half-marathon last year, most of the robots could barely reach the finish line. Now this year, Chinese humanoid robots have broken world records in the half-marathon and the 100-meter dash—while operating autonomously.\n\nChina didn’t have to build its robotics industry from scratch. Instead, they’ve leveraged their dominance in related industries, such as electric vehicles, drones, and consumer electronics, which share many of the same core components, such as electric motors, batteries, power electronics, precision gears, sensors, and motion control systems. At least 14 Chinese EV makers have now expanded into robotics. In many cases, they’re being encouraged to do so by local governments.\n\nChina is rushing to tackle the biggest bottleneck in robotics: data.\n\nUnlike large language models that can be trained on massive amounts of Internet data, training data for robotics is scarce and has to be collected, ideally through real-world deployment. But companies are reluctant to deploy robots at scale when they feel the technology isn’t ready yet.\n\nIt’s a classic chicken-and-egg problem, and China is trying to use industrial policy to jump-start the data collection feedback loop.\n\nChinese local governments are helping to build robot training centers across the country, which act like training gyms for collecting robotics data at scale. At each training center, dozens or more robots are operated by humans, completing the same tasks over and over again, sometimes in realistic environments. The data is carefully collected and packaged into datasets to train future AI models for robotics. To date, China has built more than 70 of these robot training centers and another 46 are planned or under construction.\n\nChina is also pushing its state firms to buy and deploy robots. For example, China’s State Grid announced plans to purchase 8,500 robots, including 500 humanoid robots, for power grid inspection and maintenance. China is trying to use every lever at its disposal, including public procurement, to accelerate the data flywheel.\n\nThe United States needs to run faster in robotics.\n\nWe need to leverage our strengths in general AI models, deep capital markets, and world-class allied supply chains. We need to incentivize deployment and make it easier for American companies to test out new robotics systems on the factory floor. We need to support broader supply chain integration with our allies and partners who make many of the high-precision components and semiconductors we need to build advanced robotics. And we need to use industrial policy tools to gradually reduce our reliance on China, not through a disruptive blanket cut-off, but through a series of measures that steadily shifts the industry toward domestic and allied suppliers.\n\nRobotics is likely to be one of the most powerful ways that AI will reshape the world. China is doing everything they can to become a world leader. America cannot afford to fall behind.\n\nThank you.\n\n(Follow-up post) You can watch the full hearing here: https://t.co/TjVshoY4Yl",
+    "media": [
+      {
+        "id": "m13_2131054172153798656",
+        "type": "x_video",
+        "url": "https://video.twimg.com/amplify_video/2131054172153798656/vid/avc1/1280x720/yA0gdplHtojuWYGQ.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131054172153798656/img/MtIZ0Byt1twMBQe8.jpg"
+      }
+    ]
+  },
+  "body_md": "在深圳的“机器人谷”，几百家机器人公司聚在一起。执行器、精密减速器、传感器模组、人形机器人的手，几乎每一种零部件都有专门的厂商，彼此车程都在 30 分钟以内。\n\nKyle Chan 刚从深圳回来，随后在美国众议院外交事务委员会的机器人听证会上作证。他把开场陈述全文发在了 X 上，第一段讲的就是这次深圳之行。\n\n## 早上设计，下午拿到样件\n\n他描述，机器人谷正中间是一座新建的制造中心，16 层，面积 100 万平方米，服务整个区域的公司。\n\n供应商密到这个程度，中国机器人企业可以**上午设计一个新零件，下午就拿到能用的样件**。在他看来，正是这套生态的广度和深度，让中国眼下在规模和创新两方面都占了先手。\n\n他把机器人和大模型分开看：大模型竞赛里美国领先明显，机器人却正好落在中国的长项上，也就是制造、硬件供应链和工业应用。中国已经把机器人列为国家战略重点，正全力争取成为这个领域的全球领导者。\n\n## 产量和部署都在快速放大\n\n他在陈述中给出的数字：\n\n- 去年中国新装的工业机器人比世界其他地区加起来还多，其中一半以上是中国公司制造的；\n- 今年上半年，中国人形机器人出货超过 23000 台，占全球产量的 95% 以上；\n- 中国机器人产业规模超过 440 亿美元，并且已经是工业机器人的净出口国。\n\n性能上的进步，他用机器人半程马拉松来说明。去年中国办第一场机器人半马时，多数机器人勉强才跑到终点；今年中国人形机器人在半程马拉松和 100 米跑上都打破了世界纪录，而且是自主运行。\n\n## 借电动车、无人机和消费电子起步\n\n他认为中国不用从零开始。电动车、无人机、消费电子和机器人共用很多核心部件：电机、电池、电力电子、精密齿轮、传感器和运动控制系统。中国在这些相关行业的优势可以直接挪过来用。\n\n**至少 14 家中国电动车企业已经进入机器人领域**，很多是在地方政府鼓励下进来的。\n\n## 用产业政策破解数据的“先有鸡还是先有蛋”\n\n他把数据称为机器人最大的瓶颈。大模型可以拿海量互联网数据训练，机器人的训练数据却很稀缺，最好是在真实部署中采集。可企业又觉得技术还没成熟，不愿意大规模部署。\n\n他说中国正在用产业政策启动这个数据反馈循环。\n\n一是训练中心。地方政府在全国帮着建机器人训练中心，像采集数据的“健身房”：每个中心有几十台甚至更多机器人，由人来操作，一遍遍重复同样的任务，有时还搭了接近真实的场景。采集到的数据被整理打包成数据集，用来训练未来的机器人 AI 模型。按他的统计，**中国已经建成 70 多个这样的训练中心，另有 46 个在规划或建设中**。\n\n二是让国企采购和部署。他举的例子是国家电网宣布计划采购 8500 台机器人，其中 500 台是人形机器人，用于电网巡检和维护。他的判断是，中国在动用包括公共采购在内的一切手段，加速数据飞轮。\n\n## 他给美国的建议\n\n他的结论是美国在机器人上需要“跑得更快”，具体有四点：\n\n- 发挥美国在通用 AI 模型、深厚资本市场和世界级盟友供应链上的优势；\n- 鼓励部署，让美国公司更容易把新的机器人系统放到工厂车间里试；\n- 支持与盟友和伙伴更广泛的供应链整合，因为高精度零部件和先进机器人所需的半导体，很多来自这些国家；\n- 用产业政策工具逐步减少对中国的依赖，**不搞破坏性的一刀切，而是通过一系列措施，把产业稳步转向本国和盟友供应商**。\n\n他在陈述最后说，机器人很可能是 AI 改变世界最有力的方式之一，中国在全力争当世界领导者，美国落后不起。\n\n## 怎么读这份陈述\n\n这是一份国会听证的开场陈述，立场明确，目的是推动美国政策。文中的出货量、装机量、训练中心数量等都是他陈述中给出的数字，帖子里没有逐项标注来源，本站也没有独立核对。他随后在续帖里附上了完整听证会的视频链接。\n\n对关注机器人产业链的读者，这份陈述可以当作一张检查清单：深圳零部件集群的交付速度、训练中心的数据产出、国企采购订单的落地，以及美国是否真的出台鼓励部署和盟友供应链整合的措施，都是后续可以跟踪验证的具体指标。",
+  "rewrite_media": [
+    {
+      "media_id": "m13_2131054172153798656",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}
