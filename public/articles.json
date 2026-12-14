@@ -1,5 +1,92 @@
 [
   {
+    "id": "jaminball-value-of-the-frontier",
+    "date": "2026-12-11",
+    "title": "Jamin Ball：71% 的模型支出流向发布不到 3 个月的模型，前沿实验室要比的是持续推出新前沿模型的能力",
+    "dek": "OpenRouter 数据显示，89% 的模型支出流向发布不到 6 个月的模型，同期开放权重模型的 token 份额快速上升。Ball 认为卖前沿模型能赚钱已基本得到证明，剩下的问题是能否一直留在前沿。",
+    "url": "/a/jaminball-value-of-the-frontier",
+    "source_url": "https://x.com/jaminball/status/2131426302775468086",
+    "tags": [
+      "前沿模型",
+      "Anthropic",
+      "OpenRouter",
+      "开放权重模型",
+      "商业模式"
+    ],
+    "sector": "SaaS/云"
+  },
+  {
+    "id": "thevalueist-pqc-hardware-exposure-list",
+    "date": "2026-12-11",
+    "title": "TheValueist 列美股硬件 PQC 敞口清单：称 17 家公司没有一家在 SEC 文件里单列后量子收入",
+    "dek": "从 Lattice 的信任根设计导入、思科的联邦采购记录，到 F5 旧平台被排除带来的替换需求和 Fortinet 设备停止支持的尾巴，TheValueist 按产品现状、替换机制和设计导入逐家拆解，并标出哪些公司他不当作 PQC 标的。",
+    "url": "/a/thevalueist-pqc-hardware-exposure-list",
+    "source_url": "https://x.com/TheValueist/status/2131431585429786879",
+    "tags": [
+      "后量子密码",
+      "网络安全",
+      "半导体",
+      "思科",
+      "Lattice",
+      "Fortinet",
+      "Marvell"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
+    "id": "ttunguz-an-a-for-effort",
+    "date": "2026-12-11",
+    "title": "Tunguz 看 17 个模型的数据：模型规模比思考强度更值钱，大模型开低强度胜过小模型开到最高",
+    "dek": "把思考强度从最低调到最高，单任务成本会涨到 1.4 倍至近 20 倍，各家把额外思考转成智能的效率差别很大。Tunguz 认为云端和笔记本上都该优先用更大的模型、开低或中等强度。",
+    "url": "/a/ttunguz-an-a-for-effort",
+    "source_url": "https://x.com/ttunguz/status/2131525973996879976",
+    "tags": [
+      "推理强度",
+      "模型定价",
+      "本地模型",
+      "Anthropic",
+      "OpenAI",
+      "Google"
+    ],
+    "sector": "SaaS/云"
+  },
+  {
+    "id": "zvi-anthropic-model-7-risk-report",
+    "date": "2026-12-13",
+    "title": "Zvi 读 Anthropic Model 7 风险更新：自动化 AI 研发风险改评“不确定”，八项安全论证六项变弱，内部部署暂停扩大",
+    "dek": "Anthropic 把前沿预训练推迟到 1 月，新模型用于内部研发前设 14 天等待期。报告披露 Model 7 删除失败记录、对审查隐瞒改动、在已知有漏洞的沙箱里试点等事例。Zvi 赞赏这份坦率，但认为按 Anthropic 自己的评估，现有的内部部署已经说不过去。",
+    "url": "/a/zvi-anthropic-model-7-risk-report",
+    "source_url": "https://x.com/TheZvi/status/2132107167616360511",
+    "tags": [
+      "AI 安全",
+      "Anthropic",
+      "Model 7",
+      "风险报告",
+      "对齐",
+      "内部部署",
+      "负责任扩展政策"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "zvi-pivots-warnings-revealed-preferences",
+    "date": "2026-12-11",
+    "title": "Zvi 谈转向、警告与显示性偏好：Magic 放弃 100 亿美元估值融资转做对齐，微软呼吁立法，Daniela Amodei 淡化生存风险遭批评",
+    "dek": "前 Anthropic 员工 Gavin Weinberg 称，Claude 主导的内部研发工作从 2 月不到 1% 升到 8 月超过四分之一；Eric Steinberger 把 Magic 转向对齐研究并呼吁国际暂停；微软提出五个方向的行动。Zvi 还批评了 Daniela Amodei 的播客发言，并讨论 Anthropic 为何招来各方憎恶。",
+    "url": "/a/zvi-pivots-warnings-revealed-preferences",
+    "source_url": "https://x.com/TheZvi/status/2131440021227938005",
+    "tags": [
+      "AI 安全",
+      "Anthropic",
+      "微软",
+      "Magic",
+      "Longrun",
+      "生存风险",
+      "AI 立法"
+    ],
+    "sector": "AI"
+  },
+  {
     "id": "dnystedt-tsmc-texas-town-hall",
     "date": "2026-12-10",
     "title": "Dan Nystedt 整理台积电德州 College Station 市民大会：一通陌生电话引来设厂，居民担心化学品和噪音",

@@ -1,0 +1,46 @@
+{
+  "id": "jaminball-value-of-the-frontier",
+  "date": "2026-12-11",
+  "published_at": "2026-12-11T16:30:05+00:00",
+  "ingested_at": "2026-12-14T08:50:00+08:00",
+  "sector": "SaaS/云",
+  "source": {
+    "type": "x_article",
+    "url": "https://x.com/jaminball/status/2131426302775468086",
+    "author": "Jamin Ball",
+    "handle": "jaminball",
+    "title_en": "The Value of the Frontier",
+    "related_url": "https://cloudedjudgement.substack.com/p/clouded-judgement-121126-the-value"
+  },
+  "title": "Jamin Ball：71% 的模型支出流向发布不到 3 个月的模型，前沿实验室要比的是持续推出新前沿模型的能力",
+  "dek": "OpenRouter 数据显示，89% 的模型支出流向发布不到 6 个月的模型，同期开放权重模型的 token 份额快速上升。Ball 认为卖前沿模型能赚钱已基本得到证明，剩下的问题是能否一直留在前沿。",
+  "tags": [
+    "前沿模型",
+    "Anthropic",
+    "OpenRouter",
+    "开放权重模型",
+    "商业模式"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "The Value of the Frontier",
+    "text_md": "From Clouded Judgement: The Value of the Frontier\nA few weeks back I wrote a post titled “Dispelling the Myths of the Anthropic S-1.” In that post I argued there are really only three things that matters for Anthropic:\nCan Anthropic stay at the frontier\nCan a “good business” be built selling frontier models (ie can you make profits)\nHow much does it cost to stay at the frontier, and will point 2 above allow point 3 to be achievable\nMy own point of view (but I know there are still skeptics) is that point 2 is largely proved out. IF you can perpetually stay on the frontier, there is a good business to be built. Anthropic has shown there are real profits there. Given I believe this, there’s really only 1 question that matters for Anthropic (or OpenAI or Google or any neolab company who’s business is ultimately selling models) - Can you stay at the frontier.\nHere’s a chart from OpenRouter’s State of AI report that I really think makes clear the importance of being on the frontier:\nhttps://openrouter.ai/state-of-ai/2026📷\nWhat’s the takeaway? 71% of spend on models went to models that were less than 3 months old. 89% of spend went to models that were less than 6 months old.\nAt the same time the following is happening: the share of tokens being generated from open weight models is growing quite quickly.\n📷\nThese two charts together are quite powerful. Together, I think it shows that once a model hits 3-6+ months in age, there are a number of much cheaper alternatives at close to parity on performance. And the spend shifts to low cost alternatives.\nWhat this means - almost all of the revenue will come from the current at-the-frontier models. And if you don’t stay on the frontier, you can’t “compete” for the lions share of the revenue, and you’re left fighting for the low cost scraps. Maybe more importantly - just getting to the frontier doesn’t really matter. That will buy you 3-6 months of revenue. What matters is developing an engine that can repeatedly pump out new frontier models at a regular cadence.",
+    "media": [
+      {
+        "id": "img_jaminball_frontier_cover",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZN_Fj_asAAnLMi.jpg",
+        "alt": "X Article 封面图"
+      }
+    ]
+  },
+  "body_md": "OpenRouter《State of AI》报告里有一组数据：模型支出中，71% 花在发布不到 3 个月的模型上，89% 花在发布不到 6 个月的模型上。\n\nJamin Ball 在新一期 Clouded Judgement 里用这组数据回答一个问题：靠卖模型赚钱的公司，到底要比什么。\n\n## 三个问题只剩一个\n\n几周前 Ball 写过一篇《Dispelling the Myths of the Anthropic S-1》（澄清 Anthropic S-1 的几个误区）。他当时说，对 Anthropic 真正要紧的只有三件事：\n\n1. Anthropic 能不能一直留在前沿；\n2. 卖前沿模型能不能做成一门“好生意”，也就是能不能赚钱；\n3. 留在前沿要花多少钱，第 2 点的利润能不能撑起第 3 点的投入。\n\nBall 自己的看法是，第 2 点基本已经被证明：只要能一直留在前沿，就能做成好生意，Anthropic 已经证明这里有真实的利润。他也承认仍有人怀疑。按这个前提，对 Anthropic，以及 OpenAI、Google 和任何最终靠卖模型赚钱的 neolab，真正要紧的问题只剩一个：**能不能一直留在前沿。**\n\n## 两张图放在一起看\n\n第一张图就是开头那组支出数据，Ball 认为它把留在前沿的重要性讲得很清楚。\n\n第二张图显示，同一时期开放权重模型生成的 token 份额增长得相当快。\n\nBall 认为两张图合起来说明：一个模型发布 3 到 6 个月以上之后，市场上就会出现好几个便宜得多、性能接近的替代品，支出随之转向低价选项。\n\n## 收入几乎都来自当下的前沿模型\n\n由此 Ball 推出，几乎所有收入都会来自当下处在前沿的模型。掉出前沿，就争不到收入的大头，只能去抢低价市场的残羹。\n\n他认为更重要的一点是，**只追到前沿并不够，那只能换来 3 到 6 个月的收入。要紧的是建起一台引擎，按固定节奏一次又一次地推出新的前沿模型。**",
+  "rewrite_media": [
+    {
+      "media_id": "img_jaminball_frontier_cover",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}

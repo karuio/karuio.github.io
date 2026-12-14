@@ -1,0 +1,80 @@
+{
+  "id": "ttunguz-an-a-for-effort",
+  "date": "2026-12-11",
+  "published_at": "2026-12-11T23:06:08+00:00",
+  "ingested_at": "2026-12-14T08:50:00+08:00",
+  "sector": "SaaS/云",
+  "source": {
+    "type": "x_article",
+    "url": "https://x.com/ttunguz/status/2131525973996879976",
+    "author": "Tomasz Tunguz",
+    "handle": "ttunguz",
+    "title_en": "An A for Effort",
+    "related_url": "https://tomtunguz.com/state-of-the-art-on-your-laptop/"
+  },
+  "title": "Tunguz 看 17 个模型的数据：模型规模比思考强度更值钱，大模型开低强度胜过小模型开到最高",
+  "dek": "把思考强度从最低调到最高，单任务成本会涨到 1.4 倍至近 20 倍，各家把额外思考转成智能的效率差别很大。Tunguz 认为云端和笔记本上都该优先用更大的模型、开低或中等强度。",
+  "tags": [
+    "推理强度",
+    "模型定价",
+    "本地模型",
+    "Anthropic",
+    "OpenAI",
+    "Google"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "An A for Effort",
+    "text_md": "An A for Effort\n\nYou can run a model on your laptop today that is as smart as the free version of ChatGPT. Once local capability catches up to the cloud, another parameter starts to matter far more : effort.\n\nJust like a person, you can ask an AI model to think harder about a problem. Yet the data across 17 models reveals a counterintuitive rule : model size beats thinking effort, both in the cloud & on your laptop.\n\n \n\nAt their base settings, Google's Hydrogen, OpenAI's Luna, & Qwen 4 35b sit at roughly the same level of intelligence, even though the first two live in the cloud & the third runs on a laptop. Turn up the effort, however, & their paths split apart. Hydrogen doubles its score & Luna nearly triples from its lowest setting, while Qwen stays flat.\n\nThe gap comes down to model architecture. Because the laptop model activates only about 3b of its 35b parameters on each token, it sits below the roughly 7b threshold where longer reasoning starts to pay off. Looking across the broader market shows why extra effort is such an uneven lever.\n\nTurning effort from its lowest setting to its highest multiplies the cost per task anywhere from 1.4x on Qwen to nearly 20x on Claude Sonnet 5.5, with each step up adding roughly 1.7x to the bill.\n\n \n\nEven when you pay that multiple, vendors convert extra thinking into intelligence at very different rates. On the tracker's scale, each step up adds about 5 points for Google's models & 2.5 for Anthropic's, compared with just 1.3 for OpenAI's.\n\n \n\nEven where effort works, it demands a steep rise in token volume. Doubling intelligence took 11 times as many tokens for Gemini 4 Hydrogen & about 14 times for Claude Sonnet 5.5, while GPT-6 Luna burned through roughly 25 times as many to nearly triple its score.\n\nThat is why running a bigger model at low or medium effort beats pushing a smaller model to its maximum. At medium effort, Gemini 4 Neon ($1.90) outscores Hydrogen at xhigh ($3.16) while using a third of the tokens, just as Claude Fable 5.2 at medium ($3.80) beats both Sonnet & Opus at max ($10). The same rule holds on a laptop, where tokens are free & your real budget is time & memory : load the largest model that fits in RAM at low effort instead of asking a smaller one to grind.\n\nHigh effort is sold as if it were a fixed amount of thought. It is not. Just like students, there are those who grind & those who know. Both can earn the A, though one pays far more for the grade.\n\nOriginally published on tomtunguz.com.",
+    "media": [
+      {
+        "id": "img_tunguz_effort_cover",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZSzL9QbwAAb6Og.png",
+        "alt": "X Article 封面图"
+      },
+      {
+        "id": "img_tunguz_effort_01",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZSzLCRboAAYqEz.png"
+      },
+      {
+        "id": "img_tunguz_effort_02",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZSzLViacAAVc35.png"
+      },
+      {
+        "id": "img_tunguz_effort_03",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZSzLmLaoAAJqRY.jpg"
+      }
+    ]
+  },
+  "body_md": "今天在笔记本上就能跑一个和免费版 ChatGPT 差不多聪明的模型。Tomasz Tunguz 认为，本地能力追上云端之后，另一个参数会变得重要得多：思考强度（effort）。\n\n和人一样，可以让 AI 模型在一个问题上想得更用力。Tunguz 看了 17 个模型的数据，得出的规律是：**无论在云端还是在笔记本上，模型规模都胜过思考强度。**他自己称这条规律反直觉。\n\n## 起点相同，调高强度后分道扬镳\n\n在基础设置下，Google 的 Hydrogen、OpenAI 的 Luna 和 Qwen 4 35b 的智能水平大致相当，前两个跑在云端，第三个跑在笔记本上。调高强度后，三者走向不同：Hydrogen 的分数翻倍，Luna 从最低档到最高档接近三倍，Qwen 基本不动。\n\nTunguz 把差距归到模型架构上。这个笔记本模型每个 token 只激活 35b 参数里的约 3b，低于大约 7b 的门槛，而参数规模过了这个门槛，更长的推理才开始有回报。\n\n## 强度越高，账单越贵\n\n放到更大范围看，强度是个很不均匀的杠杆。把强度从最低档调到最高档，单个任务的成本会乘上 1.4 倍（Qwen）到将近 20 倍（Claude Sonnet 5.5）不等，每升一档，账单大约乘 1.7 倍。\n\n就算付了这个倍数，各家把额外思考转成智能的效率也差很多。在这个追踪指标的刻度上，每升一档，Google 的模型大约加 5 分，Anthropic 加 2.5 分，OpenAI 只加 1.3 分。\n\n即便强度有用，token 用量也要陡增。智能翻倍，Gemini 4 Hydrogen 用了 11 倍的 token，Claude Sonnet 5.5 大约 14 倍；GPT-6 Luna 烧掉大约 25 倍的 token，分数接近三倍。\n\n## 大模型配低强度更划算\n\n所以 Tunguz 认为，**用大模型跑低或中等强度，好过把小模型推到最高强度。**中等强度的 Gemini 4 Neon（1.90 美元）得分高于 xhigh 强度的 Hydrogen（3.16 美元），token 用量只有后者的三分之一；中等强度的 Claude Fable 5.2（3.80 美元）也胜过最高强度的 Sonnet 和 Opus（10 美元）。\n\n笔记本上同样适用。本地跑 token 不花钱，真正的预算是时间和内存：应该加载内存装得下的最大模型，开低强度，别让小模型开高强度硬磨。\n\n高强度常被当成一份固定量的思考来卖，Tunguz 认为事实并非如此。就像学生里有人靠苦磨，有人本来就会，两种人都能拿 A，只是其中一个为这个分数付出的多得多。",
+  "rewrite_media": [
+    {
+      "media_id": "img_tunguz_effort_cover",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "img_tunguz_effort_01",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "img_tunguz_effort_02",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "img_tunguz_effort_03",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}
