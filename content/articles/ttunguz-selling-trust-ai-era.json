@@ -1,0 +1,57 @@
+{
+  "id": "ttunguz-selling-trust-ai-era",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T17:40:32+00:00",
+  "ingested_at": "2026-12-15T08:40:00+08:00",
+  "sector": "SaaS/云",
+  "source": {
+    "type": "x_article",
+    "url": "https://x.com/ttunguz/status/2132531195225555095",
+    "author": "Tomasz Tunguz",
+    "handle": "ttunguz",
+    "title_en": "Why Is It So Hard to Build a Company in the Era of AI?",
+    "related_url": "https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai/"
+  },
+  "title": "Tunguz：模型能力每 90 天被重置一次，AI 软件卖的是信任",
+  "dek": "两年前智能体乐观情况下只能连续工作约一小时，上周发布的 Astra 号称能连续工作 24 小时。Tunguz 认为，AI 采购风险更高，采购委员会扩成工程、安全、法务、采购四方，前置部署工程师和更大的合同额把创业公司更早推向大企业销售。",
+  "tags": [
+    "AI 软件销售",
+    "企业采购",
+    "前置部署工程师",
+    "智能体",
+    "SaaS"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "Why Is It So Hard to Build a Company in the Era of AI?",
+    "text_md": "Why Is It So Hard to Build a Company in the Era of AI?\n\nToday's software sales are more about selling trust than technology.\n\nAI models leapfrog each other's capabilities every 90 days. So do buyer expectations. Builders must respond. This era of software is closer to fashion with summer's designs outmoded by the end of spring. The resultant race creates a new dynamic in software sales : no longer are software companies selling capability ; they sell trust.\n\nTwo years ago, agents could work for about an hour in optimistic scenarios. Astra, launched last week, promises agents that work for 24 hours uninterrupted. This long horizon capability introduces opportunity & risk. A company leveraging agents can build much more than it could in the past, if - & this is a big if - the systems work as designed.\n\nSecurity outages, data leakage, & aberrant agents are all new risks to be understood when buying software today, something last generation's sales tool, the return-on-investment calculator, simply doesn't answer. That ROI calculator promised a promotion.\n\nAn AI purchase could punch a ticket to the C-suite if well executed or pink slip if not. The stakes are much higher & buyer confidence less certain. Consequently, buying committees, the leadership determining which software to buy, have grown to include VP of Engineering, VP of Security, General Counsel, & Head of Procurement. This four-headed Cerberus challenges existing sales processes.\n\nRather than selling technology, sellers sell trust. \"In this ecosystem of upheaval every week, don't choose software, choose a partner you trust to help you navigate turbulence.\" This is the essence of the forward-deployed engineering motion. Because staffing FDEs compresses software gross margins unless contracts are large, AI buyer demands typically require larger ACVs, pushing startups into strategic enterprise sales faster than ever. The underlying technology matters less : the belief in project success is currency of the realm.\n\nIn the world of security, selling trust isn't new. Security software is closer to insurance sales than database sales. No one knows if a security system will protect a buyer from a future attack. But there are teams whose credibility & architecture lend credence to their claims.\n\nAI software sales parallel security now, both because security is newly critical & because no one knows exactly how an AI system will perform at a company in production.\n\nOne path to selling software is to race : race the cycle above the fastest, ship the most advanced software on the latest models & cutting-edge research. The other is to sell trust in the future, instilling confidence to partner.\n\nThe best teams do both : in an era where capabilities reset every 90 days, trust is the asset that closes contracts.\n\nOriginally published on tomtunguz.com.",
+    "media": [
+      {
+        "id": "m3_2132530756312588288",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZhFbJqbYAAaYEX.jpg",
+        "alt": "X Article 封面图"
+      },
+      {
+        "id": "m3_2132530753405956096",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZhFa-1bsAAM6Jn.jpg"
+      }
+    ]
+  },
+  "body_md": "AI 模型每 90 天就会在能力上互相超越一轮，买家的预期也跟着每 90 天变一次。Tomasz Tunguz 把这个时代的软件比作时装：夏装的设计，春天还没过完就已经过时。\n\n在他看来，这场追赶改变了软件销售：**软件公司卖的东西，从能力变成了信任。**\n\n## 智能体能连续干 24 小时，风险也一起放大\n\n两年前，智能体在乐观情况下大约能连续工作一个小时。上周发布的 Astra，宣称智能体可以不间断工作 24 小时。\n\n工作时长拉长，机会和风险同时放大。用智能体的公司能做出比过去多得多的东西，前提是系统按设计运转。Tunguz 特意强调，这个前提是个很大的“如果”。\n\n安全事故、数据泄露、行为失常的智能体，都是今天买软件时要搞清楚的新风险。上一代的销售利器是投资回报率（ROI）计算器，它回答不了这些问题。ROI 计算器许诺的是一次升职。\n\n## 采购委员会扩成了四个人\n\nAI 采购的赌注高得多：执行得好，可能一路进入高管层；执行得不好，可能直接丢掉工作。买家的信心也更没底。\n\n所以决定买哪款软件的采购委员会扩大了，成员包括工程副总裁、安全副总裁、总法律顾问和采购负责人。Tunguz 把这个组合叫作“四头地狱犬”，现有的销售流程很难应付。\n\n## 前置部署工程师和更大的合同\n\n卖家卖的是信任。Tunguz 写下的话术是：“在这个每周都在剧变的生态里，别选软件，选一个你信得过、能带你穿过动荡的伙伴。”\n\n他认为这正是前置部署工程师（FDE）模式的本质。配备 FDE 会压低软件毛利率，除非合同足够大，因此 AI 买家的要求通常需要更高的年度合同额（ACV），把创业公司比以往任何时候都更快地推向面向大企业的战略销售。底层技术没那么要紧了，**对项目能成功的信心才是硬通货。**\n\n## 安全软件一直是这么卖的\n\n在安全领域，卖信任并不新鲜。Tunguz 说，卖安全软件更像卖保险，不像卖数据库。没人知道一套安全系统能不能挡住将来的某次攻击，但有些团队的信誉和架构，让他们的说法更可信。\n\n现在 AI 软件的销售和安全软件很像。一个原因是安全本身变得格外关键，另一个原因是没人确切知道，一个 AI 系统放进某家公司的生产环境后会表现如何。\n\n## 两条路，最好的团队都走\n\n一条路是比速度：在最快的周期里领跑，基于最新模型和前沿研究交付最先进的软件。另一条路是卖对未来的信任，让客户有信心和你合作。\n\nTunguz 的结论是，最好的团队两条都做。能力每 90 天就被重置一次，**真正能签下合同的资产是信任。**按他的逻辑，做 AI 软件的团队除了追最新模型，还得准备好回答工程、安全、法务和采购四方的问题，并算清楚 FDE 投入需要多大的合同才撑得住毛利。",
+  "rewrite_media": [
+    {
+      "media_id": "m3_2132530756312588288",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "m3_2132530753405956096",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}

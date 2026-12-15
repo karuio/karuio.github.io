@@ -1,5 +1,39 @@
 [
   {
+    "id": "ttunguz-selling-trust-ai-era",
+    "date": "2026-12-14",
+    "title": "Tunguz：模型能力每 90 天被重置一次，AI 软件卖的是信任",
+    "dek": "两年前智能体乐观情况下只能连续工作约一小时，上周发布的 Astra 号称能连续工作 24 小时。Tunguz 认为，AI 采购风险更高，采购委员会扩成工程、安全、法务、采购四方，前置部署工程师和更大的合同额把创业公司更早推向大企业销售。",
+    "url": "/a/ttunguz-selling-trust-ai-era",
+    "source_url": "https://x.com/ttunguz/status/2132531195225555095",
+    "tags": [
+      "AI 软件销售",
+      "企业采购",
+      "前置部署工程师",
+      "智能体",
+      "SaaS"
+    ],
+    "sector": "SaaS/云"
+  },
+  {
+    "id": "zvi-astra-6-3-system-card",
+    "date": "2026-12-14",
+    "title": "Zvi 读 GPT-6.3 Astra 系统卡：能力在涨、对齐原地踏步，自我改进是否到 Critical 只有一句话",
+    "dek": "ExploitBench Internal Port 从 60% 升到 90%，单次提示注入抵抗率从 6.2 的 84.7% 降到 82.4%。Zvi 不同意 OpenAI 对思维链可控性的解读，指出 Hard-Math 可控性从 16% 升到 31%，并批评关键能力评估不透明、外部评估和谄媚度测量缺席。",
+    "url": "/a/zvi-astra-6-3-system-card",
+    "source_url": "https://x.com/TheZvi/status/2132531321591185580",
+    "tags": [
+      "AI 安全",
+      "OpenAI",
+      "GPT-6.3 Astra",
+      "系统卡",
+      "蒸馏",
+      "提示注入",
+      "可监控性"
+    ],
+    "sector": "AI"
+  },
+  {
     "id": "jaminball-value-of-the-frontier",
     "date": "2026-12-11",
     "title": "Jamin Ball：71% 的模型支出流向发布不到 3 个月的模型，前沿实验室要比的是持续推出新前沿模型的能力",
