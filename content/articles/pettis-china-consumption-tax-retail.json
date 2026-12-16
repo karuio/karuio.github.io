@@ -1,0 +1,32 @@
+{
+  "id": "pettis-china-consumption-tax-retail",
+  "date": "2026-12-15",
+  "published_at": "2026-12-15T04:27:33+00:00",
+  "ingested_at": "2026-12-16T08:30:00+08:00",
+  "sector": "投资/宏观",
+  "source": {
+    "type": "x_post",
+    "url": "https://x.com/michaelxpettis/status/2132694023265722487",
+    "author": "Michael Pettis",
+    "handle": "michaelxpettis",
+    "title_en": "1/4 Caixin: \"China will shift consumption taxes from production or import to retail sales.\"",
+    "related_url": "https://x.com/michaelxpettis/status/2132702111360250300"
+  },
+  "title": "Pettis 评消费税移至零售环节：中国消费低的根源在增长模式，调地方激励解决不了",
+  "dek": "财新报道中国将把消费税从生产或进口环节移到零售环节，以增加地方收入、激励地方促消费。Pettis 认为思路奇怪：消费低源于压低工资相对生产率、扩张制造业的增长模式。同日他评 11 月数据：工业增加值同比 4.6%，社零仅 0.5%。",
+  "tags": [
+    "中国宏观",
+    "消费税",
+    "经济再平衡",
+    "收入分配",
+    "11 月数据"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "1/4 Caixin: \"China will shift consumption taxes from production or import to retail sales.\"",
+    "text_md": "1/4\nCaixin: \"China will shift consumption taxes from production or import to retail sales. The overhaul advances a reform intended eventually to give local governments more revenue and stronger incentives to encourage consumption.\"\n\n2/4\nThis is a weird idea. Consumption in China isn't low because local government officials didn't have an incentive to boost consumption, and so forgot to do so. It is low because China's growth model is based on expanding its manufacturing sector by keeping wages low relative to productivity.\n\n3/4\nIn that case the only sustainable way to \"encourage consumption\" involves restructuring the distribution of income within the economy which, in turn, means reversing the manufacturing-heavy model that has dominated Chinese economic policymaking for decades.\n\n4/4\nBeijing may have moved \"encouraging consumption\" to the top of its policy priority list, but if it thinks it can do so simply by tinkering around the edges of its development model, it is clearly unfamiliar with the history of other countries that have had to rebalance their economies.\n\nCaixin: https://www.caixinglobal.com/2026-12-14/china-to-shift-consumption-taxes-on-cars-and-other-goods-to-retail-102515429.html\n\nSame-day thread (https://x.com/michaelxpettis/status/2132702111360250300):\n\n1/2\nNo one was expecting much, but today's data release nonetheless came in worse than expected. Even with surging debt and subsidies, industrial output in China was up a disappointing 4.6% in November, and up 5.2% for the first eleven months of 2026.\n\n2/2\nContrast this with retail sales, which were barely up 0.5% year on year in November, and up 2.5% for the first eleven months of 2026. All the growth continues to be on the supply side, in other words, and very little on the demand side, where it is most urgently needed.\n\nChina Daily: https://www.chinadaily.com.cn/a/202612/15/WS6b209fd1e4b03ebf851a24c2.html",
+    "media": []
+  },
+  "body_md": "财新报道，中国将把消费税的征收环节从生产或进口环节，移到零售环节。按财新的说法，这项改革最终是想给地方政府更多收入，并给它们更强的激励去鼓励消费。\n\nMichael Pettis 的评价很直接：**这是个奇怪的思路。**\n\n## 消费低，根子在增长模式\n\nPettis 认为，中国消费偏低，并非因为地方官员没有动力去提振消费，所以忘了做。真正的原因是，中国的增长模式建立在扩张制造业之上，靠的是**让工资相对生产率保持在低位。**\n\n如果原因在这里，那么唯一可持续的“鼓励消费”办法，就是调整整个经济内部的收入分配。按他的推论，这又意味着要扭转几十年来主导中国经济决策的、以制造业为重的发展模式。\n\n按 Pettis 的逻辑，调整消费税在哪个环节征收，改变的是地方政府的收入和动力，触及不到工资相对生产率偏低这个根源。\n\n## 只在边角修补，再平衡不会发生\n\nPettis 说，北京也许已经把“鼓励消费”放到了政策优先级的首位，但如果它以为在发展模式的边角上修修补补就能做到，那显然不熟悉其他不得不做经济再平衡的国家的历史。\n\n## 同一天的数据：增长仍全在供给侧\n\n就在同一天，Pettis 另发了两条评 11 月经济数据。他说本来没人抱太高期望，但数据还是比预期差：\n\n- 即便债务和补贴大幅增加，11 月工业增加值同比只增长 4.6%，前 11 个月增长 5.2%。\n- 社会消费品零售总额 11 月同比仅增长 0.5%，前 11 个月增长 2.5%。\n\n他的结论是，增长依然全部来自供给侧，需求侧几乎没有增长，而需求侧恰恰最需要增长。\n\n把两组帖子放在一起看，Pettis 的逻辑是连贯的：零售只涨 0.5%、工业涨 4.6%，增长仍然偏在供给侧；在他看来，要改变这一点，得动收入分配，税制上的环节调整解决不了问题。读到“促消费”新政时，可以先问一句：它有没有触及家庭在收入分配中的份额。",
+  "rewrite_media": []
+}

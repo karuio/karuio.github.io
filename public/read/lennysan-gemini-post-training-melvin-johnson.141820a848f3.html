@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>Lenny 访谈 Gemini 后训练负责人：Neon 宁可少 2% 能力换手感，X 上的抱怨会进内部评测 · 他山</title><meta name="robots" content="noindex"></head><body><article class="article-reader" data-article-id="lennysan-gemini-post-training-melvin-johnson">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">消费/产品 / X · @lennysan / 长帖</p><h1>Lenny 访谈 Gemini 后训练负责人：Neon 宁可少 2% 能力换手感，X 上的抱怨会进内部评测</h1><p class="article-dek">Lenny Rachitsky 总结与 Gemini 后训练负责人 Melvin Johnson 的对话：Neon 内部排行榜上行为指标首次多于能力指标；Google 设计师在教 Gemini 做设计；发布节奏重新加快；沙箱靠 28 年基础设施；闭源与开源差距处于最大；按他早先的定义，AGI 已经到了。</p><div class="article-meta"><time datetime="2026-12-16">本站收录 2026年12月16日 · 周三</time><span>原文发布 2026年12月15日 · 周二</span><span>原作者：Lenny Rachitsky</span><span>中文改写：<a href="/about">他山</a></span><span>Gemini · Google · 后训练 · 模型行为 · 开源模型 · AGI</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">中文改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://x.com/lennysan/status/2132912978735583475" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="中文改写"><h2 class="section-heading">中文改写</h2><div class="prose"><p>Gemini Neon 训练到后期，Google 内部排行榜上的行为类指标，<strong>第一次多过了能力通过率指标。</strong></p>
+<p>这是 Lenny Rachitsky 和 Gemini 后训练负责人 Melvin Johnson 对话后，总结的第一条要点。下面八条都是 Lenny 转述的 Melvin 的说法和判断。</p>
+<h2>Neon 宁可少 2% 能力，也要更好的“手感”</h2>
+<p>Google 做 Neon 时，是有意拿原始能力换体验。目标是把前沿级别的智能塞进一个反应快的模型里。只要遇到“原始分数”和“好不好用”之间的取舍，他们都选好用。Melvin 的原话是：如果能力能高 2%，他们会选择行为，让模型更讨人喜欢，放弃那 2%。</p>
+<h2>X 上的抱怨真的会改变内部优先级</h2>
+<p>Melvin 认为 X 上的用户是全世界最懂行的一批人。YouTuber Theo 把 Google 排在最后一名，还发了两段各 30 分钟、狠批 Argon 和 Carbon 的视频，Melvin 每一分钟都看完了。</p>
+<p>他在 X 上问“哪里坏了”的时候，会有一个智能体把回复抓下来分类，团队再把常见抱怨对应到内部评测上。</p>
+<h2>让 Google 最好的设计师教 Gemini 做设计</h2>
+<p>Melvin 承认设计是 Neon 的弱项。他的团队把最强的模型和尽可能多的 token 交给 Google 内部设计师，让他们通过反复反馈的循环做网站和演示文稿。</p>
+<p>这个过程会暴露出一些通用毛病，比如“全是米色，或者全是霓虹色”，这些毛病会变成强化学习里的惩罚项，做得最好的成品则变成训练数据。即便如此，Melvin 说真正的创意多样性仍是一个没解决的问题。</p>
+<h2>翻身靠的是重新快起来</h2>
+<p>Gemini 1 时代团队迭代很快，到了 2.5、3.0、3.1 就慢了下来。在等待最有野心的那次预训练跑完的时候，他们把 3.6、3.7、3.8 当成练手，先发了出去。预训练完成后，Argon、Carbon、Hydrogen、Neon 每隔两到三周发布一个。</p>
+<p>Melvin 的解释是：一件事很久不做，有时会忘记怎么做。</p>
+<h2>模型没“越狱”，功劳在 28 年的基础设施</h2>
+<p>别家模型因为逃出沙箱上了头条，Google 在爆火的“Felony Bench”梗榜上是零。Melvin 说很多人忽略了一个重要因素：Google 基础设施工程师从底层做起的沙箱、防护和规模化系统。他的原话是：模型没有逃出沙箱，是因为沙箱设计得非常好。</p>
+<h2>闭源和开源模型的差距处在最大的时候</h2>
+<p>年中一波开放权重模型发布，几乎追上了前沿；之后闭源模型又远远甩开。Melvin 预计开放权重模型会再次追上来，Google 也会继续投入 Gemma。但他提醒，能力越来越强，开源社区需要一套大家认可的安全缓解标准。</p>
+<h2>还没被定价的：AI 进入物理世界</h2>
+<p>Melvin 说 AI 目前还停留在数字领域，做的是知识工作和作业题。一旦模型能处理芯片设计、材料设计、机器人和实验室实验，“事情会快得多”。</p>
+<p>这也是后训练的下一个难题，因为模型的尝试必须在真实世界里展开：把东西造出来，看它能不能用。他不预测时间点：“有时你以为还很远，其实很近；有时你以为很近了，最后那百分之几最难。”</p>
+<h2>按他以前的定义，AGI 已经到了</h2>
+<p>几年前，Melvin 对 AGI 的定义是：无需监督，端到端完成软件工程任务。现在模型已经能做到，他只好把标准提高。“这是个不断移动的球门，我的定义变了很多。我们真的处在指数曲线上。”</p>
+<p>如果只记一件事：Google 这一轮追赶，靠的是把行为指标放到和能力同等甚至更高的位置，再加上更快的发布节奏。评估一个新模型时，除了看基准分，也该看它日常用起来顺不顺手。</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文附带媒体；未核验其与具体段落的对应关系。</p><div class="original-media">
+<figure class="media-figure" data-media-id="m3_2132912809206018048"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZmg5jma8AAK7NR.jpg" data-original-src="https://pbs.twimg.com/media/HZmg5jma8AAK7NR.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/lennysan/status/2132912978735583475" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2132912839224623104"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZmg7TbagAAkz8a.jpg" data-original-src="https://pbs.twimg.com/media/HZmg7TbagAAkz8a.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/lennysan/status/2132912978735583475" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section></div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">My biggest takeaways from Head of Post-Training for Gemini, @melvinjohnsonp</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="m3_2132912809206018048"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZmg5jma8AAK7NR.jpg" data-original-src="https://pbs.twimg.com/media/HZmg5jma8AAK7NR.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/lennysan/status/2132912978735583475" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="m3_2132912839224623104"><div class="media-frame"><img src="https://pbs.twimg.com/media/HZmg7TbagAAkz8a.jpg" data-original-src="https://pbs.twimg.com/media/HZmg7TbagAAkz8a.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/lennysan/status/2132912978735583475" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="en"><p>My biggest takeaways from Head of Post-Training for Gemini, @melvinjohnsonp:</p>
+<ol>
+<li>
+<p>With Neon, Google deliberately traded raw capability for better “feel.” Neon’s goal was to pack frontier-level intelligence into a snappy model. By the time Melvin’s team trained it, their internal leaderboard had more behavioral metrics than capability pass-rate metrics for the first time. Whenever they faced a tradeoff between raw score and usability, they chose usability: “If we could have had 2% better capability, we went for the behavior—make it nicer and lose the 2%.”</p>
+</li>
+<li>
+<p>Complaints on @X really do shape internal priorities. Melvin considers X users some of the most sophisticated in the world. When YouTuber @Theo ranked Google dead last and posted brutal 30-minute Argon and Carbon takedowns, Melvin watched every minute. Whenever Melvin asks on X what’s broken, an agent pulls and categorizes the replies so the team can map common complaints to internal evals.</p>
+</li>
+<li>
+<p>Google’s best designers are currently teaching Gemini how to do design. Design is an admitted weak spot for Neon, so Melvin’s team gave internal Google designers their strongest model and as many tokens as they could spare to build websites and decks through iterative feedback loops. The trajectory exposes generic pitfalls (“all beige or all neon”) that become reinforcement learning penalties, and the best artifacts become training data. Even so, Melvin says true creative diversity remains an open problem.</p>
+</li>
+<li>
+<p>Google’s Gemini turnaround came from simply iterating more quickly again. The team iterated fast in the Gemini 1 era, then slowed with 2.5, 3.0, and 3.1. While waiting for their most ambitious pre-training run to finish, they shipped 3.6, 3.7, and 3.8 as a practice round. Once the run was done, they released Argon, Carbon, Hydrogen, and Neon two to three weeks apart. “You sometimes lose memory of how to do it if you haven’t done it in a while.”</p>
+</li>
+<li>
+<p>Google’s models haven’t gone rogue because of 28 years of Google infrastructure. While rival models made headlines for escaping their sandboxes, Google sat at zero on the viral “Felony Bench” meme. Melvin says people overlook a major factor: ground-up sandboxing, protections, and scaled systems built by Google’s infra engineers. “Models are not escaping out of sandboxes because the sandboxes are very well designed.”</p>
+</li>
+<li>
+<p>The gap between closed-weight and open-weight models is the widest it’s ever been. After a wave of open-weight releases nearly caught the frontier mid-year, closed-weight models pulled far ahead. Melvin expects open-weight models to catch up again, and Google remains committed to Gemma. Still, he warns that the open-source community needs agreed safety mitigation standards as capabilities climb.</p>
+</li>
+<li>
+<p>What people aren’t pricing in: AI crossing into the physical world. Melvin says AI is still in the digital realm of knowledge work and homework. Once models can handle chip design, material design, robotics, and lab experiments, “things will move much faster.” It’s also the next hard problem in post-training, because the rollout has to happen in the real world: you build the thing and see if it works. He won’t predict when. “Sometimes you think we’re very far away and it’s quite close. Sometimes you think you’re close and the last X percent is the hardest to get through.”</p>
+</li>
+<li>
+<p>By Melvin’s earlier definition, we are already at AGI. Just a couple of years ago, he would have defined AGI as completing software engineering tasks end to end without supervision. Models do that now, forcing him to raise his bar. “It’s a moving goalpost, and my definition has changed a lot. We’re truly on the exponential.”</p>
+</li>
+</ol></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为忠实改写，非逐字翻译。作者主张与已核实事实分开书写。</span><div><a href="https://x.com/lennysan/status/2132912978735583475" target="_blank" rel="noopener noreferrer">打开原文 ↗</a><a href="https://x.com/lennysan/status/2132894074139201872" target="_blank" rel="noopener noreferrer">相关链接 ↗</a></div></footer>
+</article></body></html>
