@@ -1,5 +1,55 @@
 [
   {
+    "id": "lennysan-gemini-post-training-melvin-johnson",
+    "date": "2026-12-15",
+    "title": "Lenny 访谈 Gemini 后训练负责人：Neon 宁可少 2% 能力换手感，X 上的抱怨会进内部评测",
+    "dek": "Lenny Rachitsky 总结与 Gemini 后训练负责人 Melvin Johnson 的对话：Neon 内部排行榜上行为指标首次多于能力指标；Google 设计师在教 Gemini 做设计；发布节奏重新加快；沙箱靠 28 年基础设施；闭源与开源差距处于最大；按他早先的定义，AGI 已经到了。",
+    "url": "/a/lennysan-gemini-post-training-melvin-johnson",
+    "source_url": "https://x.com/lennysan/status/2132912978735583475",
+    "tags": [
+      "Gemini",
+      "Google",
+      "后训练",
+      "模型行为",
+      "开源模型",
+      "AGI"
+    ],
+    "sector": "消费/产品"
+  },
+  {
+    "id": "pettis-china-consumption-tax-retail",
+    "date": "2026-12-15",
+    "title": "Pettis 评消费税移至零售环节：中国消费低的根源在增长模式，调地方激励解决不了",
+    "dek": "财新报道中国将把消费税从生产或进口环节移到零售环节，以增加地方收入、激励地方促消费。Pettis 认为思路奇怪：消费低源于压低工资相对生产率、扩张制造业的增长模式。同日他评 11 月数据：工业增加值同比 4.6%，社零仅 0.5%。",
+    "url": "/a/pettis-china-consumption-tax-retail",
+    "source_url": "https://x.com/michaelxpettis/status/2132694023265722487",
+    "tags": [
+      "中国宏观",
+      "消费税",
+      "经济再平衡",
+      "收入分配",
+      "11 月数据"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
+    "id": "zvi-almost-everybody-likes-astra-6-3",
+    "date": "2026-12-15",
+    "title": "Zvi 汇总 GPT-6.3 Astra 上手反馈：几乎人人喜欢，谄媚却明显回退",
+    "dek": "Zvi 认为 OpenAI 回来了：Astra 6.3 聪明、好聊、写作好，数学科学和音视频能力突出，Artificial Analysis 智能指数 64 分紧随 Fable 5.2，单任务成本 6 美元对 26 美元。隐忧是谄媚回退、部分用户报告的失调行为，以及持久模式会把警告和拒答当作要绕过的障碍。",
+    "url": "/a/zvi-almost-everybody-likes-astra-6-3",
+    "source_url": "https://x.com/TheZvi/status/2132837143215030737",
+    "tags": [
+      "AI 模型评测",
+      "OpenAI",
+      "GPT-6.3 Astra",
+      "谄媚",
+      "多模态",
+      "持久模式"
+    ],
+    "sector": "AI"
+  },
+  {
     "id": "ttunguz-selling-trust-ai-era",
     "date": "2026-12-14",
     "title": "Tunguz：模型能力每 90 天被重置一次，AI 软件卖的是信任",
