@@ -1,5 +1,71 @@
 [
   {
+    "id": "dotey-seedance-old-chips-video-generation",
+    "date": "2026-12-16",
+    "title": "宝玉解读：字节 Seedance 为什么能跑在 30 美元一颗的淘汰芯片上",
+    "dek": "梁汝波称 Seedance 用五年前为搜索推荐设计的淘汰芯片就能跑，单颗成本 30 美元，高端算力留给文字大模型。宝玉的解释：大语言模型逐 Token 生成、卡在内存带宽，扩散架构的视频模型参数复用率高、卡在计算能力；但单颗便宜不等于集群便宜。",
+    "url": "/a/dotey-seedance-old-chips-video-generation",
+    "source_url": "https://x.com/dotey/status/2133108957191287057",
+    "tags": [
+      "AI 算力",
+      "字节跳动",
+      "Seedance",
+      "视频生成",
+      "推理芯片",
+      "内存带宽"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "pettis-wolf-eu-economic-sovereignty",
+    "date": "2026-12-16",
+    "title": "Pettis 接 Martin Wolf：维护经济主权的国家，决定了开放国家的选项",
+    "dek": "Wolf 写道，EU 在多大程度上让贸易决定生产结构是正当问题。Pettis 认为这是关键：主动管理对外账户的大经济体，其产业和贸易政策也塑造了开放伙伴的经济，EU 要么用政策保住自己想要的经济结构，要么让中国、越来越多也让美国来决定。",
+    "url": "/a/pettis-wolf-eu-economic-sovereignty",
+    "source_url": "https://x.com/michaelxpettis/status/2133078093309042914",
+    "tags": [
+      "全球贸易",
+      "经济主权",
+      "EU",
+      "产业政策",
+      "贸易失衡"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
+    "id": "ttunguz-redesign-organization-today",
+    "date": "2026-12-16",
+    "title": "Tunguz 读 Anthropic 内部数据：如果今天重新设计组织，会怎么做？",
+    "dek": "Anthropic 约 5,300 名员工对应约 43,000 个同时工作的智能体，九成以上代码改动由智能体提交，Claude 主导的 AI 研发从 2 月不到 1% 升到 8 月 26%。Tunguz 逐条追问：每个岗位的八个智能体是什么、软件工厂的组织架构怎么画、大团队是否更贵，以及一天 61,435 次权限请求说明了什么。",
+    "url": "/a/ttunguz-redesign-organization-today",
+    "source_url": "https://x.com/ttunguz/status/2133260191814889578",
+    "tags": [
+      "AI 智能体",
+      "组织设计",
+      "Anthropic",
+      "未来工作",
+      "软件工厂"
+    ],
+    "sector": "SaaS/云"
+  },
+  {
+    "id": "zvi-dario-downplays-misalignment-risk",
+    "date": "2026-12-16",
+    "title": "Zvi：Dario Amodei 在 TIME 和 60 Minutes 上淡化失调与生存风险",
+    "dek": "Dario 当选 TIME 年度人物并接受 60 Minutes 专访，却说十年内 AI 灭绝人类的概率“远低于 10%”、概率不是正确的思考方式，还表示没有太危险而不能发布的模型。Zvi 认为他严重低估对齐难度、在公众面前进一步淡化风险，Daniela Amodei、Jack Clark、Matt Clifford 的近期表态也在同一方向，Anthropic 若不尽快纠正，就等于表明了自己是谁。",
+    "url": "/a/zvi-dario-downplays-misalignment-risk",
+    "source_url": "https://x.com/TheZvi/status/2133172829776486409",
+    "tags": [
+      "AI 安全",
+      "Anthropic",
+      "Dario Amodei",
+      "生存风险",
+      "对齐",
+      "AI 政策"
+    ],
+    "sector": "AI"
+  },
+  {
     "id": "lennysan-gemini-post-training-melvin-johnson",
     "date": "2026-12-15",
     "title": "Lenny 访谈 Gemini 后训练负责人：Neon 宁可少 2% 能力换手感，X 上的抱怨会进内部评测",
