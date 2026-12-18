@@ -1,0 +1,153 @@
+{
+  "id": "setser-euro-area-china-trade-deficit",
+  "date": "2026-12-17",
+  "published_at": "2026-12-17T16:14:16+00:00",
+  "ingested_at": "2026-12-18T08:16:00+08:00",
+  "sector": "投资/宏观",
+  "source": {
+    "type": "x_post",
+    "url": "https://x.com/Brad_Setser/status/2133596650866397640",
+    "author": "Brad Setser",
+    "handle": "Brad_Setser",
+    "title_en": "I keep seeing arguments to the effect of the euro area itself runs surpluses, so it cannot criticize China -- the right answer is not anymore"
+  },
+  "title": "Brad Setser 十图拆解：欧元区已不再是商品顺差体，对华逆差正冲向 3500 亿欧元",
+  "dek": "针对“欧元区自己也跑顺差、没资格批评中国”的常见说法，Brad Setser 连发十张图表逐项核对海关商品与汽车贸易数据：欧元区对华海关逆差今年预计突破 3500 亿欧元，欧盟狭义汽车贸易已从 250 亿欧元顺差反转为 250 亿欧元逆差。",
+  "tags": [
+    "欧元区",
+    "中欧贸易",
+    "贸易逆差",
+    "汽车产业",
+    "宏观数据"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "I keep seeing arguments to the effect of the euro area itself runs surpluses, so it cannot criticize China -- the right answer is not anymore",
+    "text_md": "1/ I keep seeing arguments to the effect of the euro area itself runs surpluses, so it cannot criticize China --\n\nthe right answer is not anymore\n\nthe euro area now is running substantial deficits in customs goods, and the non-fuel surplus is falling (even with Ireland)\n\n2/ Imports from China have soared since 2020 (they are up more in volume terms, of if measured in containers or kilos).  Imports from the US are also up -- that mostly LNG and now some refined product\n\n3/ Exports to China have trended down\n\nExports to the US have stabilized after a lot pharma/ Ireland related drama in 2025\n\n4/ The customs deficit with China keeps growing, and is on track to surplus EUR 350b for the euro area this year (and EUR 400b next year absent any real change of course)\n\n5/ THis chart shows that both slumping exports and surging imports have driven the rise in the deficit with China\n\n6/ Bilateral trade measures can mislead, some correctly say\n\nBut not in this case -- the rising deficit with China is a big reason for the overall goods deficit, along with changes in fuel prices (EU not EA in this chart)\n\n7/ Let's look at auto trade\n\nexports have collapsed -- and the collapse all has happened in the last 4ys\n\n8/ Imports are of course way up -- particularly if all the Chinese batteries that go into Europe's own EV production are counted\n\n9/ In narrow measures of auto trade, the EU has gone from a surplus of ~ 25b EUR prepandemic to a deficit of 25b or so now --  but that deficit rises well above 50b EUR if imports of batteries are added in & the trend is clear\n\n10/10 The malaise in the European auto industry has many causes, but I don't see how any analyst can look at the increase in EU imports from China over the course of the first 10ms of 2026 & conclude that China isn't an issue.\n\n A 1-1.5 m y/y increase is big v the EU market",
+    "media": [
+      {
+        "id": "setser_chart_01",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZwOow_W0AAIRl3.jpg",
+        "alt": "原帖配图"
+      },
+      {
+        "id": "setser_chart_02",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZwPNSBXMAAduLH.png",
+        "alt": "原帖配图"
+      },
+      {
+        "id": "setser_chart_03",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZwQCijWIAApyaA.png",
+        "alt": "原帖配图"
+      },
+      {
+        "id": "setser_chart_04",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZwQWklWwAAwnpq.png",
+        "alt": "原帖配图"
+      },
+      {
+        "id": "setser_chart_05",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZwQpcQXMAA2BF6.png",
+        "alt": "原帖配图"
+      },
+      {
+        "id": "setser_chart_06",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZwQ_2-WcAAjFus.png",
+        "alt": "原帖配图"
+      },
+      {
+        "id": "setser_chart_07",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZwRWcKWAAEQyNr.png",
+        "alt": "原帖配图"
+      },
+      {
+        "id": "setser_chart_08",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZwRrDnWgAACUsP.png",
+        "alt": "原帖配图"
+      },
+      {
+        "id": "setser_chart_09",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZwSFNbXUAAPew0.png",
+        "alt": "原帖配图"
+      },
+      {
+        "id": "setser_chart_10",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZwSvQfWwAAXgx2.png",
+        "alt": "原帖配图"
+      }
+    ]
+  },
+  "body_md": "市面上常有一种论调：欧元区自己也在跑贸易顺差，所以没资格批评中国。外交关系委员会高级研究员 Brad Setser 连发十条推文和十张图表，给出的回答很干脆：**现在已经不是这样了**。\n\n## 整体商品贸易已经转负\n\nSetser 指出，欧元区目前在海关商品贸易上已经出现可观逆差，而且非燃料商品顺差也在持续回落，即便把爱尔兰算在内也是如此。\n\n从进口端看，自 2020 年以来，欧元区自中国的进口大幅飙升。他特别强调，如果按实物量、集装箱数量或重量（公斤数）来衡量，涨幅还要更大。同一时期自美国的进口也在走高，但主要集中在液化天然气（LNG），以及近来的一些成品油。\n\n再看出口端，欧元区对华出口一直呈下行趋势。对美出口在经历 2025 年围绕制药行业和爱尔兰数据的一连串剧烈波动之后，已经趋于稳定。\n\n一升一降叠加，欧元区对华海关贸易逆差不断拉大。Setser 测算，**欧元区对华海关逆差今年预计将突破 3500 亿欧元**；如果不出现实质性的政策转向，明年还会冲到 **4000 亿欧元**。\n\n他在第五张图里把拆解结果摆在了一起：推高对华逆差的并非单一因素，出口下滑与进口激增两股力量都在同时发力。\n\n有人会反驳说，只看双边贸易数据容易产生误导。Setser 承认这个道理在很多时候成立，但这一次并非如此：不断扩大的对华逆差，加上燃料价格变动，正是拖累整体商品贸易转为逆差的核心原因。他补充注明，这一张图采用的是欧盟（EU）口径，而非欧元区（EA）口径。\n\n## 汽车贸易：四年间从顺差 250 亿变成逆差 250 亿\n\n把镜头切到汽车行业，变化更为剧烈。过去四年里，欧洲汽车出口出现断崖式下滑，全部跌幅几乎都集中在这四年内完成。\n\n进口端则一路飙升，尤其是把装进欧洲本土电动车里的中国动力电池一并计入之后。\n\n按狭义汽车贸易口径算，**欧盟已从疫情前约 250 亿欧元的顺差，逆转为如今约 250 亿欧元的逆差**；如果再把电池进口算进去，逆差规模已经远超 **500 亿欧元**，方向一目了然。\n\nSetser 在收尾时表示，欧洲汽车工业眼下的低迷确实有多种成因，但只要看一眼 2026 年前 10 个月欧盟自华进口的增量，任何分析师都很难得出“中国不是问题”的结论：同比 100 万到 150 万的增量，放在欧盟市场的体量里已经相当可观。",
+  "rewrite_media": [
+    {
+      "media_id": "setser_chart_01",
+      "placement": "after_paragraph",
+      "after_md": "Setser 指出，欧元区目前在海关商品贸易上已经出现可观逆差，而且非燃料商品顺差也在持续回落，即便把爱尔兰算在内也是如此。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "setser_chart_02",
+      "placement": "after_paragraph",
+      "after_md": "从进口端看，自 2020 年以来，欧元区自中国的进口大幅飙升。他特别强调，如果按实物量、集装箱数量或重量（公斤数）来衡量，涨幅还要更大。同一时期自美国的进口也在走高，但主要集中在液化天然气（LNG），以及近来的一些成品油。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "setser_chart_03",
+      "placement": "after_paragraph",
+      "after_md": "再看出口端，欧元区对华出口一直呈下行趋势。对美出口在经历 2025 年围绕制药行业和爱尔兰数据的一连串剧烈波动之后，已经趋于稳定。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "setser_chart_04",
+      "placement": "after_paragraph",
+      "after_md": "一升一降叠加，欧元区对华海关贸易逆差不断拉大。Setser 测算，**欧元区对华海关逆差今年预计将突破 3500 亿欧元**；如果不出现实质性的政策转向，明年还会冲到 **4000 亿欧元**。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "setser_chart_05",
+      "placement": "after_paragraph",
+      "after_md": "他在第五张图里把拆解结果摆在了一起：推高对华逆差的并非单一因素，出口下滑与进口激增两股力量都在同时发力。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "setser_chart_06",
+      "placement": "after_paragraph",
+      "after_md": "有人会反驳说，只看双边贸易数据容易产生误导。Setser 承认这个道理在很多时候成立，但这一次并非如此：不断扩大的对华逆差，加上燃料价格变动，正是拖累整体商品贸易转为逆差的核心原因。他补充注明，这一张图采用的是欧盟（EU）口径，而非欧元区（EA）口径。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "setser_chart_07",
+      "placement": "after_paragraph",
+      "after_md": "把镜头切到汽车行业，变化更为剧烈。过去四年里，欧洲汽车出口出现断崖式下滑，全部跌幅几乎都集中在这四年内完成。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "setser_chart_08",
+      "placement": "after_paragraph",
+      "after_md": "进口端则一路飙升，尤其是把装进欧洲本土电动车里的中国动力电池一并计入之后。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "setser_chart_09",
+      "placement": "after_paragraph",
+      "after_md": "按狭义汽车贸易口径算，**欧盟已从疫情前约 250 亿欧元的顺差，逆转为如今约 250 亿欧元的逆差**；如果再把电池进口算进去，逆差规模已经远超 **500 亿欧元**，方向一目了然。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "setser_chart_10",
+      "placement": "after_paragraph",
+      "after_md": "Setser 在收尾时表示，欧洲汽车工业眼下的低迷确实有多种成因，但只要看一眼 2026 年前 10 个月欧盟自华进口的增量，任何分析师都很难得出“中国不是问题”的结论：同比 100 万到 150 万的增量，放在欧盟市场的体量里已经相当可观。",
+      "evidence": "source_position_verified"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "pettis-yared-china-currency-appreciation",
+  "date": "2026-12-17",
+  "published_at": "2026-12-17T05:00:26+00:00",
+  "ingested_at": "2026-12-18T08:15:00+08:00",
+  "sector": "投资/宏观",
+  "source": {
+    "type": "x_post",
+    "url": "https://x.com/michaelxpettis/status/2133427076892090502",
+    "author": "Michael Pettis",
+    "handle": "michaelxpettis",
+    "title_en": "Good piece by Pierre Yared, but I think he underestimates how difficult it would be for China to allow a substantial appreciation of its currency.",
+    "related_url": "https://www.ft.com/content/805a508b-e611-4828-8f6d-f88eb74dea27"
+  },
+  "title": "Pettis 评 Pierre Yared：为什么中国很难允许人民币大幅升值",
+  "dek": "回应 Pierre Yared 在《金融时报》的专栏，Pettis 梳理了人民币大幅升值的三道现实阻力：《广场协议》叙事带来的警惕、制造业薄利下对出口的高度依赖，以及内需与就业市场难以消化倒闭冲击。",
+  "tags": [
+    "人民币汇率",
+    "中国宏观",
+    "制造业",
+    "再平衡",
+    "全球贸易"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "Good piece by Pierre Yared, but I think he underestimates how difficult it would be for China to allow a substantial appreciation of its currency.",
+    "text_md": "1/3\nGood piece by Pierre Yared, but I think he underestimates how difficult it would be for China to allow a substantial appreciation of its currency.\n\nFirst, a common view in Chinese policy circles is that the Plaza Accord caused Japan's lost decades. This is a deeply misleading interpretation, but it makes Beijing wary of any externally pressured currency appreciation.\n@YaredPierre\nhttps://www.ft.com/content/805a508b-e611-4828-8f6d-f88eb74dea27\n\n2/3\nMore importantly, many Chinese manufacturers operate on very thin margins, even with substantial direct and indirect support. Among the most important indirect advantages are cheap credit and an undervalued exchange rate. Many private manufacturers tell me that fierce price competition makes domestic sales barely profitable, leaving them increasingly dependent on exports.\nhttps://carnegieendowment.org/china-financial-markets/2026/09/the-plaza-accord-and-its-relevance-for-china\n\n3/3\nA meaningful appreciation could therefore push many firms out of business. With domestic demand weak and labor markets already under significant pressure, the economy would struggle to absorb the resulting job losses.\n\nEventually, either the limits of spiraling debt or growing resistance from trading partners to absorbing the costs of China's domestic imbalances will force an adjustment, but Beijing will want to put it off for as long as it can, even though the longer it takes, the more difficult the adjustment is likely to be.\n\n[Follow-up replies by @michaelxpettis in the same thread]\nIt depends on what else China does to rebalance. Appreciation is just one of many ways of doing it. The arithmetic is quite straightforward. If consumption growth outpaces GDP growth by 1.9 percentage points every year for the next ten years, the consumption share of China's GDP would be ten percentage points higher (still very low, but much more sustainable).\n\nUnfortunately this is far more likely to occur through a deceleration in GDP growth than through an acceleration in income growth. That is certainly what the historical precedents very strongly suggest.\n\nIn theory you can smoothly replace foreign demand with domestic demand, but in practice it is very difficult. The basket of goods Chinese produce for exports is not the same basket of goods it would produce for domestic consumption. As my professor used to say, it takes a long time to turn a steelmaker into a hairdresser.",
+    "media": []
+  },
+  "body_md": "经济学家 Pierre Yared 在《金融时报》撰文讨论中国汇率问题。北京大学教授 Michael Pettis 认为文章写得不错，但 **Yared 低估了中国允许人民币大幅升值的现实难度**。\n\n## 历史叙事与薄利现实\n\nPettis 先指出了政策层面的心理阻力：中国政策圈普遍认为，《广场协议》造成了日本“失落的几十年”。在 Pettis 看来，这种解读极具误导性，但它确实让北京对任何来自外部压力的汇率升值保持高度警惕。\n\n更关键的约束在实体企业。即便享有大量直接和间接支持，许多中国制造业企业的利润率依然非常微薄。在这些间接优势里，最重要的两项就是**廉价信贷和被低估的汇率**。\n\n不少民营制造企业告诉 Pettis，国内激烈的价格战已经让内销几乎无利可图，企业因此越来越依赖出口。一旦汇率出现幅度可观的升值，大批企业可能直接被推向倒闭。\n\n在国内需求疲软、劳动力市场本就承压的情况下，整体经济很难消化由此引发的失业冲击。Pettis 判断，最终要么是螺旋式上升的债务撞上天花板，要么是贸易伙伴越来越不愿替中国的国内失衡买单，二者之一会倒逼调整发生；但北京仍会尽可能把这一刻往后推，尽管拖得越久，后续调整的代价和难度往往越大。\n\n## 再平衡的算术题\n\n在同条讨论的后续回复里，Pettis 补上了两层背景。\n\n他认为，汇率升值只是众多再平衡手段中的一种。单看算术其实很直白：如果未来十年中国消费增速每年比 GDP 增速高出 **1.9 个百分点**，消费占 GDP 的比重就会抬升 **10 个百分点**，虽然绝对水平仍然偏低，但可持续性会好得多。不过，按历史先例来看，这种结构变化更有可能通过 GDP 增速放缓实现，而不是靠居民收入增速加快。\n\n至于“用内需平稳接替外需”，他直言这只在理论上顺畅。中国为出口生产的一篮子商品，和为国内消费生产的一篮子商品根本不是同一套东西。他引用当年教授的一句话收尾：**把一名钢铁工人变成理发师，需要很长时间。**",
+  "rewrite_media": []
+}

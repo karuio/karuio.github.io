@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>Tunguz：从问答、智能体到开放探索，AI 工作流进入第三阶段 · 他山</title><meta name="robots" content="noindex"></head><body><article class="article-reader" data-article-id="ttunguz-from-chat-to-agents-to-exploration">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">SaaS/云 / X Article · @ttunguz</p><h1>Tunguz：从问答、智能体到开放探索，AI 工作流进入第三阶段</h1><p class="article-dek">Anthropic 论文披露其 26% 的研究由开放式智能体完成。Tunguz 将此视为 AI 演进的第三步，拆解了 AI 探索者需要的五项条件，并用笔记本电脑闲置 GPU 跑起了五个智能体群。</p><div class="article-meta"><time datetime="2026-12-18">本站收录 2026年12月18日 · 周五</time><span>原文发布 2026年12月17日 · 周四</span><span>原作者：Tomasz Tunguz</span><span>中文改写：<a href="/about">他山</a></span><span>AI 智能体 · 工作流 · Anthropic · 风险投资 · 探索</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">中文改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://x.com/ttunguz/status/2133666706442879190" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="中文改写"><h2 class="section-heading">中文改写</h2><div class="prose"><p>Anthropic 论文里披露了一个具体数字：公司内部 <strong>26% 的研究工作，是由开放式运行的智能体完成的</strong>。风险投资人 Tomasz Tunguz 在新文章里提出，这件事给 AI 演进补上了第三阶段。</p>
+<h2>从问答到并行智能体</h2>
+<p>多数人最早接触 AI，都是从 ChatGPT 的一问一答开始。</p>
+<p>紧接着是第二阶段：开发智能体。这类系统可以接过一份包含 10 项任务的清单，并行处理，比如 Dots、Grokbot 或 Muse。Tunguz 认为，这种用法虽然还在早期普及阶段，威力已经非常可观。</p>
+<p>不过，这些任务大多属于持续性、半重复性的工作流。在他的判断里，这类流程最终会被越来越小的模型以及技能蒸馏逐步接管。</p>
+<h2>第三步：开放式探索</h2>
+<p><strong>AI 演进的第三步是探索：让智能体自己出发，去识别新的机会领域。</strong></p>
+<p>Tunguz 决定亲手测试这套思路。按他的理解，要让 AI 探索者真正跑起来，需要配齐五样东西：</p>
+<p><strong>任务目标（Missions）</strong>：清晰的目标和边界，让智能体群知道自己到底要解决什么问题。</p>
+<p><strong>评估标准（Evaluation criteria）</strong>：明确的通过与失败规则，让智能体能够评判候选方案的好坏。</p>
+<p><strong>共享经验（Shared learnings）</strong>：一份持续保存的记录，写明哪些路径走通了，哪些失败了。</p>
+<p><strong>汤普森采样（Thompson sampling）</strong>：在探索从未试过的路径与继续深挖已知优胜方案之间保持平衡，避免智能体群一找到第一个还过得去的答案就停在原地。</p>
+<p><strong>清晰护栏，尤其是写操作权限（Clear guardrails, especially for writes）</strong>：明确权限边界，让智能体在只读模式下自由探索，未经批准绝不改动线上系统。</p>
+<h2>闲置 GPU 跑起五个智能体群</h2>
+<p>他已经按这套设计启动了五个智能体群。</p>
+<p>具体跑法很轻量：由一个智能体盯着他的笔记本电脑，一旦设备闲置，就划出 <strong>50% 的 GPU 时间</strong>用于探索，自己挑一个任务跑起来，再把发现的洞见浮现出来。Tunguz 表示，希望很快能靠这套全新的 AI 工作流，在风险投资领域带回一些新的发现。</p>
+</div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">From Chat to Agents to Exploration</h3>
+
+<div class="prose" lang="en"><p>One of the most interesting things to come out of Anthropic's paper is that 26% of its research is conducted by agents running open-ended.
+This adds a third part to the AI evolution story.</p>
+<p>Question &amp; answer is the way we all started using AI with ChatGPT. Then we learned how to develop agents : systems that could receive a list of 10 items &amp; process them in parallel, whether Dots, Grokbot, or Muse. Though this diffusion is still early, it is incredibly powerful. The majority of those workflows, though, are ongoing, semi-repetitive workflows that over time will be handled by smaller &amp; smaller models &amp; through skill distillation.
+The third step in the evolution is exploration : an AI agent embarking on an adventure to identify new areas of opportunity. I decided to test this. Here's the experiment design :
+In my understanding AI explorers need five things :
+Missions : a clear objective &amp; boundary so the swarm knows what problem to solve.
+Evaluation criteria : explicit pass/fail rules so agents can judge candidate solutions.
+Shared learnings : a persistent log of what worked &amp; what failed.
+Thompson sampling : balance exploring untried paths against exploiting known winners so the swarm does not lock onto the first decent answer.
+Clear guardrails, especially for writes : explicit permissions so agents explore freely in read-only mode &amp; never mutate live systems without approval.
+I've kicked off five swarms. An agent monitors when my laptop is free, carves out 50% of the GPU time to explore, picks a mission &amp; surfaces insights. I hope to report on some novel discoveries in the world of venture soon with this entirely new workflow for AI.
+Originally published on tomtunguz.com.</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为忠实改写，非逐字翻译。作者主张与已核实事实分开书写。</span><div><a href="https://x.com/ttunguz/status/2133666706442879190" target="_blank" rel="noopener noreferrer">打开原文 ↗</a><a href="https://tomtunguz.com/from-chat-to-agents-to-exploration/" target="_blank" rel="noopener noreferrer">相关链接 ↗</a></div></footer>
+</article></body></html>

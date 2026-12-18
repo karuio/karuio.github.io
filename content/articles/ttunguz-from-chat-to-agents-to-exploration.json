@@ -1,0 +1,32 @@
+{
+  "id": "ttunguz-from-chat-to-agents-to-exploration",
+  "date": "2026-12-17",
+  "published_at": "2026-12-17T20:52:39+00:00",
+  "ingested_at": "2026-12-18T08:18:00+08:00",
+  "sector": "SaaS/云",
+  "source": {
+    "type": "x_article",
+    "url": "https://x.com/ttunguz/status/2133666706442879190",
+    "author": "Tomasz Tunguz",
+    "handle": "ttunguz",
+    "title_en": "From Chat to Agents to Exploration",
+    "related_url": "https://tomtunguz.com/from-chat-to-agents-to-exploration/"
+  },
+  "title": "Tunguz：从问答、智能体到开放探索，AI 工作流进入第三阶段",
+  "dek": "Anthropic 论文披露其 26% 的研究由开放式智能体完成。Tunguz 将此视为 AI 演进的第三步，拆解了 AI 探索者需要的五项条件，并用笔记本电脑闲置 GPU 跑起了五个智能体群。",
+  "tags": [
+    "AI 智能体",
+    "工作流",
+    "Anthropic",
+    "风险投资",
+    "探索"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "From Chat to Agents to Exploration",
+    "text_md": "One of the most interesting things to come out of Anthropic's paper is that 26% of its research is conducted by agents running open-ended.\nThis adds a third part to the AI evolution story.\n\nQuestion & answer is the way we all started using AI with ChatGPT. Then we learned how to develop agents : systems that could receive a list of 10 items & process them in parallel, whether Dots, Grokbot, or Muse. Though this diffusion is still early, it is incredibly powerful. The majority of those workflows, though, are ongoing, semi-repetitive workflows that over time will be handled by smaller & smaller models & through skill distillation.\nThe third step in the evolution is exploration : an AI agent embarking on an adventure to identify new areas of opportunity. I decided to test this. Here's the experiment design :\nIn my understanding AI explorers need five things :\nMissions : a clear objective & boundary so the swarm knows what problem to solve.\nEvaluation criteria : explicit pass/fail rules so agents can judge candidate solutions.\nShared learnings : a persistent log of what worked & what failed.\nThompson sampling : balance exploring untried paths against exploiting known winners so the swarm does not lock onto the first decent answer.\nClear guardrails, especially for writes : explicit permissions so agents explore freely in read-only mode & never mutate live systems without approval.\nI've kicked off five swarms. An agent monitors when my laptop is free, carves out 50% of the GPU time to explore, picks a mission & surfaces insights. I hope to report on some novel discoveries in the world of venture soon with this entirely new workflow for AI.\nOriginally published on tomtunguz.com.",
+    "media": []
+  },
+  "body_md": "Anthropic 论文里披露了一个具体数字：公司内部 **26% 的研究工作，是由开放式运行的智能体完成的**。风险投资人 Tomasz Tunguz 在新文章里提出，这件事给 AI 演进补上了第三阶段。\n\n## 从问答到并行智能体\n\n多数人最早接触 AI，都是从 ChatGPT 的一问一答开始。\n\n紧接着是第二阶段：开发智能体。这类系统可以接过一份包含 10 项任务的清单，并行处理，比如 Dots、Grokbot 或 Muse。Tunguz 认为，这种用法虽然还在早期普及阶段，威力已经非常可观。\n\n不过，这些任务大多属于持续性、半重复性的工作流。在他的判断里，这类流程最终会被越来越小的模型以及技能蒸馏逐步接管。\n\n## 第三步：开放式探索\n\n**AI 演进的第三步是探索：让智能体自己出发，去识别新的机会领域。**\n\nTunguz 决定亲手测试这套思路。按他的理解，要让 AI 探索者真正跑起来，需要配齐五样东西：\n\n**任务目标（Missions）**：清晰的目标和边界，让智能体群知道自己到底要解决什么问题。\n\n**评估标准（Evaluation criteria）**：明确的通过与失败规则，让智能体能够评判候选方案的好坏。\n\n**共享经验（Shared learnings）**：一份持续保存的记录，写明哪些路径走通了，哪些失败了。\n\n**汤普森采样（Thompson sampling）**：在探索从未试过的路径与继续深挖已知优胜方案之间保持平衡，避免智能体群一找到第一个还过得去的答案就停在原地。\n\n**清晰护栏，尤其是写操作权限（Clear guardrails, especially for writes）**：明确权限边界，让智能体在只读模式下自由探索，未经批准绝不改动线上系统。\n\n## 闲置 GPU 跑起五个智能体群\n\n他已经按这套设计启动了五个智能体群。\n\n具体跑法很轻量：由一个智能体盯着他的笔记本电脑，一旦设备闲置，就划出 **50% 的 GPU 时间**用于探索，自己挑一个任务跑起来，再把发现的洞见浮现出来。Tunguz 表示，希望很快能靠这套全新的 AI 工作流，在风险投资领域带回一些新的发现。",
+  "rewrite_media": []
+}

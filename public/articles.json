@@ -1,5 +1,69 @@
 [
   {
+    "id": "ttunguz-from-chat-to-agents-to-exploration",
+    "date": "2026-12-17",
+    "title": "Tunguz：从问答、智能体到开放探索，AI 工作流进入第三阶段",
+    "dek": "Anthropic 论文披露其 26% 的研究由开放式智能体完成。Tunguz 将此视为 AI 演进的第三步，拆解了 AI 探索者需要的五项条件，并用笔记本电脑闲置 GPU 跑起了五个智能体群。",
+    "url": "/a/ttunguz-from-chat-to-agents-to-exploration",
+    "source_url": "https://x.com/ttunguz/status/2133666706442879190",
+    "tags": [
+      "AI 智能体",
+      "工作流",
+      "Anthropic",
+      "风险投资",
+      "探索"
+    ],
+    "sector": "SaaS/云"
+  },
+  {
+    "id": "kyleichan-us-chinese-cars-15-year-ban",
+    "date": "2026-12-17",
+    "title": "Kyle Chan：美国正逼近 15 年中国汽车全面禁令，连本土合资生产也要一刀切",
+    "dek": "相关法案版本已在美众参两院无异议通过。Kyle Chan 认为，连美企控股的合资建厂也一并禁止过于激进，美国完全可以用关税换投资、靠非中企联网部件与数据本地化来化解安全顾虑。",
+    "url": "/a/kyleichan-us-chinese-cars-15-year-ban",
+    "source_url": "https://x.com/kyleichan/status/2133380635133968891",
+    "tags": [
+      "中美贸易",
+      "中国汽车",
+      "电动车",
+      "产业政策",
+      "保护主义"
+    ],
+    "sector": "中国产业/对华战略"
+  },
+  {
+    "id": "setser-euro-area-china-trade-deficit",
+    "date": "2026-12-17",
+    "title": "Brad Setser 十图拆解：欧元区已不再是商品顺差体，对华逆差正冲向 3500 亿欧元",
+    "dek": "针对“欧元区自己也跑顺差、没资格批评中国”的常见说法，Brad Setser 连发十张图表逐项核对海关商品与汽车贸易数据：欧元区对华海关逆差今年预计突破 3500 亿欧元，欧盟狭义汽车贸易已从 250 亿欧元顺差反转为 250 亿欧元逆差。",
+    "url": "/a/setser-euro-area-china-trade-deficit",
+    "source_url": "https://x.com/Brad_Setser/status/2133596650866397640",
+    "tags": [
+      "欧元区",
+      "中欧贸易",
+      "贸易逆差",
+      "汽车产业",
+      "宏观数据"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
+    "id": "pettis-yared-china-currency-appreciation",
+    "date": "2026-12-17",
+    "title": "Pettis 评 Pierre Yared：为什么中国很难允许人民币大幅升值",
+    "dek": "回应 Pierre Yared 在《金融时报》的专栏，Pettis 梳理了人民币大幅升值的三道现实阻力：《广场协议》叙事带来的警惕、制造业薄利下对出口的高度依赖，以及内需与就业市场难以消化倒闭冲击。",
+    "url": "/a/pettis-yared-china-currency-appreciation",
+    "source_url": "https://x.com/michaelxpettis/status/2133427076892090502",
+    "tags": [
+      "人民币汇率",
+      "中国宏观",
+      "制造业",
+      "再平衡",
+      "全球贸易"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
     "id": "dotey-seedance-old-chips-video-generation",
     "date": "2026-12-16",
     "title": "宝玉解读：字节 Seedance 为什么能跑在 30 美元一颗的淘汰芯片上",
