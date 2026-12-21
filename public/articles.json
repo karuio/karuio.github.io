@@ -1,5 +1,85 @@
 [
   {
+    "id": "seufert-llm-product-titles-aira",
+    "date": "2026-12-20",
+    "title": "Google 论文拆解：如何在不拖慢延迟、不碰品牌红线的前提下，用大模型改写电商广告标题",
+    "dek": "Eric Seufert 解读 Google 的 AIRA 广告系统论文：全链路离线生成与蒸馏审核解决了实时延迟问题，但只优化预估点击率会触发校准误差翻倍的“优化器诅咒”。",
+    "url": "/a/seufert-llm-product-titles-aira",
+    "source_url": "https://x.com/eric_seufert/status/2134663590506320253",
+    "tags": [
+      "搜索广告",
+      "大模型工程",
+      "Google",
+      "推荐排序",
+      "电商"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
+    "id": "pettis-china-stock-bets-growth-model",
+    "date": "2026-12-20",
+    "title": "为什么华尔街押注中国股市总在落空：Pettis 谈增长目标与再平衡的死结",
+    "dek": "彭博报道称，中国股市经历 20% 下挫后，此前支撑乐观预期的消费、地产与盈利改善均未兑现。Michael Pettis 认为，只要高增长目标和加杠杆能力还在，明年年底大概率还会读到几乎一样的话。",
+    "url": "/a/pettis-china-stock-bets-growth-model",
+    "source_url": "https://x.com/michaelxpettis/status/2134518070349873582",
+    "tags": [
+      "中国宏观",
+      "中国股市",
+      "再平衡",
+      "内卷",
+      "债务"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
+    "id": "setser-asia-surplus-missing-flow",
+    "date": "2026-12-19",
+    "title": "全球经济里最大的一笔“失踪资金流”：亚洲巨额顺差，钱去哪儿了？",
+    "dek": "Brad Setser 用 4 张图指出一个反常现象：中国叠加芯片出口国让亚洲经常账户顺差创下庞大规模，但流入美债的可见资金几乎消失，美股也只吸纳了约六分之一。",
+    "url": "/a/setser-asia-surplus-missing-flow",
+    "source_url": "https://x.com/Brad_Setser/status/2134377685421891595",
+    "tags": [
+      "经常账户顺差",
+      "美债",
+      "资本流动",
+      "美元回流",
+      "亚洲宏观"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
+    "id": "ttunguz-violent-rotation-2026",
+    "date": "2026-12-18",
+    "title": "2026 软件股平淡中位数下的剧烈轮动：资金撤出按席位 SaaS，涌向云巨头与安全",
+    "dek": "Tomasz Tunguz 复盘 2026 年上市软件与科技股表现：应用软件蒸发 3920 亿美元，安全板块市值翻倍有余（+115.8%），他认为 2027 年将是安全之年。",
+    "url": "/a/ttunguz-violent-rotation-2026",
+    "source_url": "https://x.com/ttunguz/status/2133985616887164941",
+    "tags": [
+      "SaaS",
+      "网络安全",
+      "估值轮动",
+      "云巨头",
+      "AI 智能体"
+    ],
+    "sector": "SaaS/云"
+  },
+  {
+    "id": "jaminball-price-per-task",
+    "date": "2026-12-18",
+    "title": "按任务算钱，而不是按百万 Token 算钱：循环架构正在改写模型定价",
+    "dek": "OpenAI 的 Astra 6.3 标价和竞品一样，但完成同一项任务的成本只有几分之一。Jamin Ball 拆解了“Token 效率”背后的循环 Transformer 假说，以及它给大模型实验室带来的收入悖论。",
+    "url": "/a/jaminball-price-per-task",
+    "source_url": "https://x.com/jaminball/status/2133974253737554291",
+    "tags": [
+      "AI 定价",
+      "Token 效率",
+      "OpenAI",
+      "循环架构",
+      "模型成本"
+    ],
+    "sector": "SaaS/云"
+  },
+  {
     "id": "ttunguz-from-chat-to-agents-to-exploration",
     "date": "2026-12-17",
     "title": "Tunguz：从问答、智能体到开放探索，AI 工作流进入第三阶段",

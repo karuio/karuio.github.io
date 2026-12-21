@@ -1,0 +1,45 @@
+{
+  "id": "jaminball-price-per-task",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T17:14:44+00:00",
+  "ingested_at": "2026-12-21T08:20:00+08:00",
+  "sector": "SaaS/云",
+  "source": {
+    "type": "x_article",
+    "url": "https://x.com/jaminball/status/2133974253737554291",
+    "author": "Jamin Ball",
+    "handle": "jaminball",
+    "title_en": "Price Per Task"
+  },
+  "title": "按任务算钱，而不是按百万 Token 算钱：循环架构正在改写模型定价",
+  "dek": "OpenAI 的 Astra 6.3 标价和竞品一样，但完成同一项任务的成本只有几分之一。Jamin Ball 拆解了“Token 效率”背后的循环 Transformer 假说，以及它给大模型实验室带来的收入悖论。",
+  "tags": [
+    "AI 定价",
+    "Token 效率",
+    "OpenAI",
+    "循环架构",
+    "模型成本"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "Price Per Task",
+    "text_md": "From Clouded Judgement: Price Per Task\nBack in September I wrote an article on recurrent depth / looped transformer architectures, and how OpenAI’s new Astra model was rumored to use this architecture.\nThere was a lot of talk about OpenAI’s new Astra model, 6.3, last week when it came out. But what peaked my interest the most was the cost. On the surface - the pricing was the same as other frontier models. $8 / $40 pre mission input / output tokens. However, this pricing is just the per token pricing. What’s more interesting is to add in token efficiency of the model (how many tokens are used to complete a task). On Terminal-Bench, OpenAI says Astra costs $4.40 per task s ~$50 for Anthropic’s Fable 5.2 on the same task (with both models about the same on accuracy). So an 11x gap on the price to complete a task even though the token pricing is the same! Of course, this is OpenAI’s own table. Artificial Analysis (independent) has the gap a bit narrower. At ~$6 for Astra 6.3 to complete a task vs Fable 5.2 at ~$26 per task. So closer to a ~4x gap. It’s now 11x, but even 4x is a decent gap for models with the same token pricing.\nToken efficiency really matters. Imagine there are two identical electric cars. Same look and feel, same engine, same price point. But one has a battery that gets you 5x+ the milers on a single charge. You’d pick that car because the all in cost to operate it is much lower. Said another way, I do think the token efficiency and cost to complete a task is one of the more important benchmarks we can look at (and of course, like any benchmark, lots of bias can be built in to the benchmark itself). Why do I feel this way? Nobody is buying a “token.” You’re buying inputs to work (a merged PR, a closed ticket, etc). And the cost of that task is the price of a token multiplied by how many tokens the model burned gettin gthe task done. Another example of this. Astra’s output tokens cost 33x what DeepSeek’s V4.1 Flash charges ($40 vs $1.20 per million). BUT - on it’s lowest effort Astra came in at $0.39 per task on the Artificial Analysis index vs $0.43 - $0.86 for DeepSeek. How? Astra needed ~3k output tokens per task while DeepSeek needed ~200k. Turns out, to complete this task, the “expensive” model turned out to be the cheaper model to complete the task. As the work agents and models do become longer running and more complex in nature, token efficiency will really start to matter.\nSo how does Astra do it?? How are they able to use so few tokens?? OpenAI didn’t explicitly say, but a lot of the speculation comes back to looping (what I referenced in the first sentence of this post). I should add OpenAI hasn’t confirmed they use looping in their models, so this is all a bit of conjecture. Quick refresher on loping - a model is a stack of layers, and in most model architectures a token goes through each layer once. A looped model sends that token back through some layers multiple times before moving to the next layer. This packs more “thinking” into every token. This is different from reasoning models. It’s a bit of a crude analogy, but reasoning models will write their work on a scratchpad one token at a time. You may pay $40 per million tokens for the scratchpad, and then the agent pays again every time it re-reads that scratch pad on the next turn. In contrast, a looped model does more of that work in it’s head (generating fewer tokens).\nThere was actually a paper out this month from Xiaomi and Shanghai Jiao Tong that put some numbers on this. They looped a block of layers one extra time in a 700B model, so every token made 69 layer passes (instead of 47). Then they looked at a coding benchmark. The looped version solved nearly twice as many tasks with about a third fewer tokens. If we applied some very rough math to this, each token costs ~1.5x the compute, and then you need 2/3 as many tokens. 1.5 x 0.68 = ~1.0. So the compute per task didn’t really move. It just moved from tokens (which is the unit the customer pays for) into depth (compute, what the customer never sees).\nOk - so natural question is what happens if all models start to look like looped models? First takeaway is the “list price” (price per million input / output) start to matter A LOT less. Token efficiency matters a lot more. A “looped token” and a “regular token” aren’t really the same unit at all, so the token share charts also start to matter less.\nThere’s also an implication for the labs building / selling these models. They may not be in a hurry to make these models so efficient! The rough math is that the compute needs stay relative constant (ie costs), but the number of billable units shrink (ie revenue). Said another way, a model that is able to finish the same task on a fraction of the tokens (at the same price per token) is basically equivalent to a price cut (with similar underlying costs behind the revenue).\nThe good thing is natural competitive pressures will almost certainly push the industry towards more token efficient (ie cheaper) models. This is a good thing! Cheaper models! And most importantly - cost per task is now a lot more important than the list price of per million input / output tokens.",
+    "media": [
+      {
+        "id": "img_jaminball_price_per_task_cover",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HZxvEq5aYAE4eLb.jpg",
+        "alt": "X Article 封面图"
+      }
+    ]
+  },
+  "body_md": "OpenAI 上周发布 Astra 6.3 后，讨论很多，但最吸引 Jamin Ball 的是它的成本。\n\n从标价看，Astra 6.3 和其他前沿模型没有区别：每百万输入 token 8 美元，每百万输出 token 40 美元。可如果把“完成一项任务需要消耗多少 token”算进去，画面就完全变了。\n\n## 同样的单价，4 倍到 11 倍的任务价差\n\n在 Terminal-Bench 基准测试上，OpenAI 给出的数据是：Astra 完成单次任务的成本为 4.40 美元，而 Anthropic 的 Fable 5.2 在准确率相近的前提下，完成同样任务需要约 50 美元。两者的 token 单价相同，单任务成本却相差 11 倍。\n\nJamin Ball 提醒，这是 OpenAI 自己发布的对比表。独立评测机构 Artificial Analysis 测出的差距小一些：Astra 6.3 单任务约 6 美元，Fable 5.2 约 26 美元，差距接近 4 倍。即使不是 11 倍，在标价一致的情况下拉开 4 倍成本差距，也已经相当可观。\n\n他举了个电动车的例子：两辆外观、动力、售价完全一样的车，其中一辆充一次电能跑 5 倍以上的里程，买家自然会选那辆综合使用成本低得多的车。\n\n在 Jamin Ball 看来，没有客户是为了买“token”本身付费，大家买的是工作产出——合并一个 PR、关掉一张工单。任务成本等于 token 单价乘以模型为完成任务烧掉的 token 数量。\n\n他和 DeepSeek V4.1 Flash 的对比更能说明问题：Astra 的输出 token 单价是 DeepSeek 的 33 倍（每百万 40 美元对 1.20 美元）。但在 Artificial Analysis 指数上，最低推理强度档位的 Astra 单任务成本是 0.39 美元，反而低于 DeepSeek 的 0.43 到 0.86 美元。原因是 Astra 平均每个任务只输出约 3000 个 token，而 DeepSeek 需要约 20 万个。\n\n随着智能体承担的工作周期越来越长、步骤越来越复杂，单价看起来“贵”的模型，算总账反而可能更便宜。\n\n## 省下这么多 Token，靠的是什么？\n\nOpenAI 没有公开解释原因。Jamin Ball 认为，外界的猜测大多指向“循环架构”（looped transformer / recurrent depth）——不过他也明确指出，OpenAI 从未证实模型用了这种架构，目前仍属于推测。\n\n在传统模型里，网络是一叠层，每个 token 依次穿过每一层一次。循环模型则会让同一个 token 在部分层之间反复穿过多次，再进入下一层，相当于把更多“思考”塞进单个 token 里。\n\n这和现有的推理模型（reasoning models）路径不同。Jamin Ball 用了一个偏粗略的类比：推理模型像在草稿纸上一个 token 一个 token 地写步骤，用户既要为草稿纸按每百万 40 美元付费，下一轮智能体重新读取草稿纸时还要再付一次费；循环模型则把更多推演留在“脑子里”完成，吐出来的 token 少得多。\n\n他引用了小米与上海交通大学本月发表的一篇论文作为定量参照：研究者在一个 700B 参数的模型中把一组层多循环了一次，使每个 token 经过 69 次层传递（原本为 47 次）。在编程基准测试中，循环版模型解出的题目接近原来的两倍，同时消耗的 token 少了约三分之一。\n\nJamin Ball 做了一笔粗略的账：每个 token 的算力开销变成约 1.5 倍，但所需 token 数量降到约三分之二（1.5 × 0.68 ≈ 1.0）。也就是说，完成单次任务消耗的底层算力其实没怎么变，只是从客户直接付费的 token 数量，转移到了客户看不见的网络深度上。\n\n## 实验室的收入悖论\n\n如果循环架构成为行业常态，会带来两个直接后果。\n\n第一，每百万输入/输出 token 的“挂牌价”参考价值会大幅下降，“循环 token”和“普通 token”根本不再是同一个计价单位，按 token 份额画出的市场占比图也会随之失真。\n\n第二，大模型实验室自己未必急着把模型做得这么省 token。按照前面的粗算，底层算力需求（成本）基本持平，但可计费的 token 数量（收入）却缩水了。如果单价不变、完成同一任务所需 token 只剩零头，对实验室来说相当于变相降价，而背后的算力成本并没有同步降下来。\n\n不过 Jamin Ball 觉得，市场竞争大概率还是会逼着整个行业往更高 token 效率、更低任务成本的方向走。对买单的人来说，按任务成本看模型，现在比盯着百万 token 标价重要得多。",
+  "rewrite_media": [
+    {
+      "media_id": "img_jaminball_price_per_task_cover",
+      "placement": "after_body",
+      "placement_note": "原文附带媒体；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}
