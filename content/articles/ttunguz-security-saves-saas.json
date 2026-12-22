@@ -1,0 +1,56 @@
+{
+  "id": "ttunguz-security-saves-saas",
+  "date": "2026-12-21",
+  "published_at": "2026-12-21T15:38:56+00:00",
+  "ingested_at": "2026-12-22T08:14:00+08:00",
+  "sector": "SaaS/云",
+  "source": {
+    "type": "x_article",
+    "url": "https://x.com/ttunguz/status/2135037308881731806",
+    "author": "Tomasz Tunguz",
+    "handle": "ttunguz",
+    "title_en": "Security Saves SaaS? Why applications may resurge in 2027."
+  },
+  "title": "安全账单飙升，反而可能在 2027 年把 SaaS 应用救回来",
+  "dek": "Tomasz Tunguz 拆解纳德拉“防御性 AI 按算力成本定价”的提议：安全开支正吞噬 AI 生产力红利，而自研内部工具的高昂防御成本，可能把中小企业重新推向成品 SaaS。",
+  "tags": [
+    "SaaS",
+    "AI 安全",
+    "企业软件",
+    "定价策略"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "Security Saves SaaS?",
+    "text_md": "Why applications may resurge in 2027.\n\n\"Just imagine if we had a cyber model system that could orchestrate & use all leading frontier models & was priced at the cost of compute (vs. tokens with high margins) for all defenders across the economy! This requires industry standards & market incentives that force an outcome like this.\"\nIf a lab ships a model powerful enough to expose new vulnerabilities, regulation should require it to sell the defense at zero profit : Satya Nadella argues defensive AI security should be priced like electricity.\nThe first-order goal is plain : give companies the ability to defend themselves. The second-order effects are less clear, & they reshape software in 2027.\n \nSecurity in the age of AI is more expensive than in the past. In a November 2026 research report, Goldman Sachs interviewed two large financial institutions : one grew its AI security budget 10x year over year, & security now takes 50% of its total AI spend, mostly on model token fees. \nThe second plans to raise its security budget roughly 25% in 2027. Public markets already priced that shift. Across 80 active public software & AI companies in 2026, all eight security vendors rose, adding $467b in enterprise value (+115.8%) with zero value destroyed, while application software fell $392b (-35.7%). \nThe Financial Times reports Marsh received 141 U.S. cyber insurance claims in a single week this month, more than 10x its 2025 weekly average of 13 ; Aon logged 630 U.S. claims in Q3, up 50% from 421 a year earlier, pushing premiums higher ahead of January renewals.\nOne key question for 2027 : can businesses afford rising AI security costs without squeezing margins or hurting customer experience? \nOne view of the future is stark : AI automation cuts customer support costs, yet rising cyber defense bills offset those savings. Security defense hoovers up AI's productivity gains.\nPrincipal Financial Group showed what happens when defense fails. Serving 84m customers & $625b in retirement assets, the firm took customer systems offline for 12 days in December after detecting suspicious activity in an incident its CEO told CNBC showed \"signs that AI was involved.\" The impact to a business is significant, & the security cost is large.\nThe cost curve will reshape every player in the market, & Nadella's suggestion has both first- & second-order impacts.\nFor model vendors, compute-cost pricing favors Microsoft. Lowering frontier cyber models to raw compute cost cuts Microsoft's cost of goods sold. Microsoft sells Defender, cloud, & enterprise seats. It builds higher-margin security products on top of cheaper models from other labs. Standalone labs rely on API margin & absorb the hit.\nFor startups, the risk plays out over two timelines. \nShort term, regulated labs provide access to defensive models, not finished security products. Like Microsoft, startups selling security products benefit from improved margins. \nLong term, labs may build rival security products around their own APIs to win back margin. Startups hold an edge in the open-source ecosystem, their own engineering, & how they deliver software, while both startups & labs compete with deployment teams to help enterprises adopt new AI tools.\nFor company leadership, the security risks of internal tools may entice them back to off-the-shelf software. Securing the long tail of custom apps may cost too much for most businesses to support. The most important internal applications may justify in-house security teams & additional budget. The very largest enterprises, with tremendous security budgets, may continue their own efforts. \nA dentist, a veterinarian, or a mid-market industrial company will not. They will prefer packaged AI SaaS, whose security costs are amortized over 10,000 customers.\nThat is why applications may resurge in 2027. Packaged AI SaaS secures one codebase once & spreads the bill across 10,000 customers. Security may be the catalyst that drives the application layer as a second-order effect.",
+    "media": [
+      {
+        "id": "media_ttunguz_cover",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaEsF5WbgAE0abD.jpg",
+        "alt": "Security Saves SaaS cover image"
+      },
+      {
+        "id": "media_ttunguz_chart",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaEsFYwaIAAery9.jpg",
+        "alt": "Security Saves SaaS article chart"
+      }
+    ]
+  },
+  "body_md": "微软 CEO 萨蒂亚·纳德拉最近抛出一个颇有冲击力的设想：如果某家实验室发布的前沿模型强大到足以暴露新的系统漏洞，监管就应该要求它把用于防御的安全能力按“零利润”出售，只收算力成本价，像卖电一样卖给全社会的防御者，而不要收高毛利的 token 费。\n\n表面上看，这个提议的目标很直接：让企业买得起防御。但风险投资人 Tomasz Tunguz 指出，真正重塑 2027 年软件格局的，是藏在背后的二阶效应。\n\n## AI 时代的安全账单，正在吃掉生产力红利\n\nAI 并没有让安全变便宜，反而贵得惊人。高盛在 2026 年 11 月的一份研报里访谈了两家大型金融机构：其中一家的 AI 安全预算同比暴涨了 **10 倍**，安全支出已经占到其全部 AI 预算的 **50%**，而且大头全花在模型 token 费用上；另一家则计划在 2027 年把安全预算再提高约 25%。\n\n二级市场早就把这种变化写进了股价里。在 2026 年 80 家活跃的上市软件和 AI 公司中，**8 家网络安全厂商无一例外全部上涨，合计新增企业价值 4670 亿美元（涨幅 115.8%），没有一家出现价值缩水；同期应用软件板块却蒸发了 3920 亿美元，跌幅达到 35.7%。**\n\n理赔端的数字同样刺眼。据《金融时报》报道，保险经纪商 Marsh 本月仅单周就收到 141 起美国网络保险理赔，超过其 2025 年周均 13 起的 **10 倍**；怡安（Aon）今年第三季度记录了 630 起美国理赔，较去年同期的 421 起增长 50%，直接把明年 1 月续保前的保费推高。\n\n2027 年摆在企业面前一个很现实的问题是：在不挤压利润率、不损伤客户体验的前提下，到底扛不扛得住不断飙升的 AI 安全账单？一种悲观剧本已经浮现：企业靠 AI 自动化砍掉了客服成本，结果省下来的钱全被不断膨胀的网络防御账单吸走，安全开支吞噬了 AI 带来的生产力红利。\n\n一旦防线失守，代价更加惨重。服务 8400 万客户、管理 6250 亿美元退休资产的信安金融集团（Principal Financial Group），今年 12 月因监测到可疑活动，被迫将客户系统下线整整 **12 天**。该公司 CEO 在接受 CNBC 采访时透露，这起事件“有迹象表明涉及 AI”。\n\n## 按算力成本定价，谁最受益，谁最受伤？\n\n如果纳德拉的“算力成本定价”真的推行，市场上的每一类玩家都会受到截然不同的影响。\n\n对模型厂商和云巨头来说，**这一规则最有利于微软**。把前沿网络防御模型压到裸算力成本，相当于直接砍掉了微软的底层采购成本（COGS）。微软卖的是 Defender 安全套件、云服务和企业席位，可以在其他实验室廉价模型的基础上叠加高毛利的安全产品。反过来，高度依赖 API 毛利的独立大模型实验室，就得硬吞这笔利润损失。\n\n对安全创业公司来说，影响要分短期和长期两段来看。短期是利好：受监管的实验室只提供防御模型接口，尚未交付开箱即用的安全成品，安全创业公司可以像微软一样享受毛利率提升。长期则暗藏竞争：大模型实验室为了把丢掉的利润赚回来，很可能会围绕自家 API 亲自下场做安全产品。届时，创业公司的筹码在于开源生态、自身工程能力与交付体验，而双方还会在企业部署团队上正面抢人，帮客户用好新的 AI 工具。\n\n## 为什么 2027 年应用软件可能迎来反攻？\n\nTunguz 认为，最容易被忽略的二阶效应发生在企业管理层对“自研还是外购”的权衡上。\n\n过去一年，AI 写代码让很多公司蠢蠢欲动，想自己搭内部工具来替代昂贵的 SaaS。但如果每一套内部自研软件都面临极高的 AI 安全风险，要维护长尾自研应用的防线，成本会高到绝大多数企业根本承受不起。\n\n核心内部系统或许还能说服董事会配专门的安全团队和额外预算，超大型巨头也有雄厚的安全经费继续自研。但一家牙科诊所、一家兽医医院，或者一家中型工业制造企业，绝不可能自己养一支 AI 安全团队。他们会更倾向于采购**成品化 AI SaaS**，因为一套软件的安全防御成本可以摊薄到 1 万家客户头上。\n\n这正是 Tunguz 判断应用层软件可能在 2027 年重振旗鼓的原因。**成品 AI SaaS 只需把同一套代码库防牢一次，就能把高昂的安全账单平摊给上万家客户。**当自研工具的安全隐性成本显性化之后，安全压力反而可能成为推动应用层软件复苏的催化剂。",
+  "rewrite_media": [
+    {
+      "media_id": "media_ttunguz_cover",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验具体图文排版位置。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "media_ttunguz_chart",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验具体图文排版位置。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}
