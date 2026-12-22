@@ -1,5 +1,65 @@
 [
   {
+    "id": "emollick-machines-i-built-in-my-sleep",
+    "date": "2026-12-21",
+    "title": "睡一觉的功夫，AI 替他造了台黄铜大模型，还跑完 30 年工作量的学术研究",
+    "dek": "沃顿教授 Ethan Mollick 提前实测 Claude Opus 5.6：从纯代码 49 分钟恐怖片、跨年代游戏，到一夜跑完 806 个职业 5327 项任务的实证评估，新一代模型已开始自主做出大量工程与研究决策。",
+    "url": "/a/emollick-machines-i-built-in-my-sleep",
+    "source_url": "https://x.com/emollick/status/2135097816351699390",
+    "tags": [
+      "Claude Opus 5.6",
+      "AI Agents",
+      "劳动经济",
+      "知识工作"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "ttunguz-security-saves-saas",
+    "date": "2026-12-21",
+    "title": "安全账单飙升，反而可能在 2027 年把 SaaS 应用救回来",
+    "dek": "Tomasz Tunguz 拆解纳德拉“防御性 AI 按算力成本定价”的提议：安全开支正吞噬 AI 生产力红利，而自研内部工具的高昂防御成本，可能把中小企业重新推向成品 SaaS。",
+    "url": "/a/ttunguz-security-saves-saas",
+    "source_url": "https://x.com/ttunguz/status/2135037308881731806",
+    "tags": [
+      "SaaS",
+      "AI 安全",
+      "企业软件",
+      "定价策略"
+    ],
+    "sector": "SaaS/云"
+  },
+  {
+    "id": "sytaylor-amazon-instinct-agent",
+    "date": "2026-12-21",
+    "title": "亚马逊终于放外部 AI 智能体进店，但把结账、客户和 680 亿美元广告全留在了自己手里",
+    "dek": "金融科技作者 Simon Taylor 拆解亚马逊与 Instinct 的合作细则：外部智能体只负责对接 Alexa for Shopping 导流，无法比价也不能代付，这种“智能体对智能体”协议可能在 2027 年成为常态。",
+    "url": "/a/sytaylor-amazon-instinct-agent",
+    "source_url": "https://x.com/sytaylor/status/2135027876265148891",
+    "tags": [
+      "亚马逊",
+      "AI 智能体",
+      "智能体电商",
+      "MCP"
+    ],
+    "sector": "金融科技"
+  },
+  {
+    "id": "vikramskr-ai-in-chip-design",
+    "date": "2026-12-21",
+    "title": "AI 会颠覆 EDA 吗？真正该问的是谁掌控芯片设计闭环的三层控制权",
+    "dek": "半导体作者 Vikram Sekar 拆解 AI 切入芯片设计的边界：数字设计代码化程度高、最先被改写，而底层求解器与晶圆厂签核壁垒极深，决定胜负的是设计上下文、推理模型与工具编排三层归属。",
+    "url": "/a/vikramskr-ai-in-chip-design",
+    "source_url": "https://x.com/vikramskr/status/2135035202153988495",
+    "tags": [
+      "EDA",
+      "芯片设计",
+      "半导体",
+      "AI 智能体"
+    ],
+    "sector": "半导体"
+  },
+  {
     "id": "seufert-llm-product-titles-aira",
     "date": "2026-12-20",
     "title": "Google 论文拆解：如何在不拖慢延迟、不碰品牌红线的前提下，用大模型改写电商广告标题",

@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>睡一觉的功夫，AI 替他造了台黄铜大模型，还跑完 30 年工作量的学术研究 · 他山</title>
+<meta name="description" content="沃顿教授 Ethan Mollick 提前实测 Claude Opus 5.6：从纯代码 49 分钟恐怖片、跨年代游戏，到一夜跑完 806 个职业 5327 项任务的实证评估，新一代模型已开始自主做出大量工程与研究决策。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fffefa">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="他山">
+<meta property="og:title" content="睡一觉的功夫，AI 替他造了台黄铜大模型，还跑完 30 年工作量的学术研究 · 他山">
+<meta property="og:description" content="沃顿教授 Ethan Mollick 提前实测 Claude Opus 5.6：从纯代码 49 分钟恐怖片、跨年代游戏，到一夜跑完 806 个职业 5327 项任务的实证评估，新一代模型已开始自主做出大量工程与研究决策。">
+<meta property="og:url" content="https://karuio.github.io/a/emollick-machines-i-built-in-my-sleep">
+<link rel="canonical" href="https://karuio.github.io/a/emollick-machines-i-built-in-my-sleep">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="睡一觉的功夫，AI 替他造了台黄铜大模型，还跑完 30 年工作量的学术研究 · 他山">
+<meta name="twitter:description" content="沃顿教授 Ethan Mollick 提前实测 Claude Opus 5.6：从纯代码 49 分钟恐怖片、跨年代游戏，到一夜跑完 806 个职业 5327 项任务的实证评估，新一代模型已开始自主做出大量工程与研究决策。">
+<meta property="og:image" content="https://pbs.twimg.com/amplify_video_thumb/2135090150996586496/img/hu7-FNiLgcG1mudc.jpg">
+<meta name="twitter:image" content="https://pbs.twimg.com/amplify_video_thumb/2135090150996586496/img/hu7-FNiLgcG1mudc.jpg">
+<meta property="article:published_time" content="2026-12-22T08:15:00+08:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://karuio.github.io/#publisher", "name": "他山", "url": "https://karuio.github.io/", "description": "选定研究员的 X 长帖，忠实中文改写"}, {"@type": "WebSite", "@id": "https://karuio.github.io/#website", "name": "他山", "url": "https://karuio.github.io/", "inLanguage": "zh-CN", "publisher": {"@id": "https://karuio.github.io/#publisher"}}, {"@type": "Article", "@id": "https://karuio.github.io/a/emollick-machines-i-built-in-my-sleep#article", "url": "https://karuio.github.io/a/emollick-machines-i-built-in-my-sleep", "mainEntityOfPage": {"@id": "https://karuio.github.io/a/emollick-machines-i-built-in-my-sleep#page"}, "headline": "睡一觉的功夫，AI 替他造了台黄铜大模型，还跑完 30 年工作量的学术研究", "description": "沃顿教授 Ethan Mollick 提前实测 Claude Opus 5.6：从纯代码 49 分钟恐怖片、跨年代游戏，到一夜跑完 806 个职业 5327 项任务的实证评估，新一代模型已开始自主做出大量工程与研究决策。", "inLanguage": "zh-CN", "datePublished": "2026-12-22T08:15:00+08:00", "author": {"@id": "https://karuio.github.io/#publisher"}, "publisher": {"@id": "https://karuio.github.io/#publisher"}, "isBasedOn": {"@type": "CreativeWork", "url": "https://x.com/emollick/status/2135097816351699390", "name": "Machines I Built in My Sleep: Led by Opus 5.6, things are changing fast", "datePublished": "2026-12-21T19:39:21+00:00"}, "citation": "https://x.com/emollick/status/2135097816351699390", "keywords": ["Claude Opus 5.6", "AI Agents", "劳动经济", "知识工作"], "image": ["https://pbs.twimg.com/amplify_video_thumb/2135090150996586496/img/hu7-FNiLgcG1mudc.jpg"]}, {"@type": "WebPage", "@id": "https://karuio.github.io/a/emollick-machines-i-built-in-my-sleep#page", "url": "https://karuio.github.io/a/emollick-machines-i-built-in-my-sleep", "name": "睡一觉的功夫，AI 替他造了台黄铜大模型，还跑完 30 年工作量的学术研究 · 他山", "description": "沃顿教授 Ethan Mollick 提前实测 Claude Opus 5.6：从纯代码 49 分钟恐怖片、跨年代游戏，到一夜跑完 806 个职业 5327 项任务的实证评估，新一代模型已开始自主做出大量工程与研究决策。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://karuio.github.io/#website"}, "mainEntity": {"@id": "https://karuio.github.io/a/emollick-machines-i-built-in-my-sleep#article"}}]}</script>
+<link rel="alternate" type="application/rss+xml" title="他山" href="/feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='5' fill='%231b1d18'/%3E%3Crect x='12' y='9' width='20' height='26' rx='2' fill='none' stroke='%23fffefa' stroke-width='2'/%3E%3Cpath stroke='%23fffefa' stroke-width='2' d='M17 18h10M17 23h10M17 28h7'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('xn.theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<style data-source="/static/app.8e0a46fd2421.css">/* D · 影像刊 — see DESIGN.md. System fonts, real media, no left rail. */
+:root {
+  color-scheme:light;
+  --paper:#fffefa; --ink:#1b1d18; --muted:#62685a; --rule:#d8dccf;
+  --surface:#eef0e5; --sage:#dce3cc; --sage-ink:#293026; --focus:#315b3c;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif;
+  --ease:cubic-bezier(.2,0,0,1); --gutter:32px; --reader-bar:64px;
+  --control-border:#808675; --image-outline:#0000001a;
+  --contrast-surface:#1b1d18; --contrast-ink:#fffefa;
+}
+:root[data-theme="dark"] {
+  color-scheme:dark;
+  --paper:#20241e; --ink:#eef0e7; --muted:#b7c1af; --rule:#4b5842;
+  --surface:#30392a; --sage:#394631; --sage-ink:#eef0e7; --focus:#c0d9aa;
+  --control-border:#89957f; --image-outline:#ffffff1a;
+  --contrast-surface:#12180f; --contrast-ink:#eef0e7;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:130px;scrollbar-gutter:stable}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.7 var(--sans);-webkit-font-smoothing:antialiased;letter-spacing:0}
+[hidden]{display:none!important}
+a{color:inherit;text-decoration:none}
+@media(hover:hover){a:hover{text-decoration:underline;text-underline-offset:.2em}}
+button{font:inherit;color:inherit;cursor:pointer}
+button:disabled{cursor:wait}
+button,a{-webkit-tap-highlight-color:transparent}
+
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+em,i{font-style:normal;font-weight:500}
+strong,b{font-weight:600}
+img{max-width:100%;height:auto}
+.sr-only,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:fixed;z-index:100;top:8px;left:8px;background:var(--ink);color:var(--paper);padding:10px 16px}
+.site-header,.site-main,.site-footer{width:min(100% - var(--gutter)*2,1320px);margin-inline:auto}
+.site-header{min-height:118px;display:flex;align-items:center;justify-content:space-between;gap:24px 32px;flex-wrap:wrap;padding-block:24px;border-bottom:1px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:26px;flex:none}
+.brand:hover{text-decoration:none}
+.brand-wordmark{display:flex;align-items:baseline;gap:7px;line-height:1}
+.brand-mark{width:36px;height:36px;align-self:center;margin-top:1px}
+.brand-name{font:700 1.85rem/1.15 var(--sans);letter-spacing:0}
+.brand-period{color:var(--focus)}
+.brand-sub{font-size:0.9375rem;font-weight:500;line-height:1.5;border-inline-start:1px solid var(--rule);padding-inline-start:25px;letter-spacing:.12em}
+.brand-sub>span{display:block;font-size:0.75rem;line-height:1.6;font-weight:400;letter-spacing:.04em;color:var(--muted);margin-top:5px}
+.header-side{display:flex;align-items:center;gap:30px}
+.site-nav{display:flex;align-items:center;gap:30px;font-size:0.875rem}
+.site-nav a{min-height:44px;display:flex;align-items:center;gap:6px;position:relative}
+.site-nav a[aria-current="page"]{font-weight:600}
+.site-nav a[aria-current="page"]::after{content:"";position:absolute;inset-inline:0;bottom:3px;height:2px;background:var(--ink)}
+.icon-button{width:44px;height:44px;border:1px solid var(--control-border);border-radius:50%;display:inline-grid;place-items:center;background:transparent;flex:none}
+.site-main{min-height:55vh;padding-bottom:44px}
+.edition-line{min-height:160px;display:flex;align-items:center;justify-content:space-between;gap:24px 32px;flex-wrap:wrap;padding-block:28px}
+.edition-line h1{font-size:1.875rem;line-height:1.4;font-weight:600;margin:8px 0 10px;text-wrap:balance}
+.edition-line p{font-size:0.875rem;line-height:1.7;color:var(--muted);margin:0}
+.edition-line .edition-kicker{font-size:0.6875rem;letter-spacing:.1em;color:var(--ink)}
+.edition-kicker span{margin-inline:8px;color:var(--muted)}
+.edition-meta{text-align:end;font-variant-numeric:tabular-nums;display:flex;flex-direction:column;gap:6px;flex:none}
+.edition-label{font-size:0.75rem;color:var(--muted)}
+.edition-meta time{font:400 1.5rem/1.25 Georgia,"Times New Roman",serif;letter-spacing:.02em}
+.edition-note{font-size:0.75rem;color:var(--muted)}
+/* A quiet editorial toolbar; every control remains labelled and keyboard accessible. */
+.discovery{margin-bottom:20px}
+.discovery-top,.discovery-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.discovery-top{flex-wrap:wrap;padding-block:16px;border-block:1px solid var(--rule)}
+.filter-group{display:flex;gap:8px;flex-wrap:wrap}
+.filter-group button{min-height:44px;padding:8px 16px;display:flex;align-items:center;gap:9px;font-size:0.875rem;background:transparent;border:1px solid transparent;border-radius:3px}
+.filter-group button span{font-size:0.6875rem;font-variant-numeric:tabular-nums;opacity:.8}
+.filter-group button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.search-field{display:flex;align-items:center;gap:10px;width:min(340px,42%);min-height:44px;border:1px solid var(--control-border);border-radius:3px;padding-inline:13px 0;color:var(--muted)}
+.search-field svg{flex:none}
+.search-field input{font:400 0.875rem/1.5 var(--sans);color:var(--ink);background:transparent;border:0;min-width:0;width:100%;padding:11px 0;border-radius:0}
+.search-field input::-webkit-search-cancel-button{display:none}
+.search-field input::placeholder{color:var(--muted);opacity:1}
+.search-field:focus-within{outline:2px solid var(--focus);outline-offset:3px}
+.search-field input:focus-visible{outline:none}
+.search-field button{border:0;background:transparent;width:44px;min-height:44px;flex:none;font-size:1.375rem}
+.discovery-bottom{flex-wrap:wrap;padding-top:12px;min-height:54px}
+.discovery-bottom p{margin:0;font-size:0.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.view-switch{display:flex;gap:4px}
+.view-switch button{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:6px 10px;border:1px solid transparent;border-radius:3px;background:transparent;color:var(--muted);font-size:0.75rem}
+.view-switch button[aria-pressed="true"]{color:var(--ink);background:var(--surface);border-color:var(--control-border)}
+.search-empty{padding:48px 20px 72px;text-align:center;border-top:1px solid var(--rule)}
+.empty-symbol{font:400 3rem/1 Georgia,serif;color:var(--muted);margin:0 0 20px}
+.search-empty h2{font-size:1.375rem;font-weight:500;margin:0 0 12px}
+.search-empty p{color:var(--muted);overflow-wrap:anywhere}
+.search-empty .reset-button{margin:12px 0 0}
+.news-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:28px 24px;align-items:stretch}
+.news-card{grid-column:span 4;min-width:0;display:flex;flex-direction:column;border:1px solid var(--rule);background:var(--paper);position:relative;overflow:hidden}
+.news-card.is-featured{grid-column:span 8}
+.news-card.is-wide{grid-column:span 8}
+.card-link{display:flex;flex-direction:column;height:100%;min-width:0}
+.card-link:hover{text-decoration:none}
+.cover{position:relative;overflow:hidden;background:var(--surface);min-height:0;aspect-ratio:16/9;isolation:isolate}
+.cover img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;z-index:1;transition:transform 180ms var(--ease)}
+.is-featured .cover{min-height:0;aspect-ratio:2.7;flex:none}
+.is-featured .card-body{flex:0 0 auto}
+.is-wide .cover{aspect-ratio:2/1}
+.cover-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;background:var(--surface);color:var(--ink);z-index:0;overflow:hidden}
+.cover-word{font-size:clamp(2.75rem,5.3vw,5.25rem);font-weight:500;line-height:1.1;overflow-wrap:anywhere;max-width:100%;text-align:left}
+.cover-badge{position:absolute;z-index:2;left:16px;bottom:16px;background:#1b1d18dc;color:#fffefa;padding:5px 10px;font-size:0.75rem;line-height:1.6;border:1px solid #fffefa60}
+.card-body{padding:22px 24px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-meta{display:flex;overflow-wrap:anywhere;align-items:flex-start;justify-content:space-between;gap:14px;font-size:0.75rem;line-height:1.7;color:var(--muted);font-variant-numeric:tabular-nums}
+.card-meta time{white-space:nowrap;flex:none}
+.card-title{font-size:1.3125rem;font-weight:600;line-height:1.6;margin:0;text-wrap:pretty;overflow-wrap:anywhere}
+.is-featured .card-title{font-size:clamp(1.5625rem,2.2vw,2rem);line-height:1.5}
+.card-dek{font-size:0.875rem;line-height:1.85;color:var(--muted);margin:0;text-wrap:pretty}
+.card-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;font-size:0.75rem;color:var(--muted);margin-top:auto;padding-top:16px}
+.card-read{display:inline-flex;align-items:center;gap:10px;color:var(--ink);white-space:nowrap}
+.card--text.tone-ink .card-read{color:var(--contrast-ink)}
+.card-link:focus-visible{outline-offset:-4px}
+.tone-ink .card-link:focus-visible{outline-color:var(--contrast-ink)}
+.card-arrow{font-size:1.3125rem;line-height:1}
+.card--text .type-cover{min-height:140px;padding:24px 24px 16px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:20px;overflow:hidden}
+.type-index{font-size:0.625rem;letter-spacing:.12em;line-height:1.5;font-variant-numeric:tabular-nums}
+.type-dot{color:var(--focus)}
+.tone-ink .type-dot{color:var(--contrast-ink)}
+.card--text .cover-word{font:400 clamp(2.25rem,3.5vw,3.375rem)/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.03em}
+.card--text .card-body{padding-top:12px}
+.card--text{align-self:stretch}
+.card--text.tone-ink{background:var(--contrast-surface);color:var(--contrast-ink);border-color:var(--contrast-surface)}
+.card--text.tone-ink .card-meta,.card--text.tone-ink .card-dek,.card--text.tone-ink .card-end{color:var(--contrast-ink);opacity:.85}
+.card--text.tone-sage{background:var(--sage);color:var(--sage-ink);border-color:var(--sage)}
+.card--text.tone-sage .card-meta,.card--text.tone-sage .card-dek,.card--text.tone-sage .card-end{color:var(--sage-ink)}
+.cover-error-link{display:none;font-size:0.875rem;padding:0 22px 18px;text-decoration:underline;text-underline-offset:.2em}
+.media-failed .cover-error-link{display:block}
+.media-failed .cover img{display:none}
+.empty-state{padding:64px 0;max-width:40rem}
+.empty-state h1{font-size:2rem;font-weight:500}
+.empty-state p{color:var(--muted)}
+.site-footer{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px 0 32px;border-top:1px solid var(--ink);font-size:0.875rem;color:var(--muted)}
+.footer-links{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.footer-links a{display:inline-flex;align-items:center;min-height:44px}
+/* Shared standalone article and progressive full-screen reader. */
+.article-reader{max-width:960px;margin:0 auto;padding:30px 0 60px;min-width:0}
+.article-back{display:inline-flex;min-height:44px;align-items:center;gap:8px;font-size:0.875rem;color:var(--muted);margin-bottom:20px}
+.article-header{max-width:900px;margin:0 auto 24px}
+.article-kicker{font-size:0.875rem;color:var(--muted);margin:0 0 12px}
+.article-header h1{font-size:clamp(1.8125rem,3.8vw,3rem);line-height:1.42;font-weight:500;margin:0 0 18px;text-wrap:pretty;overflow-wrap:anywhere}
+.article-dek{font-size:1.125rem;line-height:1.85;color:var(--muted);margin:0 0 22px;max-width:42rem}
+.article-meta{display:flex;gap:8px 22px;flex-wrap:wrap;color:var(--muted);font-size:0.875rem;padding-top:14px;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}
+.reader-tabs{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;position:sticky;top:0;z-index:3;background:var(--paper);border-block:1px solid var(--rule);padding:8px 0;margin:0 auto 30px;max-width:900px}
+.reader-tabs [data-tabs]{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.reader-tabs a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;font-size:0.875rem;border:1px solid transparent;border-radius:3px;white-space:nowrap}
+.reader-tabs a[aria-selected="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.reader-source{margin-left:auto;font-size:0.875rem!important}
+.reader-panel{max-width:42rem;margin:0 auto 44px;scroll-margin-top:130px}
+.section-heading{font-size:1.25rem;font-weight:500;margin:0 0 20px}
+.reader-enhanced .section-heading{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0;padding:0}
+.original-title{font-size:1.1875rem;line-height:1.7;margin:0 0 22px;font-weight:500;overflow-wrap:anywhere}
+.completeness-note{font-size:0.875rem;line-height:1.85;color:var(--muted);background:var(--surface);border:1px solid var(--rule);padding:12px 16px;margin:0 0 24px}
+.prose{min-width:0;font-size:1.125rem;line-height:1.95;overflow-wrap:anywhere;text-wrap:pretty}
+.prose pre{max-width:100%;overflow-x:auto;margin:1.5em 0;padding:1rem;border:1px solid var(--rule);background:var(--surface);font-size:.875rem;line-height:1.65;tab-size:4;white-space:pre;overflow-wrap:normal;text-wrap:initial}
+.prose pre code{display:block;width:max-content;min-width:100%;padding:0;border:0;border-radius:0;background:none;font-size:inherit;line-height:inherit;white-space:pre;overflow-wrap:normal}
+/* Keep wide source tables inside the reading column without compressing every cell. */
+.prose table{display:block;width:fit-content;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:1.5em 0;font-size:.9375rem;line-height:1.65;tab-size:4;text-wrap:wrap;font-variant-numeric:tabular-nums}
+.prose th,.prose td{padding:.7em .85em;border:1px solid var(--rule);text-align:left;vertical-align:top;min-width:5.5rem;max-width:24rem}
+.prose :is(th,td):first-child{min-width:7.5rem}
+.prose th{font-weight:600;background:var(--surface)}
+.prose :is(th,td)[align="left"]{text-align:left}
+.prose :is(th,td)[align="center"]{text-align:center}
+.prose :is(th,td)[align="right"]{text-align:right}
+.prose tbody tr:nth-child(even){background:color-mix(in srgb,var(--surface) 45%,transparent)}
+.prose caption{text-align:left;font-size:.875rem;line-height:1.6;color:var(--muted);padding-bottom:.65em}
+.prose img{max-width:100%;height:auto;vertical-align:middle}
+.prose p,.prose li{font-size:inherit;line-height:inherit;margin:0 0 1em}
+.prose :is(th,td) :is(p,li){font-size:inherit;line-height:inherit}
+.prose :is(th,td)>:last-child{margin-bottom:0}
+.prose h1,.prose h2,.prose h3{font-size:1.5625rem;font-weight:500;line-height:1.6;margin:1.8em 0 .7em}
+.prose h4,.prose h5,.prose h6{font-size:1.125rem;font-weight:600;line-height:1.65;margin:1.6em 0 .6em}
+.prose ul,.prose ol{padding-left:1.4em;margin:0 0 1.2em}
+.prose li{margin-bottom:.45em}
+.prose li>:is(ul,ol){margin:.45em 0 .6em}
+.prose li>p{margin-bottom:.6em}
+.prose li>:last-child{margin-bottom:0}
+.prose blockquote{margin:1.5em 0;padding:18px 22px;border:1px solid var(--rule);background:var(--surface)}
+.prose blockquote>:first-child{margin-top:0}
+.prose blockquote>:last-child{margin-bottom:0}
+.prose blockquote blockquote{margin:1em 0}
+.prose a{font-weight:500;text-decoration:underline;text-underline-offset:.22em}
+.prose hr{border:0;border-top:1px solid var(--rule);margin:2em 0}
+.prose code{font-family:ui-monospace,monospace;font-size:.9em;background:var(--surface);padding:2px 4px;border-radius:3px;white-space:break-spaces}
+.prose details{margin:1.3em 0;padding:.8em 1em;border:1px solid var(--rule)}
+.prose summary{cursor:pointer;font-weight:600;line-height:1.6}
+.prose details[open]>summary{margin-bottom:.8em}
+.prose details>:last-child{margin-bottom:0}
+.prose kbd{font-family:ui-monospace,monospace;font-size:.85em;padding:.1em .35em;border:1px solid var(--rule);border-bottom-width:2px;border-radius:3px;background:var(--surface)}
+.prose sup,.prose sub{font-size:.75em;line-height:0;position:relative;vertical-align:baseline}
+.prose sup{top:-.5em}.prose sub{bottom:-.2em}
+.original-media{display:grid;gap:24px;margin:24px 0 28px}
+.media-figure{margin:0;min-width:0}
+.media-frame{background:var(--surface);border:1px solid var(--rule);overflow:hidden}
+.media-frame img,.media-frame video{max-width:100%;height:auto;max-height:80dvh;display:block;margin:auto}
+.media-frame audio{display:block;width:100%;min-height:54px}
+.media-frame .yt{position:relative;aspect-ratio:16/9}
+.media-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#1b1d18}
+.media-figure figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;font-size:0.875rem;line-height:1.8;color:var(--muted);padding-top:8px}
+.media-figure figcaption a{text-decoration:underline;text-underline-offset:.2em}
+.media-error{font-size:0.875rem;color:var(--muted);margin:0;padding:18px}
+.source-box{max-width:42rem;margin:24px auto 0;border-top:1px solid var(--rule);padding-top:22px;font-size:0.875rem;color:var(--muted);overflow-wrap:anywhere}
+.source-box a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;color:var(--ink);margin-right:22px}
+.reader-sheet{position:fixed;inset:0;margin:0;padding:0;width:100%;max-width:none;height:100dvh;max-height:none;border:0;background:var(--paper);color:var(--ink);overflow:hidden}
+.reader-sheet::backdrop{background:#1b1d1870}
+.reader-sheet[open]{display:flex;flex-direction:column}
+.reader-sheet.sheet-fallback{z-index:60}
+.sheet-bar{min-height:var(--reader-bar);display:flex;flex-shrink:0;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--gutter);border-bottom:1px solid var(--rule);background:var(--paper)}
+.sheet-close{min-height:44px;display:inline-flex;align-items:center;gap:12px;border:0;background:none;padding:6px 0;font-size:0.875rem}
+.sheet-close span{font-size:1.375rem}
+.sheet-brand{font-size:0.875rem;font-weight:500}
+.sheet-bar a{font-size:0.875rem;color:var(--muted);min-height:44px;display:flex;align-items:center}
+.sheet-scroll{height:calc(100dvh - var(--reader-bar));flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;scroll-padding-top:130px;padding:0 var(--gutter)}
+.sheet-scroll .article-back{display:none}
+.sheet-scroll .article-reader{padding-top:35px}
+.sheet-scroll .reader-tabs{top:0}
+.sheet-status{max-width:44rem;margin:52px auto;min-width:0}
+.sheet-status h2{font-size:1.6875rem;line-height:1.5;font-weight:500;margin:0 0 18px}
+.sheet-status p{font-size:1rem;line-height:1.9;color:var(--muted)}
+.sheet-status a{display:inline-flex;align-items:center;min-height:44px;margin-right:18px;text-decoration:underline;text-underline-offset:.2em}
+.retry-button,.reset-button{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:3px;margin-right:18px}
+.skeleton-title{width:85%;height:38px;background:var(--surface);margin-bottom:14px}
+.skeleton-title.short{width:60%}
+.skeleton-line{height:16px;background:var(--surface);margin-top:20px}
+.skeleton-line.short{width:72%}
+body.sheet-open{overflow:hidden}
+.about-copy{max-width:42rem;margin:52px auto 72px}
+.about-copy h1{font-size:2.375rem;font-weight:500;line-height:1.4;margin:0 0 30px}
+/* Filtered results have equal weight; the opening spread remains asymmetric. */
+.news-grid.is-filtered .is-featured{grid-column:span 4}
+.news-grid.is-filtered .is-featured .cover{aspect-ratio:16/9}
+.news-grid.is-filtered .is-featured .card-title{font-size:1.3125rem}
+.news-grid[data-layout="list"]{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--rule)}
+.news-grid[data-layout="list"] .news-card{background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--rule);overflow:visible}
+.news-grid[data-layout="list"] .card-link{display:flex;flex-direction:row;gap:28px;padding:26px 0;align-items:center}
+.news-grid[data-layout="list"] .cover,.news-grid[data-layout="list"] .type-cover{display:none}
+.news-grid[data-layout="list"] .card-body{padding:0;gap:8px;flex:1;min-width:0}
+.news-grid[data-layout="list"] .card-title{font-size:1.3125rem;line-height:1.6}
+.news-grid[data-layout="list"] .card-meta,.news-grid[data-layout="list"] .card-dek,.news-grid[data-layout="list"] .card-end{color:var(--muted);opacity:1}
+.news-grid[data-layout="list"] .card-read{color:var(--ink)}
+.news-grid[data-layout="list"] .card-end{padding-top:2px}
+.news-grid[data-layout="list"] .card-link:focus-visible{outline-color:var(--focus);outline-offset:5px}
+.reading-position{display:flex;align-items:center;gap:12px;flex-basis:100%;color:var(--muted);font-size:0.6875rem;line-height:1.3}
+.reading-position span{min-width:4ch;text-align:end;font-variant-numeric:tabular-nums}
+.reading-position progress{appearance:none;display:block;width:100%;height:2px;border:0;background:var(--rule);color:var(--focus)}
+.reading-position progress::-webkit-progress-bar{background:var(--rule)}
+.reading-position progress::-webkit-progress-value{background:var(--focus)}
+.reading-position progress::-moz-progress-bar{background:var(--focus)}
+.cover img,.media-frame img{outline:1px solid var(--image-outline);outline-offset:-1px}
+@media(hover:hover){
+ .news-card:has(.card-link:hover){border-color:var(--muted)}
+ .card-link:hover .card-read{text-decoration:underline;text-underline-offset:4px}
+ .icon-button:hover,.filter-group button[aria-pressed="false"]:hover,.view-switch button[aria-pressed="false"]:hover{background:var(--surface)}
+ .site-nav a:hover{text-decoration:none;color:var(--focus)}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .card-link:hover .cover img{transform:scale(1.025)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .icon-button,.retry-button,.reset-button{transition:scale 150ms ease-out}
+ .icon-button:not(:disabled):active,.retry-button:not(:disabled):active,.reset-button:not(:disabled):active{scale:.96}
+}
+@media(max-width:1050px){
+ .brand-sub{display:none}
+ .news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+ .news-card,.news-card.is-wide,.news-grid.is-filtered .is-featured{grid-column:span 1}
+ .news-card.is-featured{grid-column:span 1}
+ .is-featured .cover{aspect-ratio:16/9}
+ .is-featured .card-title{font-size:1.4375rem}
+ .edition-line h1{font-size:1.6875rem}
+}
+@media(max-width:680px){
+ :root{--gutter:20px;--reader-bar:58px}
+ .site-header{min-height:0;gap:22px;flex-wrap:wrap;padding:26px 0 15px}
+ .brand{gap:16px}
+ .brand-wordmark{gap:5px}
+ .brand-name{font-size:1.55rem}
+ .brand-mark{width:35px;height:35px}
+ .brand-sub{display:block;padding-inline-start:16px;font-size:0.8125rem}
+ .brand-sub>span{font-size:0.6875rem}
+ .header-side{width:100%;justify-content:space-between;gap:16px}
+ .site-nav{gap:28px;flex-wrap:wrap;font-size:0.8125rem}
+ .icon-button{width:40px;height:40px}
+ .edition-line{min-height:0;gap:16px;padding-block:22px}
+ .edition-line h1{font-size:1.5625rem;margin-top:10px}
+ .edition-line .edition-description{font-size:0.8125rem;max-width:24em;line-height:1.8}
+ .edition-meta{display:none}
+ .edition-line .edition-kicker{font-size:0.625rem}
+ .discovery-top{flex-wrap:wrap;gap:16px;padding-block:14px 16px}
+ .filter-group{gap:4px}
+ .filter-group button{padding-inline:13px;font-size:0.8125rem}
+ .search-field{width:100%}
+ .search-field input{font-size:1rem}
+ .discovery-bottom{gap:8px;align-items:center}
+ .discovery-bottom p{font-size:0.6875rem}
+ .view-switch button{font-size:0.6875rem;padding-inline:8px;gap:5px}
+ .view-switch svg{width:13px;height:13px}
+ .news-grid{grid-template-columns:minmax(0,1fr);gap:22px}
+ .news-card,.news-card.is-wide,.news-card.is-featured,.news-grid.is-filtered .is-featured{grid-column:auto;grid-row:auto}
+ .cover,.is-featured .cover,.is-wide .cover{aspect-ratio:16/9;min-height:0;flex:none}
+ .card-body{padding:20px;gap:12px}
+ .card-title,.is-featured .card-title,.news-grid.is-filtered .is-featured .card-title{font-size:1.375rem;line-height:1.6}
+ .card-dek{font-size:0.875rem}
+ .card-meta{font-size:0.75rem}
+ .card--text .type-cover{min-height:130px;padding:22px 20px 12px}
+ .card--text .cover-word{font-size:2.875rem}
+ .card-end{padding-top:12px}
+ .news-grid[data-layout="list"] .card-link{gap:16px;padding:22px 0;align-items:flex-start}
+ .news-grid[data-layout="list"] .cover,.news-grid[data-layout="list"] .type-cover{display:none}
+ .news-grid[data-layout="list"] .card-title{font-size:1.1875rem}
+ .site-main{padding-bottom:36px}
+ .site-footer{align-items:flex-start;flex-direction:column;gap:12px;padding-top:22px;font-size:0.75rem}
+ .footer-links{gap:26px}
+ .article-reader{padding-top:23px}
+ .article-back{margin-bottom:16px}
+ .article-header h1{font-size:1.8125rem;line-height:1.5}
+ .article-dek{font-size:1rem;line-height:1.9}
+ .reader-tabs{gap:4px;margin-bottom:24px;padding:7px 0}
+ .reader-tabs a{font-size:0.875rem;padding:6px 10px}
+ .reader-tabs .reader-source{font-size:0.8125rem!important;padding-inline-end:0}
+ .reader-panel{margin-bottom:28px}
+ .prose{font-size:1.0625rem;line-height:1.95}
+ .prose h1,.prose h2,.prose h3{font-size:1.4375rem;line-height:1.6}
+ .prose blockquote{padding:15px}
+ .sheet-bar{gap:10px}
+ .sheet-bar a{font-size:0.8125rem}
+ .sheet-brand{font-size:0.75rem}
+ .sheet-scroll .article-reader{padding-top:25px}
+ .sheet-status{margin-top:32px}
+ .about-copy{margin-top:32px}
+}
+@media(max-width:360px){
+ :root{--gutter:16px}
+ .brand-sub>span{font-size:0.6875rem;max-width:6em}
+ .site-nav{gap:22px}
+ .sheet-brand{display:none}
+ .reader-tabs a{padding-inline:8px;font-size:0.8125rem}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+@media print{
+ .site-header,.site-footer,.reader-tabs,.article-back,.sheet-bar{display:none!important}
+ .reader-panel[hidden]{display:block!important}
+ .site-main,.article-reader{width:100%;max-width:none}
+ .reader-sheet[open]{position:static;height:auto;overflow:visible}
+ .sheet-scroll{height:auto;overflow:visible;padding:0}
+}
+
+/* Source media remains part of the Chinese reading flow, not just the original tab. */
+.rewrite-source-media{margin:28px 0}
+.prose .source-media-heading{font-size:1.25rem;line-height:1.6;margin:0 0 12px}
+.prose .rewrite-source-media .completeness-note{font-size:0.875rem;line-height:1.8}
+.prose .media-error{font-size:0.875rem;line-height:1.8;margin:0}
+
+.sector-filters{margin-top:12px;padding-bottom:4px}
+.sector-filters button{font-size:0.8125rem;min-height:40px;padding:6px 12px}
+.researcher-section{margin:8px 0 36px}
+.researcher-section h2{font-size:1.15rem;margin:0 0 14px;font-weight:600}
+.researcher-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.researcher-card{border:1px solid var(--rule);padding:18px 18px 16px;border-radius:3px;background:var(--paper);min-height:148px}
+.researcher-card h3{margin:0 0 6px;font-size:1.05rem;font-weight:600}
+.researcher-handle{margin:0 0 10px;font-size:0.875rem}
+.researcher-focus{margin:0;color:var(--muted);font-size:0.875rem;line-height:1.65}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header">
+  <a class="brand" href="/" aria-label="他山首页"><span class="brand-wordmark" aria-hidden="true"><svg class="brand-mark" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="9" y="6" width="21" height="29" rx="2"/><path d="M15 16h9M15 22h9M15 28h6"/></svg><span class="brand-name">他山</span></span><span class="brand-sub">选定研究员<span>X 长帖 · 中文改写</span></span></a>
+  <div class="header-side"><nav class="site-nav" aria-label="主导航"><a href="/">精选</a><a class="archive-nav" href="/archive">往期</a><a href="/researchers">研究员</a><a href="/feed.xml" aria-label="订阅全文 RSS">订阅 RSS <span aria-hidden="true">↗</span></a></nav><button type="button" class="icon-button" id="theme-btn" aria-label="切换为暗色主题" aria-pressed="false"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor" stroke="none"/></svg></button></div>
+</header>
+<main class="site-main" id="main">
+<article class="article-reader" data-article-id="emollick-machines-i-built-in-my-sleep">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">AI / X · @emollick / 长帖 / 视频</p><h1>睡一觉的功夫，AI 替他造了台黄铜大模型，还跑完 30 年工作量的学术研究</h1><p class="article-dek">沃顿教授 Ethan Mollick 提前实测 Claude Opus 5.6：从纯代码 49 分钟恐怖片、跨年代游戏，到一夜跑完 806 个职业 5327 项任务的实证评估，新一代模型已开始自主做出大量工程与研究决策。</p><div class="article-meta"><time datetime="2026-12-22">本站收录 2026年12月22日 · 周二</time><span>原文发布 2026年12月21日 · 周一</span><span>原作者：Ethan Mollick</span><span>中文改写：<a href="/about">他山</a></span><span>Claude Opus 5.6 · AI Agents · 劳动经济 · 知识工作</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">中文改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://x.com/emollick/status/2135097816351699390" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="中文改写"><h2 class="section-heading">中文改写</h2><div class="prose"><p>沃顿商学院教授 Ethan Mollick 前几天用手机拍了一段画质很差的视频：他在光秃秃的台面上空手敲字，根本没有键盘。他把视频扔给 GPT-6.3 Astra，让模型猜出自己敲了什么，再把字幕做成动画贴到视频底部。模型一次就猜对了全部文字，还自己设计了分析步骤和动画效果。</p>
+<p>过去六周里，Google、OpenAI 和 Anthropic 接连发布新模型，三家公司都声称 AI 已经开始参与构建下一代 AI。Mollick 提前拿到了 Claude Opus 5.6 的测试资格，也同时测试了 GPT-6.3 Astra 和 Gemini 4 Carbon。他用过去一周亲手做出的几个项目，展示了这些系统如今在“自主做判断”这件事上走了多远。</p>
+<h2>睡前丢一句话，醒来收到黄铜大模型和 49 分钟电影</h2>
+<p>Mollick 先从几个偏娱乐的实验开始。睡前他给 Claude Opus 5.6 留了一句话：造一台极其复杂、能真正运转、却只干一件小事的机器，最好能讽刺一下大语言模型为了回答一个问题要耗费多大的劲。</p>
+<p>等他醒来，模型跳过讽刺，直接用虚拟黄铜齿轮、滑轮和绳索搭出了一台真正能跑的语言模型。这台“机械大模型”虽然只认得 24 个词，只能回答“你的茶是不是热的”，但每个零件都是三维建模，权重被编码成滑轮位置和石板刻槽。启动之后，机械结构会像真实大模型一样逐词算出答案。模型还顺手写脚本、配乐、做动画，生成了一部 12 分钟的解说短片。</p>
+<p>更关键的是，整个画面没调用任何图像生成器或视频模型，全部靠纯代码和数学公式算出来，再用 ElevenLabs 配上自己写的旁白。Mollick 想看看纯代码拍片能推到什么程度，于是让 AI 把洛夫克拉夫特的《克苏鲁的呼唤》拍成电影，并略作删节以避开原著里的冗长段落和 1920 年代刻板印象。</p>
+<p>最终成品是一部 49 分钟、由 87000 行代码生成的影片。模型没有简单贴图，而是模拟了榆树生长、雨水冲刷山坡以及布料垂坠的物理过程；片中的手写笔记由一支虚拟钢笔写出，写一会儿还要“蘸墨”；连音效都是物理算出来的，其中一处水花声由 20 万个独立气泡合成。</p>
+<p>**真正让 Mollick 留意的，是模型在过程中自己做的创作决定。**因为知道纯代码画不好人脸，模型干脆让全片不出现正脸；Mollick 要求不要清晰展示怪物，模型就利用胶片物理特性，把诡异的轮廓做成仿佛刻在胶片上的划痕。第一分钟里，它用科学仪器的投影拼出怪物轮廓，效果颇佳，但把怪物表现成一堆胶片的桥段在 Mollick 看来就不太成功。</p>
+<p>游戏开发同样如此。他让 Opus 5.6 做一个“把历史年代和游戏类型都当成可玩机制、并同时改变玩法和画面”的游戏。模型先提出 11 个方案，自己挑中一个，三个半小时后交出了一款叫《Times Table》的可玩游戏。玩家在游玩中可以随时切换年代和类型：如果被彩色锁门拦住、手里钥匙颜色不对，切回 1978 年的黑白时代，颜色消失，任何钥匙都能开锁；遇到敌人，可以切到射击模式硬刚，也能切到角色扮演模式行贿过关。Mollick 只给了少量品味上的反馈，关卡、美术、测试和机制设计几乎全由模型自行拿主意。</p>
+<h2>从玩具到硬核工作：一夜跑完 245GB 数据和教学系统</h2>
+<p>Mollick 承认这些项目还只是玩具，离商业发行有距离，但它们指向同一个变化：**从半成品到完整交付，差距越来越取决于专业眼光与指导，不再靠堆砌大量人力工时。**一旦把这套能力放进他最熟悉的学术和教学工作里，冲击感立刻变得具体起来。</p>
+<p>创业研究里有个争论了几十年的老问题：投资到底该赌“骑手”（创始人）还是赌“马”（赛道和公司）。某天睡前，Mollick 给 Opus 5.6 扔了一句单行提示词，让它自己找数据源、做分析、按顶刊标准写论文。</p>
+<p>在他睡觉的几个小时里，模型判断英国企业公开登记记录可以拆解“骑手”和“马”，因为数据里既能看到同一个创始人跨多家公司的表现，也能追踪创始人离开后原公司的发展。模型自行下载了约 245GB 的公司账目数据，把 870 万名所有者与 1110 万家公司做了关联，写完分析代码并跑出结果。醒来后，Mollick 把初稿交给 GPT-6.3 Astra 做同行评审，再让 Claude 逐条修改，几个回合后，两个模型都认可了修正后的版本。论文结论指出，创始人在公司初创阶段影响力最大，而且这种早期烙印会在创始人离开后持续塑造公司。</p>
+<p>紧接着，Mollick 又为即将开设的“AI 创业课”口述了一段需求，把文字转写稿交给 Claude。模型直接做出了一个可以替代大学整套学习管理系统（LMS）的网站。出于监管和校方隐私规范，他没有用这套代码处理学生成绩和敏感记录，而是让 Claude 重做了一个只服务课堂项目的辅助平台，把敏感数据留给学校原有的 Canvas 系统。</p>
+<p>在这个新平台上，AI 每周会和每位学生聊项目进度、扮演客户陪练、给草稿提修改意见但不代写；课前会自动读完三个班每班 72 名学生提交的全部作业，帮教授提炼薄弱环节，按项目相关性分组；当学生在互评里写得太敷衍时，AI 会追问引导，帮他们把反馈改扎实再进入课堂。这些教学法本身并不新鲜，但面对 200 多名学生，靠教授一个人根本顾不过来。Mollick 希望把这些耗时环节交给 AI，把课堂时间留给必须面对面争论的创意碰撞。不过他也坦言，这套系统还没正式开课，实际效果要等和学生一起检验。</p>
+<p>此外，他还同时在用 Muse、Duet、Dot、Grok Bot 和 Gemini Assistant 等多款个人智能体，它们帮他发现过家人的健康异常、查出报税错误、联系客服省了钱，具体细节他计划新年后再单独写。</p>
+<h2>用 AI 给全美 806 个职业画“锯齿状边界”</h2>
+<p>几年前，Mollick 与合作者提出了“锯齿状边界”（jagged frontier）来形容 AI 能力分布的不均匀，但一直很难全面测绘。现有研究大多只看职业暴露度或聊天记录，无法判断 AI 交出的成品质量；OpenAI 的 GDPval 基准虽然请资深专家打分，却只覆盖 44 项任务，单次评审就要耗费人类 109 分钟，根本不可能扩展到全美所有工种。</p>
+<p>Mollick 决定让 AI 自己来做这项庞大研究。他让 Claude 遍历美国劳工部 O*NET 数据库里的全部职业，挑出所有能靠键盘鼠标完成的任务，由智能体逐一完成，再派其他模型充当评委打分并估算节省时间。</p>
+<p>模型一共梳理出 <strong>806 个职业下的 5327 项任务</strong>，为每项任务设计模拟作业、组织评测和统计，最终产出交互地图和一份 125 页的论文。Mollick 像带博士生一样在关键节点把关，其余工作全部由 Opus 完成。</p>
+<p>评测结果显示，在常规难度的任务上，<strong>Opus 5.6 产出的成果有 52% 可以直接使用，不需要人类补工</strong>；另有 33% 只需人类花半小时以内就能修补完。但在暗藏复杂陷阱的高难度版本里，直接可用的比例骤降到 11%。需要注意的是，上述数据由 Claude 自身担任评委；如果换用 OpenAI、Meta 和 DeepSeek 的模型打分，标准会更严，常规与高难度的直接可用率分别为 42% 和 8%。</p>
+<p>Mollick 也查了自己所在的商学院教授岗位：O*NET 列出的 25 项任务中，AI 尝试了 9 项，其中布置作业、登记成绩、订购教材、搭建课程网站 4 项直接过关。面对一份复杂的科研基金申请书，模型估算人类需要约 62 小时，而它只花了 17 分钟。Mollick 亲自审阅后认为，确实还需要自己花几个小时修正错误、打磨成高水准版本，但依然帮他省下超过一整周的工作量。</p>
+<h2>对这份基准保持怀疑，也别低估下一阶段的变化</h2>
+<p>Mollick 明确提醒读者要对包括他这项研究在内的所有 AI 基准保持怀疑。所有任务都是虚构场景，且由 AI 自评，面对相当于人类 30 多年工作量的庞大体量，他本人只能抽查。更重要的是，这项研究只覆盖了完全能在电脑上完成的 <strong>28% 职业任务</strong>，其余大量工作仍涉及机器尚不擅长的领域。即便在 AI 表现出色的任务上，最终仍需要人类的专业品味和目标判断来收尾。</p>
+<p>这听起来对资深专家是好消息，但对正在成长的新人却是严峻挑战。很多专业能力恰恰是在做那些“Claude 趁教授睡觉就干完的基础活”的过程中练出来的。<strong>如果企业为了省钱把初级工作全部交给 AI，短期省了成本，长期可能会面临专家断层。</strong></p>
+<p>资深专家也未必高枕无忧。目前人类的核心价值在于引导方向、挑错和把关，但“挑错”本身也是一项任务。研究里对一部分最难的任务做了测试：让其他 AI 介入审稿并返工修改后，无需人类参与，成果直接可用的比例就从 <strong>13% 跃升至 35%</strong>。如果这一趋势延续，未来很多岗位的存续将越来越取决于人类社会有意选择把哪些决策和责任留给人，技术本身是否能替代反而退居其次。</p>
+<p>成本方面，Mollick 说明自己不拿任何实验室的钱，平时自费订阅 ChatGPT、Gemini 和 Claude，只是提前测新模型时免收 token 费。据他估算，《Times Table》游戏如果按 API 计费大概在 1900 美元左右，但放进每月 200 美元的 Claude Ultra 套餐每周额度里就能跑完；《克苏鲁的呼唤》电影大约会吃掉两周的 Ultra 额度，或者对应约 4000 美元的 API 费用。</p>
+<p>他给读者的建议很直接：趁假期挑一个自己真正懂行、在乎结果的难题，把整件事交给开启高阶思考模式的 Astra 6.3、Gemini Carbon 或 Opus 5.6，把时间花在不断纠偏、追问和打磨上，仔细观察模型自己做出的每一个决定，那比读任何分析文章都更能看清 AI 此刻真实所处的位置。</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文附带演示视频；未核验视频画面内容及其与具体段落的对应关系。</p><div class="original-media">
+<figure class="media-figure" data-media-id="media_emollick_opus56_video"><div class="media-frame"><video controls playsinline preload="none" src="https://video.twimg.com/amplify_video/2135090150996586496/vid/avc1/1280x720/AbuIijtt9aooS22I.mp4" poster="https://pbs.twimg.com/amplify_video_thumb/2135090150996586496/img/hu7-FNiLgcG1mudc.jpg" data-original-poster="https://pbs.twimg.com/amplify_video_thumb/2135090150996586496/img/hu7-FNiLgcG1mudc.jpg" aria-label="原帖视频"></video><img class="video-poster-fallback" data-video-fallback src="https://pbs.twimg.com/amplify_video_thumb/2135090150996586496/img/hu7-FNiLgcG1mudc.jpg" alt="原视频封面" loading="lazy" hidden><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖视频 · 外部播放</span><a href="https://x.com/emollick/status/2135097816351699390" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section></div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">Machines I Built in My Sleep</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="media_emollick_opus56_video"><div class="media-frame"><video controls playsinline preload="none" src="https://video.twimg.com/amplify_video/2135090150996586496/vid/avc1/1280x720/AbuIijtt9aooS22I.mp4" poster="https://pbs.twimg.com/amplify_video_thumb/2135090150996586496/img/hu7-FNiLgcG1mudc.jpg" data-original-poster="https://pbs.twimg.com/amplify_video_thumb/2135090150996586496/img/hu7-FNiLgcG1mudc.jpg" aria-label="原帖视频"></video><img class="video-poster-fallback" data-video-fallback src="https://pbs.twimg.com/amplify_video_thumb/2135090150996586496/img/hu7-FNiLgcG1mudc.jpg" alt="原视频封面" loading="lazy" hidden><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖视频 · 外部播放</span><a href="https://x.com/emollick/status/2135097816351699390" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="en"><h2>X Thread</h2>
+<p>Post 1 (2026-12-21T19:39:22.000Z):
+I had a chance to try Opus 5.6 before release &amp; the takeoff in AI ability is now obvious.</p>
+<p>I have many things to share. In this post alone: novel video games, a movie, 30 years of human research done in a prompt and a language model made of brass &amp; gears. https://t.co/SsLpkGYTZK https://t.co/JHxpbEyrg7</p>
+<p>Post 2 (2026-12-21T19:45:22.000Z):
+I asked Opus 5.6 for “a game that combines both history AND genre as playable elements that impact gameplay and graphics.” About three and a half hours later I could play Times Table which I improved with a few more prompts  (you can play, too, its fun). https://t.co/MEruqV5gjV https://t.co/ZQEiASIltp</p>
+<p>Post 3 (2026-12-21T21:06:22.000Z):
+You can actually operate the brass LLM &amp; even train it here: https://t.co/nugwPA1c2E</p>
+<h2>Full Essay (One Useful Thing)</h2>
+<p>Page image: https://substackcdn.com/image/fetch/$s_!5I6v!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg</p>
+<p>Machines I Built in My Sleep - by Ethan Mollick</p>
+<h1>Machines I Built in My Sleep</h1>
+<h3>Led by Opus 5.6, things are changing fast</h3>
+<p>Ethan Mollick</p>
+<p>Dec 21, 2026</p>
+<p>A couple days ago, I recorded a bad cellphone video of me typing on a countertop, with no actual keyboard, just the bare surface under my fingers. I gave it to GPT-6.3 Astra and asked: “Figure out what I am typing. Then add the letters to the bottom of the video with cool animations.” It got the text right the first time by deciding how to analyze and animate the letters across the counter.</p>
+<p>This is a fascinating trick, and, like everything else I am going to show you, it has implications that extend far beyond what the AI does at first glance. When an AI can take a video and figure out what you are typing, or take drone footage and annotate it for safety concerns, there are fantastic opportunities for good (and obvious issues with surveillance). And the implications go beyond the task as you start to consider how much judgment these systems now exercise in how they accomplish their goals.</p>
+<p>It is also a sign of how quickly things are moving. In the last six weeks, Google, OpenAI, and Anthropic have each released new AI models, and all three say that AI is now helping them build the next AI. So we keep climbing the steep exponential curve of AI ability, and each release can do things the last one couldn’t. I think the best way to illustrate where that leaves us is to show you what I have done in just the last week or so with the extraordinary new Claude Opus 5.6, as well as close competitors GPT-6.3 Astra (apparently, obsolete as of this morning, less than a week after its release) and Gemini 4 Carbon 1. I’ll start with projects I did for fun, and end with ambitious ones I did for work. As the projects get bigger, pay attention to how many choices the AI made on its own.</p>
+<p>A language model made of brass, a monster made of code</p>
+<p>If AIs are helping build the next AI, I wondered what one would build with almost no direction. I asked Claude Opus 5.6 to “build out the most incredible complicated machine: it should work! and do something minor (maybe as a parody of how LLMs take a huge amount of work to answer a question?).” I went to bed. When I woke up, it had skipped the parody and built an actual working language model out of virtual brass gears, pulleys and string, which can tell you whether your tea is hot. It made every part as a 3D model, trained the language model, and encoded the results into the positions of pulleys and the cuts on tablets. Turn it on, and the moving parts work out each word of the answer just as a real LLM does (though it is a very small language model that just knows 24 words).</p>
+<p>You can see how it works in this 12-minute film (YouTube version), which the AI also wrote, animated and scored, that explains how it, and LLMs, work but you should really try it yourself live with this link.</p>
+<p>That visuals were made entirely with code, no image generator or movie maker required. That means that the AI not just composed each shot, but also made it with pure math, adding in a voice it generated with ElevenLabs reading a script it wrote. I wondered, how far could I push AI movie making?</p>
+<p>I asked the AI to make a film of H. P. Lovecraft’s classic horror story The Call of Cthulhu, using only code, abridging it slightly to avoid some of its repetitive bits and infamous 1920s stereotypes. You can see the 49 minute movie produced below using 87,000 lines of code. It didn’t just draw the scenes, it simulated the growth of elm trees and how hills are carved by rain and how clothes fall on a human body. Handwritten notes were written by a virtual pen the AI created that has to be “dipped in ink” now and then. Even the sound effects are calculated (one splash is 200,000 individual bubbles).</p>
+<p>Even more interesting, the AI made all of these choices about how to build the film, and even more. The movie never shows a face, because the AI decided that it couldn’t do a good one in code. And I asked it to never show a clear picture of the monster, so the AI decided to make the uncanny things look like they are scratched into the “film” of the movie, using actual film physics. There are many other creative decisions the AI made, some of which are great (I love how in the first minute it used the shadow of the scientific instruments to cast a shape of the monster) and others less so (the scene where the monster is a heap of film doesn’t quite work for me). You can see the completed video the AI made here (YouTube version):</p>
+<p>But even more interesting might be the making-of segment it created to explain what it did. It is worth a couple minutes of your time, even if you don’t watch any of the story.</p>
+<p>And this sort of creativity extends further, into playable games, which similarly require lots of subtle choices. I asked Opus 5.6 for “a game that combines both history AND genre as playable elements that impact gameplay and graphics.” It came up with eleven ideas, picked one, and about three and a half hours later I could play Times Table, where you change the year and the genre of the game while you are playing. And the years aren’t just a change in graphics: the rules change too. If you are stuck at a locked gate with the wrong color key you can switch to 1978, where there is no color, so any key could open a lock. You can change to a shooter to take on an enemy directly or a roleplaying game to bribe it. Like every other project here, I provided some feedback (taste still matters), but the graphics, playtesting, design, levels, and almost everything else was up to the AI’s judgement.</p>
+<p>Yes, these are all toys, and, I know they have flaws. But, increasingly, it is is the application of expertise, rather than lots of work, that makes the difference between a partial project and a complete one. A playable game is not the same thing as a game that could be commercially released, but with more guidance from me or a professional game designer, a real game is now possible without ever touching code. A filmmaker would push for a much better result than Claude’s take on Call of Cthulhu, but may still never need to do more than direct the AI. This is a big change, and one that I feel most acutely when I try to use AI for work I know well.</p>
+<p>Using AI for Ambitious Work</p>
+<p>I teach and study entrepreneurship, so, before bed one night last week, I gave Opus 5.6 a one-line prompt (“solve the horse versus jockey problem in entrepreneurship. find data sources, do analysis, write up a paper for a top journal”) asking it to solve one of the oldest arguments in entrepreneurship, whether you should bet on the jockey (the founder) or the horse (the business). While I slept it decided that UK public records could separate the two, because they show the same founders across different companies, and the same companies after their founders leave. So it downloaded about 245GB of company accounts, linked 8.7 million owners to 11.1 million companies, wrote its own analysis code, and had the results before I woke up. I then gave the paper to GPT-6.3 Astra for peer feedback and made Claude answer. A couple loops later and the errors were corrected and both smart models were satisfied. The result is a remarkably solid paper (It turns out that the jockey matters most when the company is being formed, and that the initial impact shapes the business after they leave). It is also a challenge to the entire discipline of academia: how do we deal with a flood of interesting (or even trivial) papers written by AI? How do we disseminate that knowledge? How do we absorb it? Like coding and game development, things are changing more rapidly than our old ways of doing work can absorb.</p>
+<p>I am also about to teach a class in using AI for entrepreneurship, and I wanted to use AI in some of the ways our research has identified as helpful. I needed a tool to help me. I rambled for a bit about what I wanted and gave Claude the transcript. It built a full replacement for my university’s learning management system (the software that handles everything from assignments to grades). Amazingly, it actually seemed to work… but regulation and university policy suggested justifiable caution about using a vibe-coded system to manage student records. Instead, I had Claude build a second site that only facilitates the students’ projects and leaves sensitive information to Canvas.</p>
+<p>But in the new version, the AI still talks with every student about their project each week to get them to reflect on it, plays a customer they can practice with, and gives feedback and instruction on their drafts (it won’t write them, though). Most importantly, it is designed to add to the classroom experience, not replace it. Before a class, it reads what all 72 people in the each of my three classes turned in and helps me find the themes that need more work. It puts students into small groups to present to each other, based on what they are working on. And when a comment on a classmate’s project is too vague to use, it asks the writer a question to make it better before class moves on. None of these techniques are new, but they take a lot of time per student, and I have more than 200 of them. My hope is that handing some of that to the AI leaves more of class for the things that need people in a room, like arguing about whether an idea is any good (I haven’t taught with it yet, so I will find out along with my students).</p>
+<p>And those were projects with an end. I have also been using a variety of AI agents (Muse, Duet, Dot, Grok Bot, and Gemini Assistant) and between them they have spotted a family member’s medical issues, found errors in a tax filing, contacted customer service and saved me money, and many other things. More on personal agents and those use cases in the new year.</p>
+<p>What this means for humans</p>
+<p>A few years ago, my co-authors and I called the uneven boundary of what AI can do the jagged frontier. Ever since then, I have wanted to map it, but that has proven really hard. Other researchers have made progress on figuring out what AI can do by examining which jobs look exposed to AI or by counting what people ask chatbots to do, but neither tells you if the work that comes back is any good. One test, OpenAI’s GDPval, had experienced professionals judge AI’s work against their own, but it only covers 44 tasks, and a single review took a person 109 minutes. Obviously, no human is going to do that for every job in America. So I wondered whether AI could do the whole study itself.</p>
+<p>It turns out it could.</p>
+<p>I gave Claude a request to take every job in O*NET (the government’s list of what Americans do at work) and have AI agents attempt every task that can be done with a keyboard and mouse. Then I asked other agents to grade the results (including some using models from other companies) and still others to calculate time savings. The AI found 5,327 of those tasks across 806 occupations, invented an assignment for each, and set judges and graders and assessors on them. I did make some decisions along the way, pushing it the way I would a grad student, but Opus did the rest, including the map and a 125-page paper.</p>
+<p>And the conclusion is that, on ordinary requests, 52% of the work that Opus 5.6 produced was ready to use, with nothing left for a person to do. For another 33%, whatever errors or omissions were left would take a person half an hour or less to finish. On the hardest version of each task, with complications hidden in the files, only 11% was ready to use. (The judges were other copies of Claude. Models from OpenAI, Meta, and DeepSeek were stricter, at 42% and 8%.)</p>
+<p>My own job is on the map, too. The AI tried nine of the 25 tasks that O*NET lists for business professors, and four were ready to use: writing homework, keeping grade records, ordering a textbook, and building a course website. Then it got to the hard stuff, like a complex grant proposal, which the AI reasonably estimated would take a person about 62 hours. The AI took 17 minutes. Looking over the results, I agree with the AI judges that it would still need a few hours from me to fix what it got wrong and to make it excellent. But it would still save me well over a week of work.</p>
+<p>You might feel nervous about the future of labor as a result of all this, and it seems inevitable that jobs are going to change. But you should be skeptical of any AI benchmark, including this one. The assignments are fictional and the AI judged its own work - I could only spot check given the immense volume of work (even the basic tasks would have taken a human over 30 years to do on their own). And the project also covers just the 28% of job tasks that can be done entirely at a computer, and much of the rest involves things machines cannot yet do. And even where the AI did well, it would take my expertise to turn that proposal into something that reflected my goals and taste.</p>
+<p>That is good news for people who already have expertise. But it represents a challenge for people still trying to get it, since a lot of expertise comes from doing exactly the kind of work that Claude did while I was asleep. If companies hand that work to AI because it is cheaper, they save money now and run out of experts later. I hope that figuring out how to best use AI to help with building expertise, the way I am experimenting with in my class, may help with some of this problem.</p>
+<p>And I would also not assume that the experts are safe, either. Right now, I play a big role in guiding the work, and especially in spotting where the AI’s work needs additional help. But that is also a task, and AI is getting better at it. When other AIs reviewed and revised a subsample of the hardest assignments in the study, the share that was ready to use rose from 13% to 35%, with no human involved. If that continues, a lot of jobs will depend less on what AI can do and more on which decisions we want a person to make, and to be responsible for. I think that is a choice, and one that policymakers and company leaders should make on purpose, rather than discovering that they already made it by cutting costs.</p>
+<p>For now, though, we are in a unique moment, where AI has reduced the headaches of many of the most tedious parts of work while still requiring my guidance and taste, whether making a game or doing a research project. So I would suggest trying something very ambitious over the holidays. Pick a challenge that you care about and know well enough to judge, ask for the whole thing from Astra 6.3 or Gemini Carbon or Opus 5.6 on high thinking, and spend your time fixing, prodding and correcting (voice mode is great for this). And pay attention to the choices the AI makes — that will tell you far more about where AI is than anything you could read.</p>
+<p>I do not take money from any lab, and pay for my own ChatGPT, Gemini, and Claude accounts, but, when testing new models, I am not charged for tokens. So I cannot tell you how much each of these projects would cost exactly. However, I estimate Time Table would have cost $1,900 in API fees, but could have been done in the weekly limits of a $200 Claude Ultra plan. The Call of Cthulhu project would have maxed out two weeks of the Ultra plan or cost around $4,000 in API fees.</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为忠实改写，非逐字翻译。作者主张与已核实事实分开书写。</span><div><a href="https://x.com/emollick/status/2135097816351699390" target="_blank" rel="noopener noreferrer">打开原文 ↗</a><a href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep" target="_blank" rel="noopener noreferrer">相关链接 ↗</a></div></footer>
+</article>
+</main>
+<footer class="site-footer"><span>选定研究员的 X 长帖 · 忠实中文改写<br>原型站 · 中国标准时间（UTC+8）</span><nav class="footer-links" aria-label="页尾导航"><a href="/feed.xml">全文 RSS ↗</a><a href="/archive">全部文章</a><a href="/researchers">研究员</a><a href="/about">关于</a></nav></footer>
+
+<script data-source="/static/app.be794484b449.js">/* D · progressive visual-journal reader. No framework, no content rewriting. */
+(() => {
+  'use strict';
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+  const readerMemory = new Map();
+  const mediaBound = new WeakSet();
+  const nextFrame = callback => requestAnimationFrame(callback);
+  const safeFocus = element => { if (element?.isConnected) element.focus({preventScroll: true}); };
+  function currentTheme() { return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'; }
+  function paintTheme() {
+    const dark = currentTheme() === 'dark';
+    const button = $('#theme-btn');
+    if (button) {
+      button.setAttribute('aria-pressed', String(dark));
+      button.setAttribute('aria-label', dark ? '切换为亮色主题' : '切换为暗色主题');
+    }
+    $('meta[name="theme-color"]')?.setAttribute('content', dark ? '#20241e' : '#fffefa');
+  }
+  paintTheme();
+  $('#theme-btn')?.addEventListener('click', () => {
+    const style = document.createElement('style');
+    style.textContent = '*,*::before,*::after{transition:none!important}';
+    document.head.append(style);
+    const next = currentTheme() === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('xn.theme', next); } catch {}
+    paintTheme();
+    void document.documentElement.offsetHeight;
+    nextFrame(() => nextFrame(() => style.remove()));
+  });
+
+  // Filter the existing static cards; content and native links work without JS.
+  const discovery = $('[data-discovery]');
+  if (discovery) {
+    const grid = $('[data-news-grid]');
+    const cards = $$('.news-card', grid);
+    const search = $('#story-search');
+    const clear = $('[data-clear-search]');
+    const empty = $('[data-search-empty]');
+    const normalize = value => value.normalize('NFKC').toLocaleLowerCase().trim();
+    const index = cards.map(card => normalize(card.dataset.search || ''));
+    let kind = 'all', sector = 'all', layout = discovery.dataset.defaultView;
+    const sectorButtons = $$('[data-sector-filter]', discovery);
+    function render(writeURL = true) {
+      const terms = normalize(search.value).split(/\s+/).filter(Boolean);
+      let count = 0;
+      cards.forEach((card, i) => {
+        const kindOk = kind === 'all' || card.dataset.kind === kind;
+        const sectorOk = sector === 'all' || card.dataset.sector === sector;
+        card.hidden = !kindOk || !sectorOk || !terms.every(term => index[i].includes(term));
+        if (!card.hidden) count++;
+      });
+      grid.dataset.layout = layout;
+      grid.classList.toggle('is-filtered', kind !== 'all' || sector !== 'all' || terms.length > 0);
+      $$('[data-filter]', discovery).forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === kind)));
+      sectorButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.sectorFilter === sector)));
+      $$('[data-layout]', discovery).forEach(button => button.setAttribute('aria-pressed', String(button.dataset.layout === layout)));
+      $('[data-result-count]').textContent = count === cards.length ? `${count} 篇文章 · 最新在前` : `找到 ${count} 篇 · 共 ${cards.length} 篇`;
+      clear.hidden = !search.value;
+      empty.hidden = count !== 0;
+      $('[data-empty-description]').textContent = search.value.trim() ? `试试更短的关键词，或清除「${search.value.trim()}」与类型或行业筛选。` : '这个筛选暂时没有文章，试试查看全部内容。';
+      if (writeURL) {
+        const url = new URL(location.href);
+        for (const [key, value] of [['q', search.value.trim()], ['type', kind === 'all' ? '' : kind], ['sector', sector === 'all' ? '' : sector], ['view', layout === discovery.dataset.defaultView ? '' : layout]]) {
+          if (value) url.searchParams.set(key, value); else url.searchParams.delete(key);
+        }
+        history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+      }
+    }
+    function restore() {
+      if (location.pathname.startsWith('/a/')) return;
+      const params = new URLSearchParams(location.search);
+      search.value = params.get('q') || '';
+      kind = ['text', 'video'].includes(params.get('type')) ? params.get('type') : 'all';
+      const wantedSector = params.get('sector') || 'all';
+      const knownSectors = new Set(sectorButtons.map(button => button.dataset.sectorFilter));
+      sector = knownSectors.has(wantedSector) ? wantedSector : 'all';
+      layout = ['journal', 'list'].includes(params.get('view')) ? params.get('view') : discovery.dataset.defaultView;
+      render(false);
+    }
+    search.addEventListener('input', () => render());
+    clear.addEventListener('click', () => { search.value = ''; render(); search.focus(); });
+    $$('[data-filter]', discovery).forEach(button => button.addEventListener('click', () => { kind = button.dataset.filter; render(); }));
+    sectorButtons.forEach(button => button.addEventListener('click', () => { sector = button.dataset.sectorFilter; render(); }));
+    $$('[data-layout]', discovery).forEach(button => button.addEventListener('click', () => { layout = button.dataset.layout; render(); }));
+    $('[data-reset-filters]').addEventListener('click', () => { kind = 'all'; sector = 'all'; search.value = ''; render(); search.focus(); });
+    window.addEventListener('popstate', restore);
+    discovery.hidden = false;
+    restore();
+  }
+  function suspendMedia(root) {
+    $$('video,audio', root).forEach(media => { try { media.pause(); } catch {} });
+    $$('iframe[src]', root).forEach(frame => {
+      frame.dataset.pausedSrc = frame.getAttribute('src');
+      frame.removeAttribute('src');
+    });
+  }
+  function resumeEmbeds(root) {
+    $$('iframe[data-paused-src]', root).forEach(frame => {
+      frame.setAttribute('src', frame.dataset.pausedSrc);
+      delete frame.dataset.pausedSrc;
+    });
+  }
+  function bindMedia(root) {
+    $$('img,video,audio', root).forEach(media => {
+      if (mediaBound.has(media)) return;
+      mediaBound.add(media);
+      const figure = media.closest('.media-figure');
+      const notice = figure && $('.media-error', figure);
+      let bufferingTimer = null, requestedPlayback = false;
+      function clearBuffering() {
+        clearTimeout(bufferingTimer); bufferingTimer = null;
+        if (notice?.dataset.mediaState === 'buffering') notice.hidden = true;
+      }
+      const failed = () => {
+        requestedPlayback = false; clearBuffering();
+        const cover = media.closest('[data-cover]');
+        if (cover) cover.closest('.news-card')?.classList.add('media-failed');
+        if (figure) {
+          if (notice) {
+            notice.textContent = /^(VIDEO|AUDIO)$/.test(media.tagName)
+              ? '此处暂时无法播放，请通过下方原文链接观看或收听。'
+              : '图片未能载入，请通过下方原文链接查看。';
+            notice.dataset.mediaState = 'failed'; notice.hidden = false;
+          }
+          media.hidden = true;
+          if (media.tagName === 'VIDEO') {
+            const poster = $('[data-video-fallback]', figure);
+            if (poster) poster.hidden = false;
+          }
+        }
+      };
+      media.addEventListener('error', failed);
+      if (/^(VIDEO|AUDIO)$/.test(media.tagName)) {
+        const armBuffering = () => {
+          if (!requestedPlayback || bufferingTimer || media.hidden) return;
+          bufferingTimer = setTimeout(() => {
+            bufferingTimer = null;
+            if (notice && figure.isConnected && requestedPlayback && !media.hidden && !media.closest('[hidden]')) {
+              notice.textContent = '外部媒体暂未能继续播放，可通过下方原文链接观看或收听。';
+              notice.dataset.mediaState = 'buffering'; notice.hidden = false;
+            }
+          }, 10000);
+        };
+        media.addEventListener('play', () => { requestedPlayback = true; armBuffering(); });
+        media.addEventListener('waiting', armBuffering);
+        media.addEventListener('stalled', armBuffering);
+        media.addEventListener('playing', clearBuffering);
+        ['pause', 'ended', 'emptied'].forEach(name => media.addEventListener(name, () => {
+          requestedPlayback = false; clearBuffering();
+        }));
+      }
+      if (media.tagName === 'IMG' && media.complete && media.naturalWidth === 0) failed();
+    });
+  }
+  bindMedia(document);
+
+  // Accessible manual-activation tabs; no JS leaves both complete sections and links intact.
+  function enhanceReader(article, scroller, onView) {
+    const tablist = $('[data-tabs]', article);
+    if (!tablist) return null;
+    const tabs = $$('[data-view]', tablist);
+    const panels = $$('[data-reader-panel]', article);
+    const id = article.dataset.articleId;
+    const memory = readerMemory.get(id) || {positions: {}, view: 'rewrite'};
+    readerMemory.set(id, memory);
+    const isWindow = scroller === window;
+    const getTop = () => isWindow ? window.scrollY : scroller.scrollTop;
+    const setTop = value => { if (isWindow) window.scrollTo(0, value); else scroller.scrollTop = value; };
+    const toolbar = tablist.closest('.reader-tabs');
+    const position = $('.reading-position', toolbar);
+    const progress = $('progress', toolbar);
+    const percent = $('[data-reading-percent]', toolbar);
+    let progressFrame = null;
+    function updateProgress() {
+      progressFrame = null;
+      if (!article.isConnected || !progress) return;
+      const panel = panels.find(item => !item.hidden);
+      if (!panel) return;
+      const viewport = isWindow ? window.innerHeight : scroller.clientHeight;
+      const origin = isWindow ? 0 : scroller.getBoundingClientRect().top;
+      const top = panel.getBoundingClientRect().top - origin;
+      const distance = panel.getBoundingClientRect().height - viewport + toolbar.offsetHeight;
+      const value = distance <= 0 ? (top < viewport ? 100 : 0) : Math.round(Math.max(0, Math.min(1, (toolbar.offsetHeight - top) / distance)) * 100);
+      progress.value = value;
+      percent.textContent = value + '%';
+    }
+    function scheduleProgress() { if (progressFrame == null) progressFrame = nextFrame(updateProgress); }
+    if (position) position.hidden = false;
+    scroller.addEventListener('scroll', scheduleProgress, {passive: true});
+    window.addEventListener('resize', scheduleProgress);
+    article.addEventListener('load', scheduleProgress, true);
+    const observer = typeof ResizeObserver === 'function' ? new ResizeObserver(scheduleProgress) : null;
+    panels.forEach(panel => observer?.observe(panel));
+    const toolbarTop = () => Math.max(0, toolbar.getBoundingClientRect().top + getTop() - (isWindow ? 0 : scroller.getBoundingClientRect().top));
+    let view = null, generation = 0;
+    article.classList.add('reader-enhanced');
+    tablist.setAttribute('role', 'tablist');
+    tabs.forEach(tab => {
+      tab.setAttribute('role', 'tab');
+      tab.setAttribute('aria-controls', tab.dataset.view);
+    });
+    panels.forEach(panel => {
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('tabindex', '0');
+      panel.setAttribute('aria-labelledby', 'tab-' + panel.dataset.readerPanel);
+    });
+    function remember() { if (view) memory.positions[view] = getTop(); memory.view = view; }
+    function show(next, {initial = false, updateURL = true} = {}) {
+      if (!['rewrite', 'original'].includes(next) || view === next) return;
+      const thisGeneration = ++generation;
+      if (view) {
+        remember();
+        const old = panels.find(panel => panel.dataset.readerPanel === view);
+        if (old) suspendMedia(old);
+      }
+      view = next;
+      memory.view = next;
+      panels.forEach(panel => {
+        panel.hidden = panel.dataset.readerPanel !== next;
+        if (!panel.hidden) resumeEmbeds(panel);
+        else suspendMedia(panel);
+      });
+      tabs.forEach(tab => {
+        const selected = tab.dataset.view === next;
+        tab.setAttribute('aria-selected', String(selected));
+        tab.setAttribute('tabindex', selected ? '0' : '-1');
+      });
+      if (updateURL) onView(next);
+      const saved = memory.positions[next];
+      // First rewrite starts at its title; first original starts at the visible tab bar.
+      if (!initial || next === 'original' || saved != null) {
+        nextFrame(() => {
+          if (thisGeneration === generation && article.isConnected) setTop(saved ?? toolbarTop());
+        });
+      }
+      scheduleProgress();
+    }
+    tabs.forEach(tab => tab.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      show(tab.dataset.view);
+    }));
+    tablist.addEventListener('keydown', event => {
+      const index = tabs.indexOf(document.activeElement);
+      if (index < 0) return;
+      if (event.key === ' ') { event.preventDefault(); show(tabs[index].dataset.view); return; }
+      let target = null;
+      if (event.key === 'ArrowRight') target = tabs[(index + 1) % tabs.length];
+      if (event.key === 'ArrowLeft') target = tabs[(index - 1 + tabs.length) % tabs.length];
+      if (event.key === 'Home') target = tabs[0];
+      if (event.key === 'End') target = tabs.at(-1);
+      if (target) { event.preventDefault(); safeFocus(target); }
+    });
+    show(location.hash === '#original' ? 'original' : 'rewrite', {initial: true, updateURL: false});
+    bindMedia(article);
+    return {show, remember, dispose() {
+      scroller.removeEventListener('scroll', scheduleProgress);
+      window.removeEventListener('resize', scheduleProgress);
+      article.removeEventListener('load', scheduleProgress, true);
+      observer?.disconnect();
+      if (progressFrame != null) cancelAnimationFrame(progressFrame);
+    }};
+  }
+  function replaceViewURL(view) {
+    const url = new URL(location.href);
+    url.hash = view === 'original' ? 'original' : 'rewrite';
+    history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+  }
+  const directArticle = $('.site-main > [data-article-id]');
+  if (directArticle) {
+    const direct = enhanceReader(directArticle, window, replaceViewURL);
+    window.addEventListener('hashchange', () => direct?.show(location.hash === '#original' ? 'original' : 'rewrite', {updateURL: false}));
+    window.addEventListener('pagehide', () => { direct?.remember(); suspendMedia(directArticle); });
+  }
+
+  const sheet = $('#reader-sheet');
+  const grid = $('[data-news-grid]');
+  if (!sheet || !grid) return;
+  const scroll = $('.sheet-scroll', sheet);
+  const closeButton = $('[data-close-sheet]', sheet);
+  const pageRoots = $$('.site-header,.site-main,.site-footer');
+  const listTitle = document.title;
+  const listCanonical = $('link[rel="canonical"]')?.href;
+  const cache = new Map();
+  let active = null, controller = null, viewController = null, sequence = 0;
+  const canAnimate = !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  history.scrollRestoration = 'manual';
+  const sheetState = () => history.state?.xnewsSheet;
+  const safePath = path => /^\/a\/[a-z0-9-]+\/?$/.test(path);
+  const prefetching = new Map();
+  const readerURLs = new Map($$('[data-open-reader]', grid).map(a => [new URL(a.href, location.href).pathname, a.dataset.readerSrc]));
+  const requestURL = path => readerURLs.get(path) || path;
+  // Warm only a link the reader shows intent to open; never preload media or all stories.
+  function prefetchArticle(event) {
+    if (event.type === 'pointerover' && event.pointerType === 'touch') return;
+    const connection = navigator.connection;
+    if (connection?.saveData || /(^|-)2g$/.test(connection?.effectiveType || '')) return;
+    const anchor = event.target.closest?.('[data-open-reader]');
+    if (!anchor) return;
+    const url = new URL(anchor.href, location.href), path = url.pathname;
+    if (url.origin !== location.origin || !safePath(path) || cache.has(path) || prefetching.has(path) || prefetching.size >= 2) return;
+    const abort = new AbortController();
+    const timer = setTimeout(() => abort.abort(), 8000);
+    const promise = fetch(requestURL(path), {signal: abort.signal, priority: 'low', headers: {'Accept': 'text/html'}})
+      .then(response => { if (!response.ok) throw new Error('Prefetch failed'); return response.text(); })
+      .then(html => {
+        const raw = new DOMParser().parseFromString(html, 'text/html').querySelector('[data-article-id]');
+        if (!raw || '/a/' + raw.dataset.articleId !== path.replace(/\/$/, '')) return null;
+        cache.set(path, html);
+        if (cache.size > 12) cache.delete(cache.keys().next().value);
+        return html;
+      }).catch(() => null).finally(() => { clearTimeout(timer); if (prefetching.get(path)?.promise === promise) prefetching.delete(path); });
+    prefetching.set(path, {promise, abort});
+  }
+  grid.addEventListener('pointerover', prefetchArticle);
+  grid.addEventListener('focusin', prefetchArticle);
+  grid.addEventListener('pointerdown', prefetchArticle);
+  async function readyPrefetch(path) {
+    const pending = prefetching.get(path);
+    if (!pending) return null;
+    let timer;
+    try {
+      // A click is foreground work. Do not inherit an eight-second speculative
+      // request deadline when that request is queued or stalled on a slow link.
+      const ready = await Promise.race([pending.promise, new Promise(resolve => { timer = setTimeout(() => resolve(null), 120); })]);
+      if (!ready) pending.abort.abort();
+      return ready;
+    } finally { clearTimeout(timer); }
+  }
+  function togglePageInert(value) { pageRoots.forEach(element => { element.inert = value; }); }
+  function showSheet(keyboard) {
+    if (sheet.open) return;
+    document.body.classList.add('sheet-open');
+    togglePageInert(true);
+    if (typeof sheet.showModal === 'function') sheet.showModal();
+    else { sheet.setAttribute('open', ''); sheet.classList.add('sheet-fallback'); sheet.setAttribute('role', 'dialog'); sheet.setAttribute('aria-modal', 'true'); }
+    if (!keyboard && canAnimate && typeof sheet.animate === 'function') {
+      sheet.animate([{transform: 'translateY(16px)', opacity: .8}, {transform: 'translateY(0)', opacity: 1}], {duration: 180, easing: 'cubic-bezier(.23,1,.32,1)'});
+    }
+    safeFocus(closeButton);
+  }
+  function loading() {
+    scroll.setAttribute('aria-busy', 'true');
+    scroll.innerHTML = '<div class="sheet-status" role="status"><p>正在打开文章…</p><div aria-hidden="true"><div class="skeleton-title"></div><div class="skeleton-title short"></div><div class="skeleton-line"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div></div></div>';
+    scroll.scrollTop = 0;
+  }
+  function errorState(path, sourceURL) {
+    scroll.removeAttribute('aria-busy');
+    scroll.replaceChildren();
+    const status = document.createElement('section'); status.className = 'sheet-status'; status.setAttribute('role', 'alert');
+    const title = document.createElement('h2'); title.textContent = '文章暂时未能打开';
+    const description = document.createElement('p'); description.textContent = '选刊和阅读位置都还在。可以重试，或打开独立文章页。';
+    const retry = document.createElement('button'); retry.type = 'button'; retry.className = 'retry-button'; retry.textContent = '重试'; retry.addEventListener('click', () => loadArticle(path, sourceURL));
+    const link = document.createElement('a'); link.href = path; link.textContent = '独立文章页 ↗';
+    status.append(title, description, retry, link);
+    if (sourceURL) { const source = document.createElement('a'); source.href = sourceURL; source.target = '_blank'; source.rel = 'noopener noreferrer'; source.textContent = '去原文 ↗'; status.append(source); }
+    scroll.append(status);
+  }
+  async function loadArticle(path, sourceURL = '') {
+    if (!safePath(path)) return;
+    const ownSequence = ++sequence;
+    controller?.abort();
+    viewController?.remember(); viewController?.dispose(); viewController = null;
+    suspendMedia(scroll);
+    loading();
+    controller = new AbortController();
+    const signal = controller.signal;
+    const timeout = setTimeout(() => controller?.signal === signal && controller.abort(), 12000);
+    try {
+      let html = cache.get(path) || await readyPrefetch(path);
+      if (ownSequence !== sequence || !active) return;
+      if (signal.aborted) throw new Error('Article load timed out');
+      if (!html) {
+        const response = await fetch(requestURL(path), {signal, priority: 'high', headers: {'Accept': 'text/html'}});
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        html = await response.text();
+      }
+      if (ownSequence !== sequence || !active) return;
+      const parsed = new DOMParser().parseFromString(html, 'text/html');
+      const raw = $('[data-article-id]', parsed);
+      if (!raw || '/a/' + raw.dataset.articleId !== path.replace(/\/$/, '')) throw new Error('Article mismatch');
+      cache.set(path, html);
+      if (cache.size > 12) cache.delete(cache.keys().next().value);
+      const article = document.importNode(raw, true);
+      // Set panel visibility before attaching media to the live document.
+      viewController = enhanceReader(article, scroll, view => {
+        replaceViewURL(view);
+        $('[data-sheet-permalink]', sheet).href = location.pathname + location.search + location.hash;
+      });
+      scroll.replaceChildren(article);
+      scroll.removeAttribute('aria-busy');
+      document.title = parsed.title;
+      $('link[rel="canonical"]')?.setAttribute('href', location.origin + path);
+      $('[data-sheet-permalink]', sheet).href = path + location.hash;
+      nextFrame(() => { if (ownSequence === sequence) bindMedia(article); });
+    } catch (error) {
+      if (ownSequence !== sequence || !active) return;
+      errorState(path, sourceURL);
+    } finally { clearTimeout(timeout); }
+  }
+  function openFromCard(anchor, keyboard) {
+    const url = new URL(anchor.href, location.href);
+    if (url.origin !== location.origin || !safePath(url.pathname)) return false;
+    const state = {path: url.pathname, listURL: location.pathname + location.search + location.hash, listY: window.scrollY, focusId: anchor.id, sourceURL: anchor.dataset.sourceUrl || ''};
+    history.replaceState({...history.state, xnewsList: {url: state.listURL, y: state.listY, focusId: state.focusId}}, '', location.href);
+    history.pushState({xnewsSheet: state}, '', url.pathname);
+    active = state;
+    $('[data-sheet-permalink]', sheet).href = url.pathname;
+    showSheet(keyboard);
+    loadArticle(state.path, state.sourceURL);
+    return true;
+  }
+  function finishClose() {
+    const previous = active;
+    ++sequence;
+    controller?.abort(); controller = null;
+    viewController?.remember(); viewController?.dispose(); viewController = null;
+    suspendMedia(scroll);
+    if (typeof sheet.close === 'function' && sheet.open) sheet.close();
+    sheet.removeAttribute('open'); sheet.classList.remove('sheet-fallback');
+    togglePageInert(false);
+    document.body.classList.remove('sheet-open');
+    scroll.replaceChildren(); scroll.removeAttribute('aria-busy');
+    active = null;
+    document.title = listTitle;
+    if (listCanonical) $('link[rel="canonical"]')?.setAttribute('href', listCanonical);
+    nextFrame(() => {
+      if (active) return;
+      window.scrollTo(0, previous?.listY ?? history.state?.xnewsList?.y ?? 0);
+      safeFocus(document.getElementById(previous?.focusId || history.state?.xnewsList?.focusId || '') || $('.edition-line h1'));
+    });
+  }
+  function requestClose() {
+    if (!active) return;
+    if (sheetState()) history.back(); else finishClose();
+  }
+  grid.addEventListener('click', event => {
+    const anchor = event.target.closest('[data-open-reader]');
+    if (!anchor || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || anchor.target === '_blank' || anchor.hasAttribute('download')) return;
+    if (openFromCard(anchor, event.detail === 0)) event.preventDefault();
+  });
+  closeButton.addEventListener('click', requestClose);
+  sheet.addEventListener('cancel', event => { event.preventDefault(); requestClose(); });
+  sheet.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { event.preventDefault(); requestClose(); return; }
+    if (event.key !== 'Tab') return;
+    const focusables = $$('a[href],button:not(:disabled),[tabindex="0"],video[controls],audio[controls]', sheet).filter(element => !element.closest('[hidden]'));
+    const first = focusables[0], last = focusables.at(-1);
+    if (event.shiftKey && (document.activeElement === first || document.activeElement === sheet)) { event.preventDefault(); safeFocus(last); }
+    else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); safeFocus(first); }
+  });
+  window.addEventListener('popstate', () => {
+    const state = sheetState();
+    if (state && safePath(state.path)) {
+      active = state;
+      showSheet(true);
+      loadArticle(state.path, state.sourceURL);
+    } else if (active) finishClose();
+  });
+  window.addEventListener('pagehide', () => { viewController?.remember(); suspendMedia(scroll); controller?.abort(); });
+})();
+</script>
+</body>
+</html>
