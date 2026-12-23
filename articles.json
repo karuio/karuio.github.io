@@ -1,5 +1,86 @@
 [
   {
+    "id": "dotey-jensen-huang-no-priors-rebuild-trust",
+    "date": "2026-12-22",
+    "title": "黄仁勋回归后首次深谈：部分地区改用算力租赁、升级合规与 60 人扁平架构的接班补丁",
+    "dek": "宝玉整理的 No Priors 39 分钟访谈摘要（基于英文字幕，非完整逐字稿）：英伟达拟在存在监管疑虑的区域保留芯片所有权改用租赁，设立董事会直管首席合规官，并新设临时首席运营团队。",
+    "url": "/a/dotey-jensen-huang-no-priors-rebuild-trust",
+    "source_url": "https://x.com/dotey/status/2135466692025163854",
+    "tags": [
+      "黄仁勋",
+      "英伟达",
+      "算力租赁",
+      "出口管制",
+      "公司治理"
+    ],
+    "sector": "半导体"
+  },
+  {
+    "id": "simonw-claude-5-6-usage-restrictions",
+    "date": "2026-12-21",
+    "title": "实测 Claude Opus 与 Sonnet 5.6：视频生成追上 GPT-6.3 Astra，但被预训练禁令抢了风头",
+    "dek": "Simon Willison 上手实测了圣诞前发布的 Claude 5.6 系列：代码生成视频与物理动画进步明显，MITNC-1.0 抵制许可据称已出现在 1.1 万个仓库，而 Sonnet 5.6 成为免费层前沿标杆。",
+    "url": "/a/simonw-claude-5-6-usage-restrictions",
+    "source_url": "https://x.com/simonw/status/2135160944611459135",
+    "tags": [
+      "Claude 5.6",
+      "Simon Willison",
+      "Anthropic",
+      "开源许可",
+      "AI 评测"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "thevalueist-flows-into-year-end-mechanical-bid",
+    "date": "2026-12-22",
+    "title": "年底美股的机械买盘：四股无视基本面的资金流，以及富国银行的反方模型",
+    "dek": "标普 500 收在 7,349.16，刚好越过高盛 CTA 短期触发位 16 美分。CTA 回补、养老金再平衡、做市商 Gamma 翻多与指数调仓叠加，但富国银行提醒市场仍处在关键分水岭。",
+    "url": "/a/thevalueist-flows-into-year-end-mechanical-bid",
+    "source_url": "https://x.com/TheValueist/status/2135239900597514604",
+    "tags": [
+      "美股资金流",
+      "CTA",
+      "Gamma",
+      "养老金再平衡",
+      "市场结构"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
+    "id": "ttunguz-what-comes-after-quadrillion",
+    "date": "2026-12-22",
+    "title": "每周 250 万亿 token 之后是什么？OpenRouter 拆解智能体缓存天花板与「开源拿量、闭源拿钱」格局",
+    "dek": "Tomasz Tunguz 整理了 OpenRouter 的 Peter Walker 分享：token 用量暴涨 25 倍而支出只增 9 倍，综合单价从 $0.88 跌至 $0.17；2027 年降本要靠决策模型与专有小模型，用量预测再翻 25 到 50 倍。",
+    "url": "/a/ttunguz-what-comes-after-quadrillion",
+    "source_url": "https://x.com/ttunguz/status/2135419670295630118",
+    "tags": [
+      "OpenRouter",
+      "Token 经济学",
+      "AI 基础设施",
+      "开源模型",
+      "Prompt Caching"
+    ],
+    "sector": "SaaS/云"
+  },
+  {
+    "id": "zvi-claude-opus-5-6-system-card",
+    "date": "2026-12-22",
+    "title": "拆解 Claude Opus 5.6 与 Sonnet 5.6 系统卡：触及 CB-2 红线、禁用预训练研发与预训练数据过滤争议",
+    "dek": "Zvi 逐节通读 Anthropic 新系统卡：Opus 5.6 因新型化生武器风险延迟发布并跨过 CB-2 门槛，99% 未明说测试场景已被模型识破，而过滤「反 Anthropic 内容」的措辞引发激烈信任争议。",
+    "url": "/a/zvi-claude-opus-5-6-system-card",
+    "source_url": "https://x.com/TheZvi/status/2135488369497084069",
+    "tags": [
+      "Claude Opus 5.6",
+      "Anthropic",
+      "系统卡",
+      "AI 安全",
+      "数据过滤",
+      "模型福利"
+    ],
+    "sector": "AI"
+  },
+  {
     "id": "emollick-machines-i-built-in-my-sleep",
     "date": "2026-12-21",
     "title": "睡一觉的功夫，AI 替他造了台黄铜大模型，还跑完 30 年工作量的学术研究",
