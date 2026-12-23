@@ -1,0 +1,106 @@
+{
+  "id": "ttunguz-what-comes-after-quadrillion",
+  "date": "2026-12-22",
+  "published_at": "2026-12-22T16:58:18+00:00",
+  "ingested_at": "2026-12-23T08:08:00+08:00",
+  "sector": "SaaS/云",
+  "source": {
+    "type": "x_article",
+    "url": "https://x.com/ttunguz/status/2135419670295630118",
+    "related_url": "https://tomtunguz.com/state-of-ai-2026-office-hours-recap/",
+    "author": "Tomasz Tunguz",
+    "handle": "ttunguz",
+    "title_en": "What Comes After Quadrillion?"
+  },
+  "title": "每周 250 万亿 token 之后是什么？OpenRouter 拆解智能体缓存天花板与「开源拿量、闭源拿钱」格局",
+  "dek": "Tomasz Tunguz 整理了 OpenRouter 的 Peter Walker 分享：token 用量暴涨 25 倍而支出只增 9 倍，综合单价从 $0.88 跌至 $0.17；2027 年降本要靠决策模型与专有小模型，用量预测再翻 25 到 50 倍。",
+  "tags": [
+    "OpenRouter",
+    "Token 经济学",
+    "AI 基础设施",
+    "开源模型",
+    "Prompt Caching"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "What Comes After Quadrillion?",
+    "text_md": "\n \n\"We're doing 250 trillion tokens a week. We'll do a quadrillion tokens a week very soon.\"\nThat single shift explains why token volume jumped 25x while dollar spend grew only 9x. Humans type one question at a time ; agents run dozens of turns in a row. Each extra turn pushes more context into the prompt cache, which costs 20x less than standard input tokens & 30x to 50x less than output tokens. Agentic keys now read 93% of input tokens from cache, compared with 28% for human keys.\n \n\"About a third of the decline in the price of tokens is just caching getting much, much better, & agents using tokens that fall into the prompt cache as often as possible.\"\nCaching gains alone are unlikely to be the only driver lowering token costs next year. With agentic keys already past 90% cache hit rates, caching is approaching an asymptote. OpenRouter's waterfall shows the blended price per million tokens fell from $0.88 to $0.17 between January & November, driven by caching (-33%), shifting to open-weight models (-28%), & an input-heavy mix (-16%).\n \nWith agents making millions of calls, a single giant model stops making economic sense. In 2027, further cost declines come from decision architecture & specialized models. TypeSafe's Jev is a decision model that handles only yes-or-no & multiple-choice questions, burning tiny fractions of a frontier model's cost (cutting token spend by 30% in our internal tests). MagicPath's Juice 1 focuses solely on design & outputs complete HTML rather than prose.\nThe same math reshaped open versus closed weights. Open-weight models like DeepSeek V4.1 Flash now capture 78% of token volume, & teams pair a frontier orchestrator for planning with open-weight workers for execution. Peter sees open weights reaching 90% to 95% of token volume while closed models keep much of the spend.\n \n\"Open weight takes the tokens, closed weight takes the spend.\"\nCompetition at the frontier also compressed model lifespans. Roughly 85% of OpenRouter's November tokens went to models three months old or younger (30% under one month & 55% one to three months old), & Opus holding the top spend spot for roughly 75 days is now a record. Meanwhile, Google's Gemini 4 lineup (Carbon, Argon, Neon, & Helium) pulled developers back in part because Neon writes clearly & concisely. OpenRouter uses it internally as a first drafter.\n \nLooking ahead to 2027, Peter sees volume jumping another 25x to 50x, with wide variance bars. Two new curves drive the next surge : always-on voice interfaces like OpenAI's Skydive & agent swarms tackling open-ended work, plus rising security traffic as companies defend every execution. At the same time, buyers move from 2026's \"token maxing\" to ROI maxing : governance, observability, & proving every dollar earns a return.\n\"It's another 25 to 50x, with high variance bars on either side.\"\nIf Peter gets his wish, 2027 brings more specialized labs & more models blooming rather than one centralized winner. And if usage compounds another 25x, the answer to what comes after quadrillion is quintillion : 18 zeros, & an abbreviation problem.\n\"We're going to have to start learning some new words, whatever's after quadrillion, & figure out how to abbreviate them.\"\nQ is taken, Qu is a tie, & Qi sounds like a phone charger.\nI'm grateful to Peter Walker for sharing his insights at Office Hours!\nWatch Here : https://www.youtube.com/watch?v=5TWEZ2yPHvM\nOriginally published on tomtunguz.com.",
+    "media": [
+      {
+        "id": "media_ttunguz_quad_cover",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaKIjB5aYAADxZK.jpg",
+        "alt": "原帖配图"
+      },
+      {
+        "id": "media_ttunguz_quad_fig_1",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaKIh-Fa8AAk4a_.jpg",
+        "alt": "原帖配图"
+      },
+      {
+        "id": "media_ttunguz_quad_fig_2",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaKIiHnbMAAzCJ1.jpg",
+        "alt": "原帖配图"
+      },
+      {
+        "id": "media_ttunguz_quad_fig_3",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaKIiXXb0AAiQSy.jpg",
+        "alt": "原帖配图"
+      },
+      {
+        "id": "media_ttunguz_quad_fig_4",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaKIif9aUAAhgii.jpg",
+        "alt": "原帖配图"
+      },
+      {
+        "id": "media_ttunguz_quad_fig_5",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaKIiPTa4AAOy97.jpg",
+        "alt": "原帖配图"
+      }
+    ]
+  },
+  "body_md": "OpenRouter 的 Peter Walker 在 Tomasz Tunguz 的 Office Hours 分享了一组最新数据：平台目前每周处理 **250 万亿 token**，并且很快就会突破每周 **1000 万亿（quadrillion）token**。\n\n过去一年里，**token 用量暴涨了 25 倍，但美元总支出只增长了 9 倍**。这背后的核心变量是调用主体变了：人类通常一次只敲一个问题，智能体则会连续跑几十轮对话。每一轮额外交互都会把更多上下文推进提示词缓存（prompt cache），而缓存读取成本比标准输入 token 低 20 倍，比输出 token 低 30 到 50 倍。目前在 OpenRouter 上，**智能体 API 密钥有 93% 的输入 token 来自缓存，人类密钥只有 28%。**\n\n## 综合单价从 $0.88 跌至 $0.17，但缓存红利快见顶了\n\n根据 OpenRouter 的价格拆解瀑布图，今年 1 月到 11 月，每百万 token 的综合均价从 **$0.88 跌到了 $0.17**。三大驱动因素分别是：\n\n- 缓存命中提升：**贡献了 33% 的降幅**\n- 转向开源权重模型：**贡献了 28% 的降幅**\n- 调用结构偏向重输入：**贡献了 16% 的降幅**\n\n问题在于，智能体密钥的缓存命中率已经超过 90%，正在逼近渐近线。单纯靠缓存拉低单价，明年很难再唱主角。\n\n## 2027 年的降本杠杆：决策架构、专有模型与「开源拿量、闭源拿钱」\n\n当智能体每天发出数百万次调用时，什么事都丢给一个超大通用模型在经济上已经算不过账。Tunguz 总结，2027 年进一步的成本下降将来自决策架构重构与专有模型：\n\n- **TypeSafe 的 Jev**：专门做是非题和选择题的决策模型，只烧掉前沿模型极小比例的成本。Tunguz 称在内部测试中，引入 Jev 把 token 支出降低了 **30%**。\n- **MagicPath 的 Juice 1**：专注界面设计，直接输出完整 HTML 而非散文式解释。\n\n同样的成本算账重塑了开源与闭源的格局。以 DeepSeek V4.1 Flash 为代表的开源权重模型，目前已经拿下了 OpenRouter **78% 的 token 用量**。常见组合变成「前沿闭源模型做编排规划，开源模型做批量执行」。Peter Walker 预测，未来开源权重有望吃下 **90% 到 95% 的 token 用量**，但闭源模型仍会拿走大部分营收。用他的原话概括就是：**「开源拿走 token，闭源拿走支出。」**\n\n## 模型寿命大幅压缩，85% 流量流向发布不到三个月的新模型\n\n前沿市场的激烈竞争正在极度压缩单个模型的黄金周期。在 OpenRouter 11 月的流量中，**约 85% 的 token 流向了发布三个月以内的新模型**（其中 30% 不到 1 个月，55% 在 1 到 3 个月之间）。Claude Opus 曾连续霸榜支出第一名约 75 天，这在今天的节奏里已经算是一条长寿记录。\n\n与此同时，Google 的 Gemini 4 家族（Carbon、Argon、Neon、Helium）重新拉回了一批开发者。部分原因在于 Neon 写作清晰简洁，OpenRouter 团队自己就在内部拿它当第一稿撰写工具。\n\n## 2027 年展望：用量再翻 25 到 50 倍，企业从「狂刷 token」转向「追求 ROI」\n\n展望 2027 年，Peter Walker 预计用量还会再跳升 **25 到 50 倍**，当然上下波动区间很宽。两条新曲线会推高下一波消耗：一类是像 OpenAI Skydive 这样的常驻语音交互界面，以及处理开放式任务的智能体集群；另一类是安全防御流量，企业需要验证和保护每一次自动化执行。\n\n在买方侧，2026 年常见的「最大化 token 消耗（token maxing）」心态正在退潮，转向「最大化投资回报率（ROI maxing）」：治理、可观测性，以及证明花出去的每一美元都确实赚回了回报。如果用量真的再翻 25 倍，quadrillion 之后就是 **quintillion（10 的 18 次方）**。Walker 开玩笑说，到时候连缩写都头疼：Q 已经被占了，Qu 容易撞车，Qi 听起来又像手机无线充电器。\n\n搭建 AI 应用的团队，这篇文章给出的路线非常明确：不要再期待缓存自动帮你省钱，现在就该拆解工作流里的路由结构，把二元判断、初稿和批量执行迁往专有小模型与开源模型，同时把治理和单次任务 ROI 核算建立起来。",
+  "rewrite_media": [
+    {
+      "media_id": "media_ttunguz_quad_cover",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "media_ttunguz_quad_fig_1",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "media_ttunguz_quad_fig_2",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "media_ttunguz_quad_fig_3",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "media_ttunguz_quad_fig_4",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "media_ttunguz_quad_fig_5",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}
