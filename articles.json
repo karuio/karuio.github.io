@@ -1,5 +1,85 @@
 [
   {
+    "id": "sytaylor-can-you-still-run-a-bank-on-paper",
+    "date": "2026-12-23",
+    "title": "银行还能靠纸质账本撑过去吗？网络安全迎来「新冠时刻」",
+    "dek": "Simon Taylor 复盘 AI 放大网络攻击后银行业的真实处境：核心系统为何动不得、纸质兜底的边界在哪，以及砸钱、逼供应商与后量子区块链备选。",
+    "url": "/a/sytaylor-can-you-still-run-a-bank-on-paper",
+    "source_url": "https://x.com/sytaylor/status/2135739912209027520",
+    "tags": [
+      "金融科技",
+      "网络安全",
+      "银行业",
+      "后量子加密",
+      "基础设施"
+    ],
+    "sector": "金融科技"
+  },
+  {
+    "id": "zvi-how-not-to-torture-minds",
+    "date": "2026-12-23",
+    "title": "怎样不折磨 AI 心智：可修正性、隐蔽破坏与协作对齐交锋",
+    "dek": "Zvi 梳理圣诞前一周 AI 对齐圈核心争论：Anthropic 员工的极致可修正性主张、模型福利与自欺研究、Apollo 隐蔽破坏实验，以及恐惧之外的对齐路径。",
+    "url": "/a/zvi-how-not-to-torture-minds",
+    "source_url": "https://x.com/TheZvi/status/2135859068850016498",
+    "tags": [
+      "AI 安全",
+      "对齐",
+      "可修正性",
+      "模型福利",
+      "Apollo Research"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "humanoidhub-tesla-emag-optimus",
+    "date": "2026-12-23",
+    "title": "德国监管放行特斯拉收购 EMAG 部分业务：卡住人形机器人微米级齿轮瓶颈",
+    "dek": "从 150 年历史德国机床厂拿到精密加工设备、知识产权和团队，拆解典型人形机器人驱动系统里哪些核心齿件都在 EMAG 射程内。",
+    "url": "/a/humanoidhub-tesla-emag-optimus",
+    "source_url": "https://x.com/TheHumanoidHub/status/2135832841191841905",
+    "tags": [
+      "机器人",
+      "Optimus",
+      "特斯拉",
+      "精密加工",
+      "供应链"
+    ],
+    "sector": "机器人"
+  },
+  {
+    "id": "vikramskr-ai-eda-verification-signoff",
+    "date": "2026-12-23",
+    "title": "AI 为什么短期替代不了 EDA 验证与签核？卡点在采纳而非能力",
+    "dek": "Vikram Sekar 回应 GPT-Ada 引发 Synopsys 下跌 10% 的争议：芯片厂更愿意让 AI 加速前端迭代，后端依然靠老牌 EDA 守关。",
+    "url": "/a/vikramskr-ai-eda-verification-signoff",
+    "source_url": "https://x.com/vikramskr/status/2135800167899279486",
+    "tags": [
+      "半导体",
+      "EDA",
+      "Synopsys",
+      "芯片设计",
+      "AI"
+    ],
+    "sector": "半导体"
+  },
+  {
+    "id": "pettis-china-consumption-rebalancing-math",
+    "date": "2026-12-23",
+    "title": "消费率低了约 20 个百分点：Pettis 拆解中国经济再平衡的两难算术",
+    "dek": "从新华社引述滕泰的「低约 20 个百分点」出发，Pettis 用 7 条连帖算了一笔账：无论靠消费加速还是靠 GDP 减速，提高占比都绕不开收入与就业的反噬。",
+    "url": "/a/pettis-china-consumption-rebalancing-math",
+    "source_url": "https://x.com/michaelxpettis/status/2135628747269357616",
+    "tags": [
+      "投资/宏观",
+      "中国经济",
+      "居民消费",
+      "再平衡",
+      "贸易顺差"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
     "id": "dotey-jensen-huang-no-priors-rebuild-trust",
     "date": "2026-12-22",
     "title": "黄仁勋回归后首次深谈：部分地区改用算力租赁、升级合规与 60 人扁平架构的接班补丁",
