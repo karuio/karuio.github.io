@@ -1,0 +1,106 @@
+{
+  "id": "sytaylor-can-you-still-run-a-bank-on-paper",
+  "date": "2026-12-23",
+  "published_at": "2026-12-23T14:10:49+00:00",
+  "ingested_at": "2026-12-24T08:16:00+08:00",
+  "sector": "金融科技",
+  "source": {
+    "type": "x_article",
+    "url": "https://x.com/sytaylor/status/2135739912209027520",
+    "author": "Simon Taylor",
+    "handle": "sytaylor",
+    "title_en": "🧠 Can you still run a bank on paper?",
+    "related_url": "https://x.com/i/article/2135734237944754176"
+  },
+  "title": "银行还能靠纸质账本撑过去吗？网络安全迎来「新冠时刻」",
+  "dek": "Simon Taylor 复盘 AI 放大网络攻击后银行业的真实处境：核心系统为何动不得、纸质兜底的边界在哪，以及砸钱、逼供应商与后量子区块链备选。",
+  "tags": [
+    "金融科技",
+    "网络安全",
+    "银行业",
+    "后量子加密",
+    "基础设施"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "🧠 Can you still run a bank on paper?",
+    "text_md": "Like a scene from a dystopian sci-fi movie, major US business leaders are now printing copies of their critical records in response to the wave of cyber incidents. Now my entire timeline is filled with examples of banks, governments, and even paper companies stock prices reacting at lightning speed.\n\nBank of America is spending $200 million more a quarter on cybersecurity than it was two quarters ago.\n \nCongress is urging banks to go faster.\n \nCanada told everyone to keep 72 hours of cash at home in case a cyberattack takes the payments down; then everyone went to get some, and now a few branches have run out.\n \nKodak is bringing back microfilm, which it says will last 500 years for safe record storage.\n \nAnd even Xerox went up 42% in a day.\nTwitter hasn’t felt like this since January 2020, when it was obsessed with the exponential curve of COVID cases, and buying toilet paper, and how there will be lockdowns coming, while everything was fine in the world outside your window but about to change. This is cyber's COVID moment.\nNow imagine you run a global bank, and instead of buying toilet paper you have to protect everything, everywhere, all at once.\nIn a past life I've worked in a data center and delivered change in a bank, so I have some limited sense for how hard this stuff is in normal times, never mind extraordinary times. So let's look at what's happening, why banks can't just fix it, and whether paper could actually help.\nCyberattacks are growing like COVID cases\nThis chart of publicly disclosed cyber incidents over the last 90 days, by Nigel Walsh, looks eerily like a COVID chart. Exponential growth when it’s in “cyber incidents” is not a good thing.\n \nAnd what’s there is only the stuff that's been declared.\nAbout three quarters of it comes down to three things: a hole in some software, a stolen account, or somebody being talked into doing something they shouldn't have.\n \nWe've known about these weaknesses for years. What's changed is that the attacker doesn't sleep, doesn't get bored, has automated tools, and can now read COBOL.\nBanks have always taken some comfort from their most important systems being slow and strange compared to most of what the internet has. Those systems sat three or four layers back from the internet, and if you did get that far, you were looking at code that somebody's predecessor cooked up in the 1970s. AI makes that code much easier to read, and in July the European Central Bank told banks to assume attackers will get in, and to replace or protect their oldest technology.\nAnd if dealing with an exponential boom in cyberattacks wasn’t enough, OpenAI and Anthropic both found weaknesses in some of the cryptography that protects everything online. They won't say which bits, and they say it isn't an immediate threat, but that cryptography is in every layer of a bank today. And replacing it won’t be easy.\nBanks are built in layers, and the important ones are the hardest to change\n \nHealthy, long-lasting systems are made of layers changing at different speeds (“pace layers”). The fast layers test new ideas, while the slow layers keep things steady so the whole system doesn't break. You can see this in most legacy organizations like this:\nChannels are new, modern and fast. The mobile and web estate was always clooged on top of what came before, but you can push an app store update of your app, you can update the live web version, you can change that to be post-quantum pretty quickly.\nDigital and finance infrastructure is slower, because banks buy a lot of it from somebody else. The vendor has to ship the fix, and then the bank has to install it. Salesforce might update quickly, but a bank's implementation of it could take much longer to change.\nThe core is the system that knows how much money everybody has, and it's slower still. One does not simply change the core banking system; it is a dance as delicate as a rocket launch. Banks either built their own, in which case they have to figure out how to upgrade, or it's from an incumbent vendor, who's likely having every CEO call them and ask what their plan is right now. Fiserv has launched a practice to help its banks get ready, but I haven't heard much from the other core banking vendors.\nAnd big banks have a lot of cores. I remember speaking to a chief architect at one of the largest banks in the world. I'm paraphrasing, but the explanation was roughly this: we operate in more than 60 markets, and each country has its own mainframe instance. The people who wrote much of the code have long since retired. There are thousands of other systems connected to it. We don't have a complete view of what depends on what.\nThe rails are the slowest of all, because Swift, ACH and the card networks connect thousands of banks, and they all have to move together.\nChanging one server can take six months\nBack when I worked in a data center, for a single project, you'd start planning six months in advance (and the budgeting would be well before that).\n \n(Of course there are many exceptions to this, but this is still what change looks like in most places in normal circumstances.)\nAnd even when you've planned it, it can go wrong. I once spent a Saturday night on the floor of an IBM data center, trying to fix a customer-facing website and the mainframe running the payments system after an outage. Into the early hours of the morning. That mainframe ran 95% of debit card volume for a European country.\nEverything on our screens looked right, but it still wouldn't come up, and nobody knew why. We went through our changes step by step and tried again, and none of us on that floor could solve it.\nA colleague in Georgia, who wasn't in our data center just outside of London, was able to back out the change, see the traces coming through, and figure out the problem. It needed someone else at the other side of the world, using the good old internet, to figure it out for us. (What was actually broken? Honestly, I've long since forgotten.) It taught me that even well-planned changes can go wrong.\nImagine what happens when you do a lot of unplanned changes quickly.\nFor example, JPMorgan had an outage in November, and it was caused by a software upgrade. Jamie Dimon said that if you make changes at ten times the pace, you'll make ten times more errors. HSBC has paused all non-mandatory changes until the end of the year, so the technology teams can work on security instead.\nBut you can't just pause things forever.\nSo the fix is going to take years, and banks need something to fall back on while they do it.\nPaper is a good failsafe\nIf the systems go down, a bank can fall back on paper and the branch. And before you dismiss it as obviously backward, it’s a useful failsafe.\n \nFor banks that didn’t fully embrace digital, the branch was still the primary channel, falling back to it isn’t hard, that infrastructure is all still there. Paper gives you a record that nobody can hack. If somebody has been inside your systems all weekend, a printout of what everybody had on Friday is worth an awful lot.\nAnd the branch is a good place to check who somebody is. It's quite easy to pretend to be somebody else digitally. It's a lot harder to show up in person from another country and pretend to be them. So while people are in there, retire the password and set them up with a passkey. I think you could actually win a lot of customer trust with that. Older folks are quite happy to come into a branch. Younger folks will bemoan it, but feel somewhat protected in this age of AI.\nBut paper doesn't scale\nACH alone moved 35 billion payments last year, which is nearly 100 million a day. Nobody is doing that with a pen.\nEven the paper we still use depends on computers. The Fed used to process paper checks in 45 offices, and by 2010 it was down to one, in Cleveland, because checks are mostly cleared as pictures now. And the teller in the branch is looking at the same core system as your app, so if the core is down, they can't see your balance either.\nSo paper can keep the record, but it can't run the bank.\nTrue to form. Banks are throwing staff and money at it.\nPlan A is the standard bank response: throw staff and money at the problem.\nIn the first half of this year, banks spent 17% of their technology budgets on cyber, according to a note from Truist, which is nearly twice what they spent on AI. And that was before any of the attacks in the chart I started with.\n \nThen there's the staff. Bank of America already had 3,000 people patching software, and it brought in 1,000 contractors to help them.\nAnd that brute force will work to a degree. If you know where the holes are, more people will close them faster.\nGoing faster also costs more. BCG thinks moving the world's banks to post-quantum encryption would cost about $12 billion if it's done in an orderly way, and about $25 billion if it's rushed. But a lot of the software in a bank belongs to somebody else, and you can't hire contractors to fix that.\nSo plan B is to give the vendors a deadline. JPMorgan reportedly wants parts of the bank on post-quantum encryption by July 1, and that read to me as a target for vendors, because it can't get there unless they do. Other banks are now aiming for a similar date, so the same vendors are going to hear it from everybody.\nAnd if a vendor can't hit the date, the bank can change vendors. Banks normally hate doing that, because it's slow and risky and it's easier to just renew. But if you have to do a big upgrade on the old system anyway, and test it against everything it connects to, then moving to a new one stops looking so crazy.\nThat creates an interesting window for modern fintech companies and AI companies. If you sell fraud tools, or a CRM, or even a core, and you can show a bank that you're post-quantum already, they have a reason to take the call that they didn't have a year ago. I’ve also spoken to a number of banks that now find AI coding so powerful they’re contemplating building much more in-house.\nSo the money and the deadlines will get some of this fixed, but it won't happen all at once, and banks still need a better backup than paper.\nThe wildcard: a blockchain as the backup\nHear me out.\nI've had several conversations this week where the genuine possibility of using a blockchain that's post-quantum secure for disaster recovery was taken seriously. It would do the job people want paper to do, which is keep a record nobody can quietly change, but it could keep up with the payments.\n \nThe idea is to add a signing layer, which is like a digital auditor. It just tracks what mobile app signed what thing and when, so if somebody gets into the core and turns a $100 payment into $10,000, we can always check against the audit log and see what was really signed and what was really supposed to happen.\nWhat appealed to the banks was, oh, this is intuitively a strangler pattern, right? (You wrap something new around the old system and move things across bit by bit.) I just put it below my channels, and if anything is compromised, I've got this failover that almost doesn't cost anything. They'd still have to upgrade everything underneath, but they wouldn't have to do it all at once.\nWe moved fast in COVID, and we can do it again\nDuring COVID, we suddenly made amazing things happen in a short space of time. We got a vaccine in under a year, when the previous record was about four. US banks got 1.6 million small businesses approved for loans in just under two weeks.\nAnd sure, if you look back, a lot of mistakes were made (the watchdog later put potential fraud in that program at $64 billion).\nBut a lot of amazing things happened too.\nIn times of emergency, you have to be willing to do things a little bit differently.\nThis time the vaccine (new cryptography and better cyber setup) already exists. The first post-quantum standards were finished in August 2024, and what's left is the hard work of getting them into every layer of every bank.\nSo can you still run a bank on paper? Maybe for a weekend.\nAnd that weekend, there'll be people in a data center getting the real thing back up. You don't realize how many people are doing this all the time, spending their weekend working with people somewhere at the other side of the world, trying to figure out why everything that they can see on their screens looks right and the thing still won't work. If you know one of them, buy them a drink.\nJust not on Monday. It's a bank holiday on Monday. They should actually enjoy a bank holiday. (In the UK, anyway. Sorry, America.)\nOr we can all go back to paper.\nBut then the AI will just use CCTV to read it.\nST.",
+    "media": [
+      {
+        "id": "media_sytaylor_paper_cover",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaOnCh8X0AADw-s.jpg",
+        "alt": "原帖头图"
+      },
+      {
+        "id": "media_sytaylor_paper_1",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaOoDqTXYAALbyM.jpg",
+        "alt": "原文配图 1"
+      },
+      {
+        "id": "media_sytaylor_paper_2",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaOn13yWQAAsRVH.png",
+        "alt": "原文配图 2"
+      },
+      {
+        "id": "media_sytaylor_paper_3",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaOn7nBWAAA81my.jpg",
+        "alt": "原文配图 3"
+      },
+      {
+        "id": "media_sytaylor_paper_4",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaOoAt-W8AAPrJ5.jpg",
+        "alt": "原文配图 4"
+      },
+      {
+        "id": "media_sytaylor_paper_5",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaOn0BGWYAAjeRq.png",
+        "alt": "原文配图 5"
+      }
+    ]
+  },
+  "body_md": "Bank of America 这两个季度以来，每个季度的网络安全支出多了 **2 亿美元**。加拿大提醒居民在家里备好够撑 **72 小时**的现金，以防网络攻击瘫痪支付系统，结果不少人跑去取钱，部分网点直接被取空。柯达把号称能保存 **500 年**的缩微胶片搬了出来，施乐的股价单日涨了 **42%**。\n\n金融科技作者 Simon Taylor（@sytaylor）说，他现在的 X 时间线像极了 2020 年 1 月：大家盯着一条指数级往上翘的曲线，忙着囤东西，窗外世界看上去还风平浪静，但下一秒就可能完全变样。只不过当年那条曲线是新冠确诊数，现在换成了**网络攻击事件数**。\n\nTaylor 曾经在数据中心工作，也在银行做过系统变更。他写这篇长文想回答三个问题：这一轮到底发生了什么？银行为什么不能马上把漏洞补好？以及，真出事了，纸质记录到底顶不顶用？\n\n## 攻击者不再睡觉，而且读得懂 COBOL\n\nTaylor 引用了 Nigel Walsh 统计的过去 **90 天**公开披露网络事件曲线，走势呈明显的指数级抬升，而且这还只是已经公开报出来的部分。其中大约**四分之三**的事故，归根结底还是老三样：软件漏洞、账号被盗，或者社工诱导员工做了不该做的操作。\n\n这些弱点存在很多年了。变化在于攻击端：现在的攻击者不睡觉、不厌烦、全套自动化工具，而且**读得懂 COBOL**。\n\n过去银行多少有点侥幸心理，觉得自家最核心的系统又慢又冷僻，藏在互联网后面三四层，真闯进去看到的也是 1970 年代留下的老代码，外人根本看不明白。AI 把这道门槛抹平了。2026 年 7 月，欧洲央行已经发函提醒银行，要默认攻击者迟早会钻进来，抓紧替换或加固最老旧的技术栈。\n\n屋漏偏逢连夜雨，OpenAI 和 Anthropic 近期先后声称在部分支撑互联网安全的加密算法里发现了弱点。两家都没公开具体是哪一块，也强调暂不构成迫在眉睫的威胁。但 Taylor 指出，这些加密组件嵌在银行的**每一层**系统里，换起来绝对是硬仗。\n\n## 银行是分层建的，最核心的那层最难动\n\n健康又长寿的大系统往往遵循「速度分层」（pace layers）：外层跑得快、试错多，底层稳得像石头，确保整座大厦不塌。传统银行正好长成这样：\n\n**渠道层（最快）**：手机银行和网页端。虽然也是叠在旧系统上面的，但发个 App 更新或者切一下网页代码，很快就能上后量子加密。\n\n**数字与金融基础设施层（偏慢）**：很多是外采的。得等供应商先发补丁，银行再安排部署。Salesforce 可能升级很快，但银行自己那套定制集成未必跟得上。\n\n**核心系统层（极慢）**：真正记录「谁有多少钱」的账本。动核心系统像发射火箭一样讲究。要么银行自研、自己想办法升级，要么仰仗老牌核心供应商。Taylor 提到，目前他只看到 Fiserv 宣布成立了帮银行做后量子准备的专项业务，其他几家核心供应商还没什么动静。\n\n大银行还不止一套核心。Taylor 转述某全球顶级大行首席架构师的话（大意）：他们在超过 **60 个市场**运营，每个国家都有自己的大型机实例，当年写代码的人很多早就退休了，周边挂着**几千个**关联系统，连银行自己都没有一张完整的依赖关系图。\n\n**清算轨道层（最慢）**：Swift、ACH、卡组织连接着成千上万家银行，要动得大家一起动。\n\n## 改一台服务器要半年，赶工只会炸得更狠\n\nTaylor 回忆自己当年在数据中心干活，光一个普通项目就要提前**半年**做规划，预算审批还得更早。即使规划得严丝合缝，照样会翻车。\n\n他有次周六夜里蹲在伦敦郊外的 IBM 数据中心地板上抢修，一直熬到凌晨。那台大型机扛着某个欧洲国家 **95%** 的借记卡交易量。屏幕上看一切正常，系统就是起不来。现场所有人都束手无策，最后还是远在格鲁吉亚的同事回滚变更、顺着链路日志排查，才隔着互联网把问题定位出来。\n\n平时按部就班改都会出事，临时猛踩油门的结果可想而知。**2026 年 11 月**，摩根大通就因为一次软件升级引发了宕机；Jamie Dimon 直言，变更速度拉快十倍，出错也会多十倍。汇丰干脆把年底前所有非强制性系统变更全停了，腾出技术团队专攻安全。但业务不可能永远按暂停键，彻底改造需要好几年，中间总得有张兜底的网。\n\n## 纸质账本能保命，但跑不动现代银行\n\n真到了系统全挂的那天，退回纸质记录和线下网点是不是个笑话？Taylor 觉得倒也未必，作为应急底牌它挺管用：\n\n**黑客黑不掉一张打印纸。** 如果有人在你系统里待了一整个周末，周五收盘打印出来的余额表就是救命稻草。线下网点还是验证身份的好地方，黑客可以在线上伪装任何人，但很难从另一个国家直接肉身走进网点。Taylor 甚至建议，趁客户进网点核身时把老旧密码废了，顺手帮他们配好通行密钥（passkey）。\n\n可问题在于，纸**完全没有扩展性**。光美国 ACH 去年就处理了 **350 亿笔**支付，差不多每天 **1 亿笔**，没人能拿着钢笔去记账。更现实的是，就连今天仅剩的纸质业务也离不开电脑：美联储当年有 **45 个**纸质支票处理中心，到 **2010 年**缩减到只剩克利夫兰 **1 个**，因为支票早就是靠拍照清算的了。柜员屏幕背后连的也是同一套核心系统，核心宕了，柜员一样查不到余额。\n\n结论很直接：纸能守住历史记录，但没法把银行继续跑下去。\n\n## 砸钱、招人、逼供应商，还有一张冷门牌\n\n面对危机，银行最熟的套路永远是 A 计划：砸钱堆人。据 Truist 的一份报告，今年上半年银行已经把 **17%** 的科技预算花在网络安全上，差不多是 AI 投入的两倍，而这还没算上最近那一波新事件。人力方面，Bank of America 原先就有 **3,000 人**专职打补丁，现在又拉来 **1,000 名**外包帮忙。\n\n但花钱买速度代价不菲。BCG 估算，全球银行业有序迁到后量子加密大约要花 **120 亿美元**，如果仓促赶工就得飙到 **250 亿美元**。而且银行里大量软件攥在第三方手里，光靠多招外包没法替供应商写代码。\n\n于是就有了 B 计划：给供应商下死命令。据报道，摩根大通希望部分业务在 **7 月 1 日**前上完后量子加密。在 Taylor 看来，这其实是甩给供应商的时间表，其他银行也开始跟进差不多的日期。供应商要是交不了卷，银行就会考虑换人。平时银行极其怕换供应商，因为迁移成本和风险太高；可如果老系统反正要大动干戈地升级、全链路重测，换一套本来就支持后量子的现代系统突然就没那么离谱了。Taylor 认为，这反倒给金融科技和 AI 公司开了一扇窗，同时他也听到不少银行觉得 AI 写代码已经强到可以考虑更多自研。\n\n至于大家还在找的「比纸更好的备份」，Taylor 提到本周几场讨论里有人认真把**后量子安全区块链**摆上了桌面。做法是在现有渠道层下面加一层数字签名审计层：每当手机 App 发起一笔指令，就记一笔「谁在什么时候签了什么」。万一攻击者溜进核心把 **100 美元**改成了 **10,000 美元**，对着这份防篡改账本一查就能知道真实签名是什么。\n\n银行看重的是「绞杀者模式」（strangler pattern）：先把新东西套在旧系统外面，不用一口气推倒核心，就能先兜住一部分灾难恢复需求。当然，Taylor 讲的是本周业内的讨论动向，不是已经铺开使用的行业标准。\n\n## 新冠那年能快起来，这次也能\n\nTaylor 最后把视线拉回 2020 年。当年人类在不到 **1 年**里做出了疫苗，把之前的纪录（约 **4 年**）狠狠砍了一截；美国银行在不到 **2 周**里批出了 **160 万笔**小企业贷款。事后复盘确实出了不少纰漏，监管机构估算那项贷款计划里潜在欺诈高达 **640 亿美元**。但紧急时刻，打破常规确实能做成平时做不到的事。\n\n这一次，「疫苗」其实已经造好了。首批后量子加密标准在 **2024 年 8 月**就已经定稿，剩下最难的活儿，是把它一颗颗拧进每家银行的每一层系统里。\n\n所以，今天还能靠纸来跑银行吗？也许能顶一个周末。那个周末里，肯定有一帮数据中心工程师跨着时区熬夜排查，对着屏幕上「看着全对、就是跑不通」的系统发愁。Taylor 开玩笑说，如果认识这样的人，记得请他喝一杯，不过别挑周一，因为英国周一银行放假，让他们好好歇一天。或者真全退回纸张算了，只是到那时候，AI 大概会直接通过闭路电视摄像头把纸上的字读走。\n\n（注：本文基于 Simon Taylor 的 X 长文《Can you still run a bank on paper?》改写，文中提到的银行投入、市场反应、机构估算及区块链备选方案均为作者引用或转述；原文附带 6 张配图，未逐张核验与段落的精确对应关系，统一列于文末。）",
+  "rewrite_media": [
+    {
+      "media_id": "media_sytaylor_paper_cover",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 封面配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "media_sytaylor_paper_1",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "media_sytaylor_paper_2",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "media_sytaylor_paper_3",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "media_sytaylor_paper_4",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "media_sytaylor_paper_5",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}
