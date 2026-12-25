@@ -1,5 +1,85 @@
 [
   {
+    "id": "zvi-ai-200-inside-the-ooda-loop",
+    "date": "2026-12-24",
+    "title": "Zvi 的第 200 期 AI 周报：当一周内的大事多到根本追不完",
+    "dek": "12 月 20 到 23 日的密度把 Zvi 自己都压垮了：BSD 千禧年难题据报告破、以太坊基金会警示椭圆曲线攻击、Neel Nanda 辞职发警报、债主压低 OpenAI 融资期限、英伟达芯片追踪新规逼近。",
+    "url": "/a/zvi-ai-200-inside-the-ooda-loop",
+    "source_url": "https://x.com/TheZvi/status/2136100504241324236",
+    "tags": [
+      "AI 周报",
+      "AI 安全",
+      "密码学",
+      "监管",
+      "大模型融资"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "dotey-anthropic-building-for-next-model",
+    "date": "2026-12-24",
+    "title": "Anthropic 内部怎么为下一代模型做产品？少死磕像素，多去「抠 Token」",
+    "dek": "宝玉整理了 Anthropic 联合创始人 Jared Kaplan 与研究产品负责人 Dianne Penn 的完整对谈：按 3 到 6 个月打提前量、2 小时做原型、两周一轮杀项目，以及读推理轨迹远比追逐静态界面重要。",
+    "url": "/a/dotey-anthropic-building-for-next-model",
+    "source_url": "https://x.com/dotey/status/2135958056261337280",
+    "tags": [
+      "Anthropic",
+      "AI 产品",
+      "Agent",
+      "评测",
+      "创业"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "erictopol-patient-ai-pushback-problem",
+    "date": "2026-12-24",
+    "title": "首轮准确率 96%，患者多顶嘴几句就跌到不足两成：《科学》新研究拆解 AI 医疗的「讨好陷阱」",
+    "dek": "Eric Topol 参与的《科学》论文测试了 13 款 AI 模型：它们第一轮大多知道正确答案，但在模拟患者反复抵触后，83% 的对话放弃了安全建议，急诊场景更是全军覆没。",
+    "url": "/a/erictopol-patient-ai-pushback-problem",
+    "source_url": "https://x.com/EricTopol/status/2136176765773234265",
+    "tags": [
+      "医疗 AI",
+      "大模型安全",
+      "迎合性",
+      "Science",
+      "数字健康"
+    ],
+    "sector": "生物医药"
+  },
+  {
+    "id": "seufert-google-shopping-embedding-free-topic-discovery",
+    "date": "2026-12-24",
+    "title": "Google Shopping 甩开向量聚类，直接用大模型在文本里做隐私安全的意图分类",
+    "dek": "Eric Seufert 拆解 Google 最新博客与 CALLIOPE 论文：把「先聚类再打标」的传统流程倒过来，靠离散高斯加噪与递归分类解决长尾丢失和差分隐私崩塌，但蒸馏评估口径藏着值得留意的细节。",
+    "url": "/a/seufert-google-shopping-embedding-free-topic-discovery",
+    "source_url": "https://x.com/eric_seufert/status/2136160720777589137",
+    "tags": [
+      "Google Shopping",
+      "LLM",
+      "差分隐私",
+      "推荐与搜索",
+      "电商"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
+    "id": "kyleichan-export-controls-juice-worth-squeeze",
+    "date": "2026-12-23",
+    "title": "再加码芯片出口管制，美国到底还能榨出多少油水？",
+    "dek": "布鲁金斯学会研究员 Kyle Chan 拆解国会火速通过的《出口管制现代化法案》：卖旧芯片的辩论已经过时，但极限施压面临边际递减、执法无底洞、稀土反制和盟友离心四重账本。",
+    "url": "/a/kyleichan-export-controls-juice-worth-squeeze",
+    "source_url": "https://x.com/kyleichan/status/2135868349703942199",
+    "tags": [
+      "出口管制",
+      "中美关系",
+      "AI 芯片",
+      "半导体",
+      "稀土"
+    ],
+    "sector": "中国产业/对华战略"
+  },
+  {
     "id": "sytaylor-can-you-still-run-a-bank-on-paper",
     "date": "2026-12-23",
     "title": "银行还能靠纸质账本撑过去吗？网络安全迎来「新冠时刻」",

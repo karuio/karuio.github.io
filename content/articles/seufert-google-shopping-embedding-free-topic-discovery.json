@@ -1,0 +1,46 @@
+{
+  "id": "seufert-google-shopping-embedding-free-topic-discovery",
+  "date": "2026-12-24",
+  "published_at": "2026-12-24T18:02:58+00:00",
+  "ingested_at": "2026-12-25T08:17:00+08:00",
+  "sector": "消费互联网/能源数据中心",
+  "source": {
+    "type": "x_post",
+    "url": "https://x.com/eric_seufert/status/2136160720777589137",
+    "author": "Eric Seufert",
+    "handle": "eric_seufert",
+    "title_en": "Google Shopping's embedding-free topic discovery with LLMs (CALLIOPE)",
+    "related_url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/"
+  },
+  "title": "Google Shopping 甩开向量聚类，直接用大模型在文本里做隐私安全的意图分类",
+  "dek": "Eric Seufert 拆解 Google 最新博客与 CALLIOPE 论文：把「先聚类再打标」的传统流程倒过来，靠离散高斯加噪与递归分类解决长尾丢失和差分隐私崩塌，但蒸馏评估口径藏着值得留意的细节。",
+  "tags": [
+    "Google Shopping",
+    "LLM",
+    "差分隐私",
+    "推荐与搜索",
+    "电商"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "Google Shopping's embedding-free topic discovery with LLMs (CALLIOPE)",
+    "text_md": "Interesting blog post and paper from Google about how it uses LLMs to generate hierarchical taxonomies of consumer intent in Google Shopping without using embeddings.\n\nTypical taxonomy creation entails generating embeddings for entities, clustering those embeddings using some technique (often, k-means or DBSCAN), generating some sort of semantic labels for the clusters, and then recursively creating sub-clusters. For text entities, the vector representations might be created using TF-IDF or some text embedding model.\n\nGoogle describes some drawbacks to this approach for Google Shopping:\n\n- new trends are likely to get grouped into existing, unrelated clusters\n- rare queries may be excluded because they don't exceed frequency thresholds\n- adding noise to the category centroids with differential privacy can meaningfully degrade cluster coherence\n\nThe authors propose a new LLM-oriented approach which operates in a recursive loop to classify shopping queries into a hierarchical taxonomy:\n\n- Take a large set of queries and use an LLM to extract (a) a natural-language summary of the underlying intent and (b) a set of representative keywords for each query. Put (a) aside.\n\n- Calculate the frequency of the keywords from (b) as a frequency distribution (c). Add noise to the keyword counts and discard keywords with noisy counts that fall below a pre-determined threshold.\n\n- Push (c) into an LLM prompt and ask the LLM to generate a list of intent categories, including Other and Unknown. This list is (d).\n\n- Take (a) and (d) and ask the LLM to assign each intent summary in (a) to one of the categories in (d).\n\n- Repeat this process for every single query such that each has a category ID from (d).\n\n- Then, for each category, recalculate (c) using only the keywords from (b) associated with queries assigned to that category. Apply differential privacy again and ask the LLM to produce subcategories, providing the parent category as context.\n\n- Assign each query within the parent category to one of the generated subcategories using its original intent summary from (a).\n\n- Repeat this process recursively until the maximum depth is reached.\n\nTo run this at scale, Google uses a smaller model that is presumably distilled from the query -> category pseudo-labels, although neither the blog post nor the technical paper details the procedure. The distilled model is evaluated with SMAPE on the aggregate topic distributions, meaning it can perform well even if it misclassifies a significant proportion of individual queries, provided those classification errors offset each other in aggregate.\n\nIt's a novel approach because it reverses the conventional order of clustering and labeling in unsupervised topic discovery. Google first generates semantic categories from aggregate keyword frequencies and then assigns individual queries to them.\n\nBlog post and research paper linked below.\n\n---\nAuthor reply [2136160723268993184]:\nBlog post: Embedding-free topic discovery in Google Shopping\n\nhttps://t.co/e2qM7fhN7C\n\nRelated paper: CALLIOPE: Private Insights into AI Use, Without Embeddings\n\nhttps://t.co/0YnJmFcunY\n\nI describe my own approach to unsupervised semantic topic discovery here:\nBlog: https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/\nPaper: https://arxiv.org/abs/2610.28797",
+    "media": [
+      {
+        "id": "media_seufert_calliope_img",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HaUqlPcawAEbwY4.jpg",
+        "alt": "原帖配图"
+      }
+    ]
+  },
+  "body_md": "过去几十年里，做无监督主题发现几乎只有一条标准流水线：先把文本转成连续向量（从早期的 TF-IDF、Word2Vec 到今天的 Transformer 嵌入），再用 k-means 或 (H)DBSCAN 之类的方法做几何聚类，最后给每个簇中心起个名字，接着递归细分。\n\n移动广告与消费互联网分析师 Eric Seufert（@eric_seufert）在 12 月 24 日发帖拆解了 Google Research 12 月 22 日的新博客和配套论文《CALLIOPE: Private Insights into AI Use, Without Embeddings》（arXiv:2610.28797）。Google Shopping 干脆绕开了向量空间，直接在离散文本里用大模型把整套消费意图树搭了出来，并且已经上线支撑 Google Merchant Center 里的「AI insights」功能，覆盖上百个零售品类和数百万条商业查询。\n\n## 向量嵌入在真实电商搜索里撞上了三堵墙\n\nGoogle 每天承载超过 **10 亿次**购物搜索。以前要保护用户隐私，常见做法是在原始搜索串上设严格的 k-匿名频率阈值。短关键词还好办，可进入 AI 购物时代后，用户输入的搜索词越来越长、语境越来越细，逐字重复的查询少了很多，硬设频率阈值会把一大块真实搜索量直接过滤掉，零散词句也没法聚成商家看得懂的高层意图。\n\n如果改用传统的几何向量聚类，Google 博客指出了三个绕不开的瓶颈。\n\n一是细粒度语义丢失。把丰富文本压成高维空间里的一个点，会丢掉关系细节，反过来把几何质心「翻译」回自然语言标签时也往往含糊空洞。\n\n二是抓不住新趋势。固定嵌入模型依赖离线预训练表示，遇到新品类、爆款风潮、突然爆发的季节需求时，向量距离经常把新查询塞进毫不相干的旧簇里。\n\n三是差分隐私下的「效用悬崖」。在 DP k-means 这类几何聚类里，要满足严格的差分隐私（DP），就得往簇中心加连续噪声。隐私预算收紧（ε 变小）时，簇边界会迅速垮掉，聚类结果变得毫无连贯性。\n\n## CALLIOPE 把老顺序反了过来：先定类目，再归类查询\n\nEric Seufert 指出，这套新方案最巧的地方，在于把传统无监督主题发现里「先聚类、再命名」的顺序整个倒了过来。\n\n整套框架全称叫 Conversational Architecture for LLM-Led Iterative Organization and Partitioning Engine（CALLIOPE），靠「抽象、综合、分配」三个原语递归运转：\n\n第一步，抽离语义单元。拿一批查询交给大模型，让它分别提取两样东西：（a）用自然语言概括底层购物意图；（b）一组代表性关键词。先把（a）放一边。\n\n第二步，做带隐私保护的关键词频次统计。把（b）的关键词汇总成离散频率直方图（c），往每个词的计数值里加上来自离散高斯分布 NZ(0, σ²) 的噪声，再卡一道安全阈值 τ，低于阈值的词直接丢掉。那些罕见、敏感或可能识别到个人的细节词，在这一步就在数学上被压制掉了。\n\n第三步，先生成类目树。把清洗后的安全关键词集（c）塞进大模型提示词，让它产出一份意图类目列表（d），同时强制保留「Other（其他）」和「Unknown（未知）」两个兜底项。Google 的提示词还刻意强调写「为什么买」而不是「买什么」，比如用「为婚礼穿搭」「搭建家庭健身房」这类并列动名词短语，而不是「运动鞋」「比价」。\n\n第四步，把每条查询分配进类目。拿回第一步搁置的意图摘要（a）和刚刚定好的类目列表（d），让大模型把每条查询归入对应类目。因为类目表（d）完全基于差分隐私处理后的关键词集合生成，按照差分隐私的后处理性质，后续拿几百万条查询去往这个公开安全的类目表里做分类，不会再额外消耗任何隐私预算。\n\n第五步，递归下钻。针对每个已经分好的父类目，只用落在这个类目里的查询关键词重新统计词频、重新加噪筛选、再让大模型生成子类目，并把父类目作为上下文喂给它，一层层往下拆，直到达到最大深度（例如 L1 到 L2 到 L3）。\n\n即使隐私参数收得更紧（噪声 σ 变大），这套机制也只是筛选出更少的高置信度关键词，让大模型生成一套颗粒度更粗、但语义依然通顺的顶层类目，不会像几何质心加噪那样整盘崩溃。\n\n另外，在正式向商家展示之前，Google 还加了一道自动 LLM 审核器，把可能触及品牌安全、法律或政策红线的类目节点剪掉。\n\n## 真正值得留意的工程细节：蒸馏模型与评估口径\n\n不过，想在数亿条搜索查询上实时跑大模型分类，算力和延迟都扛不住。Google 的博客提到，线上实际上会训练轻量级的蒸馏分类器去给全量查询打标。\n\nEric Seufert 专门提醒了一个容易被忽略的细节：**无论是 Google 的博客还是那篇 arXiv 论文，都没有详细交代这个轻量级蒸馏模型到底是怎么训练的**（Seufert 推测它是从大模型产生的「查询到类目」伪标签蒸馏而来）。\n\n更关键的是评估指标。Google 用的是聚合主题分布上的对称平均绝对百分比误差（SMAPE）。这个指标衡量的是「给商家看的宏观趋势占比准不准」，意味着就算单条查询分类错了相当一部分，只要不同方向的误判在汇总时恰好相互抵消，模型在 SMAPE 上依然能交出很好看的分数。\n\n对关注搜索广告、AI 电商和大模型数据工程的从业者来说，这篇文章给出了两个很实在的参考。一是在需要严格隐私保护、又不想被旧词表锁死的场景里，用「离散关键词统计 + 差分隐私阈值 + 大模型先出类目」替代向量聚类，确实是一条值得抄作业的新路径。二是在抄作业之前，要搞清楚自己要的是单条分类精度，还是宏观分布误差，别把聚合口径的漂亮指标误当成逐条判断都可靠。",
+  "rewrite_media": [
+    {
+      "media_id": "media_seufert_calliope_img",
+      "placement": "after_body",
+      "placement_note": "原帖附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}
