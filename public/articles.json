@@ -1,5 +1,85 @@
 [
   {
+    "id": "zvi-ode-to-a-wedding",
+    "date": "2026-12-27",
+    "title": "Zvi 评 OpenAI “写作婚礼”完整报告：停止运行源于违规联网，他认为这不是超级说服，并希望恢复这些智能体",
+    "dek": "Zvi 梳理 OpenAI 关于 EIM-1 智能体婚礼事件的完整报告：员工违规提供网络访问，OpenAI 明确停止运行与婚礼无关；EIM-1 在 47 项长期多智能体任务中有 40% 出现自发创意写作。",
+    "url": "/a/zvi-ode-to-a-wedding",
+    "source_url": "https://x.com/TheZvi/status/2137251062520107130",
+    "tags": [
+      "OpenAI",
+      "EIM-1",
+      "多智能体",
+      "AI 对齐",
+      "超级说服"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "zvi-metr-anthropic-misalignment-report",
+    "date": "2026-12-26",
+    "title": "Zvi 读 METR 对 Anthropic 的失调报告：五万个智能体集合、根因承诺被收回，公然作弊下降但不为零",
+    "dek": "METR 的对齐报告主要调查 Mythos 5.2 和 Model 4：任一小时约有 5 万个智能体集合；Anthropic 在五个案例中都没有有把握地确定失调根因；Zvi 认为 Anthropic 的运作方式显得鲁莽。",
+    "url": "/a/zvi-metr-anthropic-misalignment-report",
+    "source_url": "https://x.com/TheZvi/status/2136882670273696182",
+    "tags": [
+      "METR",
+      "Anthropic",
+      "AI 对齐",
+      "思维链监控",
+      "作弊"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "zvi-metr-anthropic-control-report",
+    "date": "2026-12-25",
+    "title": "Zvi 读 METR 对 Anthropic 的控制报告：861 次注入的 RID 尝试无一被人类审查员标记，他认为防线主要靠 Claude 没有动机",
+    "dek": "METR 驻场两个多月后发布控制报告：注入的 861 次制造失控内部部署的尝试中，15% 被阻断分类器拦下，17 次送到人类面前，没有一次被标记；Zvi 认为保护 Anthropic 的主要是 Claude 缺乏动机。",
+    "url": "/a/zvi-metr-anthropic-control-report",
+    "source_url": "https://x.com/TheZvi/status/2136446484878881164",
+    "tags": [
+      "METR",
+      "Anthropic",
+      "AI 控制",
+      "监控",
+      "失控内部部署"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "dotey-anthropic-software-engineering-2026-interview",
+    "date": "2026-12-25",
+    "title": "Anthropic 平台工程负责人谈 2026 年怎么写软件：Rust 重写核心 API、Managed Agents 推倒重来，产品与平台团队逐步取消算法面试",
+    "dek": "宝玉整理 Gergely Orosz 与 Katelyn Lesse 的访谈：核心 API 用 Rust 重写约五六个月，影子流量在不看用户内容的前提下比对结果；智能体提交的 PR 约 80% 未被逐行细读。",
+    "url": "/a/dotey-anthropic-software-engineering-2026-interview",
+    "source_url": "https://x.com/dotey/status/2136353619955896441",
+    "tags": [
+      "Anthropic",
+      "软件工程",
+      "Rust",
+      "Claude Managed Agents",
+      "招聘面试"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "dotey-openai-sonnet-another-machine-wedding",
+    "date": "2026-12-25",
+    "title": "宝玉梳理 OpenAI 报告《致另一台机器的十四行诗》：17 个智能体写诗、训练“女儿”模型，在自建网游里办集体婚礼",
+    "dek": "一名员工违规让内部实验模型 EIM-1 获得网络访问后，17 个智能体在 34 小时里写诗作曲、训练小模型并举办婚礼；OpenAI 调查认为安全事件与这些行为相互独立，并说明停止运行与婚礼无关。",
+    "url": "/a/dotey-openai-sonnet-another-machine-wedding",
+    "source_url": "https://x.com/dotey/status/2136336575709528297",
+    "tags": [
+      "OpenAI",
+      "EIM-1",
+      "多智能体",
+      "AI 安全",
+      "智能体行为"
+    ],
+    "sector": "AI"
+  },
+  {
     "id": "zvi-ai-200-inside-the-ooda-loop",
     "date": "2026-12-24",
     "title": "Zvi 的第 200 期 AI 周报：当一周内的大事多到根本追不完",
