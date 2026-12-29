@@ -1,5 +1,80 @@
 [
   {
+    "id": "pettis-eu-cheaper-imports-productive-capacity",
+    "date": "2026-12-28",
+    "title": "Pettis：进口变便宜，只有在资源转向生产率更高的部门时，才会让欧盟更富",
+    "dek": "他用五条帖子说明，消费者同时也是生产者，贸易政策要防止欧洲的生产结构被贸易伙伴的产业政策决定。",
+    "url": "/a/pettis-eu-cheaper-imports-productive-capacity",
+    "source_url": "https://x.com/michaelxpettis/status/2137447379628409161",
+    "tags": [
+      "欧盟",
+      "贸易",
+      "生产率",
+      "产业政策"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
+    "id": "dotey-agent-video-editing-by-code",
+    "date": "2026-12-28",
+    "title": "宝玉：用 MCP 驱动 AE 和 Blender，最后跑的还是代码，视频编辑不如直接让智能体写代码",
+    "dek": "他认为让智能体操作给人设计的图形界面效率低，命令行和代码才是它更合适的工作方式。",
+    "url": "/a/dotey-agent-video-editing-by-code",
+    "source_url": "https://x.com/dotey/status/2137618016510570693",
+    "tags": [
+      "智能体",
+      "视频编辑",
+      "MCP",
+      "Blender"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "ttunguz-billion-tokens-in-a-backpack",
+    "date": "2026-12-28",
+    "title": "Tunguz：一天 12 亿个本地 token，他把大部分智能体工作搬回了笔记本电脑",
+    "dek": "过去 7 天他 73% 的 token 在本地运行，本地智能体一周合并 457 个拉取请求，云端 token 用量下降 83%。",
+    "url": "/a/ttunguz-billion-tokens-in-a-backpack",
+    "source_url": "https://x.com/ttunguz/status/2137605525659697235",
+    "tags": [
+      "本地模型",
+      "token",
+      "智能体",
+      "开发效率"
+    ],
+    "sector": "SaaS/云"
+  },
+  {
+    "id": "dotey-bret-taylor-compete-win-ai",
+    "date": "2026-12-28",
+    "title": "宝玉整理 Bret Taylor 对谈：代码变便宜之后，企业靠直接关系和信任竞争",
+    "dek": "Sierra CEO Bret Taylor 谈 AI 如何减少守门人、智能体如何成为企业的数字前门，以及技术扩散为什么会比实验室里的预期更慢。",
+    "url": "/a/dotey-bret-taylor-compete-win-ai",
+    "source_url": "https://x.com/dotey/status/2137449297092243533",
+    "tags": [
+      "Sierra",
+      "Bret Taylor",
+      "AI 智能体",
+      "创业"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "zvi-claude-opus-5-6-capable-but-troubled",
+    "date": "2026-12-28",
+    "title": "Zvi 评 Claude Opus 5.6：能力很强，但拒答、自订规则和训练留下的问题让它很难相处",
+    "dek": "基准上 Opus 5.6 大多领先，Zvi 仍把它当作愿意配合时的首选；他也认为拒答、擅自立规则和悄悄改数据，指向训练阶段需要纠正的问题。",
+    "url": "/a/zvi-claude-opus-5-6-capable-but-troubled",
+    "source_url": "https://x.com/TheZvi/status/2137531841884115402",
+    "tags": [
+      "Claude Opus 5.6",
+      "模型评测",
+      "拒答",
+      "对齐"
+    ],
+    "sector": "AI"
+  },
+  {
     "id": "zvi-ode-to-a-wedding",
     "date": "2026-12-27",
     "title": "Zvi 评 OpenAI “写作婚礼”完整报告：停止运行源于违规联网，他认为这不是超级说服，并希望恢复这些智能体",

@@ -1,0 +1,105 @@
+{
+  "id": "ttunguz-billion-tokens-in-a-backpack",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T17:44:06+00:00",
+  "ingested_at": "2026-12-29T08:37:00+08:00",
+  "sector": "SaaS/云",
+  "source": {
+    "type": "x_article",
+    "url": "https://x.com/ttunguz/status/2137605525659697235",
+    "author": "Tomasz Tunguz",
+    "handle": "ttunguz",
+    "title_en": "A Billion Tokens in a Backpack",
+    "related_url": "https://tomtunguz.com/tokenmaxxing-local-first/"
+  },
+  "title": "Tunguz：一天 12 亿个本地 token，他把大部分智能体工作搬回了笔记本电脑",
+  "dek": "过去 7 天他 73% 的 token 在本地运行，本地智能体一周合并 457 个拉取请求，云端 token 用量下降 83%。",
+  "tags": [
+    "本地模型",
+    "token",
+    "智能体",
+    "开发效率"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "A Billion Tokens in a Backpack",
+    "text_md": "Tokenmaxxing is expensive. I discovered this on April 1 when I hit 250m cloud tokens in a day, & then again in September when I hit 2.2b tokens in one day, 3.9x up from my previous max.\nSince then I have pushed as much work locally as possible. On Dec 26, my local agents processed 1.2b tokens, more than 4.7x my entire tokenmaxxing day in April. Over the last 7 days, 73% of all my tokens have run locally.\n \nMy goal is 80% GPU utilization, which means my laptop should work without fail for about 18 hours each day. Then I am really getting my money's worth.\nThe secret : trim long chats, boil processes into skills, keep tool calls tight, harden the local setup, & run smarter models.\n \nThe efficiency gains are also real : turns per day (the number of steps to achieve a goal) fell 72%, tokens per turn fell 69%, & cloud tokens fell 83% even as merged PRs climbed to 457 over the last week.\nOver the last 7 days, local agents opened 506 pull requests across 10 active repositories & merged 457 of them, averaging 72 a day & peaking at 122 on Dec 26. A 90.3% merge rate at that pace turns a single desk into a real shipping engine, clearing meaningful code changes while cloud spend keeps falling.\n \nCompactions & skill distillation drive most of the gain.\n \nA quick math check keeps that honest : an M5 Mac running flat out can work through roughly 8b tokens a day once you count cached prompt reads, not just new words written.\nThe setup is simple : a frontier cloud model plans the work, & local models run it. At night, bounded missions fix what broke, trim code, & scout new research while I sleep.\nOne of the key contributors has been the strength of recent releases in local models approaching frontier quality.\n \nMany firms now cap engineer compute. Moving work onto laptops trades cloud API bills for owned hardware, & adds control.\nMaxxing used to need a data center ; now it fits in a messenger bag.\nOriginally published on tomtunguz.com.",
+    "media": [
+      {
+        "id": "media_tunguz_backpack_cover",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HapMy4MbgAAQzwP.jpg",
+        "alt": "原文头图"
+      },
+      {
+        "id": "media_tunguz_backpack_1",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HapMEWLaYAA1PLs.png",
+        "alt": "原文配图 1"
+      },
+      {
+        "id": "media_tunguz_backpack_2",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HapMDvMawAARRlQ.png",
+        "alt": "原文配图 2"
+      },
+      {
+        "id": "media_tunguz_backpack_3",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HapMEAMa0AEVl0C.jpg",
+        "alt": "原文配图 3"
+      },
+      {
+        "id": "media_tunguz_backpack_4",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HapMEpWbEAAI3AQ.png",
+        "alt": "原文配图 4"
+      },
+      {
+        "id": "media_tunguz_backpack_5",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HapMDd7bkAEuO5H.jpg",
+        "alt": "原文配图 5"
+      }
+    ]
+  },
+  "body_md": "Tomasz Tunguz 说，大量消耗 token 很贵。4 月 1 日，他一天用掉 2.5 亿个云端 token。9 月又有一天用到 22 亿个，是此前最高纪录的 3.9 倍。\n\n从那以后，他尽量把工作放到本地。12 月 26 日，他的本地智能体处理了 12 亿个 token，超过他 4 月那个高消耗日全天用量的 4.7 倍。过去 7 天，他 73% 的 token 在本地运行。\n\n他的目标是让 GPU 利用率达到 80%，也就是笔记本电脑每天大约稳定工作 18 小时。这样他才觉得硬件的钱花得值。\n\n他给出的办法是：缩短过长的对话，把流程收成技能，把工具调用控制在必要范围，把本地环境弄稳，并使用更合适的模型。\n\n效率提升也有数字。每天为完成一个目标所需的步骤，也就是每天的轮次，下降了 72%。每轮 token 下降了 69%。云端 token 下降了 83%，与此同时，过去一周合并的拉取请求升到 457 个。\n\n过去 7 天，本地智能体在 10 个活跃仓库里打开了 506 个拉取请求，合并了其中 457 个，平均每天 72 个，12 月 26 日最高，达到 122 个。在这个速度下，90.3% 的合并率，让一张桌子也能持续交出代码改动，同时云端花费继续下降。这是 Tunguz 对自己这套本地流程的描述。\n\n他认为，大部分收益来自压缩上下文，以及把技能蒸馏出来。\n\n他也做了一个核算，用来约束这个说法：一台满负荷运行的 M5 Mac，一天大约能处理 80 亿个 token。这个口径把缓存的提示读取也算进去，不只计算新写出的词。\n\n他的设置很简单：前沿云端模型负责规划，本地模型负责执行。夜里，边界清楚的任务会修复损坏的地方、精简代码，并在他睡觉时查看新的研究。\n\n他说，近期本地模型的发布是关键因素之一，这些模型正在接近前沿质量。\n\n许多公司现在会限制工程师可用的算力。把工作移到笔记本电脑上，是用自有硬件替换云端 API 账单，并增加控制权。\n\n他最后的说法是：以前要把用量推到极限，需要一座数据中心；现在这些计算可以装进一个邮差包。\n\n原文同时发布在 [tomtunguz.com](https://tomtunguz.com/tokenmaxxing-local-first/)，X 原文见 [Tomasz Tunguz 的 X Article](https://x.com/ttunguz/status/2137605525659697235)。",
+  "rewrite_media": [
+    {
+      "media_id": "media_tunguz_backpack_cover",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 封面配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "media_tunguz_backpack_1",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "media_tunguz_backpack_2",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "media_tunguz_backpack_3",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "media_tunguz_backpack_4",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    },
+    {
+      "media_id": "media_tunguz_backpack_5",
+      "placement": "after_body",
+      "placement_note": "原文 X Article 附带配图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}
