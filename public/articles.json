@@ -1,5 +1,81 @@
 [
   {
+    "id": "dotey-luca-ferrari-bending-spoons-evernote",
+    "date": "2026-12-29",
+    "title": "宝玉：Bending Spoons CEO 谈 Evernote 从 350 人缩到 20 人，靠集中招聘、自研系统和 AI 提高运营效率",
+    "dek": "Luca Ferrari 介绍了公司如何优先招聘有潜力的年轻人、持续简化组织，以及为什么认为运营能力决定了收购出价。",
+    "url": "/a/dotey-luca-ferrari-bending-spoons-evernote",
+    "source_url": "https://x.com/dotey/status/2137804473707757581",
+    "tags": [
+      "Bending Spoons",
+      "Evernote",
+      "组织管理",
+      "招聘",
+      "AI"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "humanoidhub-1x-2026-neo-no-teleoperation",
+    "date": "2026-12-29",
+    "title": "The Humanoid Hub：1X 今年承诺的 NEO 客户交付尚未开始，公司已放弃远程遥操作",
+    "dek": "1X 的 2026 年终更新显示，首批 NEO 只送到湾区少量亲友手中，开发者要到 2027 年才能拿到。",
+    "url": "/a/humanoidhub-1x-2026-neo-no-teleoperation",
+    "source_url": "https://x.com/TheHumanoidHub/status/2137984646533316901",
+    "tags": [
+      "人形机器人",
+      "1X",
+      "NEO",
+      "遥操作"
+    ],
+    "sector": "机器人"
+  },
+  {
+    "id": "pettis-local-government-debt-investment-model",
+    "date": "2026-12-29",
+    "title": "Pettis：中国不良债务激增源于不可持续的投资模式，只转移或再融资会推迟调整",
+    "dek": "他赞同财新的判断，认为必须给转型后的地方融资平台找到可持续的商业模式，否则调整只会推迟，代价还会更大。",
+    "url": "/a/pettis-local-government-debt-investment-model",
+    "source_url": "https://x.com/michaelxpettis/status/2137787150867521668",
+    "tags": [
+      "中国经济",
+      "地方政府债务",
+      "融资平台",
+      "投资"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
+    "id": "topol-response-ezra-whole-body-mri",
+    "date": "2026-12-28",
+    "title": "Topol 回应 Ezra：全身 MRI 有 30% 需要进一步检查，目前还没有随机对照试验",
+    "dek": "他在回复中解释了全身核磁共振检查的后续检测、价格和证据问题，并表示写文章是为了提醒局限、推动这类检查改进。",
+    "url": "/a/topol-response-ezra-whole-body-mri",
+    "source_url": "https://x.com/EricTopol/status/2137694469143314597",
+    "tags": [
+      "全身 MRI",
+      "医学影像",
+      "癌症筛查",
+      "Ezra"
+    ],
+    "sector": "生物医药"
+  },
+  {
+    "id": "valueist-december-29-morning-briefing-treasury-5-percent",
+    "date": "2026-12-29",
+    "title": "TheValueist：10 年期美债收益率回到 5% 以上，盘前股指期货小幅下跌",
+    "dek": "Atlas Peak Research 在 12 月 29 日早报中认为，约 5% 的收益率大体已被市场消化，风险在于收益率继续攀升。",
+    "url": "/a/valueist-december-29-morning-briefing-treasury-5-percent",
+    "source_url": "https://x.com/TheValueist/status/2137887448734519718",
+    "tags": [
+      "美债收益率",
+      "美股",
+      "利率",
+      "AI 数据中心"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
     "id": "pettis-eu-cheaper-imports-productive-capacity",
     "date": "2026-12-28",
     "title": "Pettis：进口变便宜，只有在资源转向生产率更高的部门时，才会让欧盟更富",

@@ -1,0 +1,31 @@
+{
+  "id": "topol-response-ezra-whole-body-mri",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T23:37:32+00:00",
+  "ingested_at": "2026-12-30T08:15:45+08:00",
+  "sector": "生物医药",
+  "source": {
+    "type": "x_post",
+    "url": "https://x.com/EricTopol/status/2137694469143314597",
+    "author": "Eric Topol",
+    "handle": "EricTopol",
+    "title_en": "Thanks for your critique, Emi.",
+    "related_url": "https://x.com/i/status/2137622398677455220"
+  },
+  "title": "Topol 回应 Ezra：全身 MRI 有 30% 需要进一步检查，目前还没有随机对照试验",
+  "dek": "他在回复中解释了全身核磁共振检查的后续检测、价格和证据问题，并表示写文章是为了提醒局限、推动这类检查改进。",
+  "tags": [
+    "全身 MRI",
+    "医学影像",
+    "癌症筛查",
+    "Ezra"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "Thanks for your critique, Emi.",
+    "text_md": "Thanks for your critique, Emi.\nI'd respond to where I disagree\n1. You can't take specific breast and prostate MRI studies and assert their results are as good as with whole-body MRI (I made that point in the piece)\n2. Yes, 30% of whole-body MRIs require further\"serial\" testing and what I call rabbit-holes for mostly incidentalomas. That is citing the 2 big systematic reviews published in 2026 and the links were provided. Getting additional scans or biopsies is what I consider serial testing, not just a biopsy or surgery alone. And don't dismiss the anxiety factor.\n3. I can't decipher the cost for Ezra because your company was acquired by Function Health and there are different prices for members vs non-members. Further, I don't understand how you would be 40% of Prenuvo's charge without some explanation for differences in the MRI scans\n4. I didn't get into the combination of procedures in the piece. There are obvious reasons on select patients (such as Galleri without tumor origin) but the pubciatiosn of htis are limited and the averge poerson can't afford either test out-of-pocket.\nHundreds of throusand  of people in the US have had a Prenuvo or Ezra scan. It's their choice and their expense. My post was to provide caveats and ways these tests, including yours, can improve. There's not a single RCT and ,as far as I know, not a single peer-reviewed publication of Ezra whole-body for clinical otucomes. \nAt least you don't advertise Ezra on TV with life-saving potential ;-) \nBest,\nEric",
+    "media": []
+  },
+  "body_md": "Emi 批评了 Eric Topol 此前关于全身核磁共振（MRI）检查的文章。Topol 回复时先表示感谢，随后逐条说明了自己不同意的地方。\n\n## 局部检查的结果不能直接套到全身 MRI\n\n第一，Topol 认为，不能拿针对乳腺和前列腺的特定 MRI 研究，就断言全身 MRI 的效果也同样好。他说，自己在那篇文章里已经讲过这一点。\n\n第二，他写道，**30% 的全身 MRI 需要进一步的连续检查**。他把这些后续检查比作钻进兔子洞，多数是为了追查偶然发现的病变。他说，这个数字引自 2026 年发表的两项大型系统综述，原文附有链接。在他的定义里，额外做扫描或活检都属于连续检查，连续检查并不只限于活检或手术。他还提醒对方，不要轻视患者因此产生的焦虑。\n\n## 价格差异需要结合扫描内容解释\n\n第三，Topol 说，他弄不清 Ezra 的收费。Ezra 已被 Function Health 收购，会员和非会员的价格不同。他还说，如果不解释两种 MRI 扫描之间的差别，他无法理解 Ezra 的收费怎么会是 Prenuvo 的 40%。\n\n第四，他表示，原文没有讨论把多种检查组合起来使用的情况。对某些特定患者，组合检查有明显的理由，例如 Galleri 检测发现了癌症信号却无法确定肿瘤来源的情况。但他认为，这方面的已发表资料有限，而且普通人自费做不起其中任何一项检查。\n\n## 缺少临床试验和经同行评审的临床结果\n\nTopol 写道，美国已经有数十万人做过 Prenuvo 或 Ezra 的扫描，这是这些人自己的选择，费用也由他们自己承担。他说，他发那篇文章是为了指出需要注意的问题，以及这些检查（包括 Ezra 的检查）可以改进的地方。\n\n**据 Topol 所说，目前一项随机对照试验都没有。就他所知，也没有一篇经过同行评审的出版物报告 Ezra 全身 MRI 的临床结果。**\n\n最后，他半开玩笑地说，至少对方没有在电视上宣传 Ezra 可能挽救生命。\n\n原文：[Eric Topol 的原帖](https://x.com/EricTopol/status/2137694469143314597）。",
+  "rewrite_media": []
+}
