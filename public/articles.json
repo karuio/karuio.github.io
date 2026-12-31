@@ -1,5 +1,81 @@
 [
   {
+    "id": "humanoidhub-astra-63-heuristic-pen-spinning",
+    "date": "2026-12-30",
+    "title": "The Humanoid Hub：Astra 6.3 写出 365 字节程序，让人形机器人在模拟中接住并旋转笔",
+    "dek": "OpenAI 研究工程师 Jiayi Weng 让编程智能体反复改写可读代码，在不使用神经网络的情况下得到单任务控制策略。",
+    "url": "/a/humanoidhub-astra-63-heuristic-pen-spinning",
+    "source_url": "https://x.com/TheHumanoidHub/status/2138191275589529974",
+    "tags": [
+      "人形机器人",
+      "Astra 6.3",
+      "宇树",
+      "启发式学习"
+    ],
+    "sector": "机器人"
+  },
+  {
+    "id": "setser-q3-state-led-surplus-recycling",
+    "date": "2026-12-30",
+    "title": "Setser：第三季度国际收支数据显示，中国顺差主要通过国家主导的渠道流出",
+    "dek": "Brad Setser 指出，第三季度中国多个国家机构的资金流出总额接近 3000 亿美元，他认为这些资金流很像间接的汇率管理。",
+    "url": "/a/setser-q3-state-led-surplus-recycling",
+    "source_url": "https://x.com/Brad_Setser/status/2138357728678719719",
+    "tags": [
+      "中国",
+      "国际收支",
+      "资本流动",
+      "IMF",
+      "汇率"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
+    "id": "seufert-agentic-media-buying-limited-value",
+    "date": "2026-12-30",
+    "title": "Seufert：智能体投放广告的增值很小，营销智能体更适合创意测试和客户运营",
+    "dek": "Eric Seufert 认为大型广告平台早已提供端到端自动化，他看好智能体工作流在消费产品营销的其他四个环节发挥作用。",
+    "url": "/a/seufert-agentic-media-buying-limited-value",
+    "source_url": "https://x.com/eric_seufert/status/2138337219467203032",
+    "tags": [
+      "广告",
+      "智能体",
+      "营销",
+      "CRM"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
+    "id": "ttunguz-shrink-or-switch-ndr-2027",
+    "date": "2026-12-30",
+    "title": "Tunguz：传统软件每年流失 12% 收入，预算正加速转向 AI",
+    "dek": "Tunguz 根据企业采购数据指出，软件和 IT 支出正向 AI 集中，混合计算的行业留存率掩盖了传统软件与 AI 公司之间的分化。",
+    "url": "/a/ttunguz-shrink-or-switch-ndr-2027",
+    "source_url": "https://x.com/ttunguz/status/2138297540084928737",
+    "tags": [
+      "SaaS",
+      "AI",
+      "净收入留存率",
+      "企业支出"
+    ],
+    "sector": "SaaS/云"
+  },
+  {
+    "id": "valueist-vix-vixeq-november-20-spread",
+    "date": "2026-12-30",
+    "title": "TheValueist：11 月 20 日 VIX 飙升时，个股与指数隐含波动率的差值创同类纪录",
+    "dek": "TheValueist 比较了 2014 年以来的数据，发现本轮个股与指数波动率差值已持续数周，后续收窄可能通过个股波动率回落或指数波动率上升来完成。",
+    "url": "/a/valueist-vix-vixeq-november-20-spread",
+    "source_url": "https://x.com/TheValueist/status/2138110383114359173",
+    "tags": [
+      "VIX",
+      "波动率",
+      "期权",
+      "美股"
+    ],
+    "sector": "消费互联网/能源数据中心"
+  },
+  {
     "id": "dotey-luca-ferrari-bending-spoons-evernote",
     "date": "2026-12-29",
     "title": "宝玉：Bending Spoons CEO 谈 Evernote 从 350 人缩到 20 人，靠集中招聘、自研系统和 AI 提高运营效率",

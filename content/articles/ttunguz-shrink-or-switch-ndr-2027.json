@@ -1,0 +1,69 @@
+{
+  "id": "ttunguz-shrink-or-switch-ndr-2027",
+  "date": "2026-12-30",
+  "published_at": "2026-12-30T15:33:55+00:00",
+  "ingested_at": "2026-12-31T08:16:36+08:00",
+  "sector": "SaaS/云",
+  "source": {
+    "type": "x_article",
+    "url": "https://x.com/ttunguz/status/2138297540084928737",
+    "author": "Tomasz Tunguz",
+    "handle": "ttunguz",
+    "title_en": "Shrink or Switch",
+    "related_url": "https://tomtunguz.com/base-rates-for-ndr-in-2027/"
+  },
+  "title": "Tunguz：传统软件每年流失 12% 收入，预算正加速转向 AI",
+  "dek": "Tunguz 根据企业采购数据指出，软件和 IT 支出正向 AI 集中，混合计算的行业留存率掩盖了传统软件与 AI 公司之间的分化。",
+  "tags": [
+    "SaaS",
+    "AI",
+    "净收入留存率",
+    "企业支出"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "Shrink or Switch",
+    "text_md": "If you're a software company, expect to churn 12% of your revenue this year. If you're an AI company, you should more than double. These are the base rates for software.\nTwo second-order conclusions follow from those numbers.\nFirst, if you are not in the AI business, you are expected to shrink. The implications for enterprise value are stark : a business contracting on its core every year will suffer sharp multiple compression, a dynamic already visible across public software markets.\nSecond, a successful transition into AI can dramatically increase the value of a business. In other words, there is an AI imperative, & the retention data makes it unmistakable.\n \nAcross $18b in approved procurement requests over the rolling 12 months ending Oct 31, 2026, AI climbed from 2.8% to 12.7% of software & IT spend. Overall AI spend rose 4x while traditional software grew just 3%.\nEnterprise IT services are in near free fall as budgets compress into AI, falling by 36%.\nBlended industry benchmarks mask this divergence. Public software still reports a 107% median NDR, & private SaaS panels sit near 101% to 102%.\n \nThose blended medians fold rapid AI expansion together with flat or shrinking seat-based renewals.,, Underneath the surface, Benchmarkit's bottom quartile already slipped from 95% to 92% in a single year, moving straight toward Zip's 88% conventional base rate.\nWhere buyers are shrinking core software & services, they are adding AI vendors. The average enterprise now buys from 2.5 model & API providers, up from 1.6 a year ago, & models & APIs are the only AI category still growing. Ramp sees the same pattern : 75% of first-time AI buyers start with Anthropic or OpenAI, & about 40% add the other within six months.\nIn 2027, the easiest way to shrink is to stay a software company.\nOriginally published on tomtunguz.com.",
+    "media": [
+      {
+        "id": "m3_2138295820483219456",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HazAuDSa0AAfU0u.jpg",
+        "alt": "Tunguz 文章封面：AI 扩张，软件和服务支出收缩"
+      },
+      {
+        "id": "m3_2138295812958588928",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HazAtnQaEAA-z92.png",
+        "alt": "企业支出同比变化：续购的 AI 供应商增长 121%，传统软件下降 12%，企业 IT 服务下降 36%"
+      },
+      {
+        "id": "m3_2138295815668133888",
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HazAtxWacAAeAzM.jpg",
+        "alt": "上市 AI SaaS 与非 AI SaaS 的未来十二个月企业价值对销售额倍数中位数"
+      }
+    ]
+  },
+  "body_md": "Tunguz 写道，如果你经营一家软件公司，今年要预计流失 12% 的收入；如果你经营一家 AI 公司，收入应该增长到原来的两倍以上。他把这两组数字称为软件行业的基准率，并据此推出两个进一步的结论。\n\n第一，不做 AI 业务的公司预计会收缩。他认为，这对企业价值的影响十分显著：核心业务每年都在萎缩的公司，估值倍数会大幅下降，上市软件市场已经出现了这种变化。第二，成功转型 AI 的公司可以大幅提升自身价值。因此，他认为企业必须转向 AI，客户留存数据已经把这一点表现得很清楚。\n\n## 软件和 IT 预算流向 AI\n\n在截至 2026 年 10 月 31 日的滚动 12 个月内，已批准的采购申请总额为 180 亿美元，其中 AI 占软件和 IT 支出的比例从 2.8% 升至 12.7%。AI 总体支出增长至原来的 4 倍，传统软件只增长了 3%。随着预算向 AI 集中，企业 IT 服务支出下降了 36%，Tunguz 形容这部分业务几乎处于自由落体状态。\n\n## 行业中位数掩盖了两类公司的分化\n\nTunguz 认为，把不同公司混在一起计算的行业基准掩盖了这种分化。上市软件公司报告的净收入留存率（NDR）中位数仍为 107%，私有 SaaS 样本则在 101% 至 102% 左右。这些中位数把 AI 业务的快速扩张，与停滞或缩减的按席位续费合在了一起。Benchmarkit 数据中处于后四分位的公司，该指标一年内已从 95% 降至 92%，正朝 Zip 给出的传统软件基准率 88% 靠近。\n\n买家缩减核心软件和服务支出的同时，增加了 AI 供应商。平均每家企业现在向 2.5 家模型和 API 供应商采购，一年前是 1.6 家，而且模型和 API 是唯一仍在增长的 AI 类别。Ramp 也观察到同样的情况：75% 的首次 AI 采购者从 Anthropic 或 OpenAI 开始，约 40% 会在六个月内再增加另一家。\n\nTunguz 最后写道，到了 2027 年，最容易收缩的做法就是继续做一家软件公司。\n\n原文：[Tomasz Tunguz 的原帖](https://x.com/ttunguz/status/2138297540084928737)。",
+  "rewrite_media": [
+    {
+      "media_id": "m3_2138295812958588928",
+      "placement": "after_paragraph",
+      "after_md": "在截至 2026 年 10 月 31 日的滚动 12 个月内，已批准的采购申请总额为 180 亿美元，其中 AI 占软件和 IT 支出的比例从 2.8% 升至 12.7%。AI 总体支出增长至原来的 4 倍，传统软件只增长了 3%。随着预算向 AI 集中，企业 IT 服务支出下降了 36%，Tunguz 形容这部分业务几乎处于自由落体状态。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "m3_2138295815668133888",
+      "placement": "after_paragraph",
+      "after_md": "第一，不做 AI 业务的公司预计会收缩。他认为，这对企业价值的影响十分显著：核心业务每年都在萎缩的公司，估值倍数会大幅下降，上市软件市场已经出现了这种变化。第二，成功转型 AI 的公司可以大幅提升自身价值。因此，他认为企业必须转向 AI，客户留存数据已经把这一点表现得很清楚。",
+      "evidence": "source_position_verified"
+    },
+    {
+      "media_id": "m3_2138295820483219456",
+      "placement": "after_body",
+      "placement_note": "原文附带的封面图；未核验其与具体段落的对应关系。",
+      "evidence": "source_metadata_only"
+    }
+  ]
+}

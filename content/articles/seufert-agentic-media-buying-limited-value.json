@@ -1,0 +1,31 @@
+{
+  "id": "seufert-agentic-media-buying-limited-value",
+  "date": "2026-12-30",
+  "published_at": "2026-12-30T18:11:36+00:00",
+  "ingested_at": "2026-12-31T08:16:36+08:00",
+  "sector": "消费互联网/能源数据中心",
+  "source": {
+    "type": "x_post",
+    "url": "https://x.com/eric_seufert/status/2138337219467203032",
+    "author": "Eric Seufert",
+    "handle": "eric_seufert",
+    "title_en": "In general, I think the value-add of “agentic media buying” is minimal. The largest platforms have effectively offered this for years through end-to-end automation, and the platforms that haven’t would have every incentive to do so if it generated incremental advertiser spend. So",
+    "related_url": "https://t.co/OKVcX5UJ9j"
+  },
+  "title": "Seufert：智能体投放广告的增值很小，营销智能体更适合创意测试和客户运营",
+  "dek": "Eric Seufert 认为大型广告平台早已提供端到端自动化，他看好智能体工作流在消费产品营销的其他四个环节发挥作用。",
+  "tags": [
+    "广告",
+    "智能体",
+    "营销",
+    "CRM"
+  ],
+  "original": {
+    "lang": "en",
+    "title": "In general, I think the value-add of “agentic media buying” is minimal. The largest platforms have effectively offered this for years through end-to-end automation, and the platforms that haven’t would have every incentive to do so if it generated incremental advertiser spend. So",
+    "text_md": "**Thread starter, https://x.com/eric_seufert/status/2138337219467203032**\n\nIn general, I think the value-add of “agentic media buying” is minimal. The largest platforms have effectively offered this for years through end-to-end automation, and the platforms that haven’t would have every incentive to do so if it generated incremental advertiser spend. So\n\n**Thread post, https://x.com/eric_seufert/status/2138337222080545248**\n\nRelated: Approaches to creative pre-testing\n\nhttps://t.co/OKVcX5UJ9j\n\n**Thread post, https://x.com/eric_seufert/status/2138352450679545944**\n\n@TheMysteryDrop My point is that it isn't. If there were *on-platform* efficiency to deliver, the platform would have introduced automation. The fact that it hasn't suggests there is very little incremental gain from any platform that *doesn't* offer agentic capability.",
+    "media": []
+  },
+  "body_md": "Eric Seufert 认为，总体而言，“智能体媒介采购”（agentic media buying），也就是由智能体采购广告投放，带来的附加价值很小。他说，最大的几家平台多年来已经通过端到端自动化，实际上提供了这类功能。还没有提供的平台，只要这样做能带来额外的广告主支出，就完全有动力跟进。因此，他认为剩下的边际机会在经济上没有吸引力。\n\n在回复另一位用户时，他进一步解释说，如果平台内部确实还有可提升的效率，平台早就引入自动化了。平台至今没有这样做，他认为这表明，任何尚未提供智能体功能的平台，能从中获得的增量收益也非常少。\n\n## 他认为智能体能在四个营销环节创造价值\n\n对于消费产品的营销，Seufert 列出了他认为智能体工作流可以创造显著价值的场景：\n\n- 创意构思和前期测试\n- 效果衡量和实验\n- 价格测试和个性化\n- 生命周期管理和客户关系管理（CRM）\n\n他所说的智能体工作流，是指在反馈循环中运行的自动化框架，由大语言模型或其他专门构建的深度学习模型来协调整个循环。他在随后的回复中还附上了一篇相关文章：[创意前期测试的方法](https://t.co/OKVcX5UJ9j)。\n\n原文：[Eric Seufert 的原帖](https://x.com/eric_seufert/status/2138337219467203032)。",
+  "rewrite_media": []
+}
