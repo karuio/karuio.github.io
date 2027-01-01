@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>AI 为什么短期替代不了 EDA 验证与签核？卡点在采纳而非能力 · 他山</title><meta name="robots" content="noindex"></head><body><article class="article-reader" data-article-id="vikramskr-ai-eda-verification-signoff">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">半导体 / X · @vikramskr / 长帖</p><h1>AI 为什么短期替代不了 EDA 验证与签核？卡点在采纳而非能力</h1><p class="article-dek">Vikram Sekar 回应 GPT-Ada 引发 Synopsys 下跌 10% 的争议：芯片厂更愿意让 AI 加速前端迭代，后端依然靠老牌 EDA 守关。</p><div class="article-meta"><time datetime="2026-12-24">本站收录 2026年12月24日 · 周四</time><span>原文发布 2026年12月23日 · 周三</span><span>原作者：Vikram Sekar</span><span>中文改写：<a href="/about">他山</a></span><span>半导体 · EDA · Synopsys · 芯片设计 · AI</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">中文改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://x.com/vikramskr/status/2135800167899279486" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="中文改写"><h2 class="section-heading">中文改写</h2><div class="prose"><p>有付费订阅者问半导体分析师 Vikram Sekar（@vikramskr）：AI 为什么替代不了 EDA（电子设计自动化）里的验证与签核（verification/sign-off）流程？</p>
+<p>他的回答很直接：<strong>AI 实验室能不能学会这套流程根本不是障碍，真正的拦路虎是整个芯片行业怎么敢用。</strong></p>
+<p>在他看来，此前因为 OpenAI 的 <strong>GPT-Ada</strong> 消息，Synopsys（SNPS）股价一度跌了 <strong>10%</strong>，正说明市场里很多人没搞懂大芯片公司的工具链是怎么运转的。</p>
+<h2>几十年攒下来的信任，不是概率模型说换就能换的</h2>
+<p>现有 EDA 工具已经跑了几十年，实打实地流片造出了无数芯片，是所有半导体公司的饭碗。要把一套新的 AI 工具，尤其是输出带有概率性的大语言模型，塞进关键签核环节，远没有软件圈里替换开发工具那么轻松。</p>
+<p>芯片公司必须经过大量验证、用 LLM 设计的流程去跑测试芯片评估，折腾完一轮又一轮，最后才可能先在少数新产品线上小心翼翼地试水。更何况做一颗新芯片并不是从零画起，企业手里通常要复用大量过往设计的成熟 IP，自然更倾向于留在熟悉的旧流程里。</p>
+<h2>更划算的做法是前端加速、后端守关</h2>
+<p>站在无晶圆厂（fabless）芯片公司的角度，算账也很清楚：到底是为了省掉 EDA 授权费去把整套流程掀了重来，还是拿 AI 在<strong>前端设计</strong>里多跑几轮迭代，然后依然靠老牌 EDA 工具在<strong>后端</strong>把验证和签核的关？</p>
+<p>Sekar 认为后者显然是唾手可得的收益，比推翻整条工具链现实得多。</p>
+<p>所以他的判断是，EDA 工具在相当长一段时间内还会稳稳待在那里。他也明明白白留了证伪条件：<strong>如果未来 AI 真的替代了验证层，而且行业采纳度实打实地起来了，那就是他这个判断的风险点。</strong></p>
+<p>（注：本文基于 Vikram Sekar 在 2026 年 12 月 23 日发布的 X 长帖改写，文中所涉 SNPS 股价反应及行业判断均为作者本人观点。）</p>
+</div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">Why AI cannot displace EDA verification sign off flows</h3>
+
+<div class="prose" lang="en"><p>A paid subscriber asked me why AI cannot displace EDA verification sign off flows.</p>
+<p>My response below:</p>
+<p>There is no barrier to labs learning the verification/signoff flow. It is a matter of adoption by the industry which people underestimate. SNPS stock dropping 10% on GPT-Ada news shows how people don't understand how tool flows work in big companies,</p>
+<p>Remember, existing EDA tools have been used for decades to successfully make chips. It's the bread and butter of any company. Adoption of a new AI-tool (especially LLMs that are probabilistic) is not easy. There needs to be extensive validation, test chip evals of LLM designed flows, and eventually, it might sneak in to new product lines. A company reusing a ton of IP from previous designs will stick to existing flows, and as we know, not everything in a new chip is new.</p>
+<p>The question is what serves the fabless company better? Trying to eliminate EDA licenses entirely, or use AI to run more design iterations on the front-end, and then step up the verification on the backend design flow using incumbent designs. The latter is lower hanging fruit compared to trying to replace the entire design flow.</p>
+<p>This is why I argue that EDA tools will remain for some time. If AI replaces the verification layer, and adoption does pick up, then we can assume that is a risk to this thesis.</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为忠实改写，非逐字翻译。作者主张与已核实事实分开书写。</span><div><a href="https://x.com/vikramskr/status/2135800167899279486" target="_blank" rel="noopener noreferrer">打开原文 ↗</a></div></footer>
+</article></body></html>

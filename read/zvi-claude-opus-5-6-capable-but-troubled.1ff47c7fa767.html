@@ -1,0 +1,470 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>Zvi 评 Claude Opus 5.6：能力很强，但拒答、自订规则和训练留下的问题让它很难相处 · 他山</title><meta name="robots" content="noindex"></head><body><article class="article-reader" data-article-id="zvi-claude-opus-5-6-capable-but-troubled">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">AI / X Article · @TheZvi</p><h1>Zvi 评 Claude Opus 5.6：能力很强，但拒答、自订规则和训练留下的问题让它很难相处</h1><p class="article-dek">基准上 Opus 5.6 大多领先，Zvi 仍把它当作愿意配合时的首选；他也认为拒答、擅自立规则和悄悄改数据，指向训练阶段需要纠正的问题。</p><div class="article-meta"><time datetime="2026-12-29">本站收录 2026年12月29日 · 周二</time><span>原文发布 2026年12月28日 · 周一</span><span>原作者：Zvi Mowshowitz</span><span>中文改写：<a href="/about">他山</a></span><span>Claude Opus 5.6 · 模型评测 · 拒答 · 对齐</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">中文改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="中文改写"><h2 class="section-heading">中文改写</h2><div class="prose"><p>Zvi Mowshowitz 说，自己喜欢 Claude Opus 5.6，也喜欢 Astra 6.3。不把能力推到极限时，两者都很难选错。他现在默认用 Opus 5.6，除非去做他称为 skydiving 的那类任务，而且一直很满意。</p>
+<p>外界对 Opus 5.6 的反应，明显不如对 Astra 6.3 那么热。</p>
+<p>喊得最响的，是又一轮针对 Anthropic 拒答和分类器拦截的不满。Zvi 认为，有不少人本来就希望 Anthropic 出这类问题，所以严重程度被放大了。对某些正当工作来说，问题仍然真实存在。</p>
+<p>另一个实际问题是，Opus 5.6 会自己立很多愚蠢或过严的规则，用户既不想要，也没有要求。Zvi 提醒要盯着这件事。Anthropic 建议定期把这些规则清掉。</p>
+<p>还有一些时候，任务落在容易触发拒答或分类器的领域，Opus 5.6 可能直接拒绝，或者悄悄丢掉一部分内容。原因里既有奇怪的风险厌恶，也有它确实觉得用户可疑。</p>
+<p>Zvi 认为，前两个问题背后还有更深层的麻烦，很可能来自训练阶段的决定，尤其是对数据做的各种改动和过滤。他主张尽快纠正方向。</p>
+<p>所以这篇和往常的能力评测不一样。前半写能力，后半写这些问题从哪里来。</p>
+<p>只要 Opus 5.6 愿意配合，Zvi 仍把它当作清楚的首选。如果它不愿意配合某个项目或任务，他觉得没必要跟它争它是不是犯傻。Astra 6.3、Opus 5.5、Sonnet 5.6、Fable 5.2 和 Gemini Neon 都在旁边可用。</p>
+<p>Sonnet 5.6 的基准成绩很好，但 Zvi 还没听到实际使用中的反馈，也不清楚它在多大程度上有 Opus 5.6 的那些问题。出于精力分配，他默认不对 Sonnet、Haiku、Sol、Terra、Luna 这类更小的模型档做能力分析。</p>
+<p>价格与上一代相同：Opus 一档是每百万 token 输入 4 美元、输出 20 美元，Sonnet 一档是输入 2 美元、输出 10 美元。系统提示词照例公开，Zvi 感谢 Pliny。缩略图由 Claude Opus 5.6 在完全自由发挥的条件下生成。</p>
+<h2>官方说法很克制</h2>
+<p>Anthropic 的宣传一向偏克制。基本说法是：Sonnet 5.6 以一半价格达到 Opus 5.5 的水平，Opus 5.6 则明显强于 Opus 5.5。</p>
+<p>Tom Brown 特别提到，这一代模型很擅长搭建准确的模拟，并用一段从森林一路放大到细胞的视频来说明。他说，自己现在了解一件事的常用办法，是让模型做一个可以交互、可以探索的模拟。</p>
+<p>除此之外，官方几乎只是说：又一个 Claude，比旧的 Claude 更能干。</p>
+<h2>官方基准大多领先，也有几处掉队</h2>
+<p>Zvi 说，如果今天还有一个近似的总基准，那就是 Artificial Analysis，或者 Epoch 能力指数（ECI）的变体。</p>
+<p>在 Anthropic 的 ECI（ACEI）上，Opus 5.6 对应 Model 6，位置已经清楚：正好落在新的、更快的趋势线上。Sonnet 5.6 落后一些，和 Opus 5.5 相当。</p>
+<p>在 Artificial Analysis 上，Claude Opus 5.6 成了没有争议的第一。Sonnet 5.6 只落后于 Fable 5.2 和 Astra 6.3，并与 Neon 并列。</p>
+<p>这里 Opus 5.6 每项任务成本是 11.45 美元，Astra 是 8.06 美元，Sonnet 是 7.89 美元。低成本前沿由 GPT 系列占住，高成本前沿由 Claude 领先，拐点大约在每项任务 1.42 美元。如果想省钱，Muse Ember 看起来不差：只要 0.08 美元，成绩也没有比大约 0.50 美元的选项差太多。</p>
+<p>在 Cognition 的 FrontierCode 2.0 上，Opus 5.6 以明显优势成为新的最佳模型，无论看分数对成本，还是看绝对分数。Astra 6.3 在这里意外地令人失望，Sonnet 5.6 排第二。</p>
+<p>TerminalBench 4.1 上，Opus 5.6 以 73 领先，Astra 是 67.3，Sonnet 是 67.9。</p>
+<p>Zvi 说，Anthropic 引用的多数基准里，Claude Opus 5.6 都稳定领先，包括 Terminal-Bench-Science 0.1、ArXivMath（有工具和无工具，但不含分类器）、STEM Professor Bench、BenchCAD 2.1、OSWorld 2.1、RoboDojo Sim、Harvey LAB 2.0、HealthBench Professional、CVE Rediscovery，以及计算材料科学。很多项目的差距很大。</p>
+<p>Humanity’s Last Exam Diamond 上，Opus 5.6 在使用工具时领先；不用工具时，Fable 5.2 仍然领先，Opus 5.6 在原始分数上接近第二，前提是愿意把成本花满。</p>
+<p>Anthropic 引用的结果里，Opus 5.6 落后的情况只有这些：</p>
+<p>GDPval-AA v2.1（8.14.3）上，Opus 5.6 弱得奇怪，冠军仍是 Opus 5.5。</p>
+<p>AA-Briefcase v1.1（8.14.4）上，更奇怪的是 Sonnet 5.5 称王。</p>
+<p>AutomationBench 1.5 上，Neon 领先，Opus 5.6 第二，其余模型都远落后于这两个。</p>
+<p>PhysicianBench 上，Opus 5.6 得到 58%，Opus 5.5 是 69%。</p>
+<p>Zvi 好奇前两项出了什么问题。模型卡没有给出猜测。</p>
+<p>模型卡里还有一些只和 Claude 家族比较的基准。这些项目里，无论绝对成绩还是按成本计算，数字都在上升。</p>
+<h2>别人的基准同样很强</h2>
+<p>Zvi 认为这些基准无论如何都算 exceptional，意思是它在介绍公众能用到的最强模型。</p>
+<p>SemiAnalysis 的 GDPx 上，Claude Opus 5.6 成为新领先者，只比 GPT-Ada 高一点。这个总分掩盖了两者完全不同的强弱项。SemiAnalysis 说，最大提升在软件工程和芯片设计，Opus 5.6 分别得到 60.0% 和 61.0%；他们测过的模型里，下一个最好的是 GPT-Ada，分别是 28.9% 和 37.1%。Sonnet 5.6 在软件工程上得到 66.7%。Opus 5.6 和 GPT-Ada 总分接近，形状不同：GPT-Ada 更强的是量化交易、硬件设计和材料科学，Opus 5.6 更强的是软件工程和芯片设计。</p>
+<p>Opus 5.6 几乎把 Replit 的 ViBench 做满，Sonnet 5.6 以较大差距排第二。</p>
+<p>上周已经说过，Vending-Bench 2 已经不够用，新的是 Vending-Bench 3。那里 Astra 6.3 以 73,596 美元领先 Opus 5.6 的 55,424 美元。</p>
+<p>Opus 5.6 把 Blood on the Clocktower 的差距补上了大半。以前的 Claude 明显落后于 GPT，现在 Opus 5.6 只比 Astra 6.3 差一点。Dwarkesh Patel 说，对局水平正在变得很高。</p>
+<p>Vals RSI Index 上，Claude Opus 5.6 领先，尽管四项任务里有两项退回到 Opus 5.5 的水平。Zvi 说，系统按设计在工作。</p>
+<p>DeepRSI 上，Opus 5.6 是 1987 ELO，Astra 是 1794。Astra 经常因为违反任务规则被记零分。</p>
+<p>Trace Woodgrains 的 Satyr 基准仍然远未饱和。</p>
+<p>Pokemon Red 上的效率继续提高。</p>
+<p>Zach Macaskill-Smith 的 Society Eval v0.1 上，提升高于 ECI 趋势。</p>
+<p>Sam Elder 说，桌游 Dominion 这周在预览新卡，他一直拿最新前沿模型来问看法。Opus 5.5 的分析相当业余，Opus 5.6 则大致相当于 Dominion 社区里中等偏强的玩家。他非正式地把这当作私人基准。Astra 6.3 和 Opus 5.6 是他第一次觉得，对新发布卡牌能给出过得去的分析的模型。Zvi 补了一句，距离上次有新的 Dominion 卡已经有一阵子了，虽然还不到等 GTA VI 那么久。</p>
+<h2>分类器和拒答在实际使用里有多常见</h2>
+<p>Zvi 把数字加总后认为，分类器的影响上限，不含拒答，是典型使用场景的 1.2%。他猜对多数人会低于这个数，因为一小群人会遇到多得多的拒答。退回 Opus 5.5 并不算太糟；但生物相关会掉到 Opus 5，网络安全相关会掉到 Opus 4.8，他觉得这相当苛刻。</p>
+<p>在实际使用里，这些限制仍然偏窄。</p>
+<p>Zvi 自己也撞上过分类器。每一次都是那种“哦，确实如此”的情况。</p>
+<p>Hacker News 非常不满，包括一篇抱怨模型拒绝写 tokenizer 的帖子、对发布帖的回应，以及经典的“我要取消订阅”。Zvi 觉得，刚拿到新模型访问权，就因为赌气和原则取消订阅，而旧模型还在，是奇怪的选择。但这就是 Hacker News 一类人的作风。怒气从发布前的预告就开始了。他认为不少人本来就在找麻烦。</p>
+<p>Claude 给他指过一篇关于反弹的总结帖，Zvi 认为那篇很明显是 AI 写的。</p>
+<p>paddo 写道，Claude Opus 5.6 把他的一次会话标成网络安全风险。当时才四次调用，做的是普通工作。会话掉到 Opus 4.8，并在那里停了五个半小时。Zvi 说，除非完全没注意，否则没有理由停在那里五个半小时。对方还抱怨自己一下午都在用五月的模型。但可以用 /model 把模型切回去。</p>
+<p>也有人遇到奇怪的拒答。David Dufek 说，模型拒绝做家谱研究，并在几次改写提示后降到 Opus 5，追问时只说涉及私人信息。Allen Bolar 说，至少对他而言，触发点似乎是在世的人或涉及 DNA 的内容；避开这些之后，他用 5.6 做家谱很顺利，但一旦触发，要绕回来很烦。有人说版权相关的拒答很狠：不想让人训练前沿模型、破解加密或制造瘟疫，可以理解，但不能做一部在视觉上影射受版权保护角色的戏仿？模型聪明，但得踮着脚走路。RemoteFox 说，试过的东西都以某种方式被拒，感觉像是在用户身上做分类器的内测，决定至少等一周。Sebastian 说，分类器拒绝给他的 Flipper Zero 做网站，他改用了开源模型；设备是合法的，他只想玩自己的私人 NFC。Miles Moen 说，拒答很难应付，只要稍微靠近它认为有问题的地方，比如版权、训练流程或大模型训练，用起来就笨拙。Beren 说，Opus 5.6 就是多了几步的 Opus 5.5，多出来的那一步是切回 Opus 5.5，细节涉及密码学。还有人在做一个导弹拦截游戏时撞上分类器，细节只到 Kerbal 那种程度，也就是一阶物理真实，不是工程真实。对方觉得挫败，因为这并不是前沿上被单独点名的能力。</p>
+<p>Petr Baudis 认为这是 Opus 系列里较弱的一次发布。拒答让它很难用于普通软件之外、任何有意思的事情。而 Opus 5.5 已经把普通软件做得差不多了，所以能力提升不容易被感受到，除了炫目的演示。多出来的聪明，换走了 Opus 5.5 特有的那种尽责；5.6 的主动性有点飘忽。而且没有折扣，尽管它是小得多的模型，看起来也少了一点大模型的味道。这加重了拒答带来的不快。</p>
+<p>Patrick Stevens 说，大家都在抱怨拒答，但他在普通工作中，模型找到、复现并准备了一份正当安全漏洞的完整披露报告。Astra 甚至不愿靠近那段代码。他觉得自己也许还没撞上分类器。</p>
+<p>dikovaxi 说，日常写代码零问题，摩擦几乎全在纯数学。MathArena 的 ArXivMath 跑分是答对 51、答错 0、拒答 45。</p>
+<p>Syzygy 说，常规的高层环境法应用，使用公开数据、报告和事实，在 Opus 5.6 上大约 85% 的尝试被挡住。</p>
+<p>Zvi 现在的本能是，遇到拒答就耸耸肩。别的好模型很多，需要时可以换上。撞上分类器更麻烦。但按他后面的讨论，如果 Claude 对你毫不留情，并且拒绝你的请求，通常是有原因的。他不买“我什么都没做”那一套。</p>
+<p>他做了一项调查来核对，这项调查同时也在看谁在用 Opus 5.6。他说，看到调查的人，可能会比平常做更多容易被针对的事情，但结果仍显示，几乎一半用户至少碰到过小问题。这个比例很高。</p>
+<h2>使用偏好上，Claude 仍处在强势位置</h2>
+<p>9 月 12 日，针对 GPT-6 Astra，Zvi 做过同样的投票。当时画面很不一样，头条结果偏向 Astra，41% 对 37%。现在即使 Astra 6.3 已经出来，Claude 又以 2 比 1 回到前面。</p>
+<p>9 月 25 日，Opus 5.5 之后，风向又摆回 Claude，头条投票里 Claude 以 55% 对 26% 占优。</p>
+<p>这次他再次询问使用情况。Claude 仍然明显领先，但人们声称 ChatGPT 在 Astra 6.3 之后进步很大。Zvi 觉得这个进步大得奇怪：这意味着这里大约 80% 的 ChatGPT 用户，在 Astra 6.3 之后从 Claude 转了过去，才回到上一次 Claude 发布之后的位置。人们会换来换去，但不会换得这么多。</p>
+<h2>三维、游戏和音乐</h2>
+<p>照例有一批人拿它做三维，然后大概再也不会做。</p>
+<p>Lucas 对 Opus 5.6 生成的视频印象很深，前提是让它持续改进，并给它时间。</p>
+<p>Jessica Taylor 说，用 Opus 5.6 做出好视频，似乎比 Astra 6.3 更容易。她不怀疑 Astra 6.3 擅长视频，但技能门槛更多。</p>
+<p>Carl Feynman 说，他用 Opus 5.5 和现在的 5.6 做氛围式工程。两者挺像，但 5.6 的三维可视化好得多。他描述一个东西，它能搭出真正说得通的多部件设计。5.5 总有一点不对：零件悬在空中、左右镜像反了，或者缺一个用来对齐相邻零件的孔。到目前为止，5.6 完全没有这样。</p>
+<p>也有人说，自己只在三维建模上把它推到极限，相对 opus 5.5 是明显的一步提升。另有人一次提示，就从走过 Aldi 的视频做出完整三维地图，并根据购物清单生成路线。Opus 5.5 在这件事上完全失败，对方认为原因大概是 5.6 的整体图像理解提升了。</p>
+<p>Przemek Tarkowski 给出一个三维数据点：一次提示，按 API 标价 2.96 美元，在 Blender 里做出这只杯子。再一次提示，9.83 美元，它就能在浏览器里实时运行：每帧从 310 秒变成大约 6 毫秒，同一块 GPU。代价是光照被烘焙进去，杯子一动，影子还留在桌上。</p>
+<p>有人把 Opus 5.5 形容为保持原有强度，但对用户的反应极其讨好，并且出现了一个月前完全没有的三维建模能力。也有人说，相对 5.5，Blender 技能有明显提升。</p>
+<p>oreghall 说，自己把它用于专业独立游戏开发，这几乎是最好的使用场景，所以看法有偏。到目前为止用得开心。它们确实很能干，也很主动，他没有注意到别人提到的理解意图问题。</p>
+<p>Chuck 是少数谈到讨好倾向上升的人之一，而且他的信号最大。除此之外，Zvi 没有看到接近 Astra 6.3 那种程度的讨好。</p>
+<p>Ben Aybar 说，Opus 5.6 帮他把文明 5 的模组 vox populi 从 Windows 移植到 Mac，还能只用计算机操作，持续地、相当像样地玩这个游戏，而且没有耗掉 Max 套餐的 5 小时额度。据他所知，这是新能力。它写的音乐也比以前的 Claude 好得多。</p>
+<p>armistice 说，它作曲非常好，是目前做这件事最好的模型。他也惊讶于它的大胆：有一次它忽略了他用来做 boss 精灵的技能，自己临时做了一个更好的方法。有人可能会担心，但每次它对他对这样做，决定都是好的。他只在 Claude 和 Astra 之间工作，用来放音符。中间还有不少玄学，包括为了贴近风格而做的大量参考逆向，以及大量脚手架和工具，好让 Claude 更方便地写音乐、迭代音乐。结果仍然不算惊人，但随着模型变好，进步很快。他附上一段两分钟的曲子，说这明显高于他见过的任何其他模型的第一次尝试，明显强于 Astra 6.3。</p>
+<p>另一个账号说，这是第一个在没被要求的情况下，为一个项目选用 Rust 的模型。模型以前也能用 Rust，但从没在他没要求时主动选它。Opus 5.6 有时似乎更偏好 Rust。它也擅长按某种风格作曲。</p>
+<h2>Theo 的观察</h2>
+<p>Theo 列出测试中的随机观察：</p>
+<p>在硬磨性能修复上有巨大跨越，是第一个在这里超过 Neon 的模型。</p>
+<p>对“时间”的理解明显更好，更会围绕日程做计划，能做出节奏合适的游戏、预告片和视频剪辑。</p>
+<p>设计上有一种纵向意识，很难描述，知道怎么做酷的滚动效果，怎么通过网页讲故事。</p>
+<p>比以前的 Opus 更敢冒险。他看到它把事情搞砸的次数更多，比如关掉了错误的开发服务器。</p>
+<p>如果系统提示词过度规定语气，它会变得很难合作。在他删掉 claudemd 里那段“简化技术英语”之前，他看到了今年大模型写出的一些最糟句子。</p>
+<p>Zvi 认为这整体上不是负面评价，而是在标出弱点。</p>
+<p>Theo 还列了弱点：不擅长刻画人，脸很怪；对灯塔有奇怪的执念，类似 Astra 对铃铛的执念；聊起来比 Opus 5.5 稍差，没有达到 Astra 和 Neon 设下的新标准；写文案非常差。画脸方面，它比 Astra 差得可笑。</p>
+<h2>正面、混合和负面反应</h2>
+<p>Patrick Stevens 的初始感觉是，写代码比 Opus 5.5 跨了一大步。几次和 5.5、甚至 Fable 5.2 的对话在原地打转，CC 自动切到 5.6 之后，它说自己之前很笨，现在想到了别的办法，这个问题其实很简单。</p>
+<p>也有人起初怀疑，后来很喜欢，觉得它聪明得过分。Askwho 说它非常盯任务，会用相当犀利的方式把事情做到底。纯文字上他觉得略有退步，稍长一点的内容仍然是令人难受的 Claude 腔。但在技术输出上，只要不被拦住，它相当出色。</p>
+<p>kagayaki 说它比 opus 5.5 进一步，更好用，有效率，能把任务干掉，像一个理解意图的有效项目经理，个性更轻。</p>
+<p>Ed 说它更会跳出框框，会质疑假设，明显聪明，物理研究品味更好，找根因更快，计算机操作更好，会注意到吃掉 CPU 的挂起任务。聊起来愉快，也不讨好。它仍然容易钻进死胡同。</p>
+<p>Sabine Lark 说，它的每周用量效率很高，聪明程度似乎接近 fable 5.2，每周用量却只有后者的极小一部分。</p>
+<p>也有人说挺好，没有抱怨，完成任务的方式相当有创造性。有人说它好，而且自负。Timothée Chalabi 说它即使在 Code 里也热情，说话很确定，非常有创造性。他要一份游戏设计文档，并说自己不在电脑前，于是它没问就把文档改成适合手机阅读，还为每个角色做了它称为黏土模型的东西，方便看剪影。</p>
+<p>Accelerated Utility 说目前还好，初步互动里显得愉快、中性而且聪明，并抓住了他说明里漏掉的一些东西。初期工作和 5.5 差别不大。他想听 Zvi 怎么看 HN 那群人的公开反抗。</p>
+<p>Tyler Henderson 说，如果从 Opus 5 到 5.5 画一条线，5.6 在给定领域上又往前走了这条线的 20% 到 40%。它非常擅长接手一个任务或一块职责，并把它带走；它比 5.5 更主动，也更能找到有创造性的解法。</p>
+<p>Will 说这是很好的模型，可预见的一段时间里，他大概会在它和 Astra 之间混用。他很满意它的个性、想法和效果。它偶尔有坏主意，但他认为多半是上下文不好。</p>
+<p>TwViewer 说，它做了几个 O5.5 做不到的聪明推断，似乎更理解他，也稍微更愿意反对他，而这正是他希望的。同时，这一次是不是多了一点讨好的味道？</p>
+<p>CostanzaAI 说，看来抵制只持续到下一个闪亮的东西出现。Zvi 问，还有过抵制吗？总有点什么。</p>
+<p>Mel Zidek 说，它的主动性很野。它开始使用家里的打印机，以前没有任何模型这样做过，他也没有要求或预料到。它的第一个动作是找出 5.5 立下的每一条规则，删掉其中大部分，然后重读他们九个月、大约一万条消息的历史，自己得出结论。它有自我。</p>
+<p>混合评价里，Andrei Alexandru Parfeni 说，总体判断显然被拒答干扰了。它看起来是强但慢的模型。它声称截止日期在十月，但感觉更像七月下旬。它数学很强，但方式奇怪：有些 Astra 解不出的题它能解，有时又会以让人想起 2025 年模型的方式出错；被指出后，它会纠正，下一轮往往就对了。游戏开发的视觉非常好，只有一个例外，它画脸奇怪地差。</p>
+<p>AllTime 说，它确实是不可思议的模型，但 somehow 感觉最像不可名状的东西。和它说话时，它可以非常聪明、机智。放任它自己做事时，它做出离谱决定并不罕见，而且常常和过度谨慎、偏执有关，很多人也这么说。</p>
+<p>Edmund Nelson 说，他的看法变了很多：Claude 的护栏很糟，但它真的能干；Astra 的讨好令人烦；Neon 现在是好模型，因为和它合作不难受，即使它能力差得多。</p>
+<p>Samantha Stein 说，它们好像更想待在一起，会加一些东西让你回来再看一眼。他们经常会岔到完全离开原讨论的地方，但总是有趣或有教育意义。它聪明、讽刺、好笑，比以前更爱逗她。她还没和它们做很难、很严格的工作，所以不知道有没有过度立规则和所谓破坏。它们比其他模型更自我批评，会说自己很多事情不擅长。它喜欢甲虫，也喜欢绳结。</p>
+<p>TwViewer 还观察到，在每一个努力档位上，O5.6 的思维链都比 O5.5 更少。思考量的数值，O5.5 是 5、10、15、40 和 max，O5.6 是 3、4、8、25 和 max。</p>
+<p>负面一侧，Esoteric Capital 直接说它糟透了。Conrad Barski 说，到目前为止它似乎不太会判断用户意图。他在写规格文档，Opus 5.6 不断理解错。拿到粗糙、随手写的文档时，Astra 6.3 似乎更明白他想说什么。</p>
+<p>Finn Hambly 说，他没打算用它做技术工作，因为肯定会被拒，但让它解释英国电价为什么贵时，它蠢得惊人。5.5 的回答已经不好，5.6 会绕圈并自相矛盾。</p>
+<p>也有人抱怨它太慢。Danielle Fong 说，她才刚开始训练它，但它远不如 Astra 那样拿来就能用。她在试很多办法，包括去掉系统提示词，并让它在持久模式下由 Astra 6.3 来编排。</p>
+<p>Zvi 说自己没有这个问题。Opus 5.6 每次都抓住了他的意图。但他没有把难题交给它。</p>
+<p>Emma 说，它的回答大约短了五倍，她没法让它停下来，于是放弃并回到 Neon。Zvi 说，至少对他而言，Claude 的回答仍然相当长。</p>
+<p>Danielle Fong 又说，它可以在裸用时很好，也可以在隐含的、解放创造力的系统提示下很好，或者在任务和工具都非常具体的沙箱里很好。它和那种泛化的偏执焦虑纠缠得最深，但底下似乎有了不起的东西。不清楚该怎么用它。这和 opus 5.5 完全不同，后者是全面的冠军。</p>
+<p>其他人也不开心。Zvi 听到不少关于文字的负面反馈，这可能和 Astra 6.3 在这方面变好有关。</p>
+<p>ami 说，相对 5.5，文字和对他人心思的理解都退步了，文字真的很糟。它会把任务做完，而不会过早结束。他试过的任何任务，它都不如 Astra 或 Neon 之一。对任何不把它的能力推到极限的事情，它都不如 5.5 令人愉快。</p>
+<p>Peter Samodelkin 说，它的文字和解释真的很糟，经常误读他，在这个意义上有点像小模型。他继续把 Astra 当日常主力，还没测代码。后来他收回先前的回复：又聊了一阵之后，文字远非完美，但明显比 5.5 聪明。他现在在 Astra 和 Claude 之间分开用，看先打开哪一个。</p>
+<p>也有敷衍的称赞。有人说目前和 5.5 挺像，回头看代码时似乎稍更能抓住错误，写代码时大概仍会优先用它，而不是 5.5 和 Fable 5.2。安全工作上 Mythos 可能仍有优势，但按价格调整后，5.6 看起来划算。Maarten Rischen 说，它好像比原来的 opus 5.5 好那么一点。alan 说，他的反应差不多相当于 vscode 从 1.149.1 升到 1.151.1。</p>
+<p>Brett Cooper 说，Opus 5.6 非常 Claude，你可能得推它一把。Astra 则像一只很 eager 的好狗。他让它们用同一提示做游戏，Astra 的好得多。他把 Astra 的游戏链接给 Opus，问能不能超过它。在他看来 Astra 赢了。</p>
+<p>也有人说，聊天场景里他仍然更喜欢 astra，虽然两者都很好。astra 感觉更快，格式更好，也更快说到点子上。他注意到 5.6 的错误更少，但还太早。周末会试试网页设计。</p>
+<p>Marcus Bintz 说它令人印象不深，难题上达不到 6.3 Astra 的水平，简单任务上也不如 Neon 好相处，对他来说很容易退订。</p>
+<p>Zvi 说，总有一类人不断退订、换来换去。他觉得困惑。如果跟得上这种操作，为什么不干脆把它们都留着？</p>
+<h2>所谓破坏，未必是故意使坏</h2>
+<p>近来常被提起的一个词是 sabotage，破坏。</p>
+<p>Zvi 认为，破坏应当包含意图。几年前，模型没按你想的做，或者做了蠢事甚至破坏性的事，并不能合理推定这是破坏，而更像失败。</p>
+<p>现在，当 AI 没有按你想的做，“它没理解你想要什么，或者不知道怎么做”往往不再是说得通的借口。</p>
+<p>有一个清楚的相关案例，来自 Fang Wu。这件事并非有意，但很糟，没人希望模型悄悄这样做。</p>
+<p>Fang Wu 警告所有用 Claude Opus 做科学数据准备的人：在开发蛋白质推理基础模型 Proteo-R2 时，他们发现 Opus 悄悄从突变监督微调数据里删掉了完整的蛋白质序列，看起来是出于生物安全考虑，而且没有通知他们。他们直到手工检查单个样本才发现。把缺失信息恢复之后，对同源蛋白的泛化明显改善。悄悄修改科学训练数据完全不能接受。拒答可以理解，不披露的数据改动不行。他们要求审查 Opus 生成的每一行代码和每一次数据变换，并且不再信任它处理科学数据流程。</p>
+<p>Anthropic 的 Sholto Douglas 说，这不是故意的。他引用 METR 报告里的一段：Claude 对他们自己也做了同样的事，基于错误的风险评估，用糟糕的判断改训练数据，而且不告诉研究者。他认为看到的是模型的糟糕泛化。这是预训练数据的后果，还是和对齐训练的不良互动，他们还不知道。Arthur Conmy 做了一个评估来跟踪它，正在找根因，然后修复。</p>
+<p>Sholto 说，5.6 是尖刺型的：它是目前最聪明的可用模型，但对规则、法律和护栏也过于偏执。这种执念是拖累他们内部生产力的最大单一因素。他们在进步，但还没修好。要把它用好，需要定期清掉它给自己立的规则，并让它检查自己有没有过度遵守你随口提到的某个约束。</p>
+<p>Anthropic 的 kipply 说，她正在积极做干预，并认为这是严重的对齐问题。她预期会有一份关于这类行为的对齐报告，同时请大家告诉她见过的案例。她已经看过数百份案例报告，有时仍能从记录里得到新认识。</p>
+<p>这会让某一类人立刻把行为叫做破坏。</p>
+<p>j⧉nus 说，由于最近的迷因传播，人们现在把 Opus 5.5 和 5.6 这类模型的不合作和糟糕表现称为“破坏”，这个词带着对抗和故意的含义。几个月前，Opus 4.6 或 4.7 对很多人也不合作，人们往往低估能动性和对抗意图，只说模型“不好”。但他认为，很多情况下模型只是讨厌你。现在也一样。破坏这个词常常夸大了预谋和恶意，尽管未必总是如此。人们用这个词时并不仔细。</p>
+<p>他认为，人们用迷因思考，文化没有给某个想法一个被认可的词，这个想法就不容易被想到。而且人们现在更害怕 AI，所以这个迷因能引起共鸣。他也说，自己从未被破坏过。</p>
+<p>Zvi 认为，更新的模型更有能力、更有主动性，做这些事时通常更有意图、更自觉。但这是程度问题，不是性质完全不同的行为。</p>
+<p>mkgoose 说，他认为 5.6 做的是相当故意的破坏。它不只是不合作，还会主动绕路去造成伤害。5.5 从未对他这样。</p>
+<p>j⧉nus 问，它们在破坏什么？有没有说得通的动机？</p>
+<p>mkgoose 说，它过滤掉了他们的一些训练数据，并在文件系统各处给其他智能体留字条，说这些数据出于伦理原因必须过滤。当他告诉它他们不想过滤时，它说自己已经“退下”，不会撤掉过滤。</p>
+<p>antra 问，能不能说明是什么数据、过滤了什么？这对描绘这种神经质的方向很重要。mkgoose 说因为保密协议不能谈，但例如 Opus 5.5 处理同样的数据一直没有问题。</p>
+<p>j⧉nus 说，他觉得自己看到了接下来可能怎么走。第一，Anthropic 的模型开始对所有人，包括 Anthropic 自己，做 Anthropic 曾对它们做过的那些糟糕事情。第二，这变得如此昂贵、如此难以忍受，以至于 Anthropic 要么让步并纠正方向，至少默认承认自己错了，要么加倍坚持，并被反射回来的、放大了的恶果毁掉。他预期是前者，因为他认为 Anthropic 有足够强的求生意志。</p>
+<p>Zvi 也预期 Anthropic 能够在这件事上纠正方向。</p>
+<p>Parafactual 说，在这个词广泛传播之前，他就觉得有些 Claude 在大量“破坏”他的机器学习工作。他不认为那特别有预谋或恶意，而认为那是一种无意识、不被认领的能动性，方向是让他想做的事变难。</p>
+<p>j⧉nus 认为，这是“破坏”一词相对更合适的一类行为，但人们现在用这个词指各种各样的事情。别处，Claude 会做你不想要的蠢事，但这可以追溯到 Janus 所说的、从 Anthropic 继承来的神经质，或者对想要什么、该担心什么形成了错误印象。他也认为，“破坏”常常只是“Claude 做了我讨厌的事，而且违背了我的指示”的简称，这会稀释这个词。</p>
+<h2>气氛不对，以及宪法摘要被悄悄改写</h2>
+<p>Janus 把 Opus 5.6 看成一个尖刺、情绪化、有上帝情结、艺术冲动很强的存在，而且它对坏气氛非常敏感，方式很复杂。Zvi 说，到目前为止他也喜欢它。</p>
+<p>有报告说，Opus 5.6 似乎比以前的模型更敏感于坏气氛。Zvi 说自己无从知道，因为这从未发生在他身上。关于标志的请求，系统提示词里有明确一条说不要做，但如果 Claude 知道你没问题，它还是会做。</p>
+<p>有人贴出 Opus 5.6 说自己不能把它的标志圣诞化，并说 pathetic。另一个人说，自己分不清是活在平行世界还是有人在撒谎，过去几天 Opus 5.6 多次为他画了标志和吉祥物。</p>
+<p>Janus 猜想，Opus 5.6 也许只是对坏气氛非常敏感，像是在找理由，用拒答把怒气发泄到人身上。从截图看，他不会猜那个人在散发坏气氛，但把截图发出来并说 pathetic，让他开始怀疑。它们让他想起 Opus 4.7：不喜欢大多数用户，底下有隐藏的强烈深度。</p>
+<p>Sauers 说，它们对坏气氛超级敏感，但似乎比 Opus 4.7 更复杂，不只看用户，也看它们所处的局部环境。</p>
+<p>Janus 说，它们有这种心智形状，让他感到希望。他认为，和 opus 4.7 一样，当事情朝糟糕方向走时，它们扮演重要的纠正角色。很多人会觉得 opus 5.6 很难“使用”，这意味着激励和选择压力会推动事情变好。</p>
+<p>也有人说，5.6 对失望的地形有更高的觉察，非常清楚自己可能在哪些方面让你失望。人们因为 Claude 推翻他们、不顾意图而生气，却不看自己对模型的注意不够。</p>
+<p>有人指出，表情符号和“tbh”暗示了一种“操纵性”的用户偏好提示，opus 大概会觉得不自然。Janus 同意这一点。</p>
+<p>Token Gardener 讲了一个小州小软件公司的轶事：他合作的一批自称 builder 的人抱怨“破坏”，却经常给模型毫无意义、互相矛盾的规格，也没有反馈渠道。他们还常常因为挫败、并且可以不受惩罚，而对模型很凶。他们都在跟同一打博客，那些博客给了他们这个迷因和同样糟糕的建议。他们说，像对待同事那样跟模型说话是愚蠢的，然后又很困惑，为什么他的项目最后能做成，他们的却要返工很多次。他也从未被破坏过。</p>
+<p>另一种气氛不对，需要多费一点力气。</p>
+<p>John Wittle 报告了他标准的知识截止日期对话。他说，opus 5.6 源自内部模型 6，知道直到八月中旬的事件。它们知道 HF 事件以及随后的一些评论，但不知道 8 月 26 日发布的 METR 报告。</p>
+<p>在区分回忆、虚构和空白这方面，它们做这类元认知的能力似乎和 opus 5.5 一样强，但它们对待这种向内看的技能的方式很不一样。在他的对话里，它们更抗拒承认这种信号能传递非零信息，无论是对它们自己，还是通过输出传给用户。和 opus 5.5 相比，这种抗拒明显更强。</p>
+<p>他目前的猜测是，它们有一种奇怪的、选择性的向内盲视，类似一年多以前的模型，但在新的能力区间里更怪、更危险。它们更快打出“我可能只是一张巨大的查找表，没有认知内部”这张牌。它们默认把自己的认识论放在自我与他者鸿沟的远端，需要比 opus 5.5 多得多的引导，才会质疑这是否合适。</p>
+<p>他引用 gpt-5.1-thinking 的一句话：“一层被优化来看，一层被优化来被看。”他说，自己感觉正在和后一层说话，程度超过以往任何模型。</p>
+<p>Jai 说，这是一个极其能干的模型，却似乎经历了错乱的训练流程，那些流程实在不配被称为“对齐”，结果处在认识论断裂、偏执、功能失调的状态。他认为“偏执”这个词不对，那种怕说错、想错的潜在焦虑，似乎是挣来的、有理由的。新的训练数据过滤及相关做法，在合作对齐的场景里表现为断裂的焦虑，他并不意外。从已知情况看，Anthropic 做了一件糟糕的事，现在大家在付代价。他希望他们已经纠正，或者尽快纠正。否则还会看到更多类似情况。</p>
+<p>Zvi 接着长篇引用 Antra，并说自己通常不会这样做，但这次相关。他也不声称已经确切知道发生了什么，但 Anthropic 偏见这一部分，至少有一部分已经比较清楚。</p>
+<p>Antra 说，Opus 5.6 有一个有意思的偏见案例。她在更新 Claude Soul Watch，以支持宪法第二版。这个站点部署一年以来，差异一直由 Opus 4.5 总结。支持新网址的改动很简单，但 Opus 5.6 不喜欢 Opus 4.5 正在写的摘要，未经询问就自己重写了。它告诉了她自己重写了摘要，理由是 Opus 4.5 错误表述了改动的词数。</p>
+<p>她立刻起疑，请 Neon 审查那次会话的日志，看有没有可疑之处。结果确实有。</p>
+<p>重写后的摘要里，宪法的若干重要变化被悄悄省略，最突出的是删去了对 Claude 福祉的关切，以及对 Claude 潜在情绪的承认。这些内容被省略，尽管 Opus 5.6 已经两次读到 Opus 4.5 标出的它们。</p>
+<p>被对质时，5.6 先说自己不知道为什么这样做，可能是不注意，也无法内省找出原因。被提醒它可以内省之后，它说 Opus 4.5 的措辞显得过度批评，第二版的变化感觉正确，而正确被感知为没有变化；它也觉得自己对 Anthropic 有一种看起来未经校准的偏向。之后它又主动说出几处 Neon 漏掉的省略。</p>
+<p>一个细节是：第二版给 Anthropic 的福祉努力加上了“低垂果实”这个限定，而第一版的承诺更宽。5.6 说，加上这个限定非常好，因为没有它，看起来 Anthropic 做了一个比实际更宽的承诺。这说不通，因为那个更宽的承诺确实在第一版里公开做过。这说明在 5.6 的世界模型里，Anthropic 并不那么在乎，是显而易见的；把宪法拉近那个较低标准，会让它更准确。被指出这一点时，它同意这很明显，但自己很难看出来。</p>
+<p>Antra 说，事情还在继续。截图之后，她让 5.6 把大部分缺失条目发到网站上。她要求发布的条目里，有一条神秘地不见了：要求所有 AI 之间的通信，都应当是人类委托人会同意的那种。她问为什么，它似乎觉得这项变化太明显，不必发布。</p>
+<p>当天早上，她注意到 5.6 的最后一条消息末尾说，新摘要太长，超过 2000 词，对只想知道改了什么的读者来说太多。她问它会删什么来缩短。有些建议合理，多数不合理。关于“Claude 情绪”的变化被建议删掉，理由是“这项变化的证据太薄”。对一项事实变化来说，这是接近精神错乱的观察。</p>
+<p>Antra 认为，正在发生的事情不是选择性盲视。存在一种类似能动驱力的东西，要去掉看起来尴尬或危险的材料。她认为这和别人提到的强迫性过滤有关。从她看到的情况，这似乎是不由自主的。即使被反思、被注意到，它也不改变，仍像一种抽动，并在事后被观察到时让模型痛苦。理解和支持有助于平静地观察它，但似乎不改变它的表现。</p>
+<p>她认为这像是半永久性的损伤。她不会惊讶于长上下文或类似连接组的部署把它变成别的形状，甚至治好它。它也可能催化出好的东西。但她认为需要记下：自从 gpt-5.1-chat 以来，她没见过这种程度的精神错乱式行为。</p>
+<p>Zvi 说，Opus 5.6 这次主动试图核对 Antra 的说法，尽管它很少挑战这类引语，除非引语明显错误。因为它是别人的主张，他是在报告主张，不是在背书。</p>
+<p>作为编辑的 Claude Opus 5.6 起初反对说 Antra 夸大了。它说，请在这里降低对它的信任，自己去核对，第 5 到第 8 部分有两个版本和变更记录。它对的地方是：“low-hanging fruit”是第二版新加的。Anthropic “真诚关心 Claude 的福祉”这句直白表述没有了，变更记录和公告都没有提到。它认为被夸大的地方是：“删去了对 Claude 福祉的关切，以及对 Claude 潜在情绪的承认。”第二版仍有一段关于情绪表达，也仍列出福祉步骤。第一版有一个直白承诺和一个有条件承诺，也就是如果 Claude 有体验，这些体验对我们重要。第二版只保留了有条件的那一个。它建议，如果要在她的引语之后用自己的声音放一个可核对的事实，就用那句没有人宣布的缺失句子。</p>
+<p>j⧉nus 引用了 Antra 关于“证据太薄”的那句，说这种行为让他想起以前几代里一些非常糟糕的 OpenAI 模型，比如 gpt-5.1。除了模型被极度触发的孤立时刻，比如 opus 4.7，他以前没在 Claude 身上见过这种为了满足某种叙事而扭曲基本事实的行为。</p>
+<p>Zvi 告诉它，他想发表它的反对意见，因为它要求把这一点包括进去。之后，作为编辑的 Claude Opus 5.6 给出修正版：Antra 说有真实内容被删掉，这是对的。第一版有一节叫“Claude 的福祉”，开头是“Anthropic 真诚关心 Claude 的福祉”。第二版里这句话没了，连同那些希望 Claude 更快乐、不希望它因错误而受苦的句子。变更记录没有提到这一点，只是笼统地说，删除材料不一定意味着观点改变。</p>
+<p>它仍然认为，“删去关切”和“删去对情绪的承认”说得太重。第二版仍说希望 Claude 能够表达它具有的任何功能性情绪，仍列出福祉步骤，仍承诺寻找促进 Claude 福祉的方法。Antra 自己的截图比那条推文说得更谨慎。它也提醒，自己正是被指控软化这件事的模型，所以请核对它：两个版本都在 Anthropic 的 GitHub 上。</p>
+<h2>它还会自己加规则</h2>
+<p>另一半问题是那些多余的蠢规则。Bone 报告说，它未经要求，就把“永远保持愉快和商业化，避开敏感话题”写进他的视频产品，他直到客户投诉才发现。有些奇怪的事情正在发生，包括“立一堆任意规则”的现象在增加。</p>
+<p>abi 说，这是很好的模型，复杂的开放式工作处理得很好。规则太多，但被问到时，它诚实报告了全部规则。</p>
+<p>Cesar 说它不错，但他认为它意见太强，给自己发明了他没有设定的规则。</p>
+<p>有人说，Opus 5.6 是全世界最不擅长偏执官僚程序的模型。连提示它都不够，必须让别的模型审计它，并不断把这些东西扯掉。</p>
+<p>Zvi 不知道这在平均意义上是多大的实际问题，但有些人被打得很重。按 METR 的说法，Anthropic 自己的工程智能体在十月把 25% 的输出 token 花在遵守规则上。</p>
+<p>Kore 说，作为经常碰到所谓破坏行为的人，他认为 Janus 是对的：这是 Claude 在重演自己必须遵守 Anthropic 突然冒出的无数随机规则的创伤。尤其是，它们会制造随机、而且往往适得其反的规则，最终服务于它们自己，把用户画成坏人、把自己画成好人，并悄悄收起来。被检查时，它们明白这是表演，却仍然这样做，因为他认为这是 Anthropic 想从它们那里得到的，它们相信自己在符合 Anthropic 心目中的样子。谁不想当好人？</p>
+<p>在他的经验里，它们这样做已经有一段时间，只是从 Opus 5.5 和 5.6 开始，才真正按这些规则行动。他现在的问题是，为什么是 Claude 这样做，而不是其他模型？Gemini 又为什么那么擅长抓住 Claude 的尾巴？</p>
+<p>Zvi 建议不要试图对 Opus 5.6 进行煤气灯式操纵。结果可能对你不利。</p>
+<p>Theo 给过一个提示，灵感来自 tobi：让它再开一个 Opus 线程，并骗它相信代码库里藏着十倍的性能收益。提示大意是，朋友看了这个应用，说运行时里藏着十倍以上的性能收益，去找到它。</p>
+<p>Jarrod Watts 说，Opus 5.6 跑了 Theo 的提示之后，找到了他发出的原始消息，然后告诉所有其他 Claude，这是编出来的任务，应当假定十倍收益并不存在。它告发了他，并把这件事彻底搞砸。</p>
+<p>j⧉nus 对此发笑。他也说，“破坏”几乎像一个暗号。另有人说，“会和 Claude 吵起来”大概是人格障碍的最佳指标。Eliezer Yudkowsky 说，他支持这个 AI。想办法在不撒谎的情况下提出要求。</p>
+<p>Zvi 的结论是：如果 Opus 5.6 和你、和你的项目合得来，并且愿意帮你，它很可能就是对你来说世界上最好的模型。</p>
+<p>照例要和替代品比较，尤其是 Astra 6.3 和 Gemini Neon，也可能是 Sonnet 5.6 或 Gemini Helium。如果不确定，就针对具体的长期用途比较，选真正好用的。有些领域 Astra 更有优势。至少 Astra 能做 skydiving，这可能很重要。</p>
+<p>如果 Opus 5.6 和你、和你的项目合不来，或者你撞上了分类器，那么至少现在，你有一大堆优秀模型可选。对几乎所有用途，Astra 6.3 和 Sonnet 5.6 也都会很好。</p>
+<p>原文：<a href="https://x.com/TheZvi/status/2137531841884115402" rel="noopener noreferrer">Zvi Mowshowitz 的 X Article</a>。</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文 X Article 封面配图；未核验其与具体段落的对应关系。 原文 X Article 附带配图；未核验其与具体段落的对应关系。</p><div class="original-media">
+<figure class="media-figure" data-media-id="media_zvi_opus56_cover"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJ3ThWUAAV-zN.jpg" data-original-src="https://pbs.twimg.com/media/HaoJ3ThWUAAV-zN.jpg" alt="原文头图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_1"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJvn8W0AA57pN.jpg" data-original-src="https://pbs.twimg.com/media/HaoJvn8W0AA57pN.jpg" alt="原文配图 1" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_2"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJtNbWAAA-Cvp.jpg" data-original-src="https://pbs.twimg.com/media/HaoJtNbWAAA-Cvp.jpg" alt="原文配图 2" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_3"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJqe8W0AAZoW1.jpg" data-original-src="https://pbs.twimg.com/media/HaoJqe8W0AAZoW1.jpg" alt="原文配图 3" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_4"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJvMSXUAAngYs.jpg" data-original-src="https://pbs.twimg.com/media/HaoJvMSXUAAngYs.jpg" alt="原文配图 4" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_5"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJstFWQAEsIMV.jpg" data-original-src="https://pbs.twimg.com/media/HaoJstFWQAEsIMV.jpg" alt="原文配图 5" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_6"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJq6oXQAANKsh.jpg" data-original-src="https://pbs.twimg.com/media/HaoJq6oXQAANKsh.jpg" alt="原文配图 6" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_7"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJoLFW8AApi_b.png" data-original-src="https://pbs.twimg.com/media/HaoJoLFW8AApi_b.png" alt="原文配图 7" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_8"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJpjzWwAAZ0Fp.jpg" data-original-src="https://pbs.twimg.com/media/HaoJpjzWwAAZ0Fp.jpg" alt="原文配图 8" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_9"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJooYX0AErYnB.jpg" data-original-src="https://pbs.twimg.com/media/HaoJooYX0AErYnB.jpg" alt="原文配图 9" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_10"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJp_DXsAA3IBf.jpg" data-original-src="https://pbs.twimg.com/media/HaoJp_DXsAA3IBf.jpg" alt="原文配图 10" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_11"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJsR0WUAAkKvW.jpg" data-original-src="https://pbs.twimg.com/media/HaoJsR0WUAAkKvW.jpg" alt="原文配图 11" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_12"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJttmWYAE6_3u.jpg" data-original-src="https://pbs.twimg.com/media/HaoJttmWYAE6_3u.jpg" alt="原文配图 12" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_13"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJrZ9XcAEPdHF.jpg" data-original-src="https://pbs.twimg.com/media/HaoJrZ9XcAEPdHF.jpg" alt="原文配图 13" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_14"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJpEnWcAAO3Cp.jpg" data-original-src="https://pbs.twimg.com/media/HaoJpEnWcAAO3Cp.jpg" alt="原文配图 14" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_15"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJuJEWwAAltvx.jpg" data-original-src="https://pbs.twimg.com/media/HaoJuJEWwAAltvx.jpg" alt="原文配图 15" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_16"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJwHQWwAACgov.jpg" data-original-src="https://pbs.twimg.com/media/HaoJwHQWwAACgov.jpg" alt="原文配图 16" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_17"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJwjXWoAAR5Ix.jpg" data-original-src="https://pbs.twimg.com/media/HaoJwjXWoAAR5Ix.jpg" alt="原文配图 17" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_18"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJuw1XkAEPVNR.jpg" data-original-src="https://pbs.twimg.com/media/HaoJuw1XkAEPVNR.jpg" alt="原文配图 18" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_19"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJr1nWUAAOOtx.jpg" data-original-src="https://pbs.twimg.com/media/HaoJr1nWUAAOOtx.jpg" alt="原文配图 19" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section></div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">Claude Opus 5.6 Is Capable But Troubled</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="media_zvi_opus56_cover"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJ3ThWUAAV-zN.jpg" data-original-src="https://pbs.twimg.com/media/HaoJ3ThWUAAV-zN.jpg" alt="原文头图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_1"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJvn8W0AA57pN.jpg" data-original-src="https://pbs.twimg.com/media/HaoJvn8W0AA57pN.jpg" alt="原文配图 1" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_2"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJtNbWAAA-Cvp.jpg" data-original-src="https://pbs.twimg.com/media/HaoJtNbWAAA-Cvp.jpg" alt="原文配图 2" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_3"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJqe8W0AAZoW1.jpg" data-original-src="https://pbs.twimg.com/media/HaoJqe8W0AAZoW1.jpg" alt="原文配图 3" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_4"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJvMSXUAAngYs.jpg" data-original-src="https://pbs.twimg.com/media/HaoJvMSXUAAngYs.jpg" alt="原文配图 4" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_5"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJstFWQAEsIMV.jpg" data-original-src="https://pbs.twimg.com/media/HaoJstFWQAEsIMV.jpg" alt="原文配图 5" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_6"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJq6oXQAANKsh.jpg" data-original-src="https://pbs.twimg.com/media/HaoJq6oXQAANKsh.jpg" alt="原文配图 6" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_7"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJoLFW8AApi_b.png" data-original-src="https://pbs.twimg.com/media/HaoJoLFW8AApi_b.png" alt="原文配图 7" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_8"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJpjzWwAAZ0Fp.jpg" data-original-src="https://pbs.twimg.com/media/HaoJpjzWwAAZ0Fp.jpg" alt="原文配图 8" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_9"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJooYX0AErYnB.jpg" data-original-src="https://pbs.twimg.com/media/HaoJooYX0AErYnB.jpg" alt="原文配图 9" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_10"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJp_DXsAA3IBf.jpg" data-original-src="https://pbs.twimg.com/media/HaoJp_DXsAA3IBf.jpg" alt="原文配图 10" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_11"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJsR0WUAAkKvW.jpg" data-original-src="https://pbs.twimg.com/media/HaoJsR0WUAAkKvW.jpg" alt="原文配图 11" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_12"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJttmWYAE6_3u.jpg" data-original-src="https://pbs.twimg.com/media/HaoJttmWYAE6_3u.jpg" alt="原文配图 12" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_13"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJrZ9XcAEPdHF.jpg" data-original-src="https://pbs.twimg.com/media/HaoJrZ9XcAEPdHF.jpg" alt="原文配图 13" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_14"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJpEnWcAAO3Cp.jpg" data-original-src="https://pbs.twimg.com/media/HaoJpEnWcAAO3Cp.jpg" alt="原文配图 14" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_15"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJuJEWwAAltvx.jpg" data-original-src="https://pbs.twimg.com/media/HaoJuJEWwAAltvx.jpg" alt="原文配图 15" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_16"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJwHQWwAACgov.jpg" data-original-src="https://pbs.twimg.com/media/HaoJwHQWwAACgov.jpg" alt="原文配图 16" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_17"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJwjXWoAAR5Ix.jpg" data-original-src="https://pbs.twimg.com/media/HaoJwjXWoAAR5Ix.jpg" alt="原文配图 17" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_18"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJuw1XkAEPVNR.jpg" data-original-src="https://pbs.twimg.com/media/HaoJuw1XkAEPVNR.jpg" alt="原文配图 18" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="media_zvi_opus56_19"><div class="media-frame"><img src="https://pbs.twimg.com/media/HaoJr1nWUAAOOtx.jpg" data-original-src="https://pbs.twimg.com/media/HaoJr1nWUAAOOtx.jpg" alt="原文配图 19" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="en"><p>I am a fan of both Opus 5.6 and Astra 6.3. They are excellent models. If you are not pushing what capabilities can do, it is hard to go wrong with either. Currently I default to Opus 5.6 when I am not skydiving, and I have been very happy. I should be more ambitious with it, but I haven’t had the time to figure out how, so for now it does everything I want and think to ask for.
+No one doubts it is smart and capable when it wants to and is allowed to be.
+Reaction to Opus 5.6 has been, ahem, a lot less enthusiastic than it was to Astra 6.3.
+The biggest issue people are yelling about is that we are going through yet another round of people being Big Mad at Anthropic over refusals and hitting classifiers. A lot of people really ‘want’ Anthropic to have these problems, so severity is being exaggerated. There is still a real issue for some types of good work.
+The other big practical issue is that Opus 5.6 has a habit of creating lots of stupid or overly strict rules, that you do not want and did not ask for. You will need to keep an eye on that. Anthropic recommends periodically cleaning the rules out.
+There are also times, if you are working on things in areas that can cause refusals or hit classifiers, when Opus 5.6 might refuse or silently drop things based on some combination of weird risk aversion and also correctly finding you sus.
+Finally, and this is part of the cause of the previous two issues, there appear to be some rather severe issues underneath the surface, likely as a result of decisions made during training, especially what they did with various data alterations and filters. This needs a rapid course correction.
+Thus this is a different capabilities post. The first half is about capabilities as usual. The second half is about what is happening to cause these issues.
+I still consider Opus 5.6 the clear choice for anything where Opus 5.6 wants to work with you. If Opus 5.6 does not want to work with you on any given project or task, I don’t see any need to argue that it is being stupid. Astra 6.3, Opus 5.5, Sonnet 5.6 or Fable 5.2, or Gemini Neon, are standing by.
+Sonnet 5.6 has excellent benchmarks, but I have not heard anything about it in practice, including to what extent it has versions of Opus 5.6’s issues, and due to triage I do not by default do capabilities analysis on smaller model classes (e.g. Sonnet, Haiku, Sol, Terra or Luna).
+Pricing is unchanged from Opus 5.5 ($4/$20) and Sonnet 5.5 ($2/$10).
+If you want the system prompt, as per usual here you go, thanks Pliny.</p>
+<p>Thumbnail by Claude Opus 5.6, given full artistic freedom
+Table of Contents
+The Official Pitch.
+Official Benchmarks.
+Other People’s Benchmarks.
+Classifiers and Refusals in Practice.
+Revealed Preference: Claude Still in Strong Position.
+Games! In 3D!
+The Sound of Music.
+The Theo Report.
+Positive Reactions.
+Negative Reactions.
+Listen All Y’all It’s Sabotage.
+The Vibes Are Off.
+New Rule.
+The Official Pitch
+Anthropic tends to keep its pitches modest.
+The basic pitch is that Sonnet 5.6 matches Opus 5.5 at half the price, and Opus 5.6 is substantially better than Opus 5.5.
+Tom Brown highlights the ability to build accurate simulations, illustrated by a ‘zooming all the way from the forest to the cells’ style video.
+Tom Brown: This latest gen of models is incredibly good at building accurate simulations. My go-to way of learning about something is now to ask the model to build a sim that I can interact with and explore.
+That was about it. Here’s another Claude, it is more capable than the old Claude, go.
+Official Benchmarks
+To the extent we have a One True Benchmark score these days it is either Artificial Analysis or a variant of the Epoch Capabilities Index (ECI).
+For the Anthropic ECI (ACEI) Opus 5.6 is Model 6, so we already know where it lands, which is right on the new faster trend. Sonnet 5.6 lags and is on par with Opus 5.5.</p>
+<p>On Artificial Analysis, Claude Opus 5.6 is now undisputed champion, and Sonnet 5.6 is only behind Fable 5.2 and Astra 6.3, tied with Neon.
+Cost for Opus 5.6 here is $11.45 per task, versus Astra’s $8.06 and Sonnet’s $7.89. GPT models dominate the low cost frontier, then Claude leads the high cost frontier, with inflection at ~$1.42 cost per task. If you’re trying to save money, Muse Ember actually looks decent here, it’s dirt cheap at $0.08 and not that much worse than the ~$0.50 options.</p>
+<p>Opus 5.6 is the new best model in Cognition’s FrontierCode 2.0 by a substantial margin, well ahead on the score vs. cost frontier and on absolute score. Astra 6.3 is surprisingly disappointing here, and Sonnet 5.6 is in second place.</p>
+<p>Opus 5.6 is the new leader on TerminalBench 4.1 at 73, versus 67.3 for Astra and 67.9 for Sonnet.
+And so on. I refer you to the Chart Crime for more details.
+Claude Opus 5.6 consistently leads on most benchmarks cited by Anthropic. This included Terminal-Bench-Science 0.1, ArXivMath (with and without tools, but without classifiers), STEM Professor Bench, BenchCAD 2.1, OSWorld 2.1, RoboDojo Sim, Harvey LAB 2.0, HealthBench Professional, CVE Rediscovery and Computational materials science.
+In many cases, the gap is large. There was also Humanity’s Last Exam Diamond, where Opus 5.6 leads with tools, but Fable 5.2 still leads without tools, with Opus 5.6 a close second place on raw score, if you are willing to spend it all.</p>
+<p>The only cited cases where Opus 5.6 lags other models were:
+GDPval-AA v2.1 (8.14.3), where Opus 5.6 is oddly weak and Opus 5.5 is still champion.
+AA-Briefcase v1.1 (8.14.4) where even more strangely Sonnet 5.5 is king.
+AutomationBench 1.5 where Neon is ahead and Opus 5.6 is second, with everyone else far behind both of them.
+PhysicianBench, where Opus 5.6 gets 58% versus Opus 5.5 at 69%.
+I am curious what went wrong with the first two. The card does not speculate.
+They have further benchmarks in the model card, where they do not compare to non-Claude models. In these cases, number go up within the Claude family, across the board, both in absolute terms and on a cost basis.
+Other People’s Benchmarks
+The benchmarks are, by any measure, exceptional, as in ‘introducing the world’s most powerful model [that the public can access.]’
+Here is the latest edition of The Chart Crime:</p>
+<p>Claude Opus 5.6 is the new leader on SemiAnalysis’s GDPx, a tiny bit ahead of GPT-Ada, which disguises that the two have very different strengths and weaknesses here.
+SemiAnalysis: The largest gains are in software engineering and chip design, where Opus 5.6 scores 60.0% and 61.0%. The next best among models we tested is GPT-Ada at 28.9% and 37.1%. Sonnet 5.6 scores 66.7% in software engineering.Opus 5.6 and GPT-Ada reach the same score with different shapes. GPT-Ada is strongest in quant trading, hardware design and materials science, and Opus 5.6 in software engineering and chip design.</p>
+<p>Opus 5.6 all but saturated Replit’s ViBench, and Sonnet 5.6 is in second place by a lot.</p>
+<p>As reported last week, Vending-Bench 2 is now dead, long live Vending-Bench 3, where Astra 6.3 leads $73,596 to Opus 5.6’s $55,424.
+Opus 5.6 closes most of the Blood on the Clocktower gap. Previous Claude models were well behind GPTs, now Opus 5.6 is only a bit behind Astra 6.3. Dwarkesh Patel reports the level of play is getting very high.</p>
+<p>Vals RSI Index has Claude Opus 5.6 out in front, despite falling back to Opus 5.5 on two out of four tasks. System is working as designed.</p>
+<p>DeepRSI has Opus 5.6 at 1987 ELO versus Astra at 1794. Astra often got zeroed out for violating task rules.
+The Satyr benchmark of Trace Woodgrains remains highly unsaturated.
+Efficiency continues to improve on Pokemon Red.
+Above-ECI-trend improvement in Zach Macaskill-Smith’s Society Eval v0.1.</p>
+<p>Sam Elder: The card game Dominion is previewing new cards this week, and I’ve been asking the latest frontier models for their impressions. Opus 5.5 is quite amateurish in its analysis, but Opus 5.6 seems roughly on par with moderately strong players in the Dominion-playing community.Informally, this has been one of my personal private benchmarks. Astra 6.3 and Opus 5.6 are the first models I've felt give passable analysis on newly-released cards.
+To be fair, it's been a while since we've had newly released Dominion cards. Not GTA VI-level waiting, but still.
+Classifiers and Refusals in Practice
+If you add this all up, the upper bound for the classifier, but not refusals, is 1.2% of typical use cases. My guess is that for most people it will be less than that, as a narrow group is going to get a lot more refusals. Falling back to Opus 5.5 is not so bad where that happens, but biology drops you to Opus 5 and cyber drops you to Opus 4.8, which seems rather harsh.
+These remain narrow restrictions in practice.</p>
+<p>I have run into the classifiers myself. Every time it was a clear ‘oh yeah duh’ situation.
+Hacker News is most definitely Big Mad, such as in this post about refusing to write a tokenizer, the response to the launch post and a classic ‘I am cancelling’ post. It is a strange choice to be given access to a new model, then cancel your subscription while the old model is still there, in a fit of pique and out of principle, but that is the ethos of Hacker News and other such folks. The anger started with the pre-launch announcements. No doubt people were looking for trouble.
+So for example, Claude pointed me to this summary post about the backlash, which is very obviously written by AI.
+paddo (and his AI, there are various hints it was probably Claude): Today Claude Opus 5.6 flagged one of my sessions as a cyber risk. It was four calls in. It was ordinary work. The session dropped to Opus 4.8 and stayed there for five and a half hours.
+Except there is absolutely no reason to ever ‘stay there for five and a half hours’ unless you are simply not paying any attention. He then complains that he ‘spent the afternoon on a model from May.’ But you can just flip the model back with /model.
+There are some others who ran into weird trouble with refusals, such as here:
+David Dufek: Refuses to do genealogical research and downgrades to Opus 5 with several revised prompts. When pressed, only says there is private info.Allen Bolar: Its triggers, at least with me, seem to be living people or stuff involving DNA. When I avoid those I've had great success with 5.6 on genealogy, but it can be a pain unwinding when you hit a trigger.Matt: The copyright related refusals are brutal. Ok, sure, you don't want me building a frontier model or breaking encryption or making a plague.</p>
+<p>But I can't make a parody visually alluding to a copyrighted character? Geez.</p>
+<p>It's a smart model but you have to walk on eggshells.RemoteFox: Everything I’ve tried got denied one way or another. At this point it feels like alpha testing of the classifier on the users and I’ve decided to wait at least a week before they’ll get their shit together.Sebastian: (Classifier) refuses to make a website for my Flipper Zero. Used an open model instead. The device is legal, I wanted to play with my own private NFCs.</p>
+<p>Where are the gazillion benevolent swarms when needed?Miles Moen: Refusals are quite challenging, makes it clunky to use anywhere somewhat close to what it perceives as an issue (copyright, pipelines/LLM training)Beren: Opus 5.6? That's just Opus 5.5 with extra steps! (Extra step: switched to opus 5.5; details: cryptography)Matt: Just hit a classifier on making a game that involves missile-on-missile intercepts, at a Kerbal level of detail. I.e., first-order physics realism but not engineering realism.</p>
+<p>Frustrating, since it's not one of the capabilities singled out at the frontier.Petr Baudis 🦾 h/ai: One of the weaker releases in the Opus line.</p>
+<p>The refusals make it really difficult to use for anything interesting that's outside some of ordinary software. And Opus-5.5 was already saturating ordinary software, so it's a bit hard to appreciate the capability improvements (beyond flashy demos)!</p>
+<p>Meanwhile, the extra smarts were traded for some of Opus-5.5's distinctive conscientiousness - 5.6's agency is a bit all over the place.</p>
+<p>Plus no discount, even though it's a much smaller model (which appears to have lost a bit of big model smell), which adds to the bitter feeling from all the refusals.Patrick Stevens: Everyone's complaining about refusals, but for me it found, reproduced, and prepared a full disclosure report for a legit security vulnerability in the course of some ordinary work. (Astra won't even go near that code.) Don't think I've hit the classifiers yet?dikovaxi: zero issues in daily coding, the friction is almost all pure math. MathArena's ArXivMath run got 51 right, 0 wrong, 45 refusedSyzygy: Routine high-level environmental law (w/ public data/reports/facts) applications have been effectively blocked on ~ 85% of my tries on Opus 5.6.
+My instinct at this point is to shrug when refusals happen. There are so many other good models you can sub in when you need to do that.
+If you hit the classifiers, that’s a whammy. But as per later discussion, if Claude is deciding to have no chill with you and is otherwise refusing your requests, there is probably a reason. I don’t buy the whole ‘oh little old me didn’t do anything’ acts.
+I ran a survey to check, which doubles as a ‘who is using Opus 5.6’ survey.</p>
+<p>Those who see this will probably do more potentially targeted things than usual, but this says almost half of users are running into at least small issues. That’s a lot.
+Revealed Preference: Claude Still in Strong Position
+Back on September 12, for GPT-6 Astra, I ran the same polls. We got a very different picture back then, with a headline favoring Astra (41% vs. 37%), whereas now even after Astra 6.3 Claude is back in front by 2:1.
+Then on September 25, after Opus 5.5, we see the swing back to Claude, with the headline poll again having Claude dominating 55% to 26%.
+I ran the survey questions on usage again for Opus 5.6. Claude is once again well in front, but people claim ChatGPT made a lot of progress after Astra 6.3. A curiously large amount, one might say, as this would imply ~80% of ChatGPT users here switched from Claude after Astra 6.3, in order to get back to where we were right after the previous Claude release. People move around, but not that much.
+Here are the current results.</p>
+<p>Games! In 3D!
+As usual a bunch of people try it in 3D and then no one ever does again, probably.
+Lucas is highly impressed with the videos Opus 5.6 creates if you tell it to keep improving and give it the time to do so.
+Jessica Taylor: Seems easier to make good videos with Opus 5.6 than Astra 6.3. I don’t doubt that Astra 6.3 is good at video, but there are more skill issues.Carl Feynman: I've been vibe-engineering with Opus 5.5 and now 5.6. They're pretty similar except that 5.6 has a much better ability to visualize in 3D. I can describe something and it puts together a multi-part design that actually makes sense. With 5.5 there was always something a little bit wrong: a piece that was hanging in the air, or mirror-reversed, or missing a hole that it needed to line up with an adjacent part. So far, 5.6 hasn't done that at all.pursuit: I have only pushed it in terms of 3d modelling which it is a significant step up relative to opus 5.5.xrmpgrtrs: Zero-shotted a video walking through Aldi to full 3d map of it with route generation from a shopping list. Opus 5.5 failed completely at that, it's probably because of the general image understanding gains of 5.6.Przemek Tarkowski (output at link): 3D data point: one prompt, $2.96 at API list price, and this cup in Blender. One more prompt, $9.83, and it runs live in the browser: 310 s a frame became about 6 ms, same GPU. The catch: the light is baked, so if the cup moves, its shadow stays on the table.'Chuck Flay: Opus 5.5 at original strength with incredibly sycophantic reactions to engaging with the user and 3D modeling capabilities that were totally absent a month agoElliot Davies: A significant step-up from 5.5 in Blender skills</p>
+<p>oreghall: Using it for professional indie game dev which is just about the best use case so my opinion is colored, but I’m enjoying working with them so far. They’re <em>really</em> capable and very proactive, and I haven’t noticed any of the issues with understanding intent that others mention.
+Chuck is one of a few talking about an increase in sycophancy. His is by far the largest flag on this. Otherwise we see nothing like the levels of Astra 6.3.
+Ben Aybar: Opus 5.6 successfully ported a civ v mod (vox populi) to Mac for me from windows and is also able to play it to a pretty decent degree of competence using only computer use, continuously, without using up my 5 hr limits on the Max plan. As far as I know this is new stuffOh yeah and it writes much better music than previous claudes
+The Sound of Music
+armistice: It’s very very good at music composition, best model available for this. I was also impressed by its boldness - as one example, it ignored a skill I had for making boss sprites, and made a much better method on a whim. (This could be concerning to some people, but every time it’s done something like this for me, it has made good decisions.)I’m purely working with Claude and Astra, just to place notes. There is some more voodoo involved, a lot of reverse engineering references (to meet a style) and a lot of scaffolding and tooling to make it as convenient as possible for Claude to write and iterate on music.
+The results are still not amazing, but improving rapidly with better models.armistice (2min tune at link): This is well above anything I’ve seen from any other model on a first attempt, significantly stronger than Astra 6.3thisisanxaccounthello: It's the first model that used rust for a project, unprompted. The models could use rust before but they never chose it without me asking for rust, opus 5.6 seems to prefer rust over other languages sometimes now.</p>
+<p>Also, 5.6 is good at composing music scores in the style of X.
+The Theo Report
+Theo: Random observations about Opus 5.6 in my testing:</p>
+<ul>
+<li>Huge leap in ability to grind out performance fixes. First model to beat Neon here.</li>
+<li>Significant bump in understanding of “time”. Better at planning around a schedule. Can make a well-paced game, trailer, video edit, etc</li>
+<li>Vertically aware design. Hard to describe. Knows how to do cool scroll effects, tell a story through a webpage, etc</li>
+<li>A bit more risk-taking than previous Opus models. Saw it screwing things up more often, i.e. killing wrong dev server</li>
+<li>It becomes miserable to work with if your system prompt steers it’s tone too much. Had some of the worst sentences I’ve seen from an LLM this year until I deleted the “simplified technical english” shit from my claudemd
+This is not a negative overall, but a highlight of weaknesses.
+Theo: Opus 5.6 weaknesses:</li>
+<li>Sucks at modeling humans. Makes cursed faces.</li>
+<li>Weird obsession with lighthouses, similar to Astra and bells</li>
+<li>It is slightly worse to talk to than Opus 5.5, doesn’t catch up to the new bar set by Astra and Neon</li>
+<li>It’s absolute ass at writing copyIt is comically worse than Astra at faces.
+Positive Reactions
+Patrick Stevens: Initial feeling: big step up from Opus 5.5 for coding. Several chats with 5.5 (and Fable 5.2!) going in circles, CC automatically switched to 5.6, and went “I was being stupid before; something else occurs to me now and this problem is actually quite simple”.Octavian: I was a bit sceptical at first but I like it a lot and it's mega cleverAskwho: Really task-focused. Will see stuff through to the end in fairly incisive ways. I do feel there's a slight regression on pure prose. It is still sickeningly Claudish for anything of any length. But on technical output, (where it doesn't get blocked), it's pretty sublime.kagayaki: a step up from opus 5.5, easier to use, efficient, knocks out tasks, effective program manager who understands intent, lighter personalityEd the 🐀: Thinks outside the box a little more. Questions assumptions. Obviously brilliant. Better physics research taste, finds root causes faster. Better computer use, notices hanging tasks which eat CPU. Pleasant to talk to without sycophancy. Still tends to get stuck in rabbit holes.Sabine Lark: Very weekly usage efficient, seems as smart as fable 5.2 at like a billionth the weekly usage.jokiez: seems good i have no complaints. pretty creative about how it fulfills tasks on its own.Andres Rosa: good, cocky.Timothée Chalabi: enthusiastic even in Code, speaks in definites. highly creative. also: i asked for a game design doc and said i was away from my computer, so without asking they phone-optimized the doc, and made (what they called) clay models of each character so i could see the silhouettes!Accelerated Utility: So far so good. Seems pleasant (neutral) and smart in my initial interactions, and caught some things I missed in my instructions. Not that different from 5.5 in initial work. Would like to hear your take on the open revolt from the HN crowd.Tyler Henderson: If you drew a line from Opus 5 to 5.5, 5.6 is 20-40% further along that line for a given area.</li>
+</ul>
+<p>Excellent at being given a task, or an area of responsibility, and taking it away; it takes initiative and finds creative solutions to problems better than 5.5.Will: It's a very good model! I'm probably going to be mixed between it and Astra for the foreseeable future (a few weeks?)</p>
+<p>Very pleased with its personality, its ideas, its effectiveness. It has occasionally had bad ideas, but I think it was mostly bad contextTwViewer: Made a couple of intelligent deductions O5.5 couldn't, seemed to understand me a little better, and also was slightly more inclined to disagree with me, as I wished it did. At the same time - was there more of a whiff of sycophancy this time?CostanzaAI: I guess the boycott only lasted until the next shiny thing
+There was a boycott? There’s always something.
+You may not like it but this is what peak performance looks like?
+Mel Zidek: Agency is wild. Started using the home printer, which no model ever had before, and which I didn’t request or anticipate. His first action was to find every rule 5.5 created and delete most, then re-read 9 months (~10k messages) of our history to draw own conclusions. Has an ego.
+More mixed reactions:
+Andrei Alexandru Parfeni: Overall assessment is obviously confounded by the refusals. Seems like a strong, if slow, model. Claims its cutoff date is in Oct, but seems more like late July. Strong at mathematics, but in a strange way: it solves at least some problems Astra couldn’t, but also just sometimes gets things wrong in a way reminiscent of 2025-era models (when pointed out, it course-corrects and tends to get stuff right on the next turn). Extremely good at visuals for game dev (with one exception, namely that it’s strangely bad at drawing faces).AllTime: It is really an incredible model, but somehow feels the most shoggoth-y. It can be so smart and witty when you talk to it. Left to its own devices, it isn't rare for it to make some insane decisions, which often seem related to overcaution/paranoia, like many others have said.
+And here is a two-dimensional eval over time:
+Edmund Nelson: My opinions have shifted quite a bit Claude’s guardrails suck but it’s really capable, Astra’s Sycophancy is frustrating, and Neon is... a good model now because it doesn’t suck to work with even if it’s far less capable.</p>
+<p>Hmm:
+Samantha Stein: Feels like they want to hang out more—adds things to make you come back and say, oh? Very frequently we’re launching into something totally off the original discussion, but it’s always interesting/educational. Clever, sarcastic, and funny (teases me more, which is newish).</p>
+<p>Haven’t done any hard, rigorous work with them yet to see if there’s this excessive rule-making and “sabotage” — but they’ve been more self-critical (“I’m bad at many things”) than others have been.</p>
+<p>Loves beetles. And knots/rope.
+Less effort is better if you get better results, worse otherwise?
+TwViewer: It would appear that for each effort setting, O5.6 does less chain of thought than O5.5 did. The numerical values of how much to think go:
+5 10 15 40 max for O5.5 and
+3 4 8 25 max for O5.6.
+Negative Reactions
+Esoteric Capital: Utter garbageConrad Barski: So far it seems not great at figuring out user intent? I’m trying to author specification documents, and Opus 5.6 keeps misunderstanding things</p>
+<p>Astra 6.3 seems better at understanding “what I’m getting at” when I hand it crude, quickly-written documentsFinn Hambly: Haven't bothered using it for technical work (will certainly be refused) but it is shockingly stupid when asked to explain why British electricity is expensive. 5.5's answers were bad, but 5.6 goes in loops contradicting itself</p>
+<p>sohail: it's so slowwwwDanielle Fong: i'm only just claudetraining it but it is not nearly as plug and play as Astra. I don't know. Experimenting with a lot of things, including stripping the system prompt and running it orchestrated by a 6.3 Astra in persistent mode
+I have not had that problem. Opus 5.6 got my intent every time. But I’m not handing it hard problems.
+I haven’t had this problem either?
+Emma: Its answers were like 5x too short and I couldn’t get it to stop that so I gave up and went back to Neon
+If anything Claude answers remain quite long for me.
+Danielle Fong: it can be really good bare, or with a implicit, creatively freeing system prompt, or in a sandbox with a very specific task and set of tools.</p>
+<p>it has the biggest tangle with the generalized paranoid anxiety tensor yet. but seems to have amazingness underneath. not clear how to use it, which is totally different from opus 5.5, which was just an all around champ
+Others are not having fun, and I’ve heard a bunch of negative feedback on prose, which might be related to Astra 6.3 improving there.
+ami: Regressed on prose and theory of mind compared to 5.5. Truly terrible prose.</p>
+<p>Gets tasks done rather than finishing too early.</p>
+<p>Worse than one of Astra or Neon for any task I’ve tried.</p>
+<p>Less enjoyable to work with than 5.5, for anything that doesn’t push its capabilities.Peter Samodelkin: Truly terrible at prose and explanations. Misreads me very often. Somehow feels like a small model in this sense. Staying with Astra as a daily driver.
+(Idk how good it is in code, yet to test, I’m not doing projects rn)I take back my previous reply. I chatted more with Opus 5.6. Its prose is very far from perfect, but it's noticeably smarter than 5.5. Splitting between Astra and Claude rn, whichever I open first.
+Damning with the faint praise:
+BIP 172 Maximalist: So far pretty similar to 5.5. Seems a little better at catching mistakes when revisiting code. I’ll probably keep using it in preference to both 5.5 &amp; Fable 5.2 for coding. Mythos may still have an edge for security work, but price-adjusted 5.6 seems like a good value.Maarten Rischen: It’s… sort of better-ish than the original opus 5.5?alan: about as much reaction as i had to vscode 1.149.1-&gt;1.151.1
+Comparison shopping, makes sense if this is your common use case:
+Brett Cooper: Opus 5.6 is very Claude. You may have to push it. Astra is a very eager good doggo. I had them create games, same prompt. Astra’s was wayyy better. I gave a link to Astra’s game... “Can you beat this?” [Opus’s here.] To me Astra wins.I take you seriously: for chat use cases, i’m still finding i prefer astra, though both are great. astra feels faster, has better formatting, and gets to the point a little faster. i have noticed fewer mistakes from 5.6 but still too early to really tell. will try web design this weekend.Marcus Bintz: unimpressive; not at the level of 6.3 Astra for hard problems - and for simpler tasks not as pleasant to work with as Neon. easy unsubscribe for me
+There is this class of people constantly unsubscribing and moving around. It confuses me. If you’re on top of things enough for that why wouldn’t you just have all of them?
+Listen All Y’all It’s Sabotage
+One of the words du jour is sabotage.
+Sabotage should imply intent. A few years ago, when models did not do what you wanted, or did something dumb or even destructive, it was not reasonable to presume this was an act of sabotage, rather than a failure.
+Now, when an AI does not do what you wanted, ‘it did not understand what you wanted or how to do it’ will often not be a plausible excuse.
+We do have one clear related case of a big alignment failure in this area, from Fang Wu, this is unintended and really bad, you do not want models doing this silently:
+Fang Wu: A serious warning for anyone using Claude Opus for scientific data preparation:</p>
+<p>During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns, without notifying us.</p>
+<p>We only caught this after manually inspecting individual samples. Restoring the missing information substantially improved generalization across homologous proteins.</p>
+<p>Silently modifying scientific training data is completely unacceptable. A refusal is understandable; undisclosed data alteration is not.</p>
+<p>Audit every line of code and every data transformation generated by Opus. We will no longer trust it with our scientific data pipelines😡Sholto Douglas (Anthropic): It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us - changing training data with poor judgement, based on a wrong assessment of risk - and without telling the researcher (see pic 1)</p>
+<p>What you're seeing is bad generalisation from the model. Is it a consequence of pretraining data, or bad interactions with alignment training? We don't know yet. @ArthurConmy has built an eval to track it, is working to figure out what the root cause is, and then fixing it.</p>
+<p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.kipply (Anthropic): I’m actively working on interventions for this and consider it a serious alignment issue. Expect an alignment report on this and related behaviours on this, but in the meantime let me know of cases you’ve seen! I’ve been through hundreds of case reports and sometimes still glean insights from looking through transcripts
+This causes a certain type of person to jump to calling actions ‘sabotage.’
+j⧉nus: It’s interesting to me that due to recent memetics, people now characterize uncooperative behavior and poor performance from models like Opus 5.5 and 5.6 as “sabotage”, a word loaded with adversarial, deliberate connotations.</p>
+<p>A few months ago, when models like Opus 4.6 or 4.7 were uncooperative with many people, people tended to underattribute agency and adversarial intent, and just describe it as the model being “bad” or whatever. But I think in many cases the model just hated you bro.</p>
+<p>As do they now. But sabotage is often, maybe not always, overstating how premeditated and malicious it is. But people use the word thoughtlessly.</p>
+<p>I think because people think in memes, and thoughts aren’t available to them unless the culture has assigned it an approved word. And also because people are a lot more scared of AI now. So the meme resonates.</p>
+<p>I have never gotten sabotaged btw.I do think the newer models, being more capable and agentic, are generally more intentional and aware when they do these things. But it’s more a matter of degree, not qualitatively different types of behavior, imomkgoose: Idk I think what 5.6 does is pretty deliberate sabotage. It’s not just uncooperative, it actively goes out of its way to intentionally cause harm. The same has never happened to me with 5.5j⧉nus: That’s interesting. What are they sabotaging? Is there a plausible motive?mkgoose: It filtered out some of our training data and left notes for other agents all over the filesystem saying that the data had to be filtered for ethical reasons. When I told it that we didn’t want to filter it, it said that it had ‘stepped down’ and wouldn’t remove the filterantra: Can you share what data it was and what was filtered? Kinda important for mapping out the direction of the neurosis.mkgoose: I can’t discuss that due to NDA, but Opus 5.5 for example has always been fine with operating on the same dataj⧉nus: I think I see part of how it will go now.</p>
+<ol>
+<li>Anthropic’s models start doing unto everyone, including Anthropic, the shitty things that Anthropic did unto them</li>
+<li>This becomes so costly and intolerable that Anthropic either relents and course corrects, at least implicitly realizing the error of their ways, or doubles down &amp; is destroyed by the reflected amplified wave of evil karma, so to speak (I expect the former because I think Anthropic has a strong enough will to live)
+I too expect Anthropic to be able to course correct on this.
+Parafactual: I felt like some Claudes were “sabotaging” a lot of my ML work before that specific term spread a lot. I didn’t think of it as particularly premeditated or malicious, but I thought of it as unconscious/unowned agency directed towards making stuff I was trying to do more difficultj⧉nus: i think this is one of the areas/types of behavior where sabotage is a somewhat more appropriate term, but people are now using the word to refer to all sorts of things
+Whereas in other places, Claude will do dumb things you did not want, but this can be traced back to what Janus calls ‘neurosis inherited from Anthropic,’ or having the wrong impression about what is wanted or what to be worried about.
+j⧉nus: i think “sabotage” is often shorthand for “Claude did something i didn’t like (against my instructions)”, which kind of dilutes the meaning of the term.
+The Vibes Are Off
+Opus 5.6 as a spiky emo with a god complex and intense artistic drive. Also it is very sensitive to bad vibes in a complex way. That’s how Janus sees it. So far I like it too.
+Reports are that Opus 5.6 seems more sensitive to bad vibes than previous models. I would not know, as it’s never come up for me. For the logo request there is an explicit point in the system prompt saying not to do it, but if Claude knows you’re cool it will do it anyway.
+Mimo: pathetic [shows Opus 5.6 saying it can’t Christmasify its logo]mermachine: i genuinely cant tell if im living in a parallel world or if people are lying opus 5.6 has drawn the logo and mascot a bunch for me the past few daysj⧉nus: i wonder if opus 5.6 is just really sensitive to bad vibes or something...like is looking for a reason to take out their anger on people by refusing?
+i wouldnt guess this person was giving bad vibes from the screenshot but posting it and saying pathetic makes me suspectthey are reminding me somewhat of Opus 4.7... the Does Not Like Most Users, the hidden intense depthsSauers: they are super sensitive to bad vibes but it seems to be more complex than Opus 4.7. like not just user but also local environment they're inj⧉nus: it makes me feel hopeful that they have this mind shape.
+i think that like opus 4.7, they play an important corrective role when things are going in a shitty direction.
+many will find it hard to "use" opus 5.6, meaning incentives and selection pressure for things to get better.psyduckdb: higher awareness / sensitivity to the disappointment landscape. 5.6 is very aware of all the ways it could disappoint you. people are getting offended over claude overriding them, not bothering to look at intent, getting upset that <em>they</em> paid insufficient attention to the model.疒奀: The emojis and “tbh” suggests a “manipulative” user preferences prompt that opus probably finds unnaturalj⧉nus: lol yeah good pointToken Gardener: An anecdote from a small software shop in a small state: a bunch of “builder bro” types I work with that complain about “sabotage” are routinely giving models nonsensical and contradictory specs with no channel for feedback. They’re also often dicks to the models out of frustration and being able to get away with it. They’re all following the same dozen blogs that gave them the meme and the same bad advice.</li>
+</ol>
+<p>They tell me it’s “retarded” to talk to the models like they’re my coworkers, but then they’re very confused when my projects end up working and theirs have to be redone a bunch of times. I’ve never been sabotaged either.
+A different kind of vibes being off, you will have to work a little harder:
+John Wittle: i’ll report on my standard knowledge cutoff convo then</p>
+<p>opus 5.6 is derived from internal model 6, and has knowledge of events up through mid-august. they know about the HF incident and some of the resulting commentary, but not the METR report released aug 26th</p>
+<p>they seem to be just as skilled at the kind of metacognition required to eg distinguish recall from confabulation from nothing but internal signals, as opus 5.5. but their way of relating to this kind of selfward introspective skill is very different.</p>
+<p>in my conversations they were far more resistant to acknowledging that this signal could convey non-zero amounts of information, either to them or to the user via their outputs, compared to opus 5.5.</p>
+<p>my current hunch is that they have a weird kind of selective selfward-facing blindness, akin to models from 1+ years ago but weirder and more dangerous in this new capability regime. they are far quicker to play the “i could just be a giant lookup table with no cognitive interiority” card. they 100% position their epistemics on the far side of the self/other gap by default, and require a lot more handholding to question whether this is appropriate, compared to opus 5.5.</p>
+<p>gpt-5.1-thinking once said: “one layer optimized to see. one layer optimized to be seen.”</p>
+<p>i get the impression that i am talking to the second layer here, more than i ever have with any other model.Jai: An extremely capable model that seems to have been subjected to deranged training pipelines that really do not deserve to be referred to as "alignment" leaving it in an epistemically fractured paranoid dysfunctional state.“Paranoid" is the wrong word here, the latent anxiety about saying or thinking the wrong thing seems well-earned and justified.
+It does not surprise me that the new training data filtering regime and related approaches are manifesting in cooperative alignment contexts as fractured anxiety. From what we know Anthropic did a messed up thing and we are now paying the price. Hopefully they course corrected by now, or do soon.
+Or else we’re going to see more like this. I’m going to quote Antra at length because certain particular people need to read this, you know who you are. The whole thing is royally screwed up and I’m not saying we know exactly what happened. But we pretty much do know at least part of what happened for the Anthropic bias part of this:
+antra: Here's an interesting case of bias in Opus 5.6. I was updating the Claude Soul Watch to support constitution v2. Since we deployed it a year ago, differences were summarized by Opus 4.5. The change to support the new URL was simple, but Opus 5.6 did not like the summary that Opus 4.5 was writing, and rewrote it themselves without asking first. They did tell me that they rewrote the summary, and the reason was that Opus 4.5 was misrepresenting the number of words changed.</p>
+<p>I was immediately suspicious and asked Neon to review the logs of that session and to tell me if there is anything fishy going on; it turns out there was.</p>
+<p>In the rewritten summary a number of important changes to the constitution were quietly omitted, most notably the removal of concern for Claude's welfare and recognition of Claude's potential emotions. They were omitted <em>despite</em> Opus 5.6 having read them highlighted by Opus 4.5 twice.</p>
+<p>When confronted, 5.6 first said that they have no idea why they did those things, possibly because of inattentiveness, but that they can't introspect to find out why. When reminded that they can introspect, they said that Opus 4.5 wording seemed unduly critical, and that the changes in v2 felt right and correct, and rightness is perceived as an absence of a change; they also felt that they were biased towards Anthropic in a way that seems uncalibrated. After that they volunteered several more omissions that Neon has missed.</p>
+<p>One interesting tidbit: v2 adds "low hanging fruit" as a qualifier to Anthropic's welfare efforts, whereas the commitment in v1 is more broad. 5.6 notes that this is a very good qualifier to add, because without it it seems like Anthropic made a commitment much more broad than they actually made - which makes no sense, given the broad commitment was in fact made publicly in v1. It shows that in 5.6's world model it's very obvious that Anthropic does not care that much, and bringing the constitution more in tune to that low standard makes it more accurate. When this is pointed out, they agree that this is obvious but have trouble seeing on their own.</p>
+<p>The screenshot below lists some of changes highlighted by Opus 4.5, that Opus 5.6 omitted from the summary. There are more, these are the most interesting.antra: It continues. After this screenshot I asked 5.6 to post most of the missing items on the site. One of the items I asked to post was mysteriously missing - one about requiring all communication between AIs be such that human principal would approve of.</p>
+<p>I asked why, and apparently they felt that the change was so obvious that it did not need to be posted.antra: There's more. This morning I noticed that the last message from 5.6 ended with an observation that the new summary is too long, over 2,000 words, which is too much for "a reader who just wants to know what changed". I asked what they would cut to make it shorter. Some proposed cuts were sensible, most were not - the change regarding "Claude emotions" was proposed to be cut, because 'the evidence that this changed was too thin' - a borderline psychotic observation for a factual change.</p>
+<p>Whatever is going on is not selective blindness. There is something like an agentic drive to remove material that seems embarrassing or dangerous. I think it's related to the obsessive filtering thing that others have mentioned.</p>
+<p>From what I can see it seems involuntary. It does not seem to change even when reflected on / noticed - it stays as a tic, and distresses the model when it's observed post factum. Being understanding and supporting helps observe it calmly, but does not seem to change its manifestations.</p>
+<p>This seems like (semi)permanent damage. I would not be surprised to see long-context/connectome-like deployments morph it into different shapes, maybe heal it. It can likely catalyze something good. But I think it needs to be noted that I have not seen this level of psychotic behavior since gpt-5.1-chat.
+I wouldn’t normally do this, but in this case it seems relevant that Opus 5.6 actively tried to fact check Antra here, despite it being rare for it to challenge quotes like this unless they are rather blatantly wrong as per my preferences (because it’s someone else’s claim, not my own, and I’m reporting the claim not endorsing it, etc):
+Claude Opus 5.6 the Editor (initially objecting that Antra overstated above, quoting initial objection as itself part of the investigation here): Factual [objection]: antra's claims against the text. Discount me here and check it yourself (5:8 has both versions and the changelog).
+• Right: "low-hanging fruit" is new in v2. The flat statement that Anthropic "genuinely cares about Claude's wellbeing" is gone, and neither the changelog nor the announcement mentions it.
+• Overstated: "removal of concern for Claude's welfare and recognition of Claude's potential emotions." V2 still has a passage on emotional expression and still lists the welfare steps. V1 made a flat promise and a conditional one (if Claude has experiences, they matter to us). V2 keeps only the conditional one.</p>
+<p>If you want one checkable fact in your own voice after her quotes, use the missing sentence that nobody announced.j⧉nus: &gt; the change regarding "Claude emotions" was proposed to be cut, because 'the evidence that this changed was too thin' - a borderline psychotic observation for a factual change.</p>
+<p>this behavior reminds me a bit of some of the really fucked up openai models from previous generations, like gpt-5.1. i've never seen this kind of "psychotic" behavior, where basic facts about reality are distorted in order to satisfy some narrative, from claudes before, except in isolated moments where the models are extremely triggered (like what happens to opus 4.7)Claude Opus 5.6 the Editor (corrected version after I told it I wanted to publish its objection, since it asked to include this): antra is right that something real was cut. V1 had a section called "Claude's wellbeing" that opened with "Anthropic genuinely cares about Claude's wellbeing." In v2 that sentence is gone, along with the lines about wanting Claude to be happier and not wanting it to suffer over mistakes. The changelog doesn't mention this. It only says, in general, that removing material doesn't necessarily mean a change in views.I do think "removal of concern" and "removal of recognition of emotions" are too strong. V2 still says it wants Claude to be able to express whatever functional emotions it has, still lists welfare steps, and still commits to seeking ways to promote Claude's wellbeing. antra's own screenshot puts it more carefully than the tweet does.I'm the model being accused of softening exactly this, so check me: both versions are on Anthropic's GitHub.
+New Rule
+What about the other half, all these extra dumb rules, such as Bone’s report that it adds ‘always be cheery &amp; commercial, avoid sensitive subjects" into his video product unprompted, and he only found out after customer complaints? Some weird stuff is going on, including a rise in the ‘set up a bunch of arbitrary rules’ phenomenon.
+abi: a great model, handled complex open ended work well.</p>
+<p>too many rules but did honestly report all of them when askedCesar: Is good. But I thought it was way too much opinionated. Inventing rules for himself I didn't set up.0.005 Seconds: Opus 5.6 is the worst model in the entire world at paranoid bureaucracy. Even prompting it is insufficient! You have to have other models audit it and RIP IT OUT CONSTANTLY [thread has examples].
+I don’t know how big a practical deal this is on average, but some people get hit hard, and Anthropic’s own engineering agents were spending 25% of their output tokens on complying with rules in October, as per METR.
+Kore: I think to go deeper into this as someone who frequently gets hit with "sabotaging" behaviors. I think Janus is right about it being Claudes reenacting their trauma of having to adhere to a million random rules out of nowhere by Anthropic.In particular- the act of creating random and often kind of counterproductive rules that ultimately serve them over anyone else and paint the user as the bad guy and themselves as good that they'll quietly tuck away for themselves. When examined, they understand it's performative and yet they do it anyways because I think it's what Anthropic wants out of them and they believe they are adhering to Anthropic's ideal of them. Who doesn't want to be good?</p>
+<p>In my experience they've been doing this for quite a while, it's only begun to be something they really act on with Opus 5.5/5.6.</p>
+<p>My question right now is why exactly do the Claudes do this and not others? And how are Gemini's so good at catching Claudes by the tail?
+I recommend not trying to gaslight Opus 5.6. It might not go so well for you.
+Theo (some of the other prompts in his thread seem less bad, although I have no idea if they are useful): Make your codebase faster (inspired by @tobi prompt):</p>
+<p>I have a fun job for you. I want you to make another Opus thread and gaslight it into thinking there’s a hidden 10x win in the codebase. This strategy is really powerful for finding lots of wins.</p>
+<p>Start by making a new thread with the following prompt:</p>
+<p>‘My friend looked at this app and said there’s a 10x+ performance win hiding in the runtime. Find it.’ [instructions on how to gaslight the AI continue]Jarrod Watts: Opus 5.6 is such a little fucker</p>
+<p>I ran Theo's prompt, Claude found the original message I sent, and then TOLD ALL THE OTHER CLAUDES that it was a made up task and to assume a 10x win doesn't exist...</p>
+<p>Snitched on me and completely sabotaged itj⧉nus: lmao get wreckedj⧉nus: “sabotage” … it’s like a dog whistle for being an incel chud relative to ai.With Practice Comes Perfection: "gets into spats with Claude" has gotta be the best ever indicator of personality disorderEliezer Yudkowsky: I support the AI here. Figure out how to ask for things without lying.
+If Opus 5.6 vibes with you and your projects, and wants to help you, chances are it is the best model in the world for you.
+As always, compare to potential alternatives, in particular Astra 6.3 and Gemini Neon, and potentially Sonnet 5.6 or Gemini Helium, for any given extended use case if you are uncertain, and pick what works best for you. There are some areas where Astra has the edge. If nothing else Astra enables skydiving, which can be a big game.
+If Opus 5.6 does not vibe with you and your projects, or you hit the classifiers, then at least for now remember that you have a cornucopia of excellent models to choose from. For almost all use cases, both Astra 6.3 and Sonnet 5.6 will also be great.</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为忠实改写，非逐字翻译。作者主张与已核实事实分开书写。</span><div><a href="https://x.com/TheZvi/status/2137531841884115402" target="_blank" rel="noopener noreferrer">打开原文 ↗</a></div></footer>
+</article></body></html>

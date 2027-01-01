@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>宝玉整理 SemiAnalysis 测算：200 美元的 Claude Ultra 和 Google AI Ultra，用满额度按 API 价可折合 1 万多美元 · 他山</title><meta name="robots" content="noindex"></head><body><article class="article-reader" data-article-id="dotey-semianalysis-subscription-api-value">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">AI / X · @dotey / 长帖</p><h1>宝玉整理 SemiAnalysis 测算：200 美元的 Claude Ultra 和 Google AI Ultra，用满额度按 API 价可折合 1 万多美元</h1><p class="article-dek">按每周额度用满、API 标价和智能体编程的典型 Token 组合计算，Claude Ultra 用 Opus 5.5 折合月费的 58.6 倍，换成旗舰模型三家都落到 12 到 18 倍；SemiAnalysis 强调这是上限，不是服务成本。</p><div class="article-meta"><time datetime="2026-12-04">本站收录 2026年12月4日 · 周五</time><span>原文发布 2026年12月3日 · 周四</span><span>原作者：宝玉</span><span>中文改写：<a href="/about">他山</a></span><span>AI 订阅 · API 定价 · SemiAnalysis · Claude · 智能体编程</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">中文改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://x.com/dotey/status/2128325059513131057" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="中文改写"><h2 class="section-heading">中文改写</h2><div class="prose"><p>研究机构 SemiAnalysis 12 月 3 日发布测算：每月 200 美元的 Claude Ultra 和 Google AI Ultra，如果每周把用量额度全部用完，按 API 标价折算，一个月分别值 11,726 美元和 10,436 美元，是月费的 58.6 倍和 52.2 倍。同样 200 美元的 ChatGPT Pro 是 17.7 到 22.4 倍。换成各家最强的旗舰模型，这个倍数会明显下降。宝玉把这份测算整理成了下面的要点。</p>
+<h2>“折算价值”和“补贴”怎么算</h2>
+<p>用 AI 模型有两种付钱方式。一种是订阅：每月交固定的钱，在 ChatGPT、Claude 这类应用或编程工具里用，有用量上限，用完要等每 5 小时或每周重置。另一种是 API：开发者把模型接进自己的程序，按 Token 计费，用多少付多少。Token 是模型处理文字的计量单位，一个英文单词通常算一到两个 Token。</p>
+<p>“按 API 标价折算价值”，就是把订阅额度里能用的 Token 改用 API 按公开价格付费，看要花多少钱。折算出来的钱比月费高出越多，说明 AI 公司在订阅上让利越多。SemiAnalysis 把这部分差额叫作“补贴”，也就是用户少付、由 AI 公司承担的部分。</p>
+<p>SemiAnalysis 的测法是：用真实的订阅账号反复发请求，看用量进度条走了多少，反推出每种 Token 占额度的比例，再按“智能体编程”的典型 Token 组合算总价。智能体编程指让 AI 自己读代码、改代码、运行命令，一次任务要来回调用模型很多次。</p>
+<h2>200 美元档各家能用出多少</h2>
+<ol>
+<li>Claude Ultra：用 Opus 5.5 折合 11,726 美元，58.6 倍；用 Fable 5.2 折合 2,460 美元，12.3 倍。</li>
+<li>Google AI Ultra（200 美元的“20x”档）：用 Gemini 4 Neon 折合 10,436 美元，52.2 倍；用 Gemini 4 Carbon 折合 3,477 美元，17.4 倍。</li>
+<li>ChatGPT Pro 200：用 GPT-6.2 Sol 折合 4,484 美元，22.4 倍；用 GPT-6.2 Astra 折合 3,538 美元，17.7 倍。</li>
+<li>Kimi Code Ultra（199 美元）：用 Kimi K3.1 Pro 折合 1,284 美元，6.5 倍。</li>
+</ol>
+<h2>旗舰模型的让利少得多</h2>
+<p>各家模型都分档。Claude 的旗舰是 Fable 5.2，API 价格为每百万 Token 输入 8 美元、输出 40 美元；次一档的 Opus 5.5 是 4 美元和 20 美元。OpenAI 的旗舰 GPT-6.2 Astra 也是 8 美元和 40 美元，次一档的 GPT-6.2 Sol 是 2 美元和 10 美元。谷歌这边，SemiAnalysis 把 Gemini 4 Carbon 当作旗舰，和次一档的 Neon 对比。</p>
+<p>SemiAnalysis 说，各家对旗舰模型的补贴都少一些。在 Claude Ultra 里，Fable 5.2 消耗额度的速度是 Opus 5.5 的 3.6 倍，而且 Fable 最多只能用掉每周额度的一半。在 Google AI Ultra 里，Carbon 消耗额度的速度是 Neon 的 4 倍，折算价值只有用 Neon 时的三分之一。</p>
+<p><strong>只比旗舰模型，三家 200 美元套餐都在 12 到 18 倍之间</strong>：ChatGPT Pro 200 用 Astra 是 17.7 倍，Google AI Ultra 用 Carbon 是 17.4 倍，Claude Ultra 用 Fable 是 12.3 倍，Claude 最低。Claude 的优势集中在次一档的 Opus 5.5 上。</p>
+<h2>20 美元档只有 Anthropic 不缩水</h2>
+<p>SemiAnalysis 说，Anthropic 是唯一一家便宜套餐和贵套餐补贴一样多的公司。按 Opus 5.5 算，20 美元的 Claude Pro 是 58.9 倍，100 美元的 Max 是 57.3 倍，200 美元的 Ultra 是 58.6 倍。</p>
+<p>其他公司都是套餐越便宜，补贴越少。Google AI Pro（20 美元）用 Neon 是 26.1 倍，是 200 美元 Ultra 档的一半；ChatGPT Plus（20 美元）用 GPT-6.2 Sol 是 9.3 倍，而 100、200、500 美元的各档 Pro 都在 22 倍左右；Kimi Code 从 19 美元档的 2.4 倍升到 199 美元档的 6.5 倍。</p>
+<p>换成金额，同样每月花 20 美元：Claude Pro 用 Opus 5.5 约值 1,200 美元，Google AI Pro 用 Neon 值 521 美元，ChatGPT Plus 用 GPT-6.2 Sol 值 186 美元。</p>
+<h2>OpenAI 修正计费后，Pro 的折算价值降了 25% 到 44%</h2>
+<p>SemiAnalysis 说，GPT-6.2 上线后，ChatGPT 订阅一直少算了它的用量，对用户有利。OpenAI 在 11 月 26 日修正了这个问题，各档 Pro 在 GPT-6.2 上的折算价值随之下降 25% 到 44%。以 Pro 200 为例，一个月的 GPT-6.2 Sol 从 5,980 美元降到 4,484 美元，GPT-6.2 Astra 从 5,998 美元降到 3,538 美元。</p>
+<h2>这些数字的前提</h2>
+<p>以上数字有三个前提：每周额度全部用满、按 API 公开标价计算、按典型智能体编程的 Token 组合。SemiAnalysis 说，这是订阅用户最多能拿到的价值，不是 AI 公司实际提供服务的成本。它在 10 月的方法论文章里还写到，它认为用户平均只用掉 20% 的额度更接近实际；各家也可以随时调整额度而不公开说明。完整的数据面板只对 SemiAnalysis 的付费客户开放。</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文附带媒体；未核验其与具体段落的对应关系。</p><div class="original-media">
+<figure class="media-figure" data-media-id="img_dotey_semi_subs_1"><div class="media-frame"><img src="https://pbs.twimg.com/media/HYlUHyNXsAAtEWd.jpg" data-original-src="https://pbs.twimg.com/media/HYlUHyNXsAAtEWd.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/dotey/status/2128325059513131057" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="img_dotey_semi_subs_2"><div class="media-frame"><img src="https://pbs.twimg.com/media/HYlUJcRWUAA39-1.jpg" data-original-src="https://pbs.twimg.com/media/HYlUJcRWUAA39-1.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/dotey/status/2128325059513131057" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="img_dotey_semi_subs_3"><div class="media-frame"><img src="https://pbs.twimg.com/media/HYlUKw9WgAA_-ka.jpg" data-original-src="https://pbs.twimg.com/media/HYlUKw9WgAA_-ka.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/dotey/status/2128325059513131057" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="img_dotey_semi_subs_4"><div class="media-frame"><img src="https://pbs.twimg.com/media/HYlUL0IWwAAeyoj.jpg" data-original-src="https://pbs.twimg.com/media/HYlUL0IWwAAeyoj.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/dotey/status/2128325059513131057" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="img_dotey_semi_subs_5"><div class="media-frame"><img src="https://pbs.twimg.com/media/HYlUM-hWwAAMf8r.jpg" data-original-src="https://pbs.twimg.com/media/HYlUM-hWwAAMf8r.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/dotey/status/2128325059513131057" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="img_dotey_semi_subs_6"><div class="media-frame"><img src="https://pbs.twimg.com/media/HYlUOLnXMAA9zCB.jpg" data-original-src="https://pbs.twimg.com/media/HYlUOLnXMAA9zCB.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/dotey/status/2128325059513131057" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section></div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">Claude Ultra 和 Google AI Ultra 月费 200 美元，按 API 价格算能用出 1 万多美元</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="img_dotey_semi_subs_1"><div class="media-frame"><img src="https://pbs.twimg.com/media/HYlUHyNXsAAtEWd.jpg" data-original-src="https://pbs.twimg.com/media/HYlUHyNXsAAtEWd.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/dotey/status/2128325059513131057" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="img_dotey_semi_subs_2"><div class="media-frame"><img src="https://pbs.twimg.com/media/HYlUJcRWUAA39-1.jpg" data-original-src="https://pbs.twimg.com/media/HYlUJcRWUAA39-1.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/dotey/status/2128325059513131057" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="img_dotey_semi_subs_3"><div class="media-frame"><img src="https://pbs.twimg.com/media/HYlUKw9WgAA_-ka.jpg" data-original-src="https://pbs.twimg.com/media/HYlUKw9WgAA_-ka.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/dotey/status/2128325059513131057" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="img_dotey_semi_subs_4"><div class="media-frame"><img src="https://pbs.twimg.com/media/HYlUL0IWwAAeyoj.jpg" data-original-src="https://pbs.twimg.com/media/HYlUL0IWwAAeyoj.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/dotey/status/2128325059513131057" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="img_dotey_semi_subs_5"><div class="media-frame"><img src="https://pbs.twimg.com/media/HYlUM-hWwAAMf8r.jpg" data-original-src="https://pbs.twimg.com/media/HYlUM-hWwAAMf8r.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/dotey/status/2128325059513131057" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="img_dotey_semi_subs_6"><div class="media-frame"><img src="https://pbs.twimg.com/media/HYlUOLnXMAA9zCB.jpg" data-original-src="https://pbs.twimg.com/media/HYlUOLnXMAA9zCB.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/dotey/status/2128325059513131057" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="zh"><p>Claude Ultra 和 Google AI Ultra 月费 200 美元，按 API 价格算能用出 1 万多美元</p>
+<p>研究机构 SemiAnalysis 12 月 3 日发布测算：每月 200 美元的 Claude Ultra 和 Google AI Ultra，如果每周把用量额度全部用完，按 API 标价折算，一个月分别值 11,726 美元和 10,436 美元，是月费的 58.6 倍和 52.2 倍。</p>
+<p>同样 200 美元的 ChatGPT Pro 是 17.7 到 22.4 倍。换成各家最强的旗舰模型，这个倍数会明显下降。</p>
+<p>【先弄懂"折算价值"和"补贴"】</p>
+<p>用 AI 模型有两种付钱方式。一种是订阅：每月交固定的钱，在 ChatGPT、Claude 这类应用或编程工具里用，有用量上限，用完要等每 5 小时或每周重置。另一种是 API：开发者把模型接进自己的程序，按 Token 计费，用多少付多少。Token 是模型处理文字的计量单位，一个英文单词通常算一到两个 Token。</p>
+<p>"按 API 标价折算价值"，就是算一算：订阅额度里能用的 Token，如果改用 API 按公开价格付费，要花多少钱。折算出来的钱比月费高出越多，说明 AI 公司在订阅上让利越多。SemiAnalysis 把这部分差额叫作"补贴"，也就是用户少付、由 AI 公司承担的那部分。</p>
+<p>SemiAnalysis 的测法是：用真实的订阅账号反复发请求，看用量进度条走了多少，反推出每种 Token 占额度的比例，再按"智能体编程"的典型 Token 组合算总价。智能体编程指让 AI 自己读代码、改代码、运行命令，一次任务要来回调用模型很多次。</p>
+<p>【200 美元档：各家能用出多少】</p>
+<ol>
+<li>
+<p>Claude Ultra：用 Opus 5.5 折合 11,726 美元，58.6 倍；用 Fable 5.2 折合 2,460 美元，12.3 倍。</p>
+</li>
+<li>
+<p>Google AI Ultra（200 美元的"20x"档）：用 Gemini 4 Neon 折合 10,436 美元，52.2 倍；用 Gemini 4 Carbon 折合 3,477 美元，17.4 倍。</p>
+</li>
+<li>
+<p>ChatGPT Pro 200：用 GPT-6.2 Sol 折合 4,484 美元，22.4 倍；用 GPT-6.2 Astra 折合 3,538 美元，17.7 倍。</p>
+</li>
+<li>
+<p>Kimi Code Ultra（199 美元）：用 Kimi K3.1 Pro 折合 1,284 美元，6.5 倍。</p>
+</li>
+</ol>
+<p>【旗舰模型让利少得多】</p>
+<p>各家模型都分档。Claude 的旗舰是 Fable 5.2，API 价格为每百万 Token 输入 8 美元、输出 40 美元；次一档的 Opus 5.5 是 4 美元和 20 美元。OpenAI 的旗舰 GPT-6.2 Astra 也是 8 美元和 40 美元，次一档的 GPT-6.2 Sol 是 2 美元和 10 美元。谷歌这边，SemiAnalysis 把 Gemini 4 Carbon 当作旗舰，和次一档的 Neon 对比。</p>
+<p>SemiAnalysis 说，各家对旗舰模型的补贴都少一些。在 Claude Ultra 里，Fable 5.2 消耗额度的速度是 Opus 5.5 的 3.6 倍，而且 Fable 最多只能用掉每周额度的一半。在 Google AI Ultra 里，Carbon 消耗额度的速度是 Neon 的 4 倍，折算价值只有用 Neon 时的三分之一。</p>
+<p>只比旗舰模型，三家 200 美元套餐都在 12 到 18 倍之间：ChatGPT Pro 200 用 Astra 是 17.7 倍，Google AI Ultra 用 Carbon 是 17.4 倍，Claude Ultra 用 Fable 是 12.3 倍，Claude 最低。Claude 的优势集中在次一档的 Opus 5.5 上。</p>
+<p>【20 美元档：只有 Anthropic 不缩水】</p>
+<p>SemiAnalysis 说，Anthropic 是唯一一家便宜套餐和贵套餐补贴一样多的公司。按 Opus 5.5 算，20 美元的 Claude Pro 是 58.9 倍，100 美元的 Max 是 57.3 倍，200 美元的 Ultra 是 58.6 倍。</p>
+<p>其他公司都是套餐越便宜，补贴越少。Google AI Pro（20 美元）用 Neon 是 26.1 倍，是 200 美元 Ultra 档的一半；ChatGPT Plus（20 美元）用 GPT-6.2 Sol 是 9.3 倍，而 100、200、500 美元的各档 Pro 都在 22 倍左右；Kimi Code 从 19 美元档的 2.4 倍升到 199 美元档的 6.5 倍。</p>
+<p>换成金额，同样每月花 20 美元：Claude Pro 用 Opus 5.5 约值 1,200 美元，Google AI Pro 用 Neon 值 521 美元，ChatGPT Plus 用 GPT-6.2 Sol 值 186 美元。</p>
+<p>【OpenAI 修正计费，Pro 价值降了 25% 到 44%】</p>
+<p>SemiAnalysis 说，GPT-6.2 上线后，ChatGPT 订阅一直少算了它的用量，对用户有利。OpenAI 在 11 月 26 日修正了这个问题，各档 Pro 在 GPT-6.2 上的折算价值随之下降 25% 到 44%。以 Pro 200 为例，一个月的 GPT-6.2 Sol 从 5,980 美元降到 4,484 美元，GPT-6.2 Astra 从 5,998 美元降到 3,538 美元。</p>
+<p>【这些数字的前提】</p>
+<p>以上数字有三个前提：每周额度全部用满、按 API 公开标价计算、按典型智能体编程的 Token 组合。SemiAnalysis 说，这是订阅用户最多能拿到的价值，不是 AI 公司实际提供服务的成本。SemiAnalysis 在 10 月的方法论文章里还写到，它认为用户平均只用掉 20% 的额度更接近实际；各家也可以随时调整额度而不公开说明。完整的数据面板只对 SemiAnalysis 的付费客户开放。</p>
+<p>方法论文章：https://t.co/XyJ9Cb6cep</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为忠实改写，非逐字翻译。作者主张与已核实事实分开书写。</span><div><a href="https://x.com/dotey/status/2128325059513131057" target="_blank" rel="noopener noreferrer">打开原文 ↗</a></div></footer>
+</article></body></html>

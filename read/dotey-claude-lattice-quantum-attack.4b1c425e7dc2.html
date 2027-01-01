@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>宝玉整理：Claude 找到攻击 ML-KEM 的量子算法，理论上削弱根基，现实中跑不动 · 他山</title><meta name="robots" content="noindex"></head><body><article class="article-reader" data-article-id="dotey-claude-lattice-quantum-attack">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">AI / X · @dotey / 长帖</p><h1>宝玉整理：Claude 找到攻击 ML-KEM 的量子算法，理论上削弱根基，现实中跑不动</h1><p class="article-dek">Anthropic 公开四篇格密码论文，21 名外部密码学家估算攻击 ML-KEM-512 要远超 2 的 1000 次方步量子运算。结论是现有加密安全，后量子迁移照常推进。</p><div class="article-meta"><time datetime="2026-12-01">本站收录 2026年12月1日 · 周二</time><span>原文发布 2026年11月30日 · 周一</span><span>原作者：宝玉</span><span>中文改写：<a href="/about">他山</a></span><span>后量子密码 · ML-KEM · Anthropic · Claude · 格密码</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">中文改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://x.com/dotey/status/2127549067517370653" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="中文改写"><h2 class="section-heading">中文改写</h2><div class="prose"><p>11 月 30 日，Anthropic 公开了四篇格密码论文。其中一篇给出一个量子算法，理论上能比以往的方法更快地攻击两项“后量子”加密标准 ML-KEM 和 ML-DSA；可放到今天实际使用的密钥规模上，它比老办法慢得多。</p>
+<p>宝玉把论文、外部密码学家的评估和前几天的传言整理成一篇长帖，开头先给了结论：<strong>现在用的加密都安全，普通人什么都不用做。</strong></p>
+<p>按他的整理，要点有三个：</p>
+<ul>
+<li>结果由 Anthropic 尚未发布的内部 Claude 模型发现，主要定理已经写成 Lean 代码，可以由计算机逐步核对。</li>
+<li>由 21 名外部密码学家组成的 CIRG 小组估算，攻击最小一档的 ML-KEM-512，就算做 2 的 1000 次方步量子运算也远远不够。</li>
+<li>另外三篇论文反过来加强了另一类格加密的理论基础。</li>
+</ul>
+<h2>后量子加密为什么建在“格”上</h2>
+<p>网银、聊天软件、浏览器地址栏的小锁，背后大多靠 RSA 和椭圆曲线加密。这两种方法怕量子计算机：量子计算机做得足够大，就能很快破解它们。</p>
+<p>所以美国国家标准与技术研究院（NIST）在 2024 年定了几项后量子标准。ML-KEM 让两台电脑安全地商量出一把共享密钥，ML-DSA 负责数字签名，证明“这个文件确实是我发的”。Chrome 等浏览器访问很多网站时，已经在把 ML-KEM 和传统算法叠在一起用。</p>
+<p>这两项标准都建立在“格”上。格可以想成几百维空间里一张无限延伸的点阵，难题是：给一个不在点阵上的位置，找出离它最近的点。维度一高，连量子计算机也没有好办法。</p>
+<p>ML-KEM 和 ML-DSA 用的是“结构化格”。为了让密钥更短、计算更快，点阵带着重复的规律，像瓷砖花纹一样一块块拼起来。密码学界一直担心，这种规律有一天会成为攻击者的突破口。</p>
+<h2>这次的攻击强在理论，弱在现实</h2>
+<p>Anthropic 的主论文有 283 页，找到的正是一种利用这种规律的量子攻击。CIRG 说，它的意义在“渐近”层面：如果把这类标准按某种方式不断放大，它们抵抗量子攻击的能力，会比原来以为的涨得慢得多。</p>
+<p>现行标准恰好没有按这种方式放大。ML-KEM 和 ML-DSA 提高安全等级的办法是多拼几块“瓷砖”，每块的大小固定在 256；新算法要等单块瓷砖变得极大才占便宜。论文自己举的例子是：攻击 ML-KEM-512 时，中间某些步骤要处理的格，维度超过 2 的 10400 次方。论文把这类算法叫作“galactic”，意思是理论上快，现实中永远跑不动。</p>
+<p>Anthropic 在 X 上说，团队试过把这个方法改造成对现实系统的威胁，没有成功。它仍然认为 ML-KEM 和 ML-DSA 是目前最强的公钥算法之一，只是对结构化格的长期信心降低了，把这次结果看作“结构化格将来可能被找到弱点”的一个有限信号。</p>
+<p>另外三篇论文研究没有重复规律的“非结构化格”。它们把“这类加密有多安全”和“公认的格难题有多难”之间的联系做得更紧，相当于给这类加密的安全性补了更扎实的数学证明。CIRG 认为，这是非结构化格加密在量子时代依然安全的有意义的证据。这类方案效率低一些，但留给攻击者的口子可能更少。</p>
+<h2>谁核查过，和 RSA 传言有什么关系</h2>
+<p>据宝玉的整理，Anthropic 11 月 16 日把草稿发给了 CIRG 的几位成员和美国政府。CIRG 成员包括斯坦福的 Dan Boneh、约翰斯·霍普金斯的 Matthew Green，以及 ML-KEM 和 ML-DSA 的设计者之一、IBM 的 Vadim Lyubashevsky。</p>
+<p>上周 X 上一直流传“某家 AI 实验室破解了 RSA-2048”，马斯克 11 月 29 日也回帖说“听好几个人说过”。11 月 30 日，法国密码学家 Nadim Kobeissi 发帖说，他拿到了 Anthropic 即将公布的结果，“非常重要”，从他看到的材料看，几乎完全是靠给 Claude 写提示词做出来的，但和 RSA 无关；随后他又补充，这也不影响今天部署的比特币和以太坊。<strong>RSA-2048 被破解的说法，至今没有任何证据。</strong></p>
+<h2>企业和开发者该怎么做</h2>
+<p>Anthropic 和 CIRG 的建议一致：继续往后量子加密迁移，别因为这个结果停下来。CIRG 的理由是，推迟迁移就得继续依赖 RSA 和椭圆曲线，而量子计算机攻破它们所需的资源，比这次的新攻击少得多。</p>
+<p>具体有三条。用混合方案，把 ML-KEM 和传统椭圆曲线算法叠在一起，攻击者得两个都攻破才行。性能允许时选最高安全档，比如 ML-KEM-1024。系统要设计成能快速更换算法，哪种方法出了问题就尽快换掉。CIRG 还建议 NIST 优先标准化更多基于不同数学原理的公钥算法，哪怕效率低一些。</p>
+<h2>还没定论的地方</h2>
+<p>CIRG 的声明标题写的是“初步评估”，它预计这个攻击近期会被改进，关键要看改进之后能不能真正降低攻破现行标准的成本。</p>
+<p>Lean 代码能保证证明本身没有漏洞，但 Lean 里的命题是否准确对应论文原意，Anthropic 写明要读者自己判断，目前做过这项对照的是 AI。宝玉发帖时，Anthropic 官网还没有发布对应的博客文章。</p>
+<p>对正在做后量子迁移的团队，按这篇整理，眼下的动作不用变：继续上混合方案，能用 ML-KEM-1024 就用，并把“随时换算法”作为系统设计要求；同时留意 CIRG 后续对改进版攻击的评估。</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文附带媒体；未核验其与具体段落的对应关系。</p><div class="original-media">
+<figure class="media-figure" data-media-id="img_dotey_lattice_01"><div class="media-frame"><img src="https://pbs.twimg.com/media/HYaRTyWXUAAYCTf.jpg" data-original-src="https://pbs.twimg.com/media/HYaRTyWXUAAYCTf.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/dotey/status/2127549067517370653" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section></div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">Claude 找到攻击后量子加密标准的量子算法：理论上削弱了 ML-KEM 的根基，实际破解成本大到算不过来，现有加密依然安全</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="img_dotey_lattice_01"><div class="media-frame"><img src="https://pbs.twimg.com/media/HYaRTyWXUAAYCTf.jpg" data-original-src="https://pbs.twimg.com/media/HYaRTyWXUAAYCTf.jpg" alt="原帖配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/dotey/status/2127549067517370653" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="zh"><p>Claude 找到攻击后量子加密标准的量子算法：理论上削弱了 ML-KEM 的根基，实际破解成本大到算不过来，现有加密依然安全</p>
+<p>先说结论：你现在用的加密都安全，普通人什么都不用做。11 月 30 日，Anthropic 公开了四篇格密码论文，其中一篇给出一个量子算法，理论上比以往方法更快地攻击两项“后量子”加密标准 ML-KEM 和 ML-DSA。但放到今天实际用的密钥上，它比老办法慢得多。</p>
+<p>• 结果由 Anthropic 未发布的内部 Claude 模型发现，主要定理已写成 Lean 代码，可以由计算机逐步核对
+• 21 名外部密码学家组成的 CIRG 小组估算：攻击最小档的 ML-KEM-512，就算做 2 的 1000 次方步量子运算也远远不够
+• 另外三篇论文反过来加强了另一类格加密的理论基础</p>
+<p>【后量子加密和“格”是什么】</p>
+<p>网银、聊天软件、浏览器地址栏的小锁，背后大多靠 RSA 和椭圆曲线加密。这两种方法怕量子计算机：等量子计算机做得足够大，它们就能被很快破解。</p>
+<p>所以美国国家标准与技术研究院（NIST）2024 年定了几项“后量子”标准。ML-KEM 负责让两台电脑安全地商量出一把共享密钥，ML-DSA 负责数字签名，证明“这个文件确实是我发的”。Chrome 等浏览器访问很多网站时，已经在把 ML-KEM 和传统算法叠在一起用。</p>
+<p>这两项标准都建立在“格”上。格可以想成几百维空间里一张无限延伸的点阵，难题是：给你一个不在点阵上的位置，找出离它最近的点。维度一高，连量子计算机也没有好办法。</p>
+<p>ML-KEM 和 ML-DSA 用的是“结构化格”。为了让密钥更短、算得更快，点阵带着重复规律，像瓷砖花纹一样一块块拼起来。密码学界一直担心，这种规律有一天会成为攻击者的突破口。</p>
+<p>【这次发现了什么】</p>
+<p>Anthropic 的主论文有 283 页，找到的正是一种利用这种规律的量子攻击。CIRG 说，它的意义在“渐近”上：如果把这类标准按某种方式不断放大，它们抵抗量子攻击的能力会比原以为的涨得慢得多。</p>
+<p>可现行标准恰好不是按这种方式放大的。ML-KEM 和 ML-DSA 提高安全等级的办法是多拼几块“瓷砖”，每块的大小固定在 256；新算法要等单块瓷砖变得极大才占便宜。论文自己举的例子是：攻击 ML-KEM-512 时，中间某些步骤要处理的格，维度超过 2 的 10400 次方。论文把这类算法叫作“galactic”，指理论上快、现实中永远跑不动。</p>
+<p>Anthropic 在 X 上说，团队试过把这个方法改造成对现实系统的威胁，没有成功。Anthropic 仍认为 ML-KEM 和 ML-DSA 是目前最强的公钥算法之一，只是对结构化格的长期信心降低了，把这次结果看作“结构化格将来可能被找到弱点”的一个有限信号。</p>
+<p>另外三篇论文研究不带重复规律的“非结构化格”。它们把“这类加密有多安全”和“公认的格难题有多难”之间的联系做得更紧，等于给这类加密的安全性补了更扎实的数学证明。CIRG 认为，这是非结构化格加密在量子时代依然安全的有意义的证据。这类方案效率低一些，但留给攻击者的口子可能更少。</p>
+<p>【谁核查过，和 RSA 传言什么关系】</p>
+<p>Anthropic 11 月 16 日把草稿发给了 CIRG 的几位成员和美国政府。CIRG 成员包括斯坦福的 Dan Boneh、约翰斯·霍普金斯的 Matthew Green，以及 ML-KEM 和 ML-DSA 的设计者之一、IBM 的 Vadim Lyubashevsky。</p>
+<p>上周 X 上一直传“某家 AI 实验室破解了 RSA-2048”，马斯克 11 月 29 日也回帖说“听好几个人说过”。11 月 30 日，法国密码学家 Nadim Kobeissi 发帖说拿到了 Anthropic 即将公布的结果，“非常重要”，从他看到的材料看几乎完全是靠给 Claude 提示词做出来的，但和 RSA 无关；随后他又补充，也不影响今天部署的比特币和以太坊。RSA-2048 被破解的说法，至今没有任何证据。</p>
+<p>【企业和开发者该做什么】</p>
+<p>Anthropic 和 CIRG 的建议一致：继续往后量子加密迁移，别因为这个结果停下来。CIRG 的理由是，推迟迁移就得继续依赖 RSA 和椭圆曲线，而量子计算机攻破它们所需的资源，比这次的新攻击少得多。</p>
+<p>具体有三条。用混合方案，把 ML-KEM 和传统椭圆曲线算法叠在一起，攻击者得两个都攻破才行。性能允许时选最高安全档，比如 ML-KEM-1024。系统要设计成能快速换算法，哪种方法出了问题就尽快换掉。CIRG 还建议 NIST 优先标准化更多基于不同数学原理的公钥算法，哪怕效率低一些。</p>
+<p>CIRG 的声明标题是“初步评估”，它预计这个攻击近期会被改进，关键要看改进后能不能真正降低攻破现行标准的成本。论文的 Lean 代码能保证证明本身没有漏洞，但 Lean 里的命题是否准确对应论文原意，Anthropic 写明要读者自己判断，目前做过对照的是 AI。Anthropic 官网暂时没有发布对应的博客文章。</p>
+<p>CIRG 声明：https://t.co/I6IGt1c5nG
+四篇论文和 Lean 代码：https://t.co/HmpMHx96H3</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为忠实改写，非逐字翻译。作者主张与已核实事实分开书写。</span><div><a href="https://x.com/dotey/status/2127549067517370653" target="_blank" rel="noopener noreferrer">打开原文 ↗</a><a href="https://x.com/AnthropicAI/status/2127538548119339339" target="_blank" rel="noopener noreferrer">相关链接 ↗</a></div></footer>
+</article></body></html>

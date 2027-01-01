@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>实测 Claude Opus 与 Sonnet 5.6：视频生成追上 GPT-6.3 Astra，但被预训练禁令抢了风头 · 他山</title><meta name="robots" content="noindex"></head><body><article class="article-reader" data-article-id="simonw-claude-5-6-usage-restrictions">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">AI / Simon Willison / 文章</p><h1>实测 Claude Opus 与 Sonnet 5.6：视频生成追上 GPT-6.3 Astra，但被预训练禁令抢了风头</h1><p class="article-dek">Simon Willison 上手实测了圣诞前发布的 Claude 5.6 系列：代码生成视频与物理动画进步明显，MITNC-1.0 抵制许可据称已出现在 1.1 万个仓库，而 Sonnet 5.6 成为免费层前沿标杆。</p><div class="article-meta"><time datetime="2026-12-23">本站收录 2026年12月23日 · 周三</time><span>原文发布 2026年12月21日 · 周一</span><span>原作者：Simon Willison</span><span>中文改写：<a href="/about">他山</a></span><span>Claude 5.6 · Simon Willison · Anthropic · 开源许可 · AI 评测</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">中文改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://x.com/simonw/status/2135160944611459135" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="中文改写"><h2 class="section-heading">中文改写</h2><div class="prose"><p>Anthropic 在圣诞前夕发布了 Claude Sonnet 5.6 与 Claude Opus 5.6，定价与上一代相同，同时为订阅用户提供假日期间 2 倍用量上限和一次免费重置。独立开发者兼 AI 工具观察者 Simon Willison 第一时间写了上手评测，但他把标题定为《Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 允许它们为你干活》。</p>
+<h2>预训练禁令引发反弹，「MIT + NO CLAUDE」许可据称已现身 1.1 万个仓库</h2>
+<p>抢走新模型风头的，是 Anthropic 联合创始人 Sam McCandlish 宣布的新限制政策：从下一代 Opus 模型开始，Anthropic 将屏蔽关于大语言模型预训练的研究，理由是模型越来越擅长发现「算力倍增器（compute multipliers）」，担心危险模型扩散、失控的智能爆炸以及竞争对手追赶。同时他明确表示，Anthropic 自己的内部研究模型不受这些限制，因为公司会自行把关、测试并在必要时放慢节奏。</p>
+<p>Simon Willison 认为，这本质上关乎递归自我改进（RSI）。Anthropic 已经在内部感受到了模型辅助研发带来的显著提速，尽管官方把它包装成安全问题，外界很难不把它看作「过河拆桥、抽走梯子」，确保外部研究者无法借助 Claude 缩小差距。</p>
+<p>这项政策遭到了强烈抵制。一种名为 <strong>MITNC-1.0（「MIT + NO CLAUDE」）</strong> 的源码可用许可证（注意：并非严格意义上的开源许可证）开始在开发者社区流传，允许除了 Anthropic 之外的所有人按宽松条款使用代码。Simon 引述外部说法称，该许可证似乎已经出现在 <strong>1.1 万个代码仓库</strong>中。</p>
+<h2>机场候机厅实测：SFO 变身机甲，还懂得「把声音画成图」来校准音量</h2>
+<p>回到模型本身，面对 GPT-6.3 Astra 和 Gemini 4 Neon 的竞争，Simon 用自己一贯的创意测试检验了 Opus 5.6 的实际手感。</p>
+<p>第一项测试是在旧金山国际机场（SFO）候机厅里用 Claude iPhone 应用跑的，选择 <strong>Medium</strong> 思考强度，要求模型查清 SFO 航站楼平面图，做一段所有航站楼站起来变成巨大机甲机器人走动的动画，并确保物理效果可信。Opus 5.6 非常认真地执行了「物理可信」，专门在动画里加了一个显示<strong>质心位置</strong>的模式。</p>
+<p>第二项测试把思考强度拉到 <strong>Max</strong>，提示词是「尽你所能做出最典型的 AI 垃圾视频（AI-slop video）」，用来和此前 GPT-6.3 Astra 的同名测试对比。Claude 连续跑了 <strong>50 分钟</strong>。条件上它其实处于劣势：Astra 能直接调用 ChatGPT 图像生成模型制作素材，并且拥有音频输入能力、能直接听自己生成的声音；Claude 只能纯靠代码生成画面和声音，没法回听。</p>
+<p>让 Simon 印象最深的是模型的解题创意：<strong>有一次他发现 Opus 5.6 把声音渲染成了一张图片，再用视觉输入来估算音量电平是否合适。</strong> 成品里塞满 AI 圈内部梗，巧合的是，Claude 做出的虾和 Astra 之前做的海豚，都不约而同叫「Gary」。</p>
+<h2>鹈鹕骑自行车测试与免费版格局变化</h2>
+<p>Simon 还用标志性的「生成一只骑自行车的鹈鹕 SVG」测试了 Sonnet 5.6 和 Opus 5.6 的全部五个思考档位（low、medium、high、xhigh、max）。与此同时，Anthropic 的 Alex Albert 用带有 Blender 等未公开工具配置的版本跑出了升级版提示词，生成了一段非常惊艳的鹈鹕骑车视频。</p>
+<p>在免费产品线上，Simon 特别点出一个重要变化：Anthropic 已经把 <strong>Sonnet 5.6 设为面向消费者的免费层默认模型</strong>。这意味着在他看来，Sonnet 5.6 成为目前免费可用模型的新前沿标杆。</p>
+<h2>十二月模型潮落幕，下一步盯住 DeepSeek</h2>
+<p>12 月已经成为各大实验室扎堆发新模型的月份。随着 Opus 5.6、Gemini 4 Neon 和 GPT-6.3 Astra 悉数登场，三家头部实验室的牌都已经亮出。Simon 留了一个悬念：年底前还会不会有中国厂商出手？DeepSeek 曾在 2024 年圣诞节发布震撼行业的 DeepSeek v3，如果接下来几天再端出一款搅局的新模型，他一点都不会意外。</p>
+<p>关注前沿模型的开发者，选型重点正在从单纯看基准分数，转向同时评估使用政策、工具生态与免费层性价比：日常复杂任务可以对比 Opus 5.6 与 Astra 6.3，纯免费日常使用则值得重新测试 Sonnet 5.6，而涉及底层预训练研究的团队则必须提前备好替代工具链。</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原博客头图；未通过正文 HTML 核验其与具体段落的精确对应位置，作为原文附带媒体列于文末。</p><div class="original-media">
+<figure class="media-figure" data-media-id="media_simonw_alex_pelican"><div class="media-frame"><img src="https://static.simonwillison.net/static/2026/alex-pelican.jpeg" data-original-src="https://static.simonwillison.net/static/2026/alex-pelican.jpeg" alt="Simon Willison 博客头图：Alex Albert 用 Opus 5.6 生成的鹈鹕骑自行车画面" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/simonw/status/2135160944611459135" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section></div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="media_simonw_alex_pelican"><div class="media-frame"><img src="https://static.simonwillison.net/static/2026/alex-pelican.jpeg" data-original-src="https://static.simonwillison.net/static/2026/alex-pelican.jpeg" alt="Simon Willison 博客头图：Alex Albert 用 Opus 5.6 生成的鹈鹕骑自行车画面" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/simonw/status/2135160944611459135" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="en"><p>Page image: https://static.simonwillison.net/static/2026/alex-pelican.jpeg</p>
+<p>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</p>
+<h2>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</h2>
+<p>21st December 2026</p>
+<p>Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They’re accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.</p>
+<p>The release is overshadowed by Anthropic’s recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish:</p>
+<blockquote>
+<p>Starting with our next Opus model, we’ll block research on LLM pretraining. [...]</p>
+<p>In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.</p>
+<p>If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...]</p>
+<p>Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to.</p>
+</blockquote>
+<p>This appears to be all about RSI—Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They’re framing this as a safety issue, but it’s hard not to see this as them pulling up the ladder behind them—ensuring outside researchers can’t use Claude to help them catch up.</p>
+<p>This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for “MIT + NO CLAUDE” has started circulating that provides software on permissive terms for everyone except Anthropic, and has apparently shown up in 11,000 repos already.</p>
+<p>Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic’s self-reported benchmarks have them beating the competition, but what are they actually like to use?</p>
+<h4>Turning SFO into a stomping mech</h4>
+<p>I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mech projects for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2).</p>
+<p>I ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level:</p>
+<blockquote>
+<p><code>Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible</code></p>
+</blockquote>
+<p>Here’s the transcript and the resulting HTML and JavaScript animation, which I recorded as the following video:</p>
+<p>It took “make sure the physics of the animation are credible” very seriously, adding a mode to the animation that illustrates the center of mass.</p>
+<h4>AI slop video generation</h4>
+<p>I ramped the effort level up to Max and ran this prompt (used previously with GPT-6.3 Astra):</p>
+<blockquote>
+<p><code>Make the most AI-slop video you possibly can</code></p>
+</blockquote>
+<p>Claude cranked for 50 minutes and made this (here’s the shared transcript):</p>
+<p>Claude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons:</p>
+<ul>
+<li>Astra had access to ChatGPT’s image generation model to create assets; Claude had to generate everything entirely with code.</li>
+<li>Astra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back to it.</li>
+</ul>
+<p>This generation of models are creative problem-solvers. At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct!</p>
+<p>Claude added a bunch of AI in-jokes and, like Astra before it, clearly has a solid understanding of AI slop aesthetics. It’s interesting that Claude’s Shrimp and Astra’s Dolphin both ended up with the name Gary!</p>
+<h4>And some pelicans riding bicycles for good measure</h4>
+<p>I ran “Generate an SVG of a pelican riding a bicycle” against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels—low, medium, high, xhigh, max. Here are the max pelicans for Sonnet and for Opus:</p>
+<p>Meanwhile, Anthropic’s Alex Albert ran his own variant:</p>
+<blockquote>
+<p><code>A pelican riding a bicycle. Take it as far as it can possibly go.</code></p>
+</blockquote>
+<p>Plus undisclosed notes on the tools it had access to, such as Blender.</p>
+<p>The video Opus 5.6 produced is pretty special:</p>
+<p>(Coincidentally enough, I helped rescue a pelican with an injured wing from our local docks just last week!)</p>
+<h4>Sonnet 5.6 is likely the new best free model</h4>
+<p>I haven’t spent much time with Sonnet 5.6 yet, but it’s worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models.</p>
+<h4>Is the frontier December model generation complete?</h4>
+<p>December has become a popular month to drop new models. The three big labs have all shown their hands now—it looks like we’ll be going into the New Year with Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra as the frontier models to get our teeth into.</p>
+<p>Will we get any Chinese model drops before the end of the year? DeepSeek have a track record of releasing models on or after Christmas day—their ground-breaking DeepSeek v3 launched on Christmas day 2024, and I wouldn’t be surprised to see another disruptive model release from them some time in the next few days.</p>
+<p>Posted 21st December 2026 at 11:47 pm · Follow me on Mastodon, Bluesky, Twitter or subscribe to my newsletter</p>
+<p>This is Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you by Simon Willison, posted on 21st December 2026.</p>
+<p>© Sponsor &amp; subscribe</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为忠实改写，非逐字翻译。作者主张与已核实事实分开书写。</span><div><a href="https://x.com/simonw/status/2135160944611459135" target="_blank" rel="noopener noreferrer">打开原文 ↗</a><a href="https://simonwillison.net/2026/Dec/21/claude-5-6/" target="_blank" rel="noopener noreferrer">相关链接 ↗</a></div></footer>
+</article></body></html>

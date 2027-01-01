@@ -1,0 +1,216 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>Zvi：三大实验室暂停 AI 密码学研究，能争取几个月到一两年，代价是不知道什么会先被攻破 · 他山</title><meta name="robots" content="noindex"></head><body><article class="article-reader" data-article-id="zvi-ai-crypto-research-paused">
+<a class="article-back" href="/">← 返回选刊</a>
+<header class="article-header"><p class="article-kicker">AI / X Article · @TheZvi</p><h1>Zvi：三大实验室暂停 AI 密码学研究，能争取几个月到一两年，代价是不知道什么会先被攻破</h1><p class="article-dek">美国政府要求 Anthropic、OpenAI 和 Google 暂停用 AI 破解加密的研究。Zvi 认为暂停换来的时间有限，还会让人更难判断风险；他梳理了 NSA 对未发布模型的秘密审查、两家实验室的联合声明和各方解读，并主张迁移要比官方要求更快。</p><div class="article-meta"><time datetime="2026-12-08">本站收录 2026年12月8日 · 周二</time><span>原文发布 2026年12月7日 · 周一</span><span>原作者：Zvi Mowshowitz</span><span>中文改写：<a href="/about">他山</a></span><span>AI 安全 · 密码学 · 后量子密码 · NSA · AI 监管 · 加密货币</span></div></header>
+<nav class="reader-tabs" aria-label="文章版本与来源"><div data-tabs><a href="#rewrite" id="tab-rewrite" data-view="rewrite">中文改写</a><a href="#original" id="tab-original" data-view="original">原文</a></div><a class="reader-source" href="https://x.com/TheZvi/status/2130061430556893635" target="_blank" rel="noopener noreferrer">原文链接 ↗</a><div class="reading-position" hidden><progress max="100" value="0" aria-label="当前版本阅读进度"></progress><span data-reading-percent aria-hidden="true">0%</span></div></nav>
+<section class="reader-panel" id="rewrite" data-reader-panel="rewrite" aria-label="中文改写"><h2 class="section-heading">中文改写</h2><div class="prose"><p>美国决定暂停 AI 研究，但只暂停密码学这一块。</p>
+<p>Zvi Mowshowitz 写道，AI 已经在密码学上取得多项突破，而美国眼下应对这件事的国家策略，就是这次暂停，外加一连串语焉不详的公告：说有不明的突破，催大家升级系统。</p>
+<h2>暂停是怎么来的</h2>
+<p>据 Zvi 整理，Anthropic、OpenAI，以及程度轻一些的 Google，告诉 NSA 它们在破解加密上的进展远快于预期，和它们在数学其他领域的情况一样。路透社证实，三家都已暂停相关研究。</p>
+<p>Axios 的 Jim VandeHei 写道，是特朗普政府要求实验室暂停这方面的工作。情报官员的担忧之一是，中国可能窃取这些成果，用来推进自己的破解，而实验室的安全是自己负责、自己监管的。这些因素促使 NSA 比企业预想得更早发出公开警告，随后又发布具体指引，三家公司都认为这是好事。VandeHei 还写道，NSA 是唯一有技术能力和人手对顶级模型做红队测试、应对突发加密危机的联邦机构。</p>
+<p>MIRI 的 Nate Soares 说：“原来我们是可以监管数学的。”Evan Miyazono 说，有华盛顿的人告诉他那边现在“都懂了”，但要等到声明写明任何能力研究都需要安全许可，而不只是密码学，他才会信。Zac Hill 认为，安全许可在 AI 安全圈是被低估的政策诉求，因为按实验室常描述的那种能力，做这类工作需要许可是很直观的事。</p>
+<p>Zvi 的回应带点讽刺：现在你们倒担心中国偷走美国的 AI 进展了。他认为数学确实可以监管，几十年来一直在这么做，甚至存在“非法数字”。总有人说“不可能垄断数学”（Christopher Soghoian 在路透社的说法），或者像 Marc Andreessen 那样喊“他们要禁止数学”，但在实践中，这类数学基本是禁得住的。</p>
+<p>他完全支持由政府决定这件事怎么办：总得有人决定，而政府是最有条件做决定的一方。</p>
+<p>Sam Altman 在 a16z 播客上也表示，在加密问题上，政府会对工作在哪里做、怎么做有强烈意见；开发新算法时，要让它们抗攻击，仍得先找出攻击方式，而这些攻击很可能在很多方面也能用在旧算法上。他说这需要政府和公司达到新的紧密合作程度：先后顺序、如何推出、算法如何验证、谁在什么时候看到什么，政府“正确地”决定由自己来定。密码学是巨大的国家安全问题，政府会主导，定计划和交战规则。他还说，这指向一个更大的问题：我们该怎么度过奇点？</p>
+<h2>没有安全的选项</h2>
+<p>Zvi 认为，所有可能的规则都带着大风险。</p>
+<p>不去破解加密，就没人能偷走你的破解方案。可投入破解加密的力气，一直远小于投入模型权重和整体 AI 进展的力气。</p>
+<p>Nic Carter 认为方向很危险：无知不是福。如果美国主要实验室继续暂停密码学研究，相关发现就会由中国的开放权重模型做出，滞后 6 到 9 个月；前沿实验室继续研究，才可能早发现、早预警；它们停了，对手会先发现，而他不认为对手会负责任地披露。</p>
+<p>Zvi 自己的预测更接近 12 个月，但区别不大；而一旦暂停了 6 个月，就得开始担心它明天就会发生。<strong>Anthropic 已经暂停了两个月。</strong></p>
+<p>他推测，如果中国先做到，在漏洞窗口期大概能得到很多好处，尤其在情报和反情报上，也可能拿来当筹码。真正可怕的情况是，如果破解够强，用它入侵 Anthropic、OpenAI 和 Google，把权重和其他一切都偷走；破解没那么强的话，也能偷走大量有价值的知识产权。他认为中国几乎肯定不会做的，是让互联网崩溃，或者用其他高调、可见的方式利用它，因为这不符合中国的利益。</p>
+<p>只要 AI 继续进步，用 AI 做任何事都会快速变容易，包括破解加密。更好的模型还在快速训练，中国或其他人仍可能偷走权重或以别的方式拿到。等中国快速追到这个能力水平，中国就能破解加密；如果模型被公开发布，所有人都能。</p>
+<p><strong>要阻止这一点，只能暂停 AI；要让它慢下来一年以上，只能给 AI 定速。</strong></p>
+<p>短期内，可以让三大实验室停止加密方面的工作。这能换来几个月到一两年，取决于真实的能力差距，以及轮到其他实验室时它们怎么做。</p>
+<p>代价是：事先不知道什么会被攻破、以什么方式、在什么时候。很快就得担心，威胁行为者、出于原则认为应该公开这类东西的人、或者安全措施不到位的人，会发现我们不知道的东西。这让人更难判断如何应对，也更难说服别人应对；同时会形成积压，一旦顶级实验室恢复工作，很多东西会很快被攻破。Zvi 说，这些正是一般性减缓 AI 进展会碰到的问题，只是缩小版。</p>
+<p>还要不要做？他的回答是：如果后果足够严重，要。</p>
+<h2>NSA 已经在秘密审查模型</h2>
+<p>Axios 还把当前的 AI 监管体制说得更明白了。VandeHei 写道，NSA 对未发布模型的审查比公众知道的更彻底，偶尔还会让发布放慢，某种程度上像一个秘密的监管体制；政府已经否决或撤回过几个模型，为什么要把这种更重的监管藏起来，并不完全清楚。</p>
+<p>OpenAI 的 roon 在 11 月 15 日说过类似的话：人们不太了解联邦政府已经多深地介入 AI 行业，比如有新模型，得先让联邦政府相信它安全才能发布，否则“拿着比喻意义上的枪的人”和出口管制禁令就会上门。Matt Duffy 回应说，这是联邦控制最糟的版本之一，最可能因为随意的模型封锁造成随意的商业劣势，进而导致集中；roon 回了一句“是的”。</p>
+<p>Zvi 的总结是：NSA 以不公开的方式审查未发布模型，并就每个模型能否发布、在什么条件下发布做出秘密、随意、不可复核的决定。他们坚称这个机制是“自愿的”，但 Zvi 强烈建议谁都别去试试拒绝会怎样。</p>
+<h2>联合声明说了什么</h2>
+<p>OpenAI 和 Anthropic 发了联合声明，要点如下：</p>
+<ul>
+<li>近几个月测试未发布模型时，两家研究人员分别发现，保护互联网的部分密码学存在弱点。弱点在底层数学里，一直都在。这些发现不影响 NIST 的后量子标准，也不是对公众的即时威胁。</li>
+<li>两家及时报告了美国政府，此后一直密切合作，包括就披露什么、何时披露密切协商，同时强调要负责任、快速地行动。政府在 12 月 2 日的公告里提到了这些发现。</li>
+<li>两家强烈支持政府加速迁移到后量子密码的呼吁。新标准依赖不同的数学原理，没有同样的弱点。这些弱点也与 Anthropic 近期关于格密码的论文无关。</li>
+<li>AI 进展很快，美国实验室不是唯一的研究实验室。<strong>两家正把自身系统的迁移从原定的几年后提前到 2027 年上半年，关键系统更早完成。</strong></li>
+<li>两家会在发布前测试模型的密码学能力，因为早发现弱点能给防守方争取时间。声明援引图灵奖得主、密码学家 Shafi Goldwasser 本周的观点：放慢正当研究，挡不住对手做出类似发现。两家已限制这些发现的访问范围，加强最强模型的安全，不公开方法和确切的发现时间线，并在商用和内部模型上加强防护，防止模型帮助开发针对常用密码学的新攻击。</li>
+</ul>
+<p>OpenAI 首席研究官 Mark Chen 表示，很感激和 Anthropic 领导层有一条顺畅的沟通渠道，期待和他们以及其他前沿实验室一起解决这个问题。</p>
+<h2>Matt Huang 的解读</h2>
+<p>Tempo CEO Matt Huang 说，实验室的联合声明现在和美联储讲话一样重要，也一样让人费解。根据他所知和听到的简报：</p>
+<ul>
+<li>椭圆曲线密码出现了新的理论攻击，比此前已知的更弱。这些是经典攻击，不是量子攻击。</li>
+<li>目前没有迫在眉睫的担忧，密码学或加密货币今天并不脆弱。但这些理论攻击<strong>如果得到改进</strong>，威胁会越来越大，而 AI 擅长在已知可行的方向上爬坡优化。</li>
+<li>这不只涉及某一条曲线。</li>
+<li>大家说的 3、6、12 个月时间线各不相同，也不具体，因为没人知道还有多少时间。只知道现在还不是问题，但一旦这些攻击被更广泛知道、被 AI 改进，就会成为问题。所以越快越好。</li>
+<li>即使攻击被改进到实用，对每个地址下手的成本也会很高，所以非常有价值的目标或钱包会比普通用户更早面临风险。</li>
+<li>所有加密货币都应迁移到后量子密码。他说原因与量子计算机无关：后量子密码是现有最好的选择，而且随着量子计算机进步，迟早可能也得迁。</li>
+<li>Tempo 将在 2027 年第一季度完全实现后量子化；以太坊、Solana、Hyperliquid、Monad 等网络都有合理计划。比特币也在其列，他敦促比特币社区紧急规划、尽快行动。</li>
+<li>未来也可能发现针对任何新方案的攻击，包括后量子密码。迁移仍是正确选择，但比一次性迁移更重要的是<strong>密码敏捷性</strong>，要准备好不止一次轮换。</li>
+<li>乐观地看，这些问题一直存在，AI 只是现在把它们找了出来；同样的模型随着时间推移，也能找到证明（比如 P≠NP）和下界。</li>
+<li>他承认其中有矛盾：细节越多，外部人员越容易在迁移完成前找到并改进攻击。他希望披露更多，但他听到的已经足够（比他明说的更多）让他坚信必须迁移；他一般不喜欢诉诸权威，但 NSA、Anthropic 和 OpenAI、Google 和 Cloudflare 等在建议上一致，这本身是信号。</li>
+</ul>
+<p>Zvi 说，大家得习惯这样的公告，也得习惯被蒙在鼓里。他没有接受过简报，也没有试图获取简报或向听过简报的人打听，只公开表示：如果你听过简报，并认为让他多知道一些对世界更好，可以联系他，他会完全保密；但这是“需要知道”原则下的事，而他大概不需要知道。</p>
+<p>白宫转发并放大了这份声明。[AI] Force 主席 Jay Clayton 表示：随着人工智能能力持续进步，前沿模型公司必须负责任地、按美国人民和世界的最大利益行事，正如它们在历史性的《白宫协议》中所承诺的；这些公司与联邦政府的合作，对美国的商业领先和国家安全至关重要。政府主导了与这些公司前所未有的协调，感谢各方的合作；[AI] Force 致力于确保美国在这些新兴且影响重大的技术上保持领先，以美国人民的安全、保障和繁荣为北极星。</p>
+<h2>2027 年上半年这个期限</h2>
+<p>Zvi 的判断是：实验室到底发现了什么，我们不知道。Matt Huang 的解读大体可能是对的，但很模糊。已知的是：实验室不愿说出具体进展；它们强烈支持政府的呼吁；它们声称“没有即时危险”，但也有说法称，如果投入足够资源，它们很可能破解加密。这只把范围缩小了一点。</p>
+<p>**实验室把修复自身密码防御的目标定在 2027 年上半年，这是它们认为安全的时间表的可信信号。**Zvi 担心这没有把未来进展的速度算进去，也没有考虑事情意外加速的尾部风险；他还担心，新的目标方案过不了多久也会被攻破。</p>
+<p>Sam Altman 说“我不知道有任何即时危机”，Zvi 认为这话说得准确，因为可能有他不知道的危机，或者明天就冒出一个。他担心，和其他所有指数增长一样，我们只能选择回应得太早或太晚；而社会对“必须现在做完，否则互联网崩溃的概率虽小却会随时间增长”这类反复的要求，容忍度非常低。</p>
+<h2>Shkreli 的错误说法</h2>
+<p>Martin Shkreli 做空量子计算公司，他曾错误声称有人证明了 P=BQP。Zvi 认为这很可能构成证券欺诈，SEC 应该乐于起诉；那也不会是 Shkreli 第一次因证券欺诈被定罪。</p>
+<h2>怎么做都会挨骂</h2>
+<p>社会不擅长认可预防。比如，大家被正确地告知要迁移，6 个月后又被告知因为新的进展得再迁一次，信任会大量流失，就像新冠时那样。Zvi 认为这里没有赢的办法。</p>
+<p>正因为社会太不擅长预防，太怕因为“不必要的恐慌”挨骂，他推测，当政府说需要预防时，实际做的应该比政府要求的更激进。</p>
+<h2>过去的加密数据</h2>
+<p>即使今后换成更好的通信方式，如果过去的很多东西现在能被解密，该有多担心？首先，所有人都得更换全部密码；有技术的人可以从旧公钥推出背后的私钥。此外，存着加密版本的人现在就能解开，NSA 会知道很多事。Zvi 说总体上他不太担心，但这可能是迄今对现有加密货币最有力的看空理由。</p>
+<p>中本聪的比特币在私钥能被破解后会怎样？StarkWare 的 Eli Ben-Sasson 预测了最好的情况：被某个前沿实验室拿去保管，顺便赚个吹嘘的资本。Zvi 认为，到某个时点，任何没有升级安全的比特币，要么被偷，要么被集体作废；他投作废一票。</p>
+<h2>时间表要按月算</h2>
+<p>如果你还把 2 到 3 年当作一段不会发生太多事的正常时间，Zvi 说，你会跟不上。如果你认为“没有理由认为今天这是问题”就意味着有这么多时间准备，也一样。</p>
+<p>Nadim Kobeissi 的看法是：目前所有迹象表明，128 位安全强度的椭圆曲线被部分削弱，但没有被彻底攻破；没有任何理由认为这些曲线今天已经在实践中被攻破；但安全余量显著下降，未来 2 到 3 年内必须迁移。现在就说它们被攻破是不负责任的，把迁移拖到 2 到 3 年以后同样不负责任。</p>
+<p>John David Pressman 回应说，这种建议放在“黎曼之前”说得通；“黎曼之后”，必须假设 2 到 3 年的进展可能只要 2 到 3 个月。Zvi 补充：甚至可能是 2 到 3 周，这种紧迫感完全合理。他还认为，到黎曼才调整已经太晚，最晚在“纳维-斯托克斯”时就该调整，理想情况是早几个月甚至几年；次好的时间永远是现在。</p>
+<h2>下一步该怎么更新判断</h2>
+<p>Zvi 认为，当一大批数学和密码学问题突然比预想的容易，就该更新对其他“领域专家发誓很难”的技术问题的难度判断，以及这对“脆弱世界假说”的影响。病毒学或纳米技术的难度保证，还能信吗？</p>
+<p>Dan Robinson 的说法是：现在最重要的更新，是降低你对“什么事都不会发生”的先验。这个启发式过去很好用，因为过去几乎什么都不发生；但最近事情开始时不时发生，而且很可能越来越频繁。</p>
+<p>更具推测性地，Zvi 说这也更新了他对脆弱世界假说的看法：数学家错估了一些数学问题的难度，计算机科学家错估了一些密码学问题的难度，那么对病毒学和纳米技术，又该怎么更新？</p>
+<section class="rewrite-source-media" aria-label="原文附带媒体"><h3 class="source-media-heading">原文附带媒体</h3><p class="completeness-note">原文附带媒体；未核验其与具体段落的对应关系。</p><div class="original-media">
+<figure class="media-figure" data-media-id="img_zvi_crypto_pause_cover"><div class="media-frame"><img src="https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg" data-original-src="https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg" alt="X Article 封面图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2130061430556893635" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="img_zvi_crypto_pause_1"><div class="media-frame"><img src="https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg" data-original-src="https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg" alt="原文配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2130061430556893635" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div></section></div></section>
+<section class="reader-panel" id="original" data-reader-panel="original" aria-label="原文">
+<h2 class="section-heading">原文</h2><h3 class="original-title">AI Research Into Cryptography Is Paused</h3>
+<div class="original-media">
+<figure class="media-figure" data-media-id="img_zvi_crypto_pause_cover"><div class="media-frame"><img src="https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg" data-original-src="https://pbs.twimg.com/media/HY9_k5CW0AAMkVO.jpg" alt="X Article 封面图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2130061430556893635" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+<figure class="media-figure" data-media-id="img_zvi_crypto_pause_1"><div class="media-frame"><img src="https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg" data-original-src="https://pbs.twimg.com/media/HY9_b9jXoAAA2Wa.jpg" alt="原文配图" loading="lazy" decoding="async" referrerpolicy="no-referrer"><p class="media-error" role="status" hidden>媒体未能载入，请通过下方原文链接查看。</p></div><figcaption><span>原帖图片</span><a href="https://x.com/TheZvi/status/2130061430556893635" target="_blank" rel="noopener noreferrer">无法显示？去原文查看 ↗</a></figcaption></figure>
+</div>
+<div class="prose" lang="en"><p>AI Research Into Cryptography Is Paused</p>
+<p>We have decided to pause AI research, but only into cryptography.</p>
+<p>This, and a series of cryptic announcements about unknown breakthroughs while urging us to upgrade our systems, is for now our national strategy for cryptography in the age of AI, following AI having made various cryptographic breakthroughs.</p>
+<p>Table of Contents</p>
+<p>A Cryptic Pause.</p>
+<p>No Safe Play.</p>
+<p>No Such Agency.</p>
+<p>What Do We Know?</p>
+<p>He’s the Worst.</p>
+<p>Everyone Is Going to Hate Whatever We Do on This.</p>
+<p>Echoes of the Past.</p>
+<p>Faster, Faster.</p>
+<p>What Comes Next?</p>
+<p>A Cryptic Pause</p>
+<p>All three top AI labs - Anthropic, OpenAI and to a lesser extent Google told the NSA they are making way faster-than-expected progress on breaking encryption, the same way they are making way faster-than-expected progress in the rest of mathematics.</p>
+<p>Reuters confirms that all three labs have indeed paused their research.</p>
+<p>Jim VandeHei (Axios): The Trump administration asked the labs to pause work on this front.</p>
+<p>… One fear among intel officials: China could potentially steal this work to make progress on cracking encryption themselves. Remember, the labs secure and police themselves.</p>
+<p>All this prompted the NSA to issue its public warning quicker than even the companies anticipated and then release specific guidelines for companies. That’s good news in the eyes of all three companies.</p>
+<p>… The NSA is the only federal agency with the technical chops — and personnel — to be capable of red-teaming top models and dealing with an unexpected encryption crisis.</p>
+<p>Nate Soares (MIRI): Huh. So it turns out that we can regulate math.</p>
+<p>Evan Miyazono: Some DC folks have told me that everyone there “gets it” now -- I will believe that when statements like this read that security clearances are required for <em>any capabilities research</em>, not just cryptography.</p>
+<p>Zac Hill: Security clearances remain an underrated policy ask within the AI Safety space precisely because of how intuitive it is that you’d need them to work on stuff with the capabilities the labs commonly describe.</p>
+<p>Oh, so now you are worried about the Chinese stealing our AI progress. And yes, you can regulate math, as we have done for decades. There are illegal numbers. There will always be those who say things like ‘there is no way to maintain a monopoly over math’ as Christopher Soghoian says in Reuters, or the classic Marc Andreessen cry of ‘they want to ban math!’ but in practice, yes, you can largely ban this style of math.</p>
+<p>I fully support the government deciding how this is going to work. Someone has to, and they are by far the best equipped to make that decision.</p>
+<p>Sam Altman (on the a16z podcast): On encryption, I think the government is going to have strong opinions about where the work is done, how it’s done. And even when you’re developing new algorithms, part of the way you make those resistant is you still need to figure out where attacks are. And those attacks can probably be applied to older algorithms in many ways.</p>
+<p>But it will require a new level of closeness in partnership between the government and the companies, because the order that this happens, and how this is rolled out, and how the algorithms get verified, and who sees what when - I think this is the kind of decision that the government - correctly - has decided they get to make.</p>
+<p>Cryptography is such a huge national security issue that I believe they’re going to drive this one, and they will sort of set the plan and the rules of engagement. But this points to something much broader, which is: how are we supposed to live through the singularity?​</p>
+<p>No Safe Play</p>
+<p>All potential rules of engagement carry big risks.</p>
+<p>Not cracking encryption means that no one can steal your solution to encryption. But the amount of effort going into cracking encryption was always tiny compared to the effort going into the model weights, and AI progress in general.</p>
+<p>Lil Nic Carter: this is going in a very dark and concerning direction.</p>
+<p>ignorance is NOT bliss. if major domestic labs continue with their moratorium on further cryptography research, that means discoveries will be made by open weight models in China on a 6-9 month lag.</p>
+<p>early discovery and warning is possible if the frontier labs continue researching cryptography. if they stop, our adversaries will make those discoveries instead. and I don’t think they are going to responsibly disclose.</p>
+<p>My prediction would be closer to 12 months, but that makes little difference, and once you have paused for 6 months you start to have to worry it will happen tomorrow. Anthropic has already paused for two months.</p>
+<p>If China did get there first, presumably they would get a lot of advantages out of it during the vulnerability window, especially in intelligence and counterintelligence. They might well try to use it as leverage. One actually scary thing would be to use this to break into Anthropic and OpenAI and Google, and steal the weights along with everything else, if the break were strong enough for that, and otherwise steal a lot of valuable IP. What they would almost certainly not do is melt the internet or otherwise visibly and loudly exploit it, as this is not in their interests.</p>
+<p>If you keep making AI progress, it still gets rapidly easier to do everything with AI, including to break encryption. We are continuing to rapidly train better AI models. China or anyone else could still steal the weights, or otherwise get access.</p>
+<p>It also means that when the Chinese eventually fast follow and get to this level of capability, the PRC will be able to crack encryption. Then, if the models get released, everyone will do so.</p>
+<p>The only way to stop that is to pause AI, and the only way to slow it for more than a year or so is to pace AI.</p>
+<p>In the short term, yes, you can tell the top three labs to halt work on encryption. This buys you between a few months and a year or two, depending on the true gap in capabilities and what the other labs do when their turns come.</p>
+<p>In exchange for that time, you do not know in advance exactly what will be broken and in what ways and when. We will soon have to worry that threat actors, or ideologues who think they should publish such things on principle, or those that lack proper security, are finding things we don’t know about. This makes it harder to know how to respond or to convince others to respond, and you create an overhang where if the top labs resumed work things would break rather quickly. These are all the same problems with trying to slow down AI progress in general, in microcosm.</p>
+<p>Do you do it anyway? If the consequences are bad enough then yes.</p>
+<p>No Such Agency</p>
+<p>Axios also made the current regulatory regime on AI more explicit, which is helpful:</p>
+<p>Jim VandeHei (Axios): The NSA scrutinizes — and occasionally slows — unreleased models more thoroughly than publicly known. In some ways, it’s like a secret regulatory regime.</p>
+<p>The administration has rejected or pulled back several models. It’s not entirely clear why they keep this heavier regulation under wraps, but they do.</p>
+<p>roon (OpenAI, Nov 15, covered here): people have little understanding of how much the federal government is already involved in the ai industry. for example if there’s a new model you need to convince the feds that new model is safe before launching it or men with proverbial guns and export control bans show up.</p>
+<p>Matt Duffy: Right so one of the worst possible versions of federal control, most likely to result in concentration via arbitrary commercial disadvantage from arbitrary model lockup</p>
+<p>roon (OpenAI): yeah</p>
+<p>Yes. The NSA reviews unreleased models, in non-public ways, and makes secret, arbitrary, non-reviewable decisions on when and under what conditions each model can be released. They insist this regime is ‘voluntary’ but I would highly recommend that no one find out what happens if you try to refuse.</p>
+<p>What Do We Know?</p>
+<p>OpenAI and Anthropic have now issued a joint statement.</p>
+<p>Anthropic and OpenAI: In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.</p>
+<p>We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.</p>
+<p>We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.</p>
+<p>AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.</p>
+<p>We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.</p>
+<p>Mark Chen (Chief Research Officer, OpenAI): Grateful to have a strong line of communication with leaders at Anthropic. I’m excited to work with them (and other frontier labs) on a problem that matters beyond our companies.</p>
+<p>Here is one speculation on what this means:</p>
+<p>Matt Huang (CEO Tempo): Joint statements from Anthropic and OpenAI are now more consequential and as cryptic as Federal Reserve speeches...</p>
+<p>Here’s my understanding based on what I know and have been briefed on:</p>
+<ul>
+<li>
+<p>Elliptic curve cryptography has new theoretical attacks that make it weaker than previously known. These are classical attacks, not quantum attacks.</p>
+</li>
+<li>
+<p>There is no imminent concern that cryptography or cryptocurrencies are vulnerable today. But, these theoretical attacks, <em>if improved</em> will become an increasing threat. And, as we know, AI is good at hillclimbing and optimizing results once they are known to be possible.</p>
+</li>
+<li>
+<p>This applies not just to a single curve. (Sorry for everyone coping about “this curve is broken, but that curve isn’t”).</p>
+</li>
+<li>
+<p>The timelines people are suggesting (3/6/12 months) vary and are not concrete because it is unknown how much time we have. We just know it’s not yet an issue but will become an issue once these attacks are more broadly known about and can be improved by AI. Therefore, faster is better.</p>
+</li>
+<li>
+<p>Even once the attacks are improved to become practical, they will be expensive per-address. Meaning that super valuable targets or wallets will be at risk sooner than the average user.</p>
+</li>
+<li>
+<p>I think it is very clear that all cryptocurrencies should move to post-quantum cryptography. This is not because of quantum computers, but because post-quantum cryptography is the best we have (and we may have to move to post-quantum anyway as quantum computers get better).</p>
+</li>
+<li>
+<p>Tempo will be fully post-quantum by Q1 2027. Other networks like Ethereum, Solana, Hyperliquid, Monad all have reasonable plans.</p>
+</li>
+<li>
+<p>This includes Bitcoin. I urge the Bitcoin community to plan and act with urgency.</p>
+</li>
+<li>
+<p>It is also the case that future attacks may be found against anything we switch to, including PQ. It is still the right choice to migrate, but more important than a one-time migration is <em>cryptographic agility</em>. We need to be prepared to rotate more than once.</p>
+</li>
+<li>
+<p>Now, let’s not all be doom and gloom. One optimistic frame is that these issues were always there and AI is now finding them. So to the extent we live in a universe where cryptography is possible, we are hardening our tools. These same AI models that are finding issues with cryptography can also find proofs (e.g. P!=NP) and lower-bounds over time.</p>
+</li>
+</ul>
+<p>… The tension is that more details enable external actors to more easily find them and improve them before the transition. I wish they disclosed more, but I have heard enough (more than I’m sharing explicitly) to believe strongly in the need to transition. I generally don’t like appeals to authority, but we should also take some signal in NSA + Ant/OAI + Google/Cloudflare/etc aligning on the recommendation.</p>
+<p>You are going to have to get used to announcements like this, and to being in the dark. I have not been briefed, nor have I attempted to be briefed or attempted to get additional information from those who were briefed, beyond this statement: If you have been briefed, and you think it is better for the world that I know more than I do, reach out to me and I will of course keep the information fully confidential. But this is on a need-to-know basis, and I presumably do not need to know.</p>
+<p>This was the White House’s response to the announcement, QTing and amplifying it:</p>
+<p>[AI] Force Chairman Jay Clayton: ​</p>
+<p>“As [Artificial] Intelligence capabilities continue to advance, it is critical that the frontier model companies act responsibly and in the best interest of the American people and the world—as they committed in the historic White House Accord. Cooperation among these companies and the federal government is essential to America’s commercial leadership and our national security.</p>
+<p>The Administration has led an unprecedented coordination effort with these companies and appreciates the collaborative engagement that has occurred. The [AI] Force is committed to ensuring America’s leadership in these emerging and consequential technologies, with the safety, security, and prosperity of the American people as our North Star.”</p>
+<p>What did the labs find? We don’t know. Matt Huang’s read seem likely to be broadly right, but that’s vague. We know that they do not feel comfortable telling us what the advances were. We know they are strongly supporting the government’s call. We know they claim ‘no immediate danger’ but we also have claims that they plausibly could crack encryption if they threw enough resources at it. That narrows it down only somewhat.</p>
+<p>We also know the labs are aiming to fix their own cryptographic defenses in the first half of 2027. That is a credible signal of what they consider a safe timeline.</p>
+<p>I worry that this does not internalize the future pace of progress, or the tail risks if things go unexpectedly quickly. I also worry that the new target will get broken as well before too long.</p>
+<p>Sam Altman correctly said ‘I do not know of an immediate crisis’ because there might be one he does not know about, or one might arise tomorrow.</p>
+<p>And I worry that, like all the other exponentials, our only options are to respond too early or too late, and there is remarkably little tolerance for iterations of ‘we have to get this done now because otherwise there is a small but growing-over-time chance that the internet melts down.’</p>
+<p>He’s the Worst</p>
+<p>Given that Martin Shkreli is a short seller of quantum computing companies, it seems plausible that his false claim that there was a proof of P=BQP constitutes securities fraud, and one that the SEC should be thrilled to prosecute. After all…</p>
+<p>It would not be his first well-earned conviction for securities fraud.</p>
+<p>Everyone Is Going to Hate Whatever We Do on This</p>
+<p>We are not good at honoring and appreciating prevention. Imagine what would happen if, correctly, we are told to migrate, and then six months later are told we have to migrate again because of further progress. There would be a massive loss of trust, similar to what we saw with Covid-19. There is no winning.</p>
+<p>Indeed, we are bad enough at prevention, and worry so much about being blamed for ‘unnecessary panic’ or what not, that I would presume that when the government talks about the need for prevention, you should be if anything way more aggressive than what they are requesting.</p>
+<p>Echoes of the Past</p>
+<p>Even if we switch to better communications going forward, how worried should we be if many past things are now decryptable? The obvious first thing is we would need everyone to cycle all passwords, and those who have the tech can now derive the private keys behind all the old public keys and so on. Beyond that, yes, if you have the encrypted version stored you can now decrypt it. The NSA would know a lot of things. I am not overly worried in general, but this might be the best bear case on existing cryptocurrencies so far.</p>
+<p>What will happen to Satoshi’s bitcoins once their keys can be cracked? Eli Ben-Sasson (StarkWare) predicts the best case scenario, that they get taken by a frontier lab for safekeeping and the bragging rights. At some point, any bitcoins whose security is not upgraded will either be stolen or collectively invalidated. I would vote for invalidated.</p>
+<p>Faster, Faster</p>
+<p>If you are still thinking about 2-3 years as a normal amount of time in which not that much happens, you are not going to make it.</p>
+<p>If you think that ‘we have no reason to think this is a problem today’ means you have this kind of time to prepare, you are not going to make it.</p>
+<p>Nadim Kobeissi: As of right now, everything points to 128-bit security elliptic curves being partially weakened without being broken outright.</p>
+<p>There is absolutely no reason to think that these curves are practically broken today.</p>
+<p>However, all signs point to a significant reduction in the security margin such that migration within the next two to three years is necessary.</p>
+<p>Calling them broken today is irresponsible. Delaying a migration beyond two-three years is equally irresponsible.</p>
+<p>John David Pressman: I think this advice would make sense pre-Riemann. Post-Riemann it actually needs to be assumed that 2-3 years of progress might take 2-3 months.</p>
+<p>Heck, it could be 2-3 weeks. The urgency is completely justified IMO.</p>
+<p>Adjusting this only on Riemann feels rather late. One should have adjusted at the latest by Navier-Stokes, and ideally many months or years earlier. The second best time is always right now.</p>
+<p>What Comes Next?</p>
+<p>Yes, when a bunch of math and cryptography suddenly proves easier than expected, you should update on the future difficulty of other technical problems domain experts swear are hard, and how that impacts the vulnerable world hypothesis. Should you trust assurances on the difficulty of virology or nanotech?</p>
+<p>Dan Robinson: The most important update you can make right now is to lower your prior on “nothing ever happens.”</p>
+<p>This was a great heuristic because things used to happen almost none of the time, but recently they started happening sometimes, and they will probably happen increasingly often.</p>
+<p>More speculatively, this does update my view on the vulnerable world hypothesis.</p>
+<p>Mathematicians were wrong about how hard some math problems were. Computer scientists were wrong about how hard some cryptography problems were. How should we update on virology and nanotech?</p></div>
+</section>
+<footer class="source-box"><span>内容来自原作者；中文为忠实改写，非逐字翻译。作者主张与已核实事实分开书写。</span><div><a href="https://x.com/TheZvi/status/2130061430556893635" target="_blank" rel="noopener noreferrer">打开原文 ↗</a></div></footer>
+</article></body></html>
