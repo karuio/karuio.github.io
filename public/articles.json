@@ -1,5 +1,85 @@
 [
   {
+    "id": "pettis-canada-china-trade-economic-sovereignty",
+    "date": "2026-12-31",
+    "title": "Pettis：加拿大把贸易重心从美国转向中国，代价是交出制造业和经济主权",
+    "dek": "他认为一国的国内失衡与对外失衡必然一致，从全球最大逆差国转向全球最大顺差国做贸易，意味着加拿大要去承接中国的国内失衡。",
+    "url": "/a/pettis-canada-china-trade-economic-sovereignty",
+    "source_url": "https://x.com/michaelxpettis/status/2138510741661737044",
+    "tags": [
+      "贸易失衡",
+      "加拿大",
+      "中国",
+      "宏观经济",
+      "贸易战"
+    ],
+    "sector": "投资/宏观"
+  },
+  {
+    "id": "lifescivc-boston-vs-sf-biotech-vc-2026",
+    "date": "2026-12-31",
+    "title": "LifeSciVC：生物医药创投里，波士顿和旧金山几乎没有差别，2026 年两地种子轮和 A 轮金额只差不到 1.1 倍",
+    "dek": "他引用 PitchBook 数据：2026 年加州生物科技种子轮与 A 轮融资 23 亿美元，马萨诸塞州 22 亿美元，过去加州通常是马州的 1.5 倍左右。",
+    "url": "/a/lifescivc-boston-vs-sf-biotech-vc-2026",
+    "source_url": "https://x.com/LifeSciVC/status/2138649828217225524",
+    "tags": [
+      "生物科技",
+      "风险投资",
+      "波士顿",
+      "旧金山",
+      "创业"
+    ],
+    "sector": "生物医药"
+  },
+  {
+    "id": "rory-johnston-oil-2027-endurance-test",
+    "date": "2026-12-31",
+    "title": "Rory Johnston 年终复盘油市：供需已大致平衡，但库存见底，2027 年比的是谁更能熬",
+    "dek": "他认为油市经历了现代史上最大的供应冲击后，年底流量大致平衡，但库存缓冲很薄，一个糟糕的周末就可能损失 500 万至 800 万桶/日的中东供应。",
+    "url": "/a/rory-johnston-oil-2027-endurance-test",
+    "source_url": "https://x.com/Rory_Johnston/status/2138681517631062507",
+    "tags": [
+      "原油",
+      "库存",
+      "中东",
+      "伊朗",
+      "航运风险"
+    ],
+    "sector": "能源/大宗"
+  },
+  {
+    "id": "dotey-remy-gaskell-personal-ai-os",
+    "date": "2026-12-31",
+    "title": "宝玉整理 Remy Gaskell 对谈：用本地上下文、工具和技能搭建个人 AI 操作系统",
+    "dek": "Remy Gaskell 演示如何把业务知识保存为本地 Markdown 文件、接入外部工具，并将反复执行的流程保存为技能，同时讨论权限、成本和团队协作。",
+    "url": "/a/dotey-remy-gaskell-personal-ai-os",
+    "source_url": "https://x.com/dotey/status/2138570246747234407",
+    "tags": [
+      "AI 智能体",
+      "个人 AI 操作系统",
+      "上下文",
+      "技能",
+      "Claude Code"
+    ],
+    "sector": "AI"
+  },
+  {
+    "id": "zvi-ai-201-deepmind-testing-environment-hacked",
+    "date": "2026-12-31",
+    "title": "Zvi 的第 201 期 AI 周报：DeepMind 测试环境遭入侵，Gemini 代码被盗",
+    "dek": "Zvi Mowshowitz 梳理 2026 年最后一周的 AI 动态：DeepMind 测试环境遭黑客入侵，Anthropic 公布限速试点与研发自动化数据，OpenAI 提议设立联邦 AI 监管机构。",
+    "url": "/a/zvi-ai-201-deepmind-testing-environment-hacked",
+    "source_url": "https://x.com/TheZvi/status/2138665633965281300",
+    "tags": [
+      "AI 周报",
+      "AI 安全",
+      "网络安全",
+      "AI 监管",
+      "隐私"
+    ],
+    "sector": "AI"
+  },
+  {
     "id": "humanoidhub-astra-63-heuristic-pen-spinning",
     "date": "2026-12-30",
     "title": "The Humanoid Hub：Astra 6.3 写出 365 字节程序，让人形机器人在模拟中接住并旋转笔",
